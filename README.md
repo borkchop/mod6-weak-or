@@ -34,6 +34,12 @@ All theorems below are in the namespace `Mod6Statements`.
 * `class_size_cap`: no swap class of a weak-OR pair has size
   `L(a, b) = lcm(P2(a), P3(b))`, where `P2(a)` is the least power of 2 greater
   than `a` and `P3(b)` is the least power of 3 greater than `b`.
+* `cube_lemma_P2` and `cube_lemma_P3`: at most `2b` swap classes of a
+  weak-OR pair have size at least `P2(a)`, and at most `a` swap classes
+  have size at least `P3(b)`.
+* `base_N_zero_left` and `base_N_zero_right`: if `q` has degree `0`, a
+  weak-OR pair on `n` points has `n <= 2b`; if `F` has degree `0`, it has
+  `n <= a`.
 
 ## Files
 
@@ -44,9 +50,11 @@ All theorems below are in the namespace `Mod6Statements`.
 * `Mod6WeakOR/EvenCube.lean`: `IsLinear`,
   `RepresentsEvenCubeOriginIndicator`, the indicator degree lemmas and
   `evenCubeOriginIndicator_degree_ge`.
+* `Mod6WeakOR/CubeLemmas.lean`: helper lemmas, `cube_lemma_P2`,
+  `cube_lemma_P3`, `base_N_zero_left` and `base_N_zero_right`.
 * `Mod6WeakOR/QLinear.lean`: the coefficients of `1 - F^2` and the three
   q-linear theorems.
-* `Mod6WeakOR/Axioms.lean`: prints the axioms used by the six theorems.
+* `Mod6WeakOR/Axioms.lean`: prints the axioms used by the ten theorems.
 
 ## Build
 
@@ -79,6 +87,10 @@ Expected output, one line per theorem:
 'Mod6Statements.qLinear_zeroCoeff_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Mod6Statements.qLinear_oneCoeff_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Mod6Statements.qLinear_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mod6Statements.cube_lemma_P2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mod6Statements.cube_lemma_P3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mod6Statements.base_N_zero_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mod6Statements.base_N_zero_right' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
 The sources contain no `sorry` or `native_decide`.

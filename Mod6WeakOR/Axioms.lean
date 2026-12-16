@@ -2,8 +2,9 @@ import Mod6WeakOR.CountVector
 import Mod6WeakOR.ClassCap
 import Mod6WeakOR.EvenCube
 import Mod6WeakOR.QLinear
+import Mod6WeakOR.CubeLemmas
 
-/-! Axiom check for the six main theorems. Each should print exactly
+/-! Axiom check for the ten main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
 
 #print axioms Mod6Statements.countVector_reduction
@@ -12,3 +13,7 @@ import Mod6WeakOR.QLinear
 #print axioms Mod6Statements.qLinear_zeroCoeff_card_le
 #print axioms Mod6Statements.qLinear_oneCoeff_card_le
 #print axioms Mod6Statements.qLinear_card_le
+#print axioms Mod6Statements.cube_lemma_P2
+#print axioms Mod6Statements.cube_lemma_P3
+#print axioms Mod6Statements.base_N_zero_left
+#print axioms Mod6Statements.base_N_zero_right

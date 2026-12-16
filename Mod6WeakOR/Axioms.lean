@@ -7,6 +7,7 @@ import Mod6WeakOR.CountingEngine
 import Mod6WeakOR.Sections6to9
 import Mod6WeakOR.QuadraticBound
 import Mod6WeakOR.EntropyStep
+import Mod6WeakOR.EntropyGeneral
 
 /-! Axiom check for the ten main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -29,3 +30,7 @@ import Mod6WeakOR.EntropyStep
 /-! Section 12 (Muse v9): entropy step and quadratic linear bound. -/
 #print axioms Mod6Statements.card_le_of_pow_two_le_sum_choose
 #print axioms Mod6Statements.quadratic_weakORPair_card_le_linear
+
+/-! Section 13 (Muse v10): general entropy step. -/
+#print axioms Mod6Statements.le_of_pow_two_le_sum_choose
+#print axioms Mod6Statements.quadratic_q_subspace_dim_le_of_weakORPair

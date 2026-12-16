@@ -41,6 +41,29 @@ All theorems below are in the namespace `Mod6Statements`.
   weak-OR pair on `n` points has `n <= 2b`; if `F` has degree `0`, it has
   `n <= a`.
 
+### Counting engine and quadratic q
+
+* `counting_engine`: if `S` is a set of points containing the origin and
+  `F` over `Z/3` of degree at most `d` vanishes on `s XOR t` exactly when
+  `s = t`, then `|S| <= sum_{j <= 2d} C(N, j)`.
+* `quadratic_exists_vanishing_submodule`: every quadratic `q` over `Z/2` in
+  `N` variables vanishes on a subspace of dimension at least `N/2 - 1`.
+* `quadratic_q_subspace_card_le`: if a weak-OR pair has quadratic `q`
+  vanishing on a `k`-dimensional subspace, then
+  `2^k <= sum_{j <= 2d} C(N, j)`.
+* `quadratic_weakORPair_card_le_linear`: a weak-OR pair in which `q` has
+  degree at most `2` has `N <= 20d + 9`.
+
+### Entropy step
+
+* `card_le_of_pow_two_le_sum_choose`: if
+  `2^(N/2 - 1) <= sum_{j <= 2d} C(N, j)`, then `N <= 20d + 9`.
+* `le_of_pow_two_le_sum_choose`: in general, if
+  `2^m <= sum_{j <= k} C(N, j)`, then `m <= k * (floor(log2 N) + 2)`.
+* `quadratic_q_subspace_dim_le_of_weakORPair`: if a weak-OR pair has
+  quadratic `q` vanishing on a `k`-dimensional subspace, then
+  `k <= 2d * (floor(log2 N) + 2)`.
+
 ## Files
 
 * `Mod6WeakOR/Basic.lean`: definitions (`Poly`, `eval`, `WeakORPair`,
@@ -54,7 +77,16 @@ All theorems below are in the namespace `Mod6Statements`.
   `cube_lemma_P3`, `base_N_zero_left` and `base_N_zero_right`.
 * `Mod6WeakOR/QLinear.lean`: the coefficients of `1 - F^2` and the three
   q-linear theorems.
-* `Mod6WeakOR/Axioms.lean`: prints the axioms used by the ten theorems.
+* `Mod6WeakOR/Sections6to9.lean`: block-restriction and supporting lemmas.
+* `Mod6WeakOR/CountingEngine.lean`: `counting_engine` and
+  `quadratic_q_subspace_card_le`.
+* `Mod6WeakOR/QuadraticBound.lean`: the associated bilinear form,
+  `quadratic_exists_vanishing_submodule` and `quadratic_weakORPair_card_le`.
+* `Mod6WeakOR/EntropyStep.lean`: `card_le_of_pow_two_le_sum_choose` and
+  `quadratic_weakORPair_card_le_linear`.
+* `Mod6WeakOR/EntropyGeneral.lean`: `le_of_pow_two_le_sum_choose` and
+  `quadratic_q_subspace_dim_le_of_weakORPair`.
+* `Mod6WeakOR/Axioms.lean`: prints the axioms used by the main theorems.
 
 ## Build
 
@@ -78,20 +110,8 @@ lake build
 lake env lean Mod6WeakOR/Axioms.lean
 ```
 
-Expected output, one line per theorem:
-
-```
-'Mod6Statements.countVector_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Mod6Statements.class_size_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Mod6Statements.evenCubeOriginIndicator_degree_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Mod6Statements.qLinear_zeroCoeff_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Mod6Statements.qLinear_oneCoeff_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Mod6Statements.qLinear_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Mod6Statements.cube_lemma_P2' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Mod6Statements.cube_lemma_P3' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Mod6Statements.base_N_zero_left' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Mod6Statements.base_N_zero_right' depends on axioms: [propext, Classical.choice, Quot.sound]
-```
+Every theorem should report exactly
+`[propext, Classical.choice, Quot.sound]`.
 
 The sources contain no `sorry` or `native_decide`.
 

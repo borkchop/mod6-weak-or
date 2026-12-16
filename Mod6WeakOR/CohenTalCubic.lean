@@ -22,7 +22,7 @@ isotropic subspace for the resulting quadratic:
   there, so its kernel (codim ≤ 1) is a zero subspace.
 
 The sharper Cohen–Tal constant (N ≤ k + 3 + 2k + C(k,2)) uses
-Schwartz–Zippel and stays as the target sorry in CubicSkeleton. -/
+Chevalley–Warning and is proved in CohenTalSharp.lean. -/
 
 /-- Evaluation of a polynomial over ZMod 2 at a vector (on its support). -/
 def polyEval {N a : ℕ} (q : Poly (ZMod 2) (Fin N) a)

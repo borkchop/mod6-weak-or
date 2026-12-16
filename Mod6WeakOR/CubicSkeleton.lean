@@ -1,4 +1,4 @@
-import Mod6WeakOR.CohenTalCubic
+import Mod6WeakOR.CohenTalSharp
 
 open Finset
 
@@ -9,7 +9,7 @@ namespace Mod6Statements
 Part A (primary). Proved (no sorry): cubic_weakORPair_degree_lower,
 Nat.sqrt N / 2 - 1 ≤ 2 * d * (log2 N + 2), from cubic_zero_subspace_sqrt in
 CohenTalCubic.lean (Cohen–Tal Appendix B.1 linear-algebra route + Witt).
-Still a sorry: the sharp Cohen–Tal constant below. Every cubic q over F2 with q(0) = 0 vanishes on a linear
+Also proved (CohenTalSharp.lean): the sharp Cohen–Tal constant below. Every cubic q over F2 with q(0) = 0 vanishes on a linear
 subspace of dimension k with N ≤ k + 3 + 2k + C(k,2), i.e. k ≥ √(2N) - 2.
 The counting engine then gives
   √(2N) - 2 ≤ 2 * d * (log2 N + 2)
@@ -148,10 +148,11 @@ def CohenTalCubicStatement : Prop :=
             + Nat.choose (Module.finrank (ZMod 2) V) 2)
     ∧ ∀ v ∈ V, eval q (Finset.univ.filter (fun i => v i ≠ 0)) = 0
 
-/-- **Cohen–Tal for cubics (not yet formalized).** Cohen–Tal 2015,
-Theorem 37 (binary field), d = 3, u0 = 0. -/
-theorem cohen_tal_cubic_zero_subspace : CohenTalCubicStatement := by
-  sorry
+/-- **Cohen–Tal for cubics (proved).** Cohen–Tal 2015, Theorem 37
+(binary field), d = 3, u0 = 0. Proof in CohenTalSharp.lean: greedy
+extension, each step via Chevalley–Warning. -/
+theorem cohen_tal_cubic_zero_subspace : CohenTalCubicStatement :=
+  fun _ q => cohen_tal_sharp q
 
 /-- Arithmetic: N ≤ k + (3 + 2k + C(k,2)) implies √(2N) - 2 ≤ k. -/
 theorem sqrt_two_mul_sub_two_le {N k : ℕ}
@@ -179,8 +180,8 @@ theorem cubic_weakORPair_degree_lower_of_ct (hCT : CohenTalCubicStatement)
     (poly_q_subspace_dim_le_of_weakORPair q F hpair V rfl hzero)
 
 /-- **Cubic weak-OR degree lower bound, sharp Cohen–Tal constant.**
-√(2N) - 2 ≤ 2 * d * (log2 N + 2). Only unproved input:
-cohen_tal_cubic_zero_subspace (the sharp constant, via Schwartz–Zippel). -/
+√(2N) - 2 ≤ 2 * d * (log2 N + 2). Fully proved: cohen_tal_cubic_zero_subspace
+is proved in CohenTalSharp.lean (greedy extension via Chevalley–Warning). -/
 theorem cubic_weakORPair_degree_lower_sharp {N d : ℕ}
     (q : Cubic N) (F : Poly (ZMod 3) (Fin N) d)
     (hpair : WeakORPair q F) :

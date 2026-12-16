@@ -5,4 +5,6 @@ import Mod6WeakOR.EvenCube
 import Mod6WeakOR.CubeLemmas
 import Mod6WeakOR.QLinear
 import Mod6WeakOR.CountingEngine
+import Mod6WeakOR.Sections6to9
+import Mod6WeakOR.QuadraticBound
 import Mod6WeakOR.Axioms

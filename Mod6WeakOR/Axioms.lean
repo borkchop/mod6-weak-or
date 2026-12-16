@@ -4,6 +4,8 @@ import Mod6WeakOR.EvenCube
 import Mod6WeakOR.QLinear
 import Mod6WeakOR.CubeLemmas
 import Mod6WeakOR.CountingEngine
+import Mod6WeakOR.Sections6to9
+import Mod6WeakOR.QuadraticBound
 
 /-! Axiom check for the ten main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -20,3 +22,5 @@ import Mod6WeakOR.CountingEngine
 #print axioms Mod6Statements.base_N_zero_right
 #print axioms Mod6Statements.counting_engine
 #print axioms Mod6Statements.quadratic_q_subspace_card_le
+#print axioms Mod6Statements.quadratic_exists_vanishing_submodule
+#print axioms Mod6Statements.quadratic_weakORPair_card_le

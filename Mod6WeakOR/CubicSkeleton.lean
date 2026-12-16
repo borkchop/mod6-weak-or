@@ -1,4 +1,4 @@
-import Mod6WeakOR.EntropyGeneral
+import Mod6WeakOR.CohenTalCubic
 
 open Finset
 
@@ -6,8 +6,10 @@ namespace Mod6Statements
 
 /-! ## 14. Cubic q: zero subspaces and the degree of F
 
-Part A (primary): unconditional-in-the-literature cubic bound via
-Cohen–Tal. Every cubic q over F2 with q(0) = 0 vanishes on a linear
+Part A (primary). Proved (no sorry): cubic_weakORPair_degree_lower,
+Nat.sqrt N / 2 - 1 ≤ 2 * d * (log2 N + 2), from cubic_zero_subspace_sqrt in
+CohenTalCubic.lean (Cohen–Tal Appendix B.1 linear-algebra route + Witt).
+Still a sorry: the sharp Cohen–Tal constant below. Every cubic q over F2 with q(0) = 0 vanishes on a linear
 subspace of dimension k with N ≤ k + 3 + 2k + C(k,2), i.e. k ≥ √(2N) - 2.
 The counting engine then gives
   √(2N) - 2 ≤ 2 * d * (log2 N + 2)
@@ -24,15 +26,6 @@ cohen_tal_cubic_zero_subspace below.
 
 Part B (secondary): the Haramaty–Shpilka biased route, giving dimension
 N / 2 - 1 - r with r = O(log²(1/τ)). -/
-
-/-- Evaluation of a polynomial over ZMod 2 at a vector (on its support). -/
-def polyEval {N a : ℕ} (q : Poly (ZMod 2) (Fin N) a)
-    (v : Fin N → ZMod 2) : ZMod 2 :=
-  eval q (quadSupport v)
-
-/-- Cubic polynomials over F2 on N points (degree ≤ 3, zero constant
-term, multilinear). -/
-abbrev Cubic (N : ℕ) := Poly (ZMod 2) (Fin N) 3
 
 /-! ### Step 5: counting engine for q of any degree -/
 
@@ -185,15 +178,32 @@ theorem cubic_weakORPair_degree_lower_of_ct (hCT : CohenTalCubicStatement)
   exact le_trans (sqrt_two_mul_sub_two_le hdim)
     (poly_q_subspace_dim_le_of_weakORPair q F hpair V rfl hzero)
 
-/-- **Cubic weak-OR degree lower bound.** Every cubic weak-OR pair (q of
-degree ≤ 3 over F2, F of degree ≤ d over F3) satisfies
-√(2N) - 2 ≤ 2 * d * (log2 N + 2), i.e. d = Ω(√N / log N).
-Its only unproved input is cohen_tal_cubic_zero_subspace. -/
-theorem cubic_weakORPair_degree_lower {N d : ℕ}
+/-- **Cubic weak-OR degree lower bound, sharp Cohen–Tal constant.**
+√(2N) - 2 ≤ 2 * d * (log2 N + 2). Only unproved input:
+cohen_tal_cubic_zero_subspace (the sharp constant, via Schwartz–Zippel). -/
+theorem cubic_weakORPair_degree_lower_sharp {N d : ℕ}
     (q : Cubic N) (F : Poly (ZMod 3) (Fin N) d)
     (hpair : WeakORPair q F) :
     Nat.sqrt (2 * N) - 2 ≤ 2 * d * (Nat.log 2 N + 2) :=
   cubic_weakORPair_degree_lower_of_ct cohen_tal_cubic_zero_subspace q F hpair
+
+/-- **Cubic weak-OR degree lower bound (proved, no sorry).** Every cubic
+weak-OR pair (q of degree ≤ 3 over F2, F of degree ≤ d over F3) on N points
+satisfies Nat.sqrt N / 2 - 1 ≤ 2 * d * (log2 N + 2), i.e.
+d = Ω(√N / log N). Uses cubic_zero_subspace_sqrt (CohenTalCubic.lean). -/
+theorem cubic_weakORPair_degree_lower {N d : ℕ}
+    (q : Cubic N) (F : Poly (ZMod 3) (Fin N) d)
+    (hpair : WeakORPair q F) :
+    Nat.sqrt N / 2 - 1 ≤ 2 * d * (Nat.log 2 N + 2) := by
+  obtain ⟨V, hdim, hzero⟩ := cubic_zero_subspace_sqrt q
+  have h := cubic_weakORPair_dim_bound (R := N - (Nat.sqrt N / 2 - 1)) q F hpair V
+    (by
+      have : Nat.sqrt N / 2 - 1 ≤ N := le_trans (Nat.sub_le _ _)
+        (le_trans (Nat.div_le_self _ _) (Nat.sqrt_le_self N))
+      omega) hzero
+  have : Nat.sqrt N / 2 - 1 ≤ N := le_trans (Nat.sub_le _ _)
+    (le_trans (Nat.div_le_self _ _) (Nat.sqrt_le_self N))
+  omega
 
 /-! ### Part B: Haramaty–Shpilka biased route (secondary)
 

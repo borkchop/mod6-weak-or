@@ -11,4 +11,5 @@ import Mod6WeakOR.EntropyStep
 import Mod6WeakOR.EntropyGeneral
 import Mod6WeakOR.CubicSkeleton
 import Mod6WeakOR.DegreeBounds
+import Mod6WeakOR.CubicDesign
 import Mod6WeakOR.Axioms

@@ -41,6 +41,18 @@ All theorems below are in the namespace `Mod6Statements`.
   weak-OR pair on `n` points has `n <= 2b`; if `F` has degree `0`, it has
   `n <= a`.
 
+### Proved — linear design degree for cubic q
+
+For every binary cubic $q$ with $q(0)=0$ and every $K$ with $8K+3<N$,
+`Design.cubic_delta_not_mem` excludes the origin indicator from the ternary
+degree-$K$ evaluation column space on $Z(q)$. The theorem
+`Design.cubic_linear_design` gives normalized weights of degree
+$\lfloor(N-4)/8\rfloor$ for $N\ge4$. For weak-OR pairs with cubic $q$ and
+ternary degree $d$, `Design.cubic_weakOR_bound` gives $N\le16d+3$.
+
+[Proof and checks](CubicDesign.md) cover the general degree-$r$ estimate,
+designs on small coordinate faces, and exact finite-field tests.
+
 ### Counting engine and quadratic q
 
 * `counting_engine`: if `S` is a set of points containing the origin and
@@ -129,6 +141,7 @@ The separate biased-cubic result in `CubicSkeleton` requires an explicit
 * `Mod6WeakOR/ChevalleySum.lean`: exact degree sum and its arithmetic estimates.
 * `Mod6WeakOR/CohenTalGeneral.lean`: mixed differences and the complement extension.
 * `Mod6WeakOR/DegreeBounds.lean`: integer, real and asymptotic lower bounds.
+* `Mod6WeakOR/CubicDesign.lean` proves the translation, design and weak-OR bounds.
 * `Mod6WeakOR/Axioms.lean`: prints the axioms used by the main theorems.
 
 ## Build

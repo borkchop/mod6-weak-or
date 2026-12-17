@@ -9,6 +9,7 @@ import Mod6WeakOR.QuadraticBound
 import Mod6WeakOR.EntropyStep
 import Mod6WeakOR.EntropyGeneral
 import Mod6WeakOR.DegreeBounds
+import Mod6WeakOR.CubicDesign
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -72,3 +73,28 @@ import Mod6WeakOR.DegreeBounds
 #print axioms Mod6Statements.quartic_weakORPair_exact
 #print axioms Mod6Statements.fixed_degree_zero_subspace_asymptotic
 #print axioms Mod6Statements.fixed_degree_weakORPair_asymptotic
+
+/-! Translation descent, pointed designs and weak-OR lower bounds. -/
+#print axioms Mod6Statements.Design.translate
+#print axioms Mod6Statements.Design.product
+#print axioms Mod6Statements.Design.alt_zero
+#print axioms Mod6Statements.Design.delta_bound
+#print axioms Mod6Statements.Design.Isolates.descend
+#print axioms Mod6Statements.Design.separator_bound
+#print axioms Mod6Statements.Design.mon_low
+#print axioms Mod6Statements.Design.lift_column
+#print axioms Mod6Statements.Design.mem_zeros
+#print axioms Mod6Statements.Design.delta_not_mem
+#print axioms Mod6Statements.Design.weights
+#print axioms Mod6Statements.Design.face_design
+#print axioms Mod6Statements.Design.zeros_card
+#print axioms Mod6Statements.Design.cubic_delta_not_mem
+#print axioms Mod6Statements.Design.cubic_design
+#print axioms Mod6Statements.Design.cubic_small_design
+#print axioms Mod6Statements.Design.cubic_linear_design
+#print axioms Mod6Statements.Design.face_size_vs_choose
+#print axioms Mod6Statements.Design.cubic_sparse_design
+#print axioms Mod6Statements.Design.eval_low
+#print axioms Mod6Statements.Design.polynomial_bound
+#print axioms Mod6Statements.Design.weakOR_bound
+#print axioms Mod6Statements.Design.cubic_weakOR_bound

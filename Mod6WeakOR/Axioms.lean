@@ -8,8 +8,9 @@ import Mod6WeakOR.Sections6to9
 import Mod6WeakOR.QuadraticBound
 import Mod6WeakOR.EntropyStep
 import Mod6WeakOR.EntropyGeneral
+import Mod6WeakOR.DegreeBounds
 
-/-! Axiom check for the ten main theorems. Each should print exactly
+/-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
 
 #print axioms Mod6Statements.countVector_reduction
@@ -34,3 +35,40 @@ import Mod6WeakOR.EntropyGeneral
 /-! Section 13 (Muse v10): general entropy step. -/
 #print axioms Mod6Statements.le_of_pow_two_le_sum_choose
 #print axioms Mod6Statements.quadratic_q_subspace_dim_le_of_weakORPair
+
+/-! Exact degree budget. -/
+#print axioms Mod6Statements.cwSum_eq
+#print axioms Mod6Statements.quartic_cwSum
+#print axioms Mod6Statements.quartic_stop_iff
+#print axioms Mod6Statements.quartic_cube_lt
+#print axioms Mod6Statements.cwSum_add_le_choose
+#print axioms Mod6Statements.cw_factorial_lt
+
+/-! Complement extension and zero subspaces. -/
+#print axioms Mod6Statements.CW.diff_insert
+#print axioms Mod6Statements.CW.diff_sum
+#print axioms Mod6Statements.CW.rep_mono_map
+#print axioms Mod6Statements.CW.rep_diff_mono
+#print axioms Mod6Statements.CW.rep_diff
+#print axioms Mod6Statements.CW.diff_zero
+#print axioms Mod6Statements.CW.shift_zero
+#print axioms Mod6Statements.CW.basis_subsets
+#print axioms Mod6Statements.CW.common_zero
+#print axioms Mod6Statements.CW.extend_in_complement
+#print axioms Mod6Statements.CW.step
+#print axioms Mod6Statements.cohen_tal_general
+#print axioms Mod6Statements.weakORPair_cwSum
+
+/-! Quartic and fixed-degree lower bounds. -/
+#print axioms Mod6Statements.quartic_zero_subspace_exact
+#print axioms Mod6Statements.quartic_zero_subspace
+#print axioms Mod6Statements.quartic_weakORPair_degree_lower
+#print axioms Mod6Statements.cwRoot_sub_lt
+#print axioms Mod6Statements.fixed_degree_zero_subspace
+#print axioms Mod6Statements.fixed_degree_weakORPair_degree_lower
+#print axioms Mod6Statements.fixed_degree_zero_subspace_omega
+#print axioms Mod6Statements.fixed_degree_weakORPair_omega
+#print axioms Mod6Statements.weakORPair_cwSum_bound
+#print axioms Mod6Statements.quartic_weakORPair_exact
+#print axioms Mod6Statements.fixed_degree_zero_subspace_asymptotic
+#print axioms Mod6Statements.fixed_degree_weakORPair_asymptotic

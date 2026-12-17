@@ -64,6 +64,44 @@ All theorems below are in the namespace `Mod6Statements`.
   quadratic `q` vanishing on a `k`-dimensional subspace, then
   `k <= 2d * (floor(log2 N) + 2)`.
 
+### Chevalley–Warning for quartics and general degree
+
+Let the binary degree be at most `r` and the ternary degree at most `d`.
+The type `Poly` includes the assumption that the value at zero is zero.
+For a linear zero subspace of dimension `m`, the budget for extending it is
+
+$$
+S_r(m)=\sum_{j=0}^{r-1}(r-j)\binom mj.
+$$
+
+`CW.extend_in_complement` restricts one mixed difference per subset of a
+basis to a linear complement. The order-$j$ difference has degree at most
+$\max(r-j,0)$ and vanishes at the origin. If $S_r(m)<N-m$, Chevalley–Warning
+gives a second common zero. Inverting the differences shows that the whole
+coset through this point consists of zeros.
+
+`cohen_tal_general` constructs a linear zero subspace at the **least** dimension
+$m$ satisfying $N\le m+S_r(m)$. The existing counting engine gives
+$m\le k=2d(\lfloor\log_2 N\rfloor+2)$, so `weakORPair_cwSum_bound` gives
+$N\le k+S_r(k)$.
+
+* For quartics, `quartic_cwSum` proves $6S_4(m)=m^3+3m^2+14m+24$.
+  Thus $6N\le m^3+3m^2+20m+24<(m+3)^3$.
+  `quartic_zero_subspace` gives $m>\sqrt[3]{6N}-3$ and
+  `quartic_weakORPair_degree_lower` gives
+  $d>(\sqrt[3]{6N}-3)/(2(\lfloor\log_2 N\rfloor+2))$.
+  The latter lower bound is positive for $N\ge5$.
+* For $r\ge3$, put $R=((r-1)!N)^{1/(r-1)}$. Vandermonde's identity gives
+  $m+S_r(m)\le\binom{m+r}{r-1}$. Hence `fixed_degree_zero_subspace` gives
+  $m>R-r$ and `fixed_degree_weakORPair_degree_lower` gives
+  $d>(R-r)/(2(\lfloor\log_2 N\rfloor+2))$.
+* For $N\ge(2r)^{r-1}$ the explicit bounds are $m>R/2$ and
+  $d>(\ln2/12)R/\ln N$. The two `_asymptotic` theorems express these
+  lower bounds for families using Mathlib's big-O notation in reverse.
+
+The separate biased-cubic result in `CubicSkeleton` requires an explicit
+`HSBiasedCubicStatement` hypothesis. All the bounds above are unconditional.
+
 ## Files
 
 * `Mod6WeakOR/Basic.lean`: definitions (`Poly`, `eval`, `WeakORPair`,
@@ -86,6 +124,11 @@ All theorems below are in the namespace `Mod6Statements`.
   `quadratic_weakORPair_card_le_linear`.
 * `Mod6WeakOR/EntropyGeneral.lean`: `le_of_pow_two_le_sum_choose` and
   `quadratic_q_subspace_dim_le_of_weakORPair`.
+* `Mod6WeakOR/CohenTalCubic.lean`, `CohenTalSharp.lean` and `CubicSkeleton.lean`:
+  cubic bounds, the subspace induction and the general counting corollary.
+* `Mod6WeakOR/ChevalleySum.lean`: exact degree sum and its arithmetic estimates.
+* `Mod6WeakOR/CohenTalGeneral.lean`: mixed differences and the complement extension.
+* `Mod6WeakOR/DegreeBounds.lean`: integer, real and asymptotic lower bounds.
 * `Mod6WeakOR/Axioms.lean`: prints the axioms used by the main theorems.
 
 ## Build

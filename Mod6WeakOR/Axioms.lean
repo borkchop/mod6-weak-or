@@ -11,6 +11,9 @@ import Mod6WeakOR.EntropyGeneral
 import Mod6WeakOR.DegreeBounds
 import Mod6WeakOR.CubicDesign
 import Mod6WeakOR.XorObstruction
+import Mod6WeakOR.EmbeddingBarrier
+import Mod6WeakOR.BiasedBarrier
+import Mod6WeakOR.SupportRank
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -120,3 +123,95 @@ import Mod6WeakOR.XorObstruction
 #print axioms Mod6Statements.XorCost.twoZeros_eval
 #print axioms Mod6Statements.XorCost.realize
 #print axioms Mod6Statements.XorCost.uniform_rule
+
+/-! Shattering, finite menus and disjoint-block embeddings. -/
+#print axioms Mod6Statements.Embedding.alternating
+#print axioms Mod6Statements.Embedding.missing_sum
+#print axioms Mod6Statements.Embedding.extend_span
+#print axioms Mod6Statements.Embedding.all_columns
+#print axioms Mod6Statements.Embedding.origin_le
+#print axioms Mod6Statements.Embedding.shatter_of_origin
+#print axioms Mod6Statements.Embedding.mem_slots
+#print axioms Mod6Statements.Embedding.slots_card
+#print axioms Mod6Statements.Embedding.recover
+#print axioms Mod6Statements.Embedding.vanish_bound
+#print axioms Mod6Statements.Embedding.count_menu
+#print axioms Mod6Statements.Embedding.avoid_menu
+#print axioms Mod6Statements.Embedding.origin_menu
+#print axioms Mod6Statements.Embedding.lift_shatters
+#print axioms Mod6Statements.Embedding.avoid_disjoint
+#print axioms Mod6Statements.Embedding.template_count
+#print axioms Mod6Statements.Embedding.all_layers
+#print axioms Mod6Statements.Embedding.pow_margin
+#print axioms Mod6Statements.Embedding.layer_cost
+#print axioms Mod6Statements.Embedding.logarithmic_barrier
+#print axioms Mod6Statements.Embedding.mod_shatters
+#print axioms Mod6Statements.Embedding.moduli_barrier
+#print axioms Mod6Statements.Embedding.cancel_missing
+#print axioms Mod6Statements.Embedding.sum_on_top
+#print axioms Mod6Statements.Embedding.zeros_shatter
+#print axioms Mod6Statements.Embedding.decode_onto
+#print axioms Mod6Statements.Embedding.lower_degree_barrier
+
+/-! Sparse binary words and proper zero-set exclusion. -/
+#print axioms Mod6Statements.Embedding.even_sum
+#print axioms Mod6Statements.Embedding.LowWord.compl
+#print axioms Mod6Statements.Embedding.LowWord.union
+#print axioms Mod6Statements.Embedding.simp_bit
+#print axioms Mod6Statements.Embedding.lift_independent
+#print axioms Mod6Statements.Embedding.low_restricted
+#print axioms Mod6Statements.Embedding.low_zeros
+#print axioms Mod6Statements.Embedding.mass_insert
+#print axioms Mod6Statements.Embedding.LowWord.shatters
+#print axioms Mod6Statements.Embedding.trace_injective
+#print axioms Mod6Statements.Embedding.small_trace
+#print axioms Mod6Statements.Embedding.mem_smallWords
+#print axioms Mod6Statements.Embedding.smallWords_count
+#print axioms Mod6Statements.Embedding.candidates_count
+#print axioms Mod6Statements.Embedding.candidates_shatter
+#print axioms Mod6Statements.Embedding.density_barrier
+#print axioms Mod6Statements.Embedding.no_proper_word
+#print axioms Mod6Statements.Embedding.same_degree_barrier
+#print axioms Mod6Statements.Embedding.weighted_volume
+#print axioms Mod6Statements.Embedding.volume_bound
+#print axioms Mod6Statements.Embedding.numeric_test
+#print axioms Mod6Statements.Embedding.ball_count
+#print axioms Mod6Statements.Embedding.explicit_barrier
+
+-- Support size, binary interpolation and simultaneous exclusion
+#print axioms Mod6Statements.Embedding.prefix_empty
+#print axioms Mod6Statements.Embedding.prefix_single
+#print axioms Mod6Statements.Embedding.prefix_zero
+#print axioms Mod6Statements.Embedding.prefix_split
+#print axioms Mod6Statements.Embedding.prefix_unit
+#print axioms Mod6Statements.Embedding.prefix_delta
+#print axioms Mod6Statements.Embedding.prefix_add
+#print axioms Mod6Statements.Embedding.LowWord.xor
+#print axioms Mod6Statements.Embedding.gate_mass
+#print axioms Mod6Statements.Embedding.LowWord.gate
+#print axioms Mod6Statements.Embedding.merge_inj
+#print axioms Mod6Statements.Embedding.merge_spread
+#print axioms Mod6Statements.Embedding.split_slices
+#print axioms Mod6Statements.Embedding.constant_spread
+#print axioms Mod6Statements.Embedding.rank_by_size
+#print axioms Mod6Statements.Embedding.zeros_injective
+#print axioms Mod6Statements.Embedding.bad_product
+#print axioms Mod6Statements.Embedding.bad_rank
+#print axioms Mod6Statements.Embedding.average_trace
+#print axioms Mod6Statements.Embedding.mem_shelf
+#print axioms Mod6Statements.Embedding.shelf_count
+#print axioms Mod6Statements.Embedding.shelf_min
+#print axioms Mod6Statements.Embedding.lift_inj
+#print axioms Mod6Statements.Embedding.image_size
+#print axioms Mod6Statements.Embedding.images_count
+#print axioms Mod6Statements.Embedding.failure_bound
+#print axioms Mod6Statements.Embedding.union_cap
+#print axioms Mod6Statements.Embedding.avoid_failures
+#print axioms Mod6Statements.Embedding.low_minimum
+#print axioms Mod6Statements.Embedding.sized_density
+#print axioms Mod6Statements.Embedding.size_no_proper_word
+
+#print axioms Mod6Statements.Embedding.support_barrier
+
+#print axioms Mod6Statements.Embedding.proper_origin_cap
+#print axioms Mod6Statements.Embedding.support_lower

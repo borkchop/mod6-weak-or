@@ -13,4 +13,7 @@ import Mod6WeakOR.CubicSkeleton
 import Mod6WeakOR.DegreeBounds
 import Mod6WeakOR.CubicDesign
 import Mod6WeakOR.XorObstruction
+import Mod6WeakOR.EmbeddingBarrier
+import Mod6WeakOR.BiasedBarrier
+import Mod6WeakOR.SupportRank
 import Mod6WeakOR.Axioms

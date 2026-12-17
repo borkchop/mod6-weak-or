@@ -857,3 +857,10 @@ XOR/Sub-d2^d uniform rule in the live mixed differences	All profiles realizable 
 XOR/Adaptive pivot savings from F alone	Coefficient growth argument excludes a base change through d-2 for random F alone.	killed
 XOR/Bounded batches of local rules on coupled pairs	Tagged family forces near doubling at every pivot through floor(log2 d)-9.	killed
 XOR/Nonlocal reinterpolation over long pivot sequences	Small random cases permit degree reductions. No uniform estimate in large arity.	open
+Embedding/Universal disjoint-block weight-layer certificates	Lean logarithmic_barrier caps every union at 2d on one host for N<=2^d. Multiples of m need M<2d+m.	killed
+Embedding/Proper nonempty degree-d supports on superlinear block counts	Lean support_barrier excludes them simultaneously under SizeTest. The paper estimate passes for all M>=25d at N<=2^d, d>=5.	killed
+Embedding/Sharper count using full support sizes	Lean rank_by_size plus trace counting lowers the sufficient threshold at d=12, N=4096 from 1701 to 288 blocks.	kept
+Embedding/Small origin scores beyond symmetric and block XOR	Checked strict split 26+5+1 minima 14,8,7 at N=32 in degrees 2,3,4. No-swap examples attain 8 at d=3,4.	checked
+Embedding/Adaptive placement overcomes missing proper words at M=2d+2	Eight quartics, M=9 adaptive 858/1024 versus 550/1024 random. M=10 both zero. Finite trials only.	checked
+Embedding/Binary kernel dimension one forces uniform linear ternary degree	Controls q=sum of e_j through d=2^s-1 have kernel dimension one and origin degree floor(M/(d+1)).	killed
+Embedding/Kernel dimension one implies floor(M/(d+1)) ternary degree	Exact on the power-of-two controls. Random placements through 12 bits did not falsify it. A reduction for larger kernels is also needed.	open

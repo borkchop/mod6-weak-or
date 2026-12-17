@@ -62,6 +62,17 @@ difference indexed by $S$ its degree budget $d-|S|$ before substitution.
 [Obstructions and tests](XorObstruction.md) separates this symbolic result
 from actual product degrees and unrestricted separator refits.
 
+### Proved — obstructions to embedded certificates
+
+At $N=2^d$ and $d\ge3$, `Embedding.logarithmic_barrier` gives one binary
+polynomial whose zeros admit no union of weight layers on disjoint blocks
+of ternary origin degree greater than $2d$. `Embedding.support_barrier`
+rules out every proper binary zero set of degree at most $d$ for all
+block counts passing one finite test simultaneously. A separate paper
+estimate shows that $25d$ blocks suffice at $d\ge5$. See the
+[proofs and exact search results](EmbeddingBarrier.md) for the quantifiers,
+numerical thresholds and nonsymmetric examples.
+
 ### Counting engine and quadratic q
 
 * `counting_engine`: if `S` is a set of points containing the origin and
@@ -152,6 +163,9 @@ The separate biased-cubic result in `CubicSkeleton` requires an explicit
 * `Mod6WeakOR/DegreeBounds.lean`: integer, real and asymptotic lower bounds.
 * `Mod6WeakOR/CubicDesign.lean` proves the translation, design and weak-OR bounds.
 * `Mod6WeakOR/XorObstruction.lean` proves the weighted bound and constructs its weak-pair witnesses.
+* `Mod6WeakOR/EmbeddingBarrier.lean` proves the projection and counting bounds.
+* `Mod6WeakOR/BiasedBarrier.lean` proves the same-degree and density obstructions.
+* `Mod6WeakOR/SupportRank.lean` uses the support size to sharpen the count.
 * `Mod6WeakOR/Axioms.lean`: prints the axioms used by the main theorems.
 
 ## Build

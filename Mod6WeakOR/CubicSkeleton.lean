@@ -6,7 +6,7 @@ namespace Mod6Statements
 
 /-! ## 14. Cubic q: zero subspaces and the degree of F
 
-Part A (primary). Proved (no sorry): cubic_weakORPair_degree_lower,
+Part A (primary). Proved: cubic_weakORPair_degree_lower,
 Nat.sqrt N / 2 - 1 ≤ 2 * d * (log2 N + 2), from cubic_zero_subspace_sqrt in
 CohenTalCubic.lean (Cohen–Tal Appendix B.1 linear-algebra route + Witt).
 Also proved (CohenTalSharp.lean): the sharp Cohen–Tal constant below. Every cubic q over F2 with q(0) = 0 vanishes on a linear
@@ -24,7 +24,7 @@ every u0 there is a subspace U of dimension k with f constant on u0 + U.
 With d = 3 and u0 = 0 (and q(0) = 0, built into Poly) this is
 cohen_tal_cubic_zero_subspace below.
 
-Part B (secondary): the Haramaty–Shpilka biased route, giving dimension
+Part B (secondary), conditional on the Haramaty–Shpilka structure theorem, gives dimension
 N / 2 - 1 - r with r = O(log²(1/τ)). -/
 
 /-! ### Step 5: counting engine for q of any degree -/
@@ -188,7 +188,7 @@ theorem cubic_weakORPair_degree_lower_sharp {N d : ℕ}
     Nat.sqrt (2 * N) - 2 ≤ 2 * d * (Nat.log 2 N + 2) :=
   cubic_weakORPair_degree_lower_of_ct cohen_tal_cubic_zero_subspace q F hpair
 
-/-- **Cubic weak-OR degree lower bound (proved, no sorry).** Every cubic
+/-- **Cubic weak-OR degree lower bound.** Every cubic
 weak-OR pair (q of degree ≤ 3 over F2, F of degree ≤ d over F3) on N points
 satisfies Nat.sqrt N / 2 - 1 ≤ 2 * d * (log2 N + 2), i.e.
 d = Ω(√N / log N). Uses cubic_zero_subspace_sqrt (CohenTalCubic.lean). -/
@@ -237,10 +237,6 @@ def LinQuadDecomp {N a : ℕ} (q : Poly (ZMod 2) (Fin N) a) (r : ℕ) : Prop :=
 def HSBiasedCubicStatement : Prop :=
   ∃ C : ℝ, 0 < C ∧ ∀ (N : ℕ) (q : Cubic N) (τ : ℝ), 0 < τ → τ ≤ bias q →
     ∃ r : ℕ, (r : ℝ) ≤ C * (Real.log (1 / τ)) ^ 2 + C ∧ LinQuadDecomp q r
-
-/-- **Step 1 (not yet formalized; Haramaty–Shpilka 2010, Thm 2).** -/
-theorem hs_biased_cubic_structure : HSBiasedCubicStatement := by
-  sorry
 
 /-- The quadratic ∑ c_i Q_i + Q_0. -/
 def linCombQuad {N r : ℕ} (c : Fin r → ZMod 2)
@@ -324,13 +320,12 @@ theorem cubic_weakORPair_biased_bound_of_hs (hHS : HSBiasedCubicStatement) :
   exact ⟨r, hr, le_trans hVdim
     (poly_q_subspace_dim_le_of_weakORPair q F hpair V rfl hVzero)⟩
 
-/-- **Biased cubic weak-OR bound.** Only unproved input:
-hs_biased_cubic_structure. -/
-theorem cubic_weakORPair_biased_bound :
+/-- The biased bound requires the separate Haramaty–Shpilka hypothesis. -/
+theorem cubic_weakORPair_biased_bound (hHS : HSBiasedCubicStatement) :
     ∃ C : ℝ, 0 < C ∧ ∀ (N d : ℕ) (q : Cubic N) (F : Poly (ZMod 3) (Fin N) d)
       (τ : ℝ), WeakORPair q F → 0 < τ → τ ≤ bias q →
       ∃ r : ℕ, (r : ℝ) ≤ C * (Real.log (1 / τ)) ^ 2 + C ∧
         N / 2 - 1 - r ≤ 2 * d * (Nat.log 2 N + 2) :=
-  cubic_weakORPair_biased_bound_of_hs hs_biased_cubic_structure
+  cubic_weakORPair_biased_bound_of_hs hHS
 
 end Mod6Statements

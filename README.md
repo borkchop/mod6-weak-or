@@ -73,6 +73,14 @@ estimate shows that $25d$ blocks suffice at $d\ge5$. See the
 [proofs and exact search results](EmbeddingBarrier.md) for the quantifiers,
 numerical thresholds and nonsymmetric examples.
 
+### Proved — quadratic origin degree
+
+`Embedding.quadratic_origin` gives $o_{\mathbb F_3}(Z(q))\ge\lfloor N/3\rfloor$
+for every quadratic binary $q$ with $q(0)=0$. For arbitrary degrees,
+`Embedding.minimal_reduction` reduces the lower bound to zero sets
+minimal among those containing the origin. See the
+[kernel test and proof](EmbeddingBarrier.md#proved-and-checked--the-kernel-one-acid-test).
+
 ### Counting engine and quadratic q
 
 * `counting_engine`: if `S` is a set of points containing the origin and
@@ -166,6 +174,7 @@ The separate biased-cubic result in `CubicSkeleton` requires an explicit
 * `Mod6WeakOR/EmbeddingBarrier.lean` proves the projection and counting bounds.
 * `Mod6WeakOR/BiasedBarrier.lean` proves the same-degree and density obstructions.
 * `Mod6WeakOR/SupportRank.lean` uses the support size to sharpen the count.
+* `Mod6WeakOR/KernelAcid.lean` proves the quadratic origin bound and minimality reduction.
 * `Mod6WeakOR/Axioms.lean`: prints the axioms used by the main theorems.
 
 ## Build

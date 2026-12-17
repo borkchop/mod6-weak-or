@@ -422,7 +422,70 @@ origin degree four in all 16 runs. [Recorded results](experiments/adaptive_place
 include the winning labels. Trials are correlated, and these are search
 counts without an inference about untested partitions.
 
-## Open — next strike
+## Proved and checked — the kernel-one acid test
+
+**Checked.** [The test](experiments/kernel_acid.py) examined every
+nontrivial arity $2(d+1)\le M\le16$. At each arity it tested all
+$2^d$ symmetric coefficient choices, eight random ANFs and eight
+perturbations of elementary symmetric sums. These are trials and
+may repeat a polynomial. The script tests the conclusion first,
+using ternary row elimination at degree $\lfloor M/(d+1)\rfloor-1$.
+A pivot on the constant column after eliminating higher columns
+expresses the origin row as a combination of non-origin zero rows.
+Such a certificate works for every binary nullity. The script computes
+the binary nullity on any failure and on one random control per row.
+
+| $d$ | $M$ | Trials | Ternary violations | Nullity-one controls |
+|---:|---:|---:|---:|---:|
+| 2 | 6–16 | 220 | 0 | 10/11 |
+| 3 | 8–16 | 216 | 0 | 9/9 |
+| 4 | 10–16 | 224 | 0 | 7/7 |
+
+[Results](experiments/kernel_acid.tsv) can be regenerated with
+`python3 -B experiments/kernel_acid.py`. For $M<2(d+1)$ the target
+is at most one. When it is one, $M>d$ and $1+g$ cannot be the delta
+function at zero, which has binary degree $M$. Thus there is a
+second zero, so a constant ternary polynomial cannot separate.
+
+**Proved for every quadratic.** In [KernelAcid.lean](Mod6WeakOR/KernelAcid.lean),
+`Embedding.quadratic_origin` gives $o(Z(g))\ge\lfloor M/3\rfloor$
+without a kernel assumption. Let $P$ separate in degree $k$ and suppose
+$M\ge3k+3$. Call $a$ active if $a\ne0$ and $P(a)\ne0$. Write $T_a$
+for the support of the linear form $B(a,x)=g(x+a)+g(x)+g(a)$ and
+$w_a=|T_a|$.
+
+* For every active $a$, $g(a)=1$. Erase one coordinate where $a$
+  is nonzero, fixing that bit of $x$ to zero. On this face
+  $P(x)P(x+a)$ vanishes when $B(a,x)=0$ except at zero, because the
+  two binary values differ and $x+a\ne0$.
+* Split $T_a$ into two nearly equal sets $U,V$. The ternary sum
+  $(-1)^{\sum_U x_i}+(-1)^{\sum_V x_i}$ vanishes when $B(a,x)=1$
+  and is nonzero at zero. Its degree is at most $\lceil w_a/2\rceil$.
+  Multiplying gives a delta on the erased face. Hence
+  $M-1\le2k+\lceil w_a/2\rceil$, forcing $w_a>2M/3$.
+* Some active $a$ exists, since otherwise $P$ itself is a delta.
+  The product on the erased face has degree at most $2k<M-1$,
+  so it is also nonzero at some $b\ne0$. Then $a,b,a+b$ are all
+  active. Bilinearity gives $T_{a+b}=T_a\mathbin{\triangle}T_b$,
+  so their three weights sum to at most $2M$, a contradiction.
+
+**Proved reduction for every degree.** The binary kernel on
+$\{g=1\}$ consists of low-degree words supported inside **$Z(g)$**.
+It includes $1+g$. Given an independent word, add $1+g$ if necessary
+to obtain a word $h$ containing zero with proper support. Set $p=1+h$.
+Then $p(0)=0$ and $Z(p)\subsetneq Z(g)$. Minimize among such zero
+sets. The resulting kernel has dimension one by the same argument.
+Every separator of the larger set restricts, giving
+$o(Z(g))\ge o(Z(p))$. `Embedding.minimal_reduction` formalizes
+the minimization and monotonicity in the equivalent minimal-zero-set
+formulation. Minimizing the ones of $g$ would enlarge the zero set
+and reverse the useful inequality.
+
+**Open.** This makes the kernel-one conjecture equivalent to the
+unconditional bound at the same $M,d$. The quadratic proof uses
+linearity of the polar form, which fails for higher degrees.
+
+## Open — higher degrees
 
 At any **fixed** binary degree $d$, the earlier
 [separator bound](CubicDesign.md) already implies $o(Z(q))\ge
@@ -431,18 +494,15 @@ impossible. Small scores at small arity cannot establish an asymptotic
 exception. The growing-degree question is separate.
 
 The key remaining case is **the whole restricted host**.
-A concrete conjecture to try to falsify is
+For $d\ge3$ the conjecture under test is
 $$
 \dim_{\mathbb F_2}\ker A_d(\{g=1\})=1
 \quad\Longrightarrow\quad
 o(Z(g))\ge \lfloor M/(d+1)\rfloor .
 $$
 Here $A_d$ uses all binary monomials through degree $d$.
-The powers-of-two controls attain equality. The next search should
-impose the kernel constraint on near-minimizers and perturb these
-controls by a few asymmetric terms, computing ternary rank immediately
-below the proposed threshold. A proof on this class would still need
-a reduction to such hosts or a separate argument for larger kernels.
+The powers-of-two controls attain equality. The reduction above handles
+larger kernels automatically.
 For superlogarithmic growth this approach would need $M\gg d^2$
 at $N=2^d$.
 
@@ -456,7 +516,7 @@ The samples alone give no such tail bound.
 
 ## Reproduction
 
-From the repository root, the three Lean files are imported by the default
+From the repository root, the four Lean files are imported by the default
 build and the axiom audit. The experiments need Python 3 and a C++17
 compiler. The commands regenerate the TSVs.
 
@@ -468,4 +528,5 @@ python3 -B experiments/embedding_search.py
 python3 -B experiments/irregular_origin.py
 python3 -B experiments/word_search.py
 python3 -B experiments/adaptive_placement.py
+python3 -B experiments/kernel_acid.py
 ```

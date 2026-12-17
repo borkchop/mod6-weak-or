@@ -14,6 +14,7 @@ import Mod6WeakOR.XorObstruction
 import Mod6WeakOR.EmbeddingBarrier
 import Mod6WeakOR.BiasedBarrier
 import Mod6WeakOR.SupportRank
+import Mod6WeakOR.KernelAcid
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -215,3 +216,17 @@ import Mod6WeakOR.SupportRank
 
 #print axioms Mod6Statements.Embedding.proper_origin_cap
 #print axioms Mod6Statements.Embedding.support_lower
+
+-- The quadratic separator and the minimal-support reduction
+#print axioms Mod6Statements.Design.mixed_product
+#print axioms Mod6Statements.Design.polar_sum
+#print axioms Mod6Statements.Design.sign_low
+#print axioms Mod6Statements.Design.parity_gate
+#print axioms Mod6Statements.Design.polar_triangle
+#print axioms Mod6Statements.Design.active_weight
+#print axioms Mod6Statements.Design.next_point
+#print axioms Mod6Statements.Design.quadratic_separator
+#print axioms Mod6Statements.Embedding.lift_origin_columns
+#print axioms Mod6Statements.Embedding.quadratic_origin
+#print axioms Mod6Statements.Embedding.origin_restrict
+#print axioms Mod6Statements.Embedding.minimal_reduction

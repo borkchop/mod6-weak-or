@@ -864,3 +864,6 @@ Embedding/Small origin scores beyond symmetric and block XOR	Checked strict spli
 Embedding/Adaptive placement overcomes missing proper words at M=2d+2	Eight quartics, M=9 adaptive 858/1024 versus 550/1024 random. M=10 both zero. Finite trials only.	checked
 Embedding/Binary kernel dimension one forces uniform linear ternary degree	Controls q=sum of e_j through d=2^s-1 have kernel dimension one and origin degree floor(M/(d+1)).	killed
 Embedding/Kernel dimension one implies floor(M/(d+1)) ternary degree	Exact on the power-of-two controls. Random placements through 12 bits did not falsify it. A reduction for larger kernels is also needed.	open
+Kernel acid/Minimal support implies the floor bound	660 trials through M=16 at d=2,3,4 gave zero ternary violations. Lean quadratic_origin proves the unconditional d=2 case. Higher degrees open.	checked
+Kernel acid/Minimize the support on the ones of g	Wrong direction. The binary kernel on the ones consists of words supported on the zeros. Lean minimal_reduction shrinks Z(g) through zero without losing a lower bound.	killed
+Kernel acid/Three active quadratic shifts	A degree-k separator at M>=3k+3 would force three polar weights above 2M/3 with sum at most 2M. Lean quadratic_separator proves the contradiction.	kept

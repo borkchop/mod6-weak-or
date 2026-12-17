@@ -53,6 +53,15 @@ ternary degree $d$, `Design.cubic_weakOR_bound` gives $N\le16d+3$.
 [Proof and checks](CubicDesign.md) cover the general degree-$r$ estimate,
 designs on small coordinate faces, and exact finite-field tests.
 
+### Proved — limits of local XOR rules
+
+`XorCost.uniform_rule` shows that any single normalized polynomial in the
+live mixed differences that works across the constructed weak-OR pairs
+must have a monomial of weight at least $d2^d$. The weights charge a
+difference indexed by $S$ its degree budget $d-|S|$ before substitution.
+[Obstructions and tests](XorObstruction.md) separates this symbolic result
+from actual product degrees and unrestricted separator refits.
+
 ### Counting engine and quadratic q
 
 * `counting_engine`: if `S` is a set of points containing the origin and
@@ -142,6 +151,7 @@ The separate biased-cubic result in `CubicSkeleton` requires an explicit
 * `Mod6WeakOR/CohenTalGeneral.lean`: mixed differences and the complement extension.
 * `Mod6WeakOR/DegreeBounds.lean`: integer, real and asymptotic lower bounds.
 * `Mod6WeakOR/CubicDesign.lean` proves the translation, design and weak-OR bounds.
+* `Mod6WeakOR/XorObstruction.lean` proves the weighted bound and constructs its weak-pair witnesses.
 * `Mod6WeakOR/Axioms.lean`: prints the axioms used by the main theorems.
 
 ## Build

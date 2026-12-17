@@ -10,6 +10,7 @@ import Mod6WeakOR.EntropyStep
 import Mod6WeakOR.EntropyGeneral
 import Mod6WeakOR.DegreeBounds
 import Mod6WeakOR.CubicDesign
+import Mod6WeakOR.XorObstruction
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -98,3 +99,24 @@ import Mod6WeakOR.CubicDesign
 #print axioms Mod6Statements.Design.polynomial_bound
 #print axioms Mod6Statements.Design.weakOR_bound
 #print axioms Mod6Statements.Design.cubic_weakOR_bound
+
+/-! XOR batch weights and weak-pair witnesses. -/
+#print axioms Mod6Statements.XorCost.forced_delta
+#print axioms Mod6Statements.XorCost.Complete.recode
+#print axioms Mod6Statements.XorCost.mass
+#print axioms Mod6Statements.XorCost.no_omitted_slots
+#print axioms Mod6Statements.XorCost.degree_bound
+#print axioms Mod6Statements.XorCost.all_slots
+#print axioms Mod6Statements.XorCost.weighted_bound
+#print axioms Mod6Statements.XorCost.batch_budget
+#print axioms Mod6Statements.XorCost.batch_lower
+#print axioms Mod6Statements.XorCost.live_budget
+#print axioms Mod6Statements.XorCost.full_batch
+#print axioms Mod6Statements.XorCost.slot_card
+#print axioms Mod6Statements.XorCost.slot_le
+#print axioms Mod6Statements.XorCost.slot_inj
+#print axioms Mod6Statements.XorCost.probe_address
+#print axioms Mod6Statements.XorCost.probe_nonzero
+#print axioms Mod6Statements.XorCost.twoZeros_eval
+#print axioms Mod6Statements.XorCost.realize
+#print axioms Mod6Statements.XorCost.uniform_rule

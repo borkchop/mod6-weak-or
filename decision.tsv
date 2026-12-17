@@ -3,3 +3,857 @@ Multiply by an XOR translate and fix one moved coordinate. Recurse on 1 + Δ_a q
 Use ternary column nonmembership to produce normalized design weights.	Checked each moment. At N=12, K=5 the e1+e2 off-origin ranks are 1585 mod 3 and 1586 mod 31. At K=3, e1+e2+e3 and the [3,2] product admit separators, while the [3,2] hyperplane union and random N=10..14 admit designs. The [7,3] unions have degree-2 separators outside the cubic hypotheses.	kept
 Take every zero on a fixed (2^r K + r + 1)-coordinate face.	Checked the largest guaranteed face threshold in each case. Degree 1 on 12 coordinates for padded [3,2] blocks, e1+e2+e3 and random N=12..14. Degree 2 on 11 coordinates for e1+e2. Only degree 0 for the small [3,2] cases, overlapping [7,3] with a free bit and random N=10,11. Disjoint [7,3] has N=r, outside the guarantee. Checked the dimension-only size inequality at N=1025K for K=4..256.	kept
 Apply the separator estimate to 1 - F² for a weak-OR partner F.	Checked the induced partner F=1-P, indicator degree and full descent on every Simplex, symmetric and random case, including the degree-5 alternating witness. All satisfied N ≤ 2^(r+1) deg F + r.	kept
+XOR/Unrestricted refit BBR L=2 M=3 a=3	optimum K1=4 = 2K	checked
+XOR/Signed BBR L=2 M=3 N=5 pivot weight 3	d=1 K=2 r1=0 K1=4 off-origin F pairs=8/8	checked
+XOR/BBR L=2 M=3 N=5 pivot weight 3 (all moved bits equivalent)	r=1 d=K=2 -> r1=0 K1=4, bad-row masks=012	checked
+XOR/Unrestricted refit BBR L=4 M=3 a=3	optimum K1=4 = 2K	checked
+XOR/Signed BBR L=4 M=3 N=11 pivot weight 3	d=1 K=2 r1=2 K1=4 off-origin F pairs=8/8	checked
+XOR/BBR L=4 M=3 second pivot (3,0,3,1)	four lengths (0, 2, 2, 5), K2=6 actual r2=1 unrestricted refit=6	checked
+XOR/BBR L=4 M=3 second pivot (3,0,6,1)	four lengths (0, 2, 5, 2), K2=6 actual r2=1 unrestricted refit=6	checked
+XOR/BBR L=4 M=3 N=11 pivot weight 3 (all moved bits equivalent)	r=3 d=K=2 -> r1=2 K1=4, bad-row masks=012, second K range=(6, 6)	checked
+XOR/Unrestricted refit BBR L=4 M=3 a=6	optimum K1=4 = 2K	checked
+XOR/Signed BBR L=4 M=3 N=11 pivot weight 6	d=1 K=2 r1=2 K1=4 off-origin F pairs=8/8	checked
+XOR/BBR L=4 M=3 second pivot (6,0,3,1)	four lengths (0, 5, 2, 2), K2=6 actual r2=1 unrestricted refit=6	checked
+XOR/BBR L=4 M=3 second pivot (6,3,0,0)	four lengths (2, 2, 0, 5), K2=6 actual r2=1 unrestricted refit=6	checked
+XOR/BBR L=4 M=3 second pivot (6,3,3,0)	four lengths (2, 2, 3, 2), K2=8 actual r2=1 unrestricted refit=4	checked
+XOR/BBR L=4 M=3 second pivot (6,3,3,1)	four lengths (3, 2, 2, 2), K2=8 actual r2=1 unrestricted refit=4	checked
+XOR/BBR L=4 M=3 N=11 pivot weight 6 (all moved bits equivalent)	r=3 d=K=2 -> r1=2 K1=4, bad-row masks=012, second K range=(6, 8)	checked
+XOR/Unrestricted refit BBR L=4 M=3 a=9	optimum K1=4 = 2K	checked
+XOR/Signed BBR L=4 M=3 N=11 pivot weight 9	d=1 K=2 r1=2 K1=4 off-origin F pairs=8/8	checked
+XOR/BBR L=4 M=3 second pivot (9,3,0,0)	four lengths (2, 5, 0, 2), K2=6 actual r2=1 unrestricted refit=6	checked
+XOR/BBR L=4 M=3 second pivot (9,6,0,0)	four lengths (5, 2, 0, 2), K2=6 actual r2=1 unrestricted refit=6	checked
+XOR/BBR L=4 M=3 N=11 pivot weight 9 (all moved bits equivalent)	r=3 d=K=2 -> r1=2 K1=4, bad-row masks=012, second K range=(6, 6)	checked
+XOR/Signed BBR L=8 M=3 N=23 pivot weight 3	d=1 K=2 r1=6 K1=4 off-origin F pairs=8/8	checked
+XOR/BBR L=8 M=3 second pivot (3,0,3,1)	four lengths (0, 2, 2, 17), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (3,0,6,1)	four lengths (0, 2, 5, 14), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (3,0,9,1)	four lengths (0, 2, 8, 11), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (3,0,12,1)	four lengths (0, 2, 11, 8), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (3,0,15,1)	four lengths (0, 2, 14, 5), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (3,0,18,1)	four lengths (0, 2, 17, 2), K2=6	checked
+XOR/BBR L=8 M=3 N=23 pivot weight 3 (all moved bits equivalent)	r=7 d=K=2 -> r1=6 K1=4, bad-row masks=012, second K range=(6, 6)	checked
+XOR/Signed BBR L=8 M=3 N=23 pivot weight 6	d=1 K=2 r1=6 K1=4 off-origin F pairs=8/8	checked
+XOR/BBR L=8 M=3 second pivot (6,0,3,1)	four lengths (0, 5, 2, 14), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (6,0,6,1)	four lengths (0, 5, 5, 11), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (6,0,9,1)	four lengths (0, 5, 8, 8), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (6,0,12,1)	four lengths (0, 5, 11, 5), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (6,0,15,1)	four lengths (0, 5, 14, 2), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (6,3,0,0)	four lengths (2, 2, 0, 17), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (6,3,3,0)	four lengths (2, 2, 3, 14), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (6,3,3,1)	four lengths (3, 2, 2, 14), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (6,3,6,0)	four lengths (2, 2, 6, 11), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (6,3,6,1)	four lengths (3, 2, 5, 11), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (6,3,9,0)	four lengths (2, 2, 9, 8), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (6,3,9,1)	four lengths (3, 2, 8, 8), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (6,3,12,0)	four lengths (2, 2, 12, 5), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (6,3,12,1)	four lengths (3, 2, 11, 5), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (6,3,15,0)	four lengths (2, 2, 15, 2), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (6,3,15,1)	four lengths (3, 2, 14, 2), K2=8	checked
+XOR/BBR L=8 M=3 N=23 pivot weight 6 (all moved bits equivalent)	r=7 d=K=2 -> r1=6 K1=4, bad-row masks=012, second K range=(6, 8)	checked
+XOR/Signed BBR L=8 M=3 N=23 pivot weight 9	d=1 K=2 r1=6 K1=4 off-origin F pairs=8/8	checked
+XOR/BBR L=8 M=3 second pivot (9,0,3,1)	four lengths (0, 8, 2, 11), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (9,0,6,1)	four lengths (0, 8, 5, 8), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (9,0,9,1)	four lengths (0, 8, 8, 5), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (9,0,12,1)	four lengths (0, 8, 11, 2), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (9,3,0,0)	four lengths (2, 5, 0, 14), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (9,3,3,0)	four lengths (2, 5, 3, 11), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (9,3,3,1)	four lengths (3, 5, 2, 11), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (9,3,6,0)	four lengths (2, 5, 6, 8), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (9,3,6,1)	four lengths (3, 5, 5, 8), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (9,3,9,0)	four lengths (2, 5, 9, 5), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (9,3,9,1)	four lengths (3, 5, 8, 5), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (9,3,12,0)	four lengths (2, 5, 12, 2), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (9,3,12,1)	four lengths (3, 5, 11, 2), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (9,6,0,0)	four lengths (5, 2, 0, 14), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (9,6,3,0)	four lengths (5, 2, 3, 11), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (9,6,3,1)	four lengths (6, 2, 2, 11), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (9,6,6,0)	four lengths (5, 2, 6, 8), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (9,6,6,1)	four lengths (6, 2, 5, 8), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (9,6,9,0)	four lengths (5, 2, 9, 5), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (9,6,9,1)	four lengths (6, 2, 8, 5), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (9,6,12,0)	four lengths (5, 2, 12, 2), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (9,6,12,1)	four lengths (6, 2, 11, 2), K2=8	checked
+XOR/BBR L=8 M=3 N=23 pivot weight 9 (all moved bits equivalent)	r=7 d=K=2 -> r1=6 K1=4, bad-row masks=012, second K range=(6, 8)	checked
+XOR/Signed BBR L=8 M=3 N=23 pivot weight 12	d=1 K=2 r1=6 K1=4 off-origin F pairs=8/8	checked
+XOR/BBR L=8 M=3 second pivot (12,0,3,1)	four lengths (0, 11, 2, 8), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (12,0,6,1)	four lengths (0, 11, 5, 5), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (12,0,9,1)	four lengths (0, 11, 8, 2), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (12,3,0,0)	four lengths (2, 8, 0, 11), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (12,3,3,0)	four lengths (2, 8, 3, 8), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (12,3,3,1)	four lengths (3, 8, 2, 8), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (12,3,6,0)	four lengths (2, 8, 6, 5), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (12,3,6,1)	four lengths (3, 8, 5, 5), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (12,3,9,0)	four lengths (2, 8, 9, 2), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (12,3,9,1)	four lengths (3, 8, 8, 2), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (12,6,0,0)	four lengths (5, 5, 0, 11), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (12,6,3,0)	four lengths (5, 5, 3, 8), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (12,6,3,1)	four lengths (6, 5, 2, 8), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (12,6,6,0)	four lengths (5, 5, 6, 5), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (12,6,6,1)	four lengths (6, 5, 5, 5), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (12,6,9,0)	four lengths (5, 5, 9, 2), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (12,6,9,1)	four lengths (6, 5, 8, 2), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (12,9,0,0)	four lengths (8, 2, 0, 11), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (12,9,3,0)	four lengths (8, 2, 3, 8), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (12,9,3,1)	four lengths (9, 2, 2, 8), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (12,9,6,0)	four lengths (8, 2, 6, 5), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (12,9,6,1)	four lengths (9, 2, 5, 5), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (12,9,9,0)	four lengths (8, 2, 9, 2), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (12,9,9,1)	four lengths (9, 2, 8, 2), K2=8	checked
+XOR/BBR L=8 M=3 N=23 pivot weight 12 (all moved bits equivalent)	r=7 d=K=2 -> r1=6 K1=4, bad-row masks=012, second K range=(6, 8)	checked
+XOR/Signed BBR L=8 M=3 N=23 pivot weight 15	d=1 K=2 r1=6 K1=4 off-origin F pairs=8/8	checked
+XOR/BBR L=8 M=3 second pivot (15,0,3,1)	four lengths (0, 14, 2, 5), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (15,0,6,1)	four lengths (0, 14, 5, 2), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (15,3,0,0)	four lengths (2, 11, 0, 8), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (15,3,3,0)	four lengths (2, 11, 3, 5), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (15,3,3,1)	four lengths (3, 11, 2, 5), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (15,3,6,0)	four lengths (2, 11, 6, 2), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (15,3,6,1)	four lengths (3, 11, 5, 2), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (15,6,0,0)	four lengths (5, 8, 0, 8), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (15,6,3,0)	four lengths (5, 8, 3, 5), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (15,6,3,1)	four lengths (6, 8, 2, 5), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (15,6,6,0)	four lengths (5, 8, 6, 2), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (15,6,6,1)	four lengths (6, 8, 5, 2), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (15,9,0,0)	four lengths (8, 5, 0, 8), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (15,9,3,0)	four lengths (8, 5, 3, 5), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (15,9,3,1)	four lengths (9, 5, 2, 5), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (15,9,6,0)	four lengths (8, 5, 6, 2), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (15,9,6,1)	four lengths (9, 5, 5, 2), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (15,12,0,0)	four lengths (11, 2, 0, 8), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (15,12,3,0)	four lengths (11, 2, 3, 5), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (15,12,3,1)	four lengths (12, 2, 2, 5), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (15,12,6,0)	four lengths (11, 2, 6, 2), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (15,12,6,1)	four lengths (12, 2, 5, 2), K2=8	checked
+XOR/BBR L=8 M=3 N=23 pivot weight 15 (all moved bits equivalent)	r=7 d=K=2 -> r1=6 K1=4, bad-row masks=012, second K range=(6, 8)	checked
+XOR/Signed BBR L=8 M=3 N=23 pivot weight 18	d=1 K=2 r1=6 K1=4 off-origin F pairs=8/8	checked
+XOR/BBR L=8 M=3 second pivot (18,0,3,1)	four lengths (0, 17, 2, 2), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (18,3,0,0)	four lengths (2, 14, 0, 5), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (18,3,3,0)	four lengths (2, 14, 3, 2), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (18,3,3,1)	four lengths (3, 14, 2, 2), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (18,6,0,0)	four lengths (5, 11, 0, 5), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (18,6,3,0)	four lengths (5, 11, 3, 2), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (18,6,3,1)	four lengths (6, 11, 2, 2), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (18,9,0,0)	four lengths (8, 8, 0, 5), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (18,9,3,0)	four lengths (8, 8, 3, 2), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (18,9,3,1)	four lengths (9, 8, 2, 2), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (18,12,0,0)	four lengths (11, 5, 0, 5), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (18,12,3,0)	four lengths (11, 5, 3, 2), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (18,12,3,1)	four lengths (12, 5, 2, 2), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (18,15,0,0)	four lengths (14, 2, 0, 5), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (18,15,3,0)	four lengths (14, 2, 3, 2), K2=8	checked
+XOR/BBR L=8 M=3 second pivot (18,15,3,1)	four lengths (15, 2, 2, 2), K2=8	checked
+XOR/BBR L=8 M=3 N=23 pivot weight 18 (all moved bits equivalent)	r=7 d=K=2 -> r1=6 K1=4, bad-row masks=012, second K range=(6, 8)	checked
+XOR/Signed BBR L=8 M=3 N=23 pivot weight 21	d=1 K=2 r1=6 K1=4 off-origin F pairs=8/8	checked
+XOR/BBR L=8 M=3 second pivot (21,3,0,0)	four lengths (2, 17, 0, 2), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (21,6,0,0)	four lengths (5, 14, 0, 2), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (21,9,0,0)	four lengths (8, 11, 0, 2), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (21,12,0,0)	four lengths (11, 8, 0, 2), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (21,15,0,0)	four lengths (14, 5, 0, 2), K2=6	checked
+XOR/BBR L=8 M=3 second pivot (21,18,0,0)	four lengths (17, 2, 0, 2), K2=6	checked
+XOR/BBR L=8 M=3 N=23 pivot weight 21 (all moved bits equivalent)	r=7 d=K=2 -> r1=6 K1=4, bad-row masks=012, second K range=(6, 6)	checked
+XOR/Signed BBR L=4 M=9 N=35 pivot weight 9	d=5 K=8 r1=2 K1=16 off-origin F pairs=8/8	checked
+XOR/BBR L=4 M=9 second pivot (9,0,9,1)	four lengths (0, 8, 8, 17), K2=24	checked
+XOR/BBR L=4 M=9 second pivot (9,0,18,1)	four lengths (0, 8, 17, 8), K2=24	checked
+XOR/BBR L=4 M=9 N=35 pivot weight 9 (all moved bits equivalent)	r=3 d=K=8 -> r1=2 K1=16, bad-row masks=012, second K range=(24, 24)	checked
+XOR/Signed BBR L=4 M=9 N=35 pivot weight 18	d=5 K=8 r1=2 K1=16 off-origin F pairs=8/8	checked
+XOR/BBR L=4 M=9 second pivot (18,0,9,1)	four lengths (0, 17, 8, 8), K2=24	checked
+XOR/BBR L=4 M=9 second pivot (18,9,0,0)	four lengths (8, 8, 0, 17), K2=24	checked
+XOR/BBR L=4 M=9 second pivot (18,9,9,0)	four lengths (8, 8, 9, 8), K2=32	checked
+XOR/BBR L=4 M=9 second pivot (18,9,9,1)	four lengths (9, 8, 8, 8), K2=32	checked
+XOR/BBR L=4 M=9 N=35 pivot weight 18 (all moved bits equivalent)	r=3 d=K=8 -> r1=2 K1=16, bad-row masks=012, second K range=(24, 32)	checked
+XOR/Signed BBR L=4 M=9 N=35 pivot weight 27	d=5 K=8 r1=2 K1=16 off-origin F pairs=8/8	checked
+XOR/BBR L=4 M=9 second pivot (27,9,0,0)	four lengths (8, 17, 0, 8), K2=24	checked
+XOR/BBR L=4 M=9 second pivot (27,18,0,0)	four lengths (17, 8, 0, 8), K2=24	checked
+XOR/BBR L=4 M=9 N=35 pivot weight 27 (all moved bits equivalent)	r=3 d=K=8 -> r1=2 K1=16, bad-row masks=012, second K range=(24, 24)	checked
+XOR/Signed BBR L=8 M=9 N=71 pivot weight 9	d=5 K=8 r1=6 K1=16 off-origin F pairs=8/8	checked
+XOR/BBR L=8 M=9 second pivot (9,0,9,1)	four lengths (0, 8, 8, 53), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (9,0,18,1)	four lengths (0, 8, 17, 44), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (9,0,27,1)	four lengths (0, 8, 26, 35), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (9,0,36,1)	four lengths (0, 8, 35, 26), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (9,0,45,1)	four lengths (0, 8, 44, 17), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (9,0,54,1)	four lengths (0, 8, 53, 8), K2=24	checked
+XOR/BBR L=8 M=9 N=71 pivot weight 9 (all moved bits equivalent)	r=7 d=K=8 -> r1=6 K1=16, bad-row masks=012, second K range=(24, 24)	checked
+XOR/Signed BBR L=8 M=9 N=71 pivot weight 18	d=5 K=8 r1=6 K1=16 off-origin F pairs=8/8	checked
+XOR/BBR L=8 M=9 second pivot (18,0,9,1)	four lengths (0, 17, 8, 44), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (18,0,18,1)	four lengths (0, 17, 17, 35), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (18,0,27,1)	four lengths (0, 17, 26, 26), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (18,0,36,1)	four lengths (0, 17, 35, 17), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (18,0,45,1)	four lengths (0, 17, 44, 8), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (18,9,0,0)	four lengths (8, 8, 0, 53), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (18,9,9,0)	four lengths (8, 8, 9, 44), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (18,9,9,1)	four lengths (9, 8, 8, 44), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (18,9,18,0)	four lengths (8, 8, 18, 35), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (18,9,18,1)	four lengths (9, 8, 17, 35), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (18,9,27,0)	four lengths (8, 8, 27, 26), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (18,9,27,1)	four lengths (9, 8, 26, 26), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (18,9,36,0)	four lengths (8, 8, 36, 17), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (18,9,36,1)	four lengths (9, 8, 35, 17), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (18,9,45,0)	four lengths (8, 8, 45, 8), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (18,9,45,1)	four lengths (9, 8, 44, 8), K2=32	checked
+XOR/BBR L=8 M=9 N=71 pivot weight 18 (all moved bits equivalent)	r=7 d=K=8 -> r1=6 K1=16, bad-row masks=012, second K range=(24, 32)	checked
+XOR/Signed BBR L=8 M=9 N=71 pivot weight 27	d=5 K=8 r1=6 K1=16 off-origin F pairs=8/8	checked
+XOR/BBR L=8 M=9 second pivot (27,0,9,1)	four lengths (0, 26, 8, 35), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (27,0,18,1)	four lengths (0, 26, 17, 26), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (27,0,27,1)	four lengths (0, 26, 26, 17), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (27,0,36,1)	four lengths (0, 26, 35, 8), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (27,9,0,0)	four lengths (8, 17, 0, 44), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (27,9,9,0)	four lengths (8, 17, 9, 35), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (27,9,9,1)	four lengths (9, 17, 8, 35), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (27,9,18,0)	four lengths (8, 17, 18, 26), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (27,9,18,1)	four lengths (9, 17, 17, 26), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (27,9,27,0)	four lengths (8, 17, 27, 17), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (27,9,27,1)	four lengths (9, 17, 26, 17), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (27,9,36,0)	four lengths (8, 17, 36, 8), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (27,9,36,1)	four lengths (9, 17, 35, 8), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (27,18,0,0)	four lengths (17, 8, 0, 44), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (27,18,9,0)	four lengths (17, 8, 9, 35), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (27,18,9,1)	four lengths (18, 8, 8, 35), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (27,18,18,0)	four lengths (17, 8, 18, 26), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (27,18,18,1)	four lengths (18, 8, 17, 26), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (27,18,27,0)	four lengths (17, 8, 27, 17), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (27,18,27,1)	four lengths (18, 8, 26, 17), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (27,18,36,0)	four lengths (17, 8, 36, 8), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (27,18,36,1)	four lengths (18, 8, 35, 8), K2=32	checked
+XOR/BBR L=8 M=9 N=71 pivot weight 27 (all moved bits equivalent)	r=7 d=K=8 -> r1=6 K1=16, bad-row masks=012, second K range=(24, 32)	checked
+XOR/Signed BBR L=8 M=9 N=71 pivot weight 36	d=5 K=8 r1=6 K1=16 off-origin F pairs=8/8	checked
+XOR/BBR L=8 M=9 second pivot (36,0,9,1)	four lengths (0, 35, 8, 26), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (36,0,18,1)	four lengths (0, 35, 17, 17), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (36,0,27,1)	four lengths (0, 35, 26, 8), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (36,9,0,0)	four lengths (8, 26, 0, 35), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (36,9,9,0)	four lengths (8, 26, 9, 26), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (36,9,9,1)	four lengths (9, 26, 8, 26), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (36,9,18,0)	four lengths (8, 26, 18, 17), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (36,9,18,1)	four lengths (9, 26, 17, 17), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (36,9,27,0)	four lengths (8, 26, 27, 8), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (36,9,27,1)	four lengths (9, 26, 26, 8), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (36,18,0,0)	four lengths (17, 17, 0, 35), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (36,18,9,0)	four lengths (17, 17, 9, 26), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (36,18,9,1)	four lengths (18, 17, 8, 26), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (36,18,18,0)	four lengths (17, 17, 18, 17), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (36,18,18,1)	four lengths (18, 17, 17, 17), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (36,18,27,0)	four lengths (17, 17, 27, 8), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (36,18,27,1)	four lengths (18, 17, 26, 8), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (36,27,0,0)	four lengths (26, 8, 0, 35), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (36,27,9,0)	four lengths (26, 8, 9, 26), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (36,27,9,1)	four lengths (27, 8, 8, 26), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (36,27,18,0)	four lengths (26, 8, 18, 17), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (36,27,18,1)	four lengths (27, 8, 17, 17), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (36,27,27,0)	four lengths (26, 8, 27, 8), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (36,27,27,1)	four lengths (27, 8, 26, 8), K2=32	checked
+XOR/BBR L=8 M=9 N=71 pivot weight 36 (all moved bits equivalent)	r=7 d=K=8 -> r1=6 K1=16, bad-row masks=012, second K range=(24, 32)	checked
+XOR/Signed BBR L=8 M=9 N=71 pivot weight 45	d=5 K=8 r1=6 K1=16 off-origin F pairs=8/8	checked
+XOR/BBR L=8 M=9 second pivot (45,0,9,1)	four lengths (0, 44, 8, 17), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (45,0,18,1)	four lengths (0, 44, 17, 8), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (45,9,0,0)	four lengths (8, 35, 0, 26), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (45,9,9,0)	four lengths (8, 35, 9, 17), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (45,9,9,1)	four lengths (9, 35, 8, 17), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (45,9,18,0)	four lengths (8, 35, 18, 8), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (45,9,18,1)	four lengths (9, 35, 17, 8), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (45,18,0,0)	four lengths (17, 26, 0, 26), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (45,18,9,0)	four lengths (17, 26, 9, 17), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (45,18,9,1)	four lengths (18, 26, 8, 17), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (45,18,18,0)	four lengths (17, 26, 18, 8), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (45,18,18,1)	four lengths (18, 26, 17, 8), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (45,27,0,0)	four lengths (26, 17, 0, 26), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (45,27,9,0)	four lengths (26, 17, 9, 17), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (45,27,9,1)	four lengths (27, 17, 8, 17), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (45,27,18,0)	four lengths (26, 17, 18, 8), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (45,27,18,1)	four lengths (27, 17, 17, 8), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (45,36,0,0)	four lengths (35, 8, 0, 26), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (45,36,9,0)	four lengths (35, 8, 9, 17), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (45,36,9,1)	four lengths (36, 8, 8, 17), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (45,36,18,0)	four lengths (35, 8, 18, 8), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (45,36,18,1)	four lengths (36, 8, 17, 8), K2=32	checked
+XOR/BBR L=8 M=9 N=71 pivot weight 45 (all moved bits equivalent)	r=7 d=K=8 -> r1=6 K1=16, bad-row masks=012, second K range=(24, 32)	checked
+XOR/Signed BBR L=8 M=9 N=71 pivot weight 54	d=5 K=8 r1=6 K1=16 off-origin F pairs=8/8	checked
+XOR/BBR L=8 M=9 second pivot (54,0,9,1)	four lengths (0, 53, 8, 8), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (54,9,0,0)	four lengths (8, 44, 0, 17), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (54,9,9,0)	four lengths (8, 44, 9, 8), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (54,9,9,1)	four lengths (9, 44, 8, 8), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (54,18,0,0)	four lengths (17, 35, 0, 17), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (54,18,9,0)	four lengths (17, 35, 9, 8), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (54,18,9,1)	four lengths (18, 35, 8, 8), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (54,27,0,0)	four lengths (26, 26, 0, 17), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (54,27,9,0)	four lengths (26, 26, 9, 8), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (54,27,9,1)	four lengths (27, 26, 8, 8), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (54,36,0,0)	four lengths (35, 17, 0, 17), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (54,36,9,0)	four lengths (35, 17, 9, 8), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (54,36,9,1)	four lengths (36, 17, 8, 8), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (54,45,0,0)	four lengths (44, 8, 0, 17), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (54,45,9,0)	four lengths (44, 8, 9, 8), K2=32	checked
+XOR/BBR L=8 M=9 second pivot (54,45,9,1)	four lengths (45, 8, 8, 8), K2=32	checked
+XOR/BBR L=8 M=9 N=71 pivot weight 54 (all moved bits equivalent)	r=7 d=K=8 -> r1=6 K1=16, bad-row masks=012, second K range=(24, 32)	checked
+XOR/Signed BBR L=8 M=9 N=71 pivot weight 63	d=5 K=8 r1=6 K1=16 off-origin F pairs=8/8	checked
+XOR/BBR L=8 M=9 second pivot (63,9,0,0)	four lengths (8, 53, 0, 8), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (63,18,0,0)	four lengths (17, 44, 0, 8), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (63,27,0,0)	four lengths (26, 35, 0, 8), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (63,36,0,0)	four lengths (35, 26, 0, 8), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (63,45,0,0)	four lengths (44, 17, 0, 8), K2=24	checked
+XOR/BBR L=8 M=9 second pivot (63,54,0,0)	four lengths (53, 8, 0, 8), K2=24	checked
+XOR/BBR L=8 M=9 N=71 pivot weight 63 (all moved bits equivalent)	r=7 d=K=8 -> r1=6 K1=16, bad-row masks=012, second K range=(24, 24)	checked
+XOR/Signed BBR L=16 M=9 N=143 pivot weight 9	d=5 K=8 r1=14 K1=16 off-origin F pairs=8/8	checked
+XOR/BBR L=16 M=9 N=143 pivot weight 9 (all moved bits equivalent)	r=15 d=K=8 -> r1=14 K1=16, bad-row masks=012	checked
+XOR/Signed BBR L=16 M=9 N=143 pivot weight 18	d=5 K=8 r1=14 K1=16 off-origin F pairs=8/8	checked
+XOR/BBR L=16 M=9 N=143 pivot weight 18 (all moved bits equivalent)	r=15 d=K=8 -> r1=14 K1=16, bad-row masks=012	checked
+XOR/Signed BBR L=16 M=9 N=143 pivot weight 27	d=5 K=8 r1=14 K1=16 off-origin F pairs=8/8	checked
+XOR/BBR L=16 M=9 N=143 pivot weight 27 (all moved bits equivalent)	r=15 d=K=8 -> r1=14 K1=16, bad-row masks=012	checked
+XOR/Signed BBR L=16 M=9 N=143 pivot weight 36	d=5 K=8 r1=14 K1=16 off-origin F pairs=8/8	checked
+XOR/BBR L=16 M=9 N=143 pivot weight 36 (all moved bits equivalent)	r=15 d=K=8 -> r1=14 K1=16, bad-row masks=012	checked
+XOR/Signed BBR L=16 M=9 N=143 pivot weight 45	d=5 K=8 r1=14 K1=16 off-origin F pairs=8/8	checked
+XOR/BBR L=16 M=9 N=143 pivot weight 45 (all moved bits equivalent)	r=15 d=K=8 -> r1=14 K1=16, bad-row masks=012	checked
+XOR/Signed BBR L=16 M=9 N=143 pivot weight 54	d=5 K=8 r1=14 K1=16 off-origin F pairs=8/8	checked
+XOR/BBR L=16 M=9 N=143 pivot weight 54 (all moved bits equivalent)	r=15 d=K=8 -> r1=14 K1=16, bad-row masks=012	checked
+XOR/Signed BBR L=16 M=9 N=143 pivot weight 63	d=5 K=8 r1=14 K1=16 off-origin F pairs=8/8	checked
+XOR/BBR L=16 M=9 N=143 pivot weight 63 (all moved bits equivalent)	r=15 d=K=8 -> r1=14 K1=16, bad-row masks=012	checked
+XOR/Signed BBR L=16 M=9 N=143 pivot weight 72	d=5 K=8 r1=14 K1=16 off-origin F pairs=8/8	checked
+XOR/BBR L=16 M=9 N=143 pivot weight 72 (all moved bits equivalent)	r=15 d=K=8 -> r1=14 K1=16, bad-row masks=012	checked
+XOR/Signed BBR L=16 M=9 N=143 pivot weight 81	d=5 K=8 r1=14 K1=16 off-origin F pairs=8/8	checked
+XOR/BBR L=16 M=9 N=143 pivot weight 81 (all moved bits equivalent)	r=15 d=K=8 -> r1=14 K1=16, bad-row masks=012	checked
+XOR/Signed BBR L=16 M=9 N=143 pivot weight 90	d=5 K=8 r1=14 K1=16 off-origin F pairs=8/8	checked
+XOR/BBR L=16 M=9 N=143 pivot weight 90 (all moved bits equivalent)	r=15 d=K=8 -> r1=14 K1=16, bad-row masks=012	checked
+XOR/Signed BBR L=16 M=9 N=143 pivot weight 99	d=5 K=8 r1=14 K1=16 off-origin F pairs=8/8	checked
+XOR/BBR L=16 M=9 N=143 pivot weight 99 (all moved bits equivalent)	r=15 d=K=8 -> r1=14 K1=16, bad-row masks=012	checked
+XOR/Signed BBR L=16 M=9 N=143 pivot weight 108	d=5 K=8 r1=14 K1=16 off-origin F pairs=8/8	checked
+XOR/BBR L=16 M=9 N=143 pivot weight 108 (all moved bits equivalent)	r=15 d=K=8 -> r1=14 K1=16, bad-row masks=012	checked
+XOR/Signed BBR L=16 M=9 N=143 pivot weight 117	d=5 K=8 r1=14 K1=16 off-origin F pairs=8/8	checked
+XOR/BBR L=16 M=9 N=143 pivot weight 117 (all moved bits equivalent)	r=15 d=K=8 -> r1=14 K1=16, bad-row masks=012	checked
+XOR/Signed BBR L=16 M=9 N=143 pivot weight 126	d=5 K=8 r1=14 K1=16 off-origin F pairs=8/8	checked
+XOR/BBR L=16 M=9 N=143 pivot weight 126 (all moved bits equivalent)	r=15 d=K=8 -> r1=14 K1=16, bad-row masks=012	checked
+XOR/Signed BBR L=16 M=9 N=143 pivot weight 135	d=5 K=8 r1=14 K1=16 off-origin F pairs=8/8	checked
+XOR/BBR L=16 M=9 N=143 pivot weight 135 (all moved bits equivalent)	r=15 d=K=8 -> r1=14 K1=16, bad-row masks=012	checked
+XOR/Signed BBR L=8 M=27 N=215 pivot weight 27	d=17 K=26 r1=6 K1=52 off-origin F pairs=8/8	checked
+XOR/BBR L=8 M=27 N=215 pivot weight 27 (all moved bits equivalent)	r=7 d=K=26 -> r1=6 K1=52, bad-row masks=012	checked
+XOR/Signed BBR L=8 M=27 N=215 pivot weight 54	d=17 K=26 r1=6 K1=52 off-origin F pairs=8/8	checked
+XOR/BBR L=8 M=27 N=215 pivot weight 54 (all moved bits equivalent)	r=7 d=K=26 -> r1=6 K1=52, bad-row masks=012	checked
+XOR/Signed BBR L=8 M=27 N=215 pivot weight 81	d=17 K=26 r1=6 K1=52 off-origin F pairs=8/8	checked
+XOR/BBR L=8 M=27 N=215 pivot weight 81 (all moved bits equivalent)	r=7 d=K=26 -> r1=6 K1=52, bad-row masks=012	checked
+XOR/Signed BBR L=8 M=27 N=215 pivot weight 108	d=17 K=26 r1=6 K1=52 off-origin F pairs=8/8	checked
+XOR/BBR L=8 M=27 N=215 pivot weight 108 (all moved bits equivalent)	r=7 d=K=26 -> r1=6 K1=52, bad-row masks=012	checked
+XOR/Signed BBR L=8 M=27 N=215 pivot weight 135	d=17 K=26 r1=6 K1=52 off-origin F pairs=8/8	checked
+XOR/BBR L=8 M=27 N=215 pivot weight 135 (all moved bits equivalent)	r=7 d=K=26 -> r1=6 K1=52, bad-row masks=012	checked
+XOR/Signed BBR L=8 M=27 N=215 pivot weight 162	d=17 K=26 r1=6 K1=52 off-origin F pairs=8/8	checked
+XOR/BBR L=8 M=27 N=215 pivot weight 162 (all moved bits equivalent)	r=7 d=K=26 -> r1=6 K1=52, bad-row masks=012	checked
+XOR/Signed BBR L=8 M=27 N=215 pivot weight 189	d=17 K=26 r1=6 K1=52 off-origin F pairs=8/8	checked
+XOR/BBR L=8 M=27 N=215 pivot weight 189 (all moved bits equivalent)	r=7 d=K=26 -> r1=6 K1=52, bad-row masks=012	checked
+XOR/Signed BBR L=16 M=27 N=431 pivot weight 27	d=17 K=26 r1=14 K1=52 off-origin F pairs=8/8	checked
+XOR/BBR L=16 M=27 N=431 pivot weight 27 (all moved bits equivalent)	r=15 d=K=26 -> r1=14 K1=52, bad-row masks=012	checked
+XOR/Signed BBR L=16 M=27 N=431 pivot weight 54	d=17 K=26 r1=14 K1=52 off-origin F pairs=8/8	checked
+XOR/BBR L=16 M=27 N=431 pivot weight 54 (all moved bits equivalent)	r=15 d=K=26 -> r1=14 K1=52, bad-row masks=012	checked
+XOR/Signed BBR L=16 M=27 N=431 pivot weight 81	d=17 K=26 r1=14 K1=52 off-origin F pairs=8/8	checked
+XOR/BBR L=16 M=27 N=431 pivot weight 81 (all moved bits equivalent)	r=15 d=K=26 -> r1=14 K1=52, bad-row masks=012	checked
+XOR/Signed BBR L=16 M=27 N=431 pivot weight 108	d=17 K=26 r1=14 K1=52 off-origin F pairs=8/8	checked
+XOR/BBR L=16 M=27 N=431 pivot weight 108 (all moved bits equivalent)	r=15 d=K=26 -> r1=14 K1=52, bad-row masks=012	checked
+XOR/Signed BBR L=16 M=27 N=431 pivot weight 135	d=17 K=26 r1=14 K1=52 off-origin F pairs=8/8	checked
+XOR/BBR L=16 M=27 N=431 pivot weight 135 (all moved bits equivalent)	r=15 d=K=26 -> r1=14 K1=52, bad-row masks=012	checked
+XOR/Signed BBR L=16 M=27 N=431 pivot weight 162	d=17 K=26 r1=14 K1=52 off-origin F pairs=8/8	checked
+XOR/BBR L=16 M=27 N=431 pivot weight 162 (all moved bits equivalent)	r=15 d=K=26 -> r1=14 K1=52, bad-row masks=012	checked
+XOR/Signed BBR L=16 M=27 N=431 pivot weight 189	d=17 K=26 r1=14 K1=52 off-origin F pairs=8/8	checked
+XOR/BBR L=16 M=27 N=431 pivot weight 189 (all moved bits equivalent)	r=15 d=K=26 -> r1=14 K1=52, bad-row masks=012	checked
+XOR/Signed BBR L=16 M=27 N=431 pivot weight 216	d=17 K=26 r1=14 K1=52 off-origin F pairs=8/8	checked
+XOR/BBR L=16 M=27 N=431 pivot weight 216 (all moved bits equivalent)	r=15 d=K=26 -> r1=14 K1=52, bad-row masks=012	checked
+XOR/Signed BBR L=16 M=27 N=431 pivot weight 243	d=17 K=26 r1=14 K1=52 off-origin F pairs=8/8	checked
+XOR/BBR L=16 M=27 N=431 pivot weight 243 (all moved bits equivalent)	r=15 d=K=26 -> r1=14 K1=52, bad-row masks=012	checked
+XOR/Signed BBR L=16 M=27 N=431 pivot weight 270	d=17 K=26 r1=14 K1=52 off-origin F pairs=8/8	checked
+XOR/BBR L=16 M=27 N=431 pivot weight 270 (all moved bits equivalent)	r=15 d=K=26 -> r1=14 K1=52, bad-row masks=012	checked
+XOR/Signed BBR L=16 M=27 N=431 pivot weight 297	d=17 K=26 r1=14 K1=52 off-origin F pairs=8/8	checked
+XOR/BBR L=16 M=27 N=431 pivot weight 297 (all moved bits equivalent)	r=15 d=K=26 -> r1=14 K1=52, bad-row masks=012	checked
+XOR/Signed BBR L=16 M=27 N=431 pivot weight 324	d=17 K=26 r1=14 K1=52 off-origin F pairs=8/8	checked
+XOR/BBR L=16 M=27 N=431 pivot weight 324 (all moved bits equivalent)	r=15 d=K=26 -> r1=14 K1=52, bad-row masks=012	checked
+XOR/Signed BBR L=16 M=27 N=431 pivot weight 351	d=17 K=26 r1=14 K1=52 off-origin F pairs=8/8	checked
+XOR/BBR L=16 M=27 N=431 pivot weight 351 (all moved bits equivalent)	r=15 d=K=26 -> r1=14 K1=52, bad-row masks=012	checked
+XOR/Signed BBR L=16 M=27 N=431 pivot weight 378	d=17 K=26 r1=14 K1=52 off-origin F pairs=8/8	checked
+XOR/BBR L=16 M=27 N=431 pivot weight 378 (all moved bits equivalent)	r=15 d=K=26 -> r1=14 K1=52, bad-row masks=012	checked
+XOR/Signed BBR L=16 M=27 N=431 pivot weight 405	d=17 K=26 r1=14 K1=52 off-origin F pairs=8/8	checked
+XOR/BBR L=16 M=27 N=431 pivot weight 405 (all moved bits equivalent)	r=15 d=K=26 -> r1=14 K1=52, bad-row masks=012	checked
+XOR/One-step square cancellation or a two-degree binary drop	All eight BBR pairs have exact K1=2K and r1=r-1 at every pivot.	killed
+XOR/An affine substitute in the two indicator values	Every BBR pivot has all three off-origin mask pairs 00,01,10.	killed
+XOR/Exact doubling persists automatically on symmetric second steps	A pivot confined to a single divisible block gives 3K total.	killed
+XOR/Signed profile grid L=2 M=3 a=3	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=2 M=9 a=9	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=2 M=27 a=27	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=4 M=3 a=3	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=4 M=3 a=6	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=4 M=3 a=9	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=4 M=9 a=9	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=4 M=9 a=18	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=4 M=9 a=27	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=4 M=27 a=27	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=4 M=27 a=54	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=4 M=27 a=81	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=8 M=3 a=3	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=8 M=3 a=6	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=8 M=3 a=9	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=8 M=3 a=12	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=8 M=3 a=15	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=8 M=3 a=18	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=8 M=3 a=21	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=8 M=9 a=9	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=8 M=9 a=18	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=8 M=9 a=27	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=8 M=9 a=36	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=8 M=9 a=45	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=8 M=9 a=54	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=8 M=9 a=63	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=8 M=27 a=27	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=8 M=27 a=54	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=8 M=27 a=81	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=8 M=27 a=108	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=8 M=27 a=135	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=8 M=27 a=162	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=8 M=27 a=189	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=3 a=3	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=3 a=6	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=3 a=9	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=3 a=12	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=3 a=15	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=3 a=18	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=3 a=21	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=3 a=24	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=3 a=27	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=3 a=30	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=3 a=33	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=3 a=36	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=3 a=39	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=3 a=42	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=3 a=45	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=9 a=9	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=9 a=18	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=9 a=27	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=9 a=36	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=9 a=45	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=9 a=54	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=9 a=63	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=9 a=72	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=9 a=81	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=9 a=90	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=9 a=99	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=9 a=108	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=9 a=117	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=9 a=126	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=9 a=135	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=27 a=27	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=27 a=54	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=27 a=81	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=27 a=108	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=27 a=135	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=27 a=162	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=27 a=189	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=27 a=216	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=27 a=243	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=27 a=270	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=27 a=297	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=27 a=324	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=27 a=351	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=27 a=378	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=16 M=27 a=405	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=3 a=3	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=3 a=6	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=3 a=9	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=3 a=12	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=3 a=15	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=3 a=18	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=3 a=21	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=3 a=24	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=3 a=27	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=3 a=30	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=3 a=33	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=3 a=36	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=3 a=39	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=3 a=42	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=3 a=45	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=3 a=48	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=3 a=51	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=3 a=54	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=3 a=57	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=3 a=60	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=3 a=63	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=3 a=66	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=3 a=69	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=3 a=72	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=3 a=75	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=3 a=78	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=3 a=81	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=3 a=84	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=3 a=87	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=3 a=90	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=3 a=93	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=9 a=9	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=9 a=18	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=9 a=27	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=9 a=36	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=9 a=45	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=9 a=54	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=9 a=63	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=9 a=72	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=9 a=81	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=9 a=90	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=9 a=99	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=9 a=108	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=9 a=117	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=9 a=126	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=9 a=135	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=9 a=144	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=9 a=153	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=9 a=162	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=9 a=171	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=9 a=180	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=9 a=189	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=9 a=198	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=9 a=207	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=9 a=216	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=9 a=225	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=9 a=234	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=9 a=243	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=9 a=252	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=9 a=261	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=9 a=270	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=9 a=279	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=27 a=27	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=27 a=54	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=27 a=81	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=27 a=108	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=27 a=135	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=27 a=162	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=27 a=189	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=27 a=216	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=27 a=243	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=27 a=270	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=27 a=297	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=27 a=324	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=27 a=351	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=27 a=378	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=27 a=405	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=27 a=432	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=27 a=459	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=27 a=486	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=27 a=513	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=27 a=540	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=27 a=567	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=27 a=594	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=27 a=621	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=27 a=648	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=27 a=675	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=27 a=702	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=27 a=729	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=27 a=756	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=27 a=783	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=27 a=810	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/Signed profile grid L=32 M=27 a=837	Every nonzero ternary pair occurs on a forbidden row	checked
+XOR/random-6 a=1 erase=0	N=6 r=3 d=3 K=6 -> r1=2 K1=4, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-6 a=4 erase=2	N=6 r=3 d=3 K=6 -> r1=2 K1=4, F patterns=4/8 mask patterns=2/3 refit=2	checked
+XOR/random-6 a=5 erase=0	N=6 r=3 d=3 K=6 -> r1=2 K1=4, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-6 a=5 erase=2	N=6 r=3 d=3 K=6 -> r1=2 K1=4, F patterns=4/8 mask patterns=3/3 refit=3	checked
+XOR/random-6 a=8 erase=3	N=6 r=3 d=3 K=6 -> r1=2 K1=5, F patterns=5/8 mask patterns=3/3 refit=2	checked
+XOR/random-6 a=29 erase=0	N=6 r=3 d=3 K=6 -> r1=2 K1=5, F patterns=5/8 mask patterns=3/3 refit=2	checked
+XOR/random-6 a=29 erase=2	N=6 r=3 d=3 K=6 -> r1=2 K1=5, F patterns=5/8 mask patterns=3/3 refit=2	checked
+XOR/random-6 a=29 erase=3	N=6 r=3 d=3 K=6 -> r1=2 K1=5, F patterns=4/8 mask patterns=3/3 refit=2	checked
+XOR/random-6 a=29 erase=4	N=6 r=3 d=3 K=6 -> r1=2 K1=5, F patterns=5/8 mask patterns=3/3 refit=2	checked
+XOR/random-6 a=32 erase=5	N=6 r=3 d=3 K=6 -> r1=2 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-6 a=46 erase=1	N=6 r=3 d=3 K=6 -> r1=2 K1=5, F patterns=4/8 mask patterns=3/3 refit=3	checked
+XOR/random-6 a=46 erase=2	N=6 r=3 d=3 K=6 -> r1=2 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-6 a=46 erase=3	N=6 r=3 d=3 K=6 -> r1=2 K1=5, F patterns=4/8 mask patterns=3/3 refit=3	checked
+XOR/random-6 a=46 erase=5	N=6 r=3 d=3 K=6 -> r1=2 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-6 a=49 erase=0	N=6 r=3 d=3 K=6 -> r1=2 K1=5, F patterns=4/8 mask patterns=3/3 refit=3	checked
+XOR/random-6 a=49 erase=4	N=6 r=3 d=3 K=6 -> r1=2 K1=5, F patterns=4/8 mask patterns=3/3 refit=2	checked
+XOR/random-6 a=49 erase=5	N=6 r=3 d=3 K=6 -> r1=2 K1=5, F patterns=4/8 mask patterns=3/3 refit=2	checked
+XOR/random-6 a=50 erase=1	N=6 r=3 d=3 K=6 -> r1=2 K1=5, F patterns=4/8 mask patterns=3/3 refit=3	checked
+XOR/random-6 a=50 erase=4	N=6 r=3 d=3 K=6 -> r1=2 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-6 a=50 erase=5	N=6 r=3 d=3 K=6 -> r1=2 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-6 a=63 erase=0	N=6 r=3 d=3 K=6 -> r1=2 K1=5, F patterns=5/8 mask patterns=3/3 refit=2	checked
+XOR/random-6 a=63 erase=1	N=6 r=3 d=3 K=6 -> r1=2 K1=5, F patterns=5/8 mask patterns=3/3 refit=2	checked
+XOR/random-6 a=63 erase=2	N=6 r=3 d=3 K=6 -> r1=2 K1=5, F patterns=5/8 mask patterns=3/3 refit=2	checked
+XOR/random-6 a=63 erase=3	N=6 r=3 d=3 K=6 -> r1=2 K1=5, F patterns=4/8 mask patterns=3/3 refit=2	checked
+XOR/random-6 a=63 erase=4	N=6 r=3 d=3 K=6 -> r1=2 K1=5, F patterns=5/8 mask patterns=3/3 refit=2	checked
+XOR/random-6 a=63 erase=5	N=6 r=3 d=3 K=6 -> r1=2 K1=5, F patterns=5/8 mask patterns=3/3 refit=2	checked
+XOR/random-6 schedule	26 pivot/erasure pairs, exhaustive	checked
+XOR/random-7 a=16 erase=4	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=39 erase=0	N=7 r=4 d=4 K=7 -> r1=3 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=39 erase=1	N=7 r=4 d=4 K=7 -> r1=3 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=39 erase=2	N=7 r=4 d=4 K=7 -> r1=3 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=39 erase=5	N=7 r=4 d=4 K=7 -> r1=3 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=41 erase=0	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=41 erase=3	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=41 erase=5	N=7 r=4 d=4 K=7 -> r1=3 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=43 erase=0	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=43 erase=1	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=43 erase=3	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=43 erase=5	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=46 erase=1	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=4/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=46 erase=2	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=46 erase=3	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=46 erase=5	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=51 erase=0	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=51 erase=1	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=51 erase=4	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=51 erase=5	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=53 erase=0	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=53 erase=2	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=53 erase=4	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=53 erase=5	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=55 erase=0	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=55 erase=1	N=7 r=4 d=4 K=7 -> r1=3 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=55 erase=2	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=55 erase=4	N=7 r=4 d=4 K=7 -> r1=3 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=55 erase=5	N=7 r=4 d=4 K=7 -> r1=3 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=58 erase=1	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=58 erase=3	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=58 erase=4	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=58 erase=5	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=61 erase=0	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=61 erase=2	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=61 erase=3	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=61 erase=4	N=7 r=4 d=4 K=7 -> r1=3 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=61 erase=5	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=64 erase=6	N=7 r=4 d=4 K=7 -> r1=3 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=71 erase=0	N=7 r=4 d=4 K=7 -> r1=3 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=71 erase=1	N=7 r=4 d=4 K=7 -> r1=3 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=71 erase=2	N=7 r=4 d=4 K=7 -> r1=3 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=71 erase=6	N=7 r=4 d=4 K=7 -> r1=3 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=78 erase=1	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=78 erase=2	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=78 erase=3	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=78 erase=6	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=80 erase=4	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=80 erase=6	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=89 erase=0	N=7 r=4 d=4 K=7 -> r1=3 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=89 erase=3	N=7 r=4 d=4 K=7 -> r1=3 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=89 erase=4	N=7 r=4 d=4 K=7 -> r1=3 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=89 erase=6	N=7 r=4 d=4 K=7 -> r1=3 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=90 erase=1	N=7 r=4 d=4 K=7 -> r1=3 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=90 erase=3	N=7 r=4 d=4 K=7 -> r1=3 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=90 erase=4	N=7 r=4 d=4 K=7 -> r1=3 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=90 erase=6	N=7 r=4 d=4 K=7 -> r1=3 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=101 erase=0	N=7 r=4 d=4 K=7 -> r1=3 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=101 erase=2	N=7 r=4 d=4 K=7 -> r1=3 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=101 erase=5	N=7 r=4 d=4 K=7 -> r1=3 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=101 erase=6	N=7 r=4 d=4 K=7 -> r1=3 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=109 erase=0	N=7 r=4 d=4 K=7 -> r1=3 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=109 erase=2	N=7 r=4 d=4 K=7 -> r1=3 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=109 erase=3	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=109 erase=5	N=7 r=4 d=4 K=7 -> r1=3 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=109 erase=6	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=112 erase=4	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=112 erase=5	N=7 r=4 d=4 K=7 -> r1=3 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=112 erase=6	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=121 erase=0	N=7 r=4 d=4 K=7 -> r1=3 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=121 erase=3	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=121 erase=4	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=121 erase=5	N=7 r=4 d=4 K=7 -> r1=3 K1=5, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 a=121 erase=6	N=7 r=4 d=4 K=7 -> r1=3 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-7 schedule	74 pivot/erasure pairs, exhaustive	checked
+XOR/random-8 a=106 erase=1	N=8 r=5 d=4 K=8 -> r1=4 K1=7, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-8 a=187 erase=5	N=8 r=5 d=4 K=8 -> r1=4 K1=7, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-8 a=242 erase=6	N=8 r=5 d=4 K=8 -> r1=4 K1=7, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-8 a=211 erase=6	N=8 r=5 d=4 K=8 -> r1=4 K1=7, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-8 a=254 erase=5	N=8 r=5 d=4 K=8 -> r1=4 K1=6, F patterns=5/8 mask patterns=3/3 refit=4	checked
+XOR/random-8 a=15 erase=3	N=8 r=5 d=4 K=8 -> r1=4 K1=6, F patterns=5/8 mask patterns=3/3 refit=4	checked
+XOR/random-8 a=47 erase=2	N=8 r=5 d=4 K=8 -> r1=4 K1=7, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-8 a=231 erase=6	N=8 r=5 d=4 K=8 -> r1=4 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-8 a=78 erase=6	N=8 r=5 d=4 K=8 -> r1=4 K1=7, F patterns=5/8 mask patterns=3/3 refit=4	checked
+XOR/random-8 a=27 erase=0	N=8 r=5 d=4 K=8 -> r1=4 K1=7, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-8 a=242 erase=4	N=8 r=5 d=4 K=8 -> r1=4 K1=6, F patterns=5/8 mask patterns=3/3 refit=3	checked
+XOR/random-8 a=31 erase=2	N=8 r=5 d=4 K=8 -> r1=4 K1=7, F patterns=5/8 mask patterns=3/3 refit=4	checked
+XOR/random-8 schedule	12 pivot/erasure pairs, seeded sample	checked
+XOR/random-9 a=247 erase=5	N=9 r=4 d=5 K=9 -> r1=3 K1=8, F patterns=5/8 mask patterns=3/3 refit=None	checked
+XOR/random-9 a=231 erase=5	N=9 r=4 d=5 K=9 -> r1=3 K1=8, F patterns=5/8 mask patterns=3/3 refit=None	checked
+XOR/random-9 a=283 erase=3	N=9 r=4 d=5 K=9 -> r1=3 K1=7, F patterns=5/8 mask patterns=3/3 refit=None	checked
+XOR/random-9 a=465 erase=7	N=9 r=4 d=5 K=9 -> r1=3 K1=7, F patterns=5/8 mask patterns=3/3 refit=None	checked
+XOR/random-9 a=79 erase=0	N=9 r=4 d=5 K=9 -> r1=3 K1=7, F patterns=5/8 mask patterns=3/3 refit=None	checked
+XOR/random-9 a=207 erase=2	N=9 r=4 d=5 K=9 -> r1=3 K1=8, F patterns=5/8 mask patterns=3/3 refit=None	checked
+XOR/random-9 a=507 erase=6	N=9 r=4 d=5 K=9 -> r1=3 K1=8, F patterns=5/8 mask patterns=3/3 refit=None	checked
+XOR/random-9 a=295 erase=5	N=9 r=4 d=5 K=9 -> r1=3 K1=8, F patterns=5/8 mask patterns=3/3 refit=None	checked
+XOR/random-9 a=367 erase=2	N=9 r=4 d=5 K=9 -> r1=3 K1=7, F patterns=5/8 mask patterns=3/3 refit=None	checked
+XOR/random-9 a=93 erase=2	N=9 r=4 d=5 K=9 -> r1=3 K1=8, F patterns=5/8 mask patterns=3/3 refit=None	checked
+XOR/random-9 a=301 erase=0	N=9 r=4 d=5 K=9 -> r1=3 K1=7, F patterns=5/8 mask patterns=3/3 refit=None	checked
+XOR/random-9 a=510 erase=4	N=9 r=4 d=5 K=9 -> r1=3 K1=7, F patterns=5/8 mask patterns=3/3 refit=None	checked
+XOR/random-9 schedule	12 pivot/erasure pairs, seeded sample	checked
+XOR/random-10 a=252 erase=5	N=10 r=6 d=5 K=9 -> r1=5 K1=8, F patterns=5/8 mask patterns=3/3 refit=None	checked
+XOR/random-10 a=697 erase=3	N=10 r=6 d=5 K=9 -> r1=5 K1=8, F patterns=5/8 mask patterns=3/3 refit=None	checked
+XOR/random-10 a=181 erase=5	N=10 r=6 d=5 K=9 -> r1=5 K1=9, F patterns=5/8 mask patterns=3/3 refit=None	checked
+XOR/random-10 a=604 erase=4	N=10 r=6 d=5 K=9 -> r1=5 K1=8, F patterns=5/8 mask patterns=3/3 refit=None	checked
+XOR/random-10 a=102 erase=6	N=10 r=6 d=5 K=9 -> r1=5 K1=9, F patterns=5/8 mask patterns=3/3 refit=None	checked
+XOR/random-10 a=380 erase=3	N=10 r=6 d=5 K=9 -> r1=5 K1=9, F patterns=5/8 mask patterns=3/3 refit=None	checked
+XOR/random-10 a=128 erase=7	N=10 r=6 d=5 K=9 -> r1=5 K1=9, F patterns=5/8 mask patterns=3/3 refit=None	checked
+XOR/random-10 a=121 erase=0	N=10 r=6 d=5 K=9 -> r1=5 K1=9, F patterns=5/8 mask patterns=3/3 refit=None	checked
+XOR/random-10 a=637 erase=4	N=10 r=6 d=5 K=9 -> r1=5 K1=9, F patterns=5/8 mask patterns=3/3 refit=None	checked
+XOR/random-10 a=795 erase=3	N=10 r=6 d=5 K=9 -> r1=5 K1=9, F patterns=5/8 mask patterns=3/3 refit=None	checked
+XOR/random-10 a=299 erase=1	N=10 r=6 d=5 K=9 -> r1=5 K1=9, F patterns=5/8 mask patterns=3/3 refit=None	checked
+XOR/random-10 a=975 erase=2	N=10 r=6 d=5 K=9 -> r1=5 K1=8, F patterns=5/8 mask patterns=3/3 refit=None	checked
+XOR/random-10 schedule	12 pivot/erasure pairs, seeded sample	checked
+XOR/tagged a=7 erase=0	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=4	checked
+XOR/tagged a=7 erase=1	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=4	checked
+XOR/tagged a=7 erase=2	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=4	checked
+XOR/tagged a=11 erase=0	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=4	checked
+XOR/tagged a=11 erase=1	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=4	checked
+XOR/tagged a=11 erase=3	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=4	checked
+XOR/tagged a=13 erase=0	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=4	checked
+XOR/tagged a=13 erase=2	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=4	checked
+XOR/tagged a=13 erase=3	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=4	checked
+XOR/tagged a=14 erase=1	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=4	checked
+XOR/tagged a=14 erase=2	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=4	checked
+XOR/tagged a=14 erase=3	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=4	checked
+XOR/tagged a=19 erase=0	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=4	checked
+XOR/tagged a=19 erase=1	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=4	checked
+XOR/tagged a=19 erase=4	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=4	checked
+XOR/tagged a=21 erase=0	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=4	checked
+XOR/tagged a=21 erase=2	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=4	checked
+XOR/tagged a=21 erase=4	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=4	checked
+XOR/tagged a=22 erase=1	N=7 r=6 d=5 K=5 -> r1=4 K1=6, F patterns=8/8 mask patterns=3/3 refit=4	checked
+XOR/tagged a=22 erase=2	N=7 r=6 d=5 K=5 -> r1=4 K1=6, F patterns=8/8 mask patterns=3/3 refit=4	checked
+XOR/tagged a=22 erase=4	N=7 r=6 d=5 K=5 -> r1=4 K1=6, F patterns=8/8 mask patterns=3/3 refit=4	checked
+XOR/tagged a=25 erase=0	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=4	checked
+XOR/tagged a=25 erase=3	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=4	checked
+XOR/tagged a=25 erase=4	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=4	checked
+XOR/tagged a=26 erase=1	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=4	checked
+XOR/tagged a=26 erase=3	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=4	checked
+XOR/tagged a=26 erase=4	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=4	checked
+XOR/tagged a=28 erase=2	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=4	checked
+XOR/tagged a=28 erase=3	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=4	checked
+XOR/tagged a=28 erase=4	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=4	checked
+XOR/tagged a=33 erase=0	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=33 erase=5	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=6/8 mask patterns=2/3 refit=3	checked
+XOR/tagged a=36 erase=2	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=36 erase=5	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=6/8 mask patterns=2/3 refit=3	checked
+XOR/tagged a=37 erase=0	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=37 erase=2	N=7 r=6 d=5 K=5 -> r1=5 K1=5, F patterns=7/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=37 erase=5	N=7 r=6 d=5 K=5 -> r1=5 K1=5, F patterns=6/8 mask patterns=2/3 refit=3	checked
+XOR/tagged a=39 erase=0	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=39 erase=1	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=7/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=39 erase=2	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=39 erase=5	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=6/8 mask patterns=2/3 refit=3	checked
+XOR/tagged a=47 erase=0	N=7 r=6 d=5 K=5 -> r1=5 K1=5, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=47 erase=1	N=7 r=6 d=5 K=5 -> r1=5 K1=5, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=47 erase=2	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=47 erase=3	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=47 erase=5	N=7 r=6 d=5 K=5 -> r1=5 K1=5, F patterns=6/8 mask patterns=2/3 refit=3	checked
+XOR/tagged a=52 erase=2	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=7/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=52 erase=4	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=52 erase=5	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=6/8 mask patterns=2/3 refit=3	checked
+XOR/tagged a=58 erase=1	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=7/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=58 erase=3	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=7/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=58 erase=4	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=7/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=58 erase=5	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=6/8 mask patterns=2/3 refit=3	checked
+XOR/tagged a=59 erase=0	N=7 r=6 d=5 K=5 -> r1=5 K1=5, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=59 erase=1	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=7/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=59 erase=3	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=6/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=59 erase=4	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=59 erase=5	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=6/8 mask patterns=2/3 refit=3	checked
+XOR/tagged a=60 erase=2	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=60 erase=3	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=60 erase=4	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=60 erase=5	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=6/8 mask patterns=2/3 refit=3	checked
+XOR/tagged a=62 erase=1	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=62 erase=2	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=62 erase=3	N=7 r=6 d=5 K=5 -> r1=5 K1=5, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=62 erase=4	N=7 r=6 d=5 K=5 -> r1=5 K1=5, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=62 erase=5	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=6/8 mask patterns=2/3 refit=3	checked
+XOR/tagged a=97 erase=0	N=7 r=6 d=5 K=5 -> r1=5 K1=5, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=97 erase=5	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=6/8 mask patterns=2/3 refit=3	checked
+XOR/tagged a=97 erase=6	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=7/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=100 erase=2	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=100 erase=5	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=6/8 mask patterns=2/3 refit=3	checked
+XOR/tagged a=100 erase=6	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=7/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=101 erase=0	N=7 r=6 d=5 K=5 -> r1=5 K1=5, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=101 erase=2	N=7 r=6 d=5 K=5 -> r1=5 K1=5, F patterns=7/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=101 erase=5	N=7 r=6 d=5 K=5 -> r1=5 K1=5, F patterns=6/8 mask patterns=2/3 refit=3	checked
+XOR/tagged a=101 erase=6	N=7 r=6 d=5 K=5 -> r1=5 K1=5, F patterns=7/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=103 erase=0	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=103 erase=1	N=7 r=6 d=5 K=5 -> r1=5 K1=5, F patterns=7/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=103 erase=2	N=7 r=6 d=5 K=5 -> r1=5 K1=5, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=103 erase=5	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=6/8 mask patterns=2/3 refit=3	checked
+XOR/tagged a=103 erase=6	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=7/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=111 erase=0	N=7 r=6 d=5 K=5 -> r1=5 K1=5, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=111 erase=1	N=7 r=6 d=5 K=5 -> r1=5 K1=5, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=111 erase=2	N=7 r=6 d=5 K=5 -> r1=5 K1=5, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=111 erase=3	N=7 r=6 d=5 K=5 -> r1=5 K1=5, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=111 erase=5	N=7 r=6 d=5 K=5 -> r1=5 K1=5, F patterns=6/8 mask patterns=2/3 refit=3	checked
+XOR/tagged a=111 erase=6	N=7 r=6 d=5 K=5 -> r1=5 K1=5, F patterns=7/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=116 erase=2	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=7/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=116 erase=4	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=116 erase=5	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=6/8 mask patterns=2/3 refit=3	checked
+XOR/tagged a=116 erase=6	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=7/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=122 erase=1	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=7/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=122 erase=3	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=7/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=122 erase=4	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=7/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=122 erase=5	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=6/8 mask patterns=2/3 refit=3	checked
+XOR/tagged a=122 erase=6	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=7/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=123 erase=0	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=123 erase=1	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=7/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=123 erase=3	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=6/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=123 erase=4	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=123 erase=5	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=6/8 mask patterns=2/3 refit=3	checked
+XOR/tagged a=123 erase=6	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=7/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=124 erase=2	N=7 r=6 d=5 K=5 -> r1=5 K1=5, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=124 erase=3	N=7 r=6 d=5 K=5 -> r1=5 K1=5, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=124 erase=4	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=124 erase=5	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=6/8 mask patterns=2/3 refit=3	checked
+XOR/tagged a=124 erase=6	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=7/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=126 erase=1	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=126 erase=2	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=126 erase=3	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=126 erase=4	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=8/8 mask patterns=3/3 refit=3	checked
+XOR/tagged a=126 erase=5	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=6/8 mask patterns=2/3 refit=3	checked
+XOR/tagged a=126 erase=6	N=7 r=6 d=5 K=5 -> r1=5 K1=6, F patterns=7/8 mask patterns=3/3 refit=3	checked
+XOR/tagged schedule	114 pivot/erasure pairs, exhaustive	checked
+XOR/Independent residual blocks t=1, d=2	K=4 H_t degree=6, upper budget met by full truth table, F only	checked
+XOR/Independent residual blocks t=2, d=2	K=4 H_t degree=8, upper budget met by full truth table, F only	checked
+XOR/Independent residual blocks t=2, d=3	K=6 H_t degree=16, upper budget met by full truth table, F only	checked
+XOR/Independent residual blocks t=3, d=3	K=6 H_t degree=24, upper budget met by factored top coefficient, F only	checked
+XOR/Independent residual blocks t=4, d=4	K=8 H_t degree=64, upper budget met by factored top coefficient, F only	checked
+XOR/Independent residual blocks t=8, d=8	K=16 H_t degree=2048, upper budget met by factored top coefficient, F only	checked
+XOR/Independent residual blocks t=12, d=12	K=24 H_t degree=49152, upper budget met by factored top coefficient, F only	checked
+XOR/Independent residual blocks t=16, d=16	K=32 H_t degree=1048576, upper budget met by factored top coefficient, F only	checked
+XOR/Save an exponential factor solely from the square and mixed differences	Independent disjoint residuals saturate 2^t(2d-t) for all t<=d. F only.	killed
+XOR/Mandatory gain from a free one-step refit	At N=5 and 11 every BBR orbit has optimum 4=2K by elimination.	killed
+XOR/Full batch t=d=1 fixed coordinate pivots 0..0	Exhausted 2 nonzero live profiles on valid weak pairs, top slot zero	checked
+XOR/Full batch t=d=2 fixed coordinate pivots 0..1	Exhausted 26 nonzero live profiles on valid weak pairs, top slot zero	checked
+XOR/Full batch t=d=3 fixed coordinate pivots 0..2	Exhausted 2186 nonzero live profiles on valid weak pairs, top slot zero	checked
+XOR/Parity refit L=4 M=3 a=b=2M intersection M, erase 10 then 01	Product degree 8, refit 4, tested 108 residue tuples and 10 weights	checked
+XOR/Parity refit L=4 M=9 a=b=2M intersection M, erase 10 then 01	Product degree 32, refit 16, tested 256 residue tuples and 34 weights	checked
+XOR/Parity refit L=4 M=27 a=b=2M intersection M, erase 10 then 01	Product degree 104, refit 52, tested 256 residue tuples and 106 weights	checked
+XOR/Minimizing product degree minimizes the free refit cost	N=11 two-step pivot orbits give (6,6) or (8,4) for product and refit.	killed
+XOR/Norm block h=1	monic modulus low coefficients (1,), unique zero at 0, indicator degree 2	checked
+XOR/Norm block h=2	monic modulus low coefficients (1, 0), unique zero at 0, indicator degree 4	checked
+XOR/Norm block h=3	monic modulus low coefficients (1, 0, 2), unique zero at 0, indicator degree 6	checked
+XOR/Norm block h=4	monic modulus low coefficients (1, 0, 1, 1), unique zero at 0, indicator degree 8	checked
+XOR/Top coefficient h=1 trial=0	7/9 hits, lower bound 4/9	checked
+XOR/Top coefficient h=1 trial=1	7/9 hits, lower bound 4/9	checked
+XOR/Top coefficient h=1 trial=2	4/9 hits, lower bound 4/9	checked
+XOR/Top coefficient h=1 trial=3	4/9 hits, lower bound 4/9	checked
+XOR/Top coefficient h=1 trial=4	7/9 hits, lower bound 4/9	checked
+XOR/Top coefficient h=1 trial=5	7/9 hits, lower bound 4/9	checked
+XOR/Top coefficient h=1 trial=6	7/9 hits, lower bound 4/9	checked
+XOR/Top coefficient h=1 trial=7	4/9 hits, lower bound 4/9	checked
+XOR/Top coefficient h=1 trial=8	4/9 hits, lower bound 4/9	checked
+XOR/Top coefficient h=1 trial=9	7/9 hits, lower bound 4/9	checked
+XOR/Top coefficient h=2 trial=0	7/9 hits, lower bound 4/9	checked
+XOR/Top coefficient h=2 trial=1	4/9 hits, lower bound 4/9	checked
+XOR/Top coefficient h=2 trial=2	7/9 hits, lower bound 4/9	checked
+XOR/Top coefficient h=2 trial=3	7/9 hits, lower bound 4/9	checked
+XOR/Top coefficient h=2 trial=4	4/9 hits, lower bound 4/9	checked
+XOR/Top coefficient h=2 trial=5	7/9 hits, lower bound 4/9	checked
+XOR/Top coefficient h=2 trial=6	7/9 hits, lower bound 4/9	checked
+XOR/Top coefficient h=2 trial=7	7/9 hits, lower bound 4/9	checked
+XOR/Top coefficient h=2 trial=8	7/9 hits, lower bound 4/9	checked
+XOR/Top coefficient h=2 trial=9	4/9 hits, lower bound 4/9	checked
+XOR/Top coefficient h=3 trial=0	7/9 hits, lower bound 4/9	checked
+XOR/Top coefficient h=3 trial=1	7/9 hits, lower bound 4/9	checked
+XOR/Top coefficient h=3 trial=2	7/9 hits, lower bound 4/9	checked
+XOR/Top coefficient h=3 trial=3	7/9 hits, lower bound 4/9	checked
+XOR/Top coefficient h=3 trial=4	4/9 hits, lower bound 4/9	checked
+XOR/Top coefficient h=3 trial=5	7/9 hits, lower bound 4/9	checked
+XOR/Top coefficient h=3 trial=6	7/9 hits, lower bound 4/9	checked
+XOR/Top coefficient h=3 trial=7	7/9 hits, lower bound 4/9	checked
+XOR/Top coefficient h=3 trial=8	7/9 hits, lower bound 4/9	checked
+XOR/Top coefficient h=3 trial=9	4/9 hits, lower bound 4/9	checked
+XOR/Random F only, d=8, n=8192, simultaneous all W through 6	Worst-case disjoint test count >= 6409990, union bound passes	checked
+XOR/Random F only, d=12, n=196608, simultaneous all W through 10	Worst-case disjoint test count >= 3698903055, union bound passes	checked
+XOR/Random F only, d=16, n=4194304, simultaneous all W through 14	Worst-case disjoint test count >= 1683613417500, union bound passes	checked
+XOR/Random F only, d=24, n=1610612736, simultaneous all W through 22	Worst-case disjoint test count >= 248260921355403330, union bound passes	checked
+XOR/Random F only, d=32, n=549755813888, simultaneous all W through 30	Worst-case disjoint test count >= 28924494703848545321080, union bound passes	checked
+XOR/Coupled union bound d=4096, N=1493451, every W and erasure through t=3	L=2048 M=729 tag bits=460 h=3630, all probability bounds pass	checked
+XOR/Coupled union bound d=65536, N=644973695, every W and erasure through t=7	L=32768 M=19683 tag bits=1152 h=64370, all probability bounds pass	checked
+XOR/Coupled union bound d=1048576, N=92876048363, every W and erasure through t=11	L=524288 M=177147 tag bits=2028 h=1046526, all probability bounds pass	checked
+XOR/Coupled union bound d=16777216, N=40122452020415, every W and erasure through t=15	L=8388608 M=4782969 tag bits=3264 h=16773922, all probability bounds pass	checked
+XOR/Sub-d2^d uniform rule in the live mixed differences	All profiles realizable across valid pairs. Lean uniform_rule gives the exact weight.	killed
+XOR/Adaptive pivot savings from F alone	Coefficient growth argument excludes a base change through d-2 for random F alone.	killed
+XOR/Bounded batches of local rules on coupled pairs	Tagged family forces near doubling at every pivot through floor(log2 d)-9.	killed
+XOR/Nonlocal reinterpolation over long pivot sequences	Small random cases permit degree reductions. No uniform estimate in large arity.	open

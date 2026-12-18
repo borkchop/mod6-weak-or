@@ -29,4 +29,9 @@ import Mod6WeakOR.RMMinimal
 import Mod6WeakOR.FlatHitting
 import Mod6WeakOR.OriginSeparator
 import Mod6WeakOR.ShiftPolarization
+import Mod6WeakOR.GateDual
+import Mod6WeakOR.CubicGate
+import Mod6WeakOR.BadLine
+import Mod6WeakOR.FanoWeight
+import Mod6WeakOR.GateTransfer
 import Mod6WeakOR.Axioms

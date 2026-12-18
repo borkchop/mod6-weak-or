@@ -24,6 +24,11 @@ import Mod6WeakOR.Wave3Symmetric
 import Mod6WeakOR.CubicConstant
 import Mod6WeakOR.EvenCubeSharp
 import Mod6WeakOR.OriginSeparator
+import Mod6WeakOR.GateDual
+import Mod6WeakOR.CubicGate
+import Mod6WeakOR.BadLine
+import Mod6WeakOR.FanoWeight
+import Mod6WeakOR.GateTransfer
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -314,3 +319,84 @@ variables. -/
 #print axioms Mod6Statements.quadratic_weakOR_ground_le
 #print axioms Mod6Statements.cubic_weakOR_ground_le
 #print axioms Mod6Statements.quadratic_derivative_supports_not_all_heavy
+
+-- GateDual
+#print axioms Mod6Statements.Design.supp_vec
+#print axioms Mod6Statements.Design.vec_supp
+#print axioms Mod6Statements.Design.vec_nil
+#print axioms Mod6Statements.Design.mob_insert
+#print axioms Mod6Statements.Design.mob_inv
+#print axioms Mod6Statements.Design.low_of_mob
+#print axioms Mod6Statements.Design.gate_farkas
+#print axioms Mod6Statements.Design.zero_moment
+#print axioms Mod6Statements.Design.dual_to_separator
+#print axioms Mod6Statements.Design.gate_obstruction
+#print axioms Mod6Statements.Design.gate_duality
+#print axioms Mod6Statements.Design.gate_design_iff
+
+-- CubicGate
+#print axioms Mod6Statements.Design.bit_cancel
+#print axioms Mod6Statements.Design.polarD_origin
+#print axioms Mod6Statements.Design.polarD_self
+#print axioms Mod6Statements.Design.polarD_formula
+#print axioms Mod6Statements.Design.polarD_degree
+#print axioms Mod6Statements.Design.polarD_second
+#print axioms Mod6Statements.Design.radical_shift
+#print axioms Mod6Statements.Design.quadratic_part_add
+#print axioms Mod6Statements.Design.derivative_line
+#print axioms Mod6Statements.Design.factor_cheap
+#print axioms Mod6Statements.Design.factor_line
+#print axioms Mod6Statements.Design.star_line
+#print axioms Mod6Statements.Design.plane_mono
+#print axioms Mod6Statements.Design.active_costly
+#print axioms Mod6Statements.Design.erase_ne
+#print axioms Mod6Statements.Design.active_plane
+#print axioms Mod6Statements.Design.fano_separator
+
+-- BadLine
+#print axioms Mod6Statements.Design.BadLine.pair_deg
+#print axioms Mod6Statements.Design.BadLine.triple_deg
+#print axioms Mod6Statements.Design.BadLine.cubic
+#print axioms Mod6Statements.Design.BadLine.g_zero
+#print axioms Mod6Statements.Design.BadLine.atom_low
+#print axioms Mod6Statements.Design.BadLine.one_low
+#print axioms Mod6Statements.Design.BadLine.all_points
+#print axioms Mod6Statements.Design.BadLine.low12
+#print axioms Mod6Statements.Design.BadLine.vanish12
+#print axioms Mod6Statements.Design.BadLine.expensive12
+#print axioms Mod6Statements.Design.BadLine.low68
+#print axioms Mod6Statements.Design.BadLine.vanish68
+#print axioms Mod6Statements.Design.BadLine.expensive68
+#print axioms Mod6Statements.Design.BadLine.low72
+#print axioms Mod6Statements.Design.BadLine.vanish72
+#print axioms Mod6Statements.Design.BadLine.expensive72
+#print axioms Mod6Statements.Design.BadLine.shift_sum
+#print axioms Mod6Statements.Design.BadLine.counterexample
+#print axioms Mod6Statements.Design.BadLine.off_low
+#print axioms Mod6Statements.Design.BadLine.align_low
+#print axioms Mod6Statements.Design.BadLine.five_low
+#print axioms Mod6Statements.Design.BadLine.upper12
+#print axioms Mod6Statements.Design.BadLine.upper68
+#print axioms Mod6Statements.Design.BadLine.upper72
+#print axioms Mod6Statements.Design.BadLine.exact_line
+
+-- FanoWeight
+#print axioms Mod6Statements.Design.contraction_sum
+#print axioms Mod6Statements.Design.line_face
+#print axioms Mod6Statements.Design.active_one
+#print axioms Mod6Statements.Design.contraction_forced
+#print axioms Mod6Statements.Design.line_weight
+#print axioms Mod6Statements.Design.seven_weights
+#print axioms Mod6Statements.Design.cubic_fano_weight
+#print axioms Mod6Statements.Design.cubic_fano_origin
+#print axioms Mod6Statements.Design.cubic_fano_weakOR
+
+-- GateTransfer
+#print axioms Mod6Statements.Design.active_short
+#print axioms Mod6Statements.Design.plane_transfer
+#print axioms Mod6Statements.Design.short_iff_costly
+#print axioms Mod6Statements.Design.plane_weakOR
+#print axioms Mod6Statements.Design.weighted_cubic_design
+#print axioms Mod6Statements.Design.switch_low
+#print axioms Mod6Statements.Design.transverse_period
+#print axioms Mod6Statements.Design.costly_face

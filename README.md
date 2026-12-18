@@ -41,6 +41,15 @@ All theorems below are in the namespace `Mod6Statements`.
   weak-OR pair on `n` points has `n <= 2b`; if `F` has degree `0`, it has
   `n <= a`.
 
+### Proved — cubic bounds from seven lines
+
+For every binary cubic, `Design.cubic_fano_origin` gives $5N\le28K+17$
+for a ternary origin separator of degree $K$. The weak-OR consequence
+is $5N\le56b+17$ for ternary degree $b$. An explicit eight-bit cubic
+disproves sum-freeness of expensive shifts. The weaker seven-point
+condition survives the computational classification at arities 8 through 11.
+See [proofs, witness and coverage](GateStrike.md).
+
 ### Proved — linear design degree for cubic q
 
 For every binary cubic $q$ with $q(0)=0$ and every $K$ with $8K+3<N$,
@@ -175,6 +184,11 @@ The separate biased-cubic result in `CubicSkeleton` requires an explicit
 * `Mod6WeakOR/BiasedBarrier.lean` proves the same-degree and density obstructions.
 * `Mod6WeakOR/SupportRank.lean` uses the support size to sharpen the count.
 * `Mod6WeakOR/KernelAcid.lean` proves the quadratic origin bound and minimality reduction.
+* `Mod6WeakOR/GateDual.lean` proves complementary degrees and ternary duality.
+* `Mod6WeakOR/CubicGate.lean` proves the radical, line and Fano implications.
+* `Mod6WeakOR/BadLine.lean` verifies the eight-bit counterexample.
+* `Mod6WeakOR/FanoWeight.lean` proves the unconditional seven-line bound.
+* `Mod6WeakOR/GateTransfer.lean` gives the conditional transfer and transverse-period bound.
 * `Mod6WeakOR/Axioms.lean`: prints the axioms used by the main theorems.
 
 ## Build

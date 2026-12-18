@@ -867,3 +867,7 @@ Embedding/Kernel dimension one implies floor(M/(d+1)) ternary degree	Exact on th
 Kernel acid/Minimal support implies the floor bound	660 trials through M=16 at d=2,3,4 gave zero ternary violations. Lean quadratic_origin proves the unconditional d=2 case. Higher degrees open.	checked
 Kernel acid/Minimize the support on the ones of g	Wrong direction. The binary kernel on the ones consists of words supported on the zeros. Lean minimal_reduction shrinks Z(g) through zero without losing a lower bound.	killed
 Kernel acid/Three active quadratic shifts	A degree-k separator at M>=3k+3 would force three polar weights above 2M/3 with sum at most 2M. Lean quadratic_separator proves the contradiction.	kept
+Gate strike/Every cubic has sum-free expensive directions	The eight-bit cubic in Design.BadLine has g=1 at shifts 12,72,68. All three gate degrees equal five, above the budget four.	killed
+Gate strike/Expensive Fano avoidance	No plane passed the exhaustive compatibility tests at M=8 through 11. Lean fano_separator gives the floor bound under avoidance. Larger arities remain open.	open
+Gate strike/Count the polar supports of all seven active lines	Lean proves 5M <= 28K+17 unconditionally for cubic origin separators and 5M <= 56b+17 for the resulting weak-OR pairs.	kept
+Gate strike/General degree via seven short derivative separators	Lean plane_weakOR proves the polynomial bound conditional on excluding an active plane of short links at t=floor(M/(d+1)). No general exclusion is known.	open

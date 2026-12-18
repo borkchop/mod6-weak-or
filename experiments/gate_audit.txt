@@ -1,0 +1,22 @@
+coordinate 8 40000 40000 0 0 0
+shear 8 40000 40001 1 0 0
+coordinate 9 40000 40000 0 0 0
+shear 9 40000 40000 0 0 0
+coordinate 10 40000 40000 0 0 0
+shear 10 40000 40000 0 0 0
+catalog 8 3 3160576 464 903
+marked 8 245
+coordinates 21 0
+fano 277 64 9837976 0
+join 8 467554 1290876426 19556758 32592
+extend 9 3 237568 28123 36 15
+marked 9 15
+coordinates 8 0
+fano 0 0 0 0
+join 9 11080 166200 18370 0
+extend 10 3 36864 2737 0 0
+marked 10 0
+empty 10
+extend 11 3 0 0 0 0
+marked 11 0
+empty 11

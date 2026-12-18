@@ -70,4 +70,5 @@ import Mod6WeakOR.CubicIntegrability
 import Mod6WeakOR.TwistCorrelation
 import Mod6WeakOR.LayerCorrelation
 import Mod6WeakOR.ActiveSlice
+import Mod6WeakOR.DerivativeBlockLower
 import Mod6WeakOR.Axioms

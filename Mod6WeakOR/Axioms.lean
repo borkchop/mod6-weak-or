@@ -48,6 +48,7 @@ import Mod6WeakOR.SymQuartic
 import Mod6WeakOR.QuadTwoSided
 import Mod6WeakOR.WittIsotropic
 import Mod6WeakOR.CoupledEquiv
+import Mod6WeakOR.FlatWeightSharp
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -648,3 +649,23 @@ Lucas truncation gives degree `3^{2m+1}-1` on `3^{2m+2}-1` variables. -/
 #print axioms Mod6Statements.CoupledEquiv.period_ratio
 #print axioms Mod6Statements.CoupledEquiv.sumBit_weakOR_five
 #print axioms Mod6Statements.CoupledEquiv.compose_degree_obstruction
+
+/-! Flat-weight constants, sharpened by the 2-adic residue of `N`. -/
+#print axioms Mod6Statements.Design.flat_weight_half_sharp
+#print axioms Mod6Statements.Design.flat_origin_half_sharp
+#print axioms Mod6Statements.Design.flat_weakOR_half_sharp
+#print axioms Mod6Statements.Design.cubic_flat_weight_sharp
+#print axioms Mod6Statements.Design.cubic_flat_origin_sharp
+#print axioms Mod6Statements.Design.cubic_flat_weakOR_sharp
+#print axioms Mod6Statements.Design.quartic_flat_weight_sharp
+#print axioms Mod6Statements.Design.quartic_flat_origin_sharp
+#print axioms Mod6Statements.Design.quartic_flat_weakOR_sharp
+#print axioms Mod6Statements.Design.cubic_flat_add_optimal
+#print axioms Mod6Statements.Design.quartic_flat_add_optimal
+#print axioms Mod6Statements.Design.cubic_layer_lp_saturates
+#print axioms Mod6Statements.Design.quartic_layer_lp_saturates
+#print axioms Mod6Statements.cubic_originDegree_flat_sharp
+#print axioms Mod6Statements.quartic_originDegree_flat_sharp
+#print axioms Mod6Statements.flat_originDegree_half_sharp
+#print axioms Mod6Statements.cubic_or_flat_eq
+#print axioms Mod6Statements.quartic_or_flat_eq

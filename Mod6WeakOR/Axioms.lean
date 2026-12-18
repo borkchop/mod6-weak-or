@@ -45,6 +45,7 @@ import Mod6WeakOR.FanoRank
 import Mod6WeakOR.QuarticLinear
 import Mod6WeakOR.QuarticEighth
 import Mod6WeakOR.SymQuartic
+import Mod6WeakOR.CoupledEquiv
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -609,3 +610,17 @@ and the ratio `2/14` is strictly below the ten-variable extremal ratio `2/10`. -
 #print axioms Mod6Statements.symQuartic_degree_four
 #print axioms Mod6Statements.symQuartic_ratio_lt_ten
 #print axioms Mod6Statements.symQuartic_fourteen
+
+/-! Coupled equivalence, origin-degree monotonicity, and period amplification. -/
+#print axioms Mod6Statements.CoupledEquiv.weakOR_to_origin_sep
+#print axioms Mod6Statements.CoupledEquiv.origin_sep_to_weakOR
+#print axioms Mod6Statements.CoupledEquiv.coupled_equiv_bound
+#print axioms Mod6Statements.CoupledEquiv.origin_sep_monotone
+#print axioms Mod6Statements.CoupledEquiv.weakOR_monotone
+#print axioms Mod6Statements.CoupledEquiv.originDegree_monotone
+#print axioms Mod6Statements.CoupledEquiv.symE2_originDegree_mono
+#print axioms Mod6Statements.CoupledEquiv.symE14_originDegree_mono
+#print axioms Mod6Statements.CoupledEquiv.period_weakOR
+#print axioms Mod6Statements.CoupledEquiv.period_ratio
+#print axioms Mod6Statements.CoupledEquiv.sumBit_weakOR_five
+#print axioms Mod6Statements.CoupledEquiv.compose_degree_obstruction

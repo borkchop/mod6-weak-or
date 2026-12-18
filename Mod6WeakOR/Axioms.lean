@@ -66,6 +66,8 @@ import Mod6WeakOR.TwistCorrelation
 import Mod6WeakOR.LayerCorrelation
 import Mod6WeakOR.ActiveSlice
 import Mod6WeakOR.DerivativeBlockLower
+import Mod6WeakOR.AnalyticPadding
+import Mod6WeakOR.BinaryIndicatorRank
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -902,3 +904,37 @@ derivative reduction down to a quadratic. -/
 #print axioms Mod6Statements.cubic_weakOR_sqrt_lower
 #print axioms Mod6Statements.poly_o_sqrt_lower
 #print axioms Mod6Statements.poly_weakOR_sqrt_lower
+
+/-! AnalyticPadding -/
+#print axioms Mod6Statements.Design.Analytic.raise
+#print axioms Mod6Statements.Design.Analytic.weaken
+#print axioms Mod6Statements.Design.Analytic.vanish_deg
+#print axioms Mod6Statements.Design.Analytic.toggle
+#print axioms Mod6Statements.Design.Analytic.exceptional_card
+#print axioms Mod6Statements.Design.Analytic.scaled_exceptional
+#print axioms Mod6Statements.Design.Analytic.cancel
+#print axioms Mod6Statements.Design.Analytic.completion_mass
+#print axioms Mod6Statements.Design.Analytic.preserve_separator
+#print axioms Mod6Statements.Design.Analytic.analytic_padding
+#print axioms Mod6Statements.Design.Analytic.restrict_cpoly
+#print axioms Mod6Statements.Design.Analytic.period_pair
+#print axioms Mod6Statements.Design.Analytic.high_rank_period
+#print axioms Mod6Statements.Design.Analytic.contraction_add
+#print axioms Mod6Statements.Design.Analytic.phase_split
+#print axioms Mod6Statements.Design.Analytic.mass_eq_radical
+#print axioms Mod6Statements.Design.Analytic.exact_degree
+#print axioms Mod6Statements.Design.Analytic.normalized
+#print axioms Mod6Statements.Design.Analytic.high_rank_support
+#print axioms Mod6Statements.Design.Analytic.example_863
+
+/-! BinaryIndicatorRank -/
+#print axioms Mod6Statements.Design.BinaryIndicator.shift_deg
+#print axioms Mod6Statements.Design.BinaryIndicator.product_deg
+#print axioms Mod6Statements.Design.BinaryIndicator.col_mem
+#print axioms Mod6Statements.Design.BinaryIndicator.point_self
+#print axioms Mod6Statements.Design.BinaryIndicator.rank_step
+#print axioms Mod6Statements.Design.BinaryIndicator.rank_pos
+#print axioms Mod6Statements.Design.BinaryIndicator.rank_of_degree
+#print axioms Mod6Statements.Design.BinaryIndicator.degree_obstruction
+#print axioms Mod6Statements.Design.BinaryIndicator.indicator_rank
+#print axioms Mod6Statements.Design.BinaryIndicator.rank_even

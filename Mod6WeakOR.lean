@@ -26,4 +26,7 @@ import Mod6WeakOR.Wave3Symmetric
 import Mod6WeakOR.CubicConstant
 import Mod6WeakOR.EvenCubeSharp
 import Mod6WeakOR.RMMinimal
+import Mod6WeakOR.FlatHitting
+import Mod6WeakOR.OriginSeparator
+import Mod6WeakOR.ShiftPolarization
 import Mod6WeakOR.Axioms

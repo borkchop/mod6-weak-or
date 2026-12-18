@@ -23,6 +23,7 @@ import Mod6WeakOR.SharpLinear
 import Mod6WeakOR.Wave3Symmetric
 import Mod6WeakOR.CubicConstant
 import Mod6WeakOR.EvenCubeSharp
+import Mod6WeakOR.OriginSeparator
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -300,3 +301,16 @@ variables. -/
 #print axioms Mod6Statements.evenCubeOriginIndicator_degree_eq
 #print axioms Mod6Statements.modFourSeven_origin_degree_le_two
 #print axioms Mod6Statements.coordinateSubcube_degree_ge
+
+/-! Flat hitting and polarization. -/
+#print axioms Mod6Statements.bp_nonzero_card
+#print axioms Mod6Statements.subspace_sum_low_degree
+#print axioms Mod6Statements.no_origin_separator
+#print axioms Mod6Statements.quadratic_no_low_degree_origin_separator
+#print axioms Mod6Statements.cubic_no_low_degree_origin_separator
+#print axioms Mod6Statements.quadratic_origin_separator_degree_ge
+#print axioms Mod6Statements.cubic_origin_separator_degree_ge
+#print axioms Mod6Statements.weakOR_ground_le
+#print axioms Mod6Statements.quadratic_weakOR_ground_le
+#print axioms Mod6Statements.cubic_weakOR_ground_le
+#print axioms Mod6Statements.quadratic_derivative_supports_not_all_heavy

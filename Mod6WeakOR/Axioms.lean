@@ -55,6 +55,9 @@ import Mod6WeakOR.PinnedWitt
 import Mod6WeakOR.PolarRankTwoComplete
 import Mod6WeakOR.FourParity
 import Mod6WeakOR.PolarRankSix
+import Mod6WeakOR.MultiParity
+import Mod6WeakOR.PolarRankGeneral
+import Mod6WeakOR.PolarRankEight
 import Mod6WeakOR.QuarticSixthAllM
 import Mod6WeakOR.CubicNonFlat
 
@@ -759,6 +762,34 @@ feed `gated_weakOR`. -/
 #print axioms Mod6Statements.Design.six_density_separator
 #print axioms Mod6Statements.Design.polar_rank_six_weakOR
 #print axioms Mod6Statements.Design.polar_rank_six_density_weakOR
+
+-- MultiParity
+#print axioms Mod6Statements.Design.MultiParity.tail_small
+#print axioms Mod6Statements.Design.MultiParity.five_shift
+#print axioms Mod6Statements.Design.MultiParity.parity_gate_of_shift
+#print axioms Mod6Statements.Design.MultiParity.half_shift
+#print axioms Mod6Statements.Design.MultiParity.multi_parity_gate
+#print axioms Mod6Statements.Design.MultiParity.multi_parity_spec
+#print axioms Mod6Statements.Design.MultiParity.five_parity_gate
+#print axioms Mod6Statements.Design.MultiParity.five_parity_spec
+
+-- PolarRankGeneral
+#print axioms Mod6Statements.Design.RankLadder.kernel_capacity
+#print axioms Mod6Statements.Design.RankLadder.zero_capacity
+#print axioms Mod6Statements.Design.RankLadder.zero_fiber_capacity
+#print axioms Mod6Statements.Design.RankLadder.zero_bits_bound
+#print axioms Mod6Statements.Design.RankLadder.fiber_bound
+#print axioms Mod6Statements.Design.RankLadder.density_separator
+#print axioms Mod6Statements.Design.RankLadder.pinned_gate
+#print axioms Mod6Statements.Design.RankLadder.pinned_separator
+#print axioms Mod6Statements.Design.RankLadder.polar_rank_general_weakOR
+#print axioms Mod6Statements.Design.RankLadder.polar_rank_general_density_weakOR
+#print axioms Mod6Statements.Design.RankLadder.polar_rank_general_beats_eight
+
+-- PolarRankEight
+#print axioms Mod6Statements.Design.polar_rank_eight_weakOR
+#print axioms Mod6Statements.Design.polar_rank_eight_density_weakOR
+#print axioms Mod6Statements.Design.polar_rank_eight_beats_eight
 /-! Cubic flat weight does not improve by reweighting. Zero columns and one
 derivative gate of degree `gateBudget + 1` do beat `28/5`. -/
 #print axioms Mod6Statements.Design.cubic_flat_zero_column

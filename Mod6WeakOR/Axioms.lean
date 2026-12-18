@@ -21,6 +21,7 @@ import Mod6WeakOR.WeightLayer
 import Mod6WeakOR.CoupledGap
 import Mod6WeakOR.SharpLinear
 import Mod6WeakOR.Wave3Symmetric
+import Mod6WeakOR.CubicConstant
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -286,3 +287,8 @@ indicator degree equals the number of points. -/
 #print axioms Mod6Statements.matching_fails_of_ge_six
 #print axioms Mod6Statements.matching_not_symmetric
 #print axioms Mod6Statements.matching10_degree_lt_sqrt
+
+/-! Cubic block constant. -/
+#print axioms Mod6Statements.e1PlusE2PlusE3_blockCount
+#print axioms Mod6Statements.e1PlusE2PlusE3_le_four_mul_K_add_three
+#print axioms Mod6Statements.seven_fullQuad_two_blocks

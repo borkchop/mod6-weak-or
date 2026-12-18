@@ -274,3 +274,10 @@ Neither attack improves the `Ω(log N)` lower bound to `ω(log N)`.
   for at most five pairs. At `N = 10`, `max(deg q, o_{F3}) ≤ 2 < √10`.
   It is not symmetric and not linear. Six or more pairs have a nonempty
   common zero, so the pattern is not an `o(√N)` family.
+
+## Cloud wave3b (78f1709)
+
+* `Mod6WeakOR/CubicConstant.lean`: zero-union blocks of a cubic.
+  `e₁ + e₂ + e₃` has `K = ⌊N / 4⌋`, so `N ≤ 4K + 3` is sharp, and a
+  full-quadratic-part cubic on 7 points whose triple coefficients sum to `0`
+  has two blocks.

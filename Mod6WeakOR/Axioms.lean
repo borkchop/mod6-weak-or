@@ -15,6 +15,7 @@ import Mod6WeakOR.EmbeddingBarrier
 import Mod6WeakOR.BiasedBarrier
 import Mod6WeakOR.SupportRank
 import Mod6WeakOR.KernelAcid
+import Mod6WeakOR.RefitObstruction
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -230,3 +231,10 @@ import Mod6WeakOR.KernelAcid
 #print axioms Mod6Statements.Embedding.quadratic_origin
 #print axioms Mod6Statements.Embedding.origin_restrict
 #print axioms Mod6Statements.Embedding.minimal_reduction
+
+/-! Refit obstruction: parity exit doubles, even-9 degree is 4, origin
+indicator degree equals the number of points. -/
+#print axioms Mod6Statements.even9_minDegree_eq
+#print axioms Mod6Statements.originIndicator_minDegree_eq
+#print axioms Mod6Statements.parity_pivot_ident_zero
+#print axioms Mod6Statements.oddParity9_exit_ratio_eq_two

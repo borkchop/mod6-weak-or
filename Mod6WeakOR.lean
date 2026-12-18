@@ -17,4 +17,5 @@ import Mod6WeakOR.EmbeddingBarrier
 import Mod6WeakOR.BiasedBarrier
 import Mod6WeakOR.SupportRank
 import Mod6WeakOR.KernelAcid
+import Mod6WeakOR.RefitObstruction
 import Mod6WeakOR.Axioms

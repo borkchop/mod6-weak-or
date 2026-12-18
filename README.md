@@ -151,6 +151,71 @@ $N\le k+S_r(k)$.
 The separate biased-cubic result in `CubicSkeleton` requires an explicit
 `HSBiasedCubicStatement` hypothesis. All the bounds above are unconditional.
 
+## Waves 5 and 6
+
+Seven modules added in Waves 5 and 6. With them, `Mod6WeakOR/Axioms.lean`
+checks 463 theorems (407 before these waves, plus 56).
+
+### Proved — three-parity gates
+
+`Design.three_parity_gate` builds a gate of degree `gateBudget N` from three
+linear forms, once the derivative has two zero columns, or one zero column
+and `4` does not divide `N`. `Design.flat_parity_gate` uses one zero column
+at every arity when the column types lie in a coordinate `2`-flat.
+`Design.gated_weakOR` then gives `N ≤ 8b + 3` with no factor `2^d`, whenever
+every positive derivative admits such a gate. Extracting those three forms
+from a polar form is not yet a theorem at any rank, so `12, 16, 20, 24, 28, 32`
+stay open at polar rank `4`. See [FlatWeight.md](FlatWeight.md).
+
+### Proved — disjoint monomials, no translate product
+
+If every monomial in the algebraic normal form meets a coordinate set `C`,
+`Design.cover_separator` gives `N ≤ K + |C|` for an origin separator of
+degree `K`. For the sum of pairwise disjoint degree-`d` monomials
+(`d ≥ 1`) this gives `(d - 1) * N ≤ d * K`, and a weak-OR pair on the same
+polynomial satisfies `(d - 1) * N ≤ 2 * d * b`. For `d ≥ 2` these are
+`N ≤ 2K` and `N ≤ 4b`; for quartic blocks, `3N ≤ 4K` and `3N ≤ 8b`. The
+factor `2^{d-1}` from `flat_weight` does not appear. The bound applies to
+sums of disjoint monomials. An arbitrary quartic still uses
+`11N ≤ 120K + 49`.
+
+### Proved — quadratic blocks
+
+The degree-2 part of a quadratic is a graph. `Design.clique_gate_exact`
+gives gate degree exactly 6 for the all-pairs clique on `N` bits,
+`8 ≤ N ≤ 17`, so the origin degree is `N-6`. A matching on `2r` bits has
+gate degree at most `r` and origin degree at least `r`. On 11 bits every
+linear form and every one-product quadratic that vanishes at a coordinate
+vector has gate degree at most 6. A uniform `γ ≤ 6` for every quadratic on
+11 bits is still open. See [QuadBlocks.md](Mod6WeakOR/QuadBlocks.md).
+
+### Proved — cubic derivatives at arbitrary polar rank
+
+For a cubic, each derivative `Q_a` has `a` in its radical and `Q_a(a) = 0`,
+so its polar rank is even and at most `2 * ((N - 1) / 2)`
+(`Design.deriv_polar_rank_even`, `Design.deriv_polar_rank_le`). On twelve
+bits that ceiling is `10` (`Design.deriv_polar_rank_at_twelve`). Each pair
+of coordinates appears in `0` or `4` of the seven derivatives
+(`Design.fano_pair_multiplicity`). A costly derivative needs more than
+`gateBudget N` live coordinates (`Design.costly_live_coords`). Full Fano
+exclusion at high polar rank is still open.
+
+### Proved — quartic origin degree on few variables
+
+Every binary quartic on `M ≤ 20` variables has origin degree at least
+`⌊M / 7⌋` (`quartic_small_seventh`), and a quartic weak-OR pair on
+`M ≤ 20` satisfies `M ≤ 14b + 6` (`quartic_weakOR_seventh`). The symmetric
+quartic `e₁ + e₄` has origin degree at least `⌊M / 8⌋` for every `M`
+(`e1e4_origin_ge_eighth`), and a weak-OR pair with `e₁ + e₄` satisfies
+`M ≤ 16b + 7` (`e1e4_weakOR_eighth`).
+
+### Proved — symmetric quartic ratio
+
+`σ₁ + σ₄` has origin degree exactly `2` for every `M` with `7 ≤ M ≤ 14`
+(`symQuartic_origin_degree_eq_two`). At fourteen variables the ratio
+`2/14 = 1/7` is strictly below the ratio `2/10` of the minimal quartic on
+ten variables (`symQuartic_fourteen`).
+
 ## Files
 
 * `Mod6WeakOR/Basic.lean`: definitions (`Poly`, `eval`, `WeakORPair`,
@@ -189,6 +254,13 @@ The separate biased-cubic result in `CubicSkeleton` requires an explicit
 * `Mod6WeakOR/BadLine.lean` verifies the eight-bit counterexample.
 * `Mod6WeakOR/FanoWeight.lean` proves the unconditional seven-line bound.
 * `Mod6WeakOR/GateTransfer.lean` gives the conditional transfer and transverse-period bound.
+* `Mod6WeakOR/FanoFour.lean` proves the three-parity gate and the degree-blind quarter bound.
+* `Mod6WeakOR/BlockSep.lean` proves the monomial-support cover bound and the linear bound for disjoint degree-`d` monomials.
+* `Mod6WeakOR/QuadBlocks.lean` proves the exact clique gate degree, matching bounds and the 11-bit linear and one-product bounds.
+* `Mod6WeakOR/FanoRank.lean` proves the coordinate laws of cubic derivatives at arbitrary polar rank.
+* `Mod6WeakOR/QuarticLinear.lean` proves origin degree at least `⌊M / 7⌋` for every quartic on `M ≤ 20`.
+* `Mod6WeakOR/QuarticEighth.lean` proves origin degree at least `⌊M / 8⌋` for `e₁ + e₄` at every `M`.
+* `Mod6WeakOR/SymQuartic.lean` proves that `σ₁ + σ₄` has origin degree exactly `2` for `7 ≤ M ≤ 14`.
 * `Mod6WeakOR/Axioms.lean`: prints the axioms used by the main theorems.
 
 ## Build
@@ -214,7 +286,7 @@ lake env lean Mod6WeakOR/Axioms.lean
 ```
 
 Every theorem should report exactly
-`[propext, Classical.choice, Quot.sound]`.
+`[propext, Classical.choice, Quot.sound]`. There are 463 such checks.
 
 The sources contain no `sorry` or `native_decide`.
 

@@ -38,6 +38,13 @@ import Mod6WeakOR.SliceCombination
 import Mod6WeakOR.CubicExtremals
 import Mod6WeakOR.CubicLower
 import Mod6WeakOR.QuarticExtremals
+import Mod6WeakOR.FanoFour
+import Mod6WeakOR.BlockSep
+import Mod6WeakOR.QuadBlocks
+import Mod6WeakOR.FanoRank
+import Mod6WeakOR.QuarticLinear
+import Mod6WeakOR.QuarticEighth
+import Mod6WeakOR.SymQuartic
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -522,3 +529,83 @@ fails on both witnesses. -/
 #print axioms Mod6Statements.quartic_kernel
 #print axioms Mod6Statements.quartic_minimalZeros
 #print axioms Mod6Statements.quartic_coeff_zero_of_vanish
+
+
+/-! Three-parity gates. The sign search is a finite check inside the
+kernel. Rank at most two feeds the flat gate; the degree-blind
+statements need only that every positive derivative admits some gate. -/
+#print axioms Mod6Statements.Design.parity_gate_of_signs
+#print axioms Mod6Statements.Design.three_parity_gate
+#print axioms Mod6Statements.Design.flat_parity_gate
+#print axioms Mod6Statements.Design.gated_separator
+#print axioms Mod6Statements.Design.gated_weakOR
+
+
+/-! Disjoint degree-d monomials: one coordinate deletion per block. -/
+#print axioms Mod6Statements.Design.cover_separator
+#print axioms Mod6Statements.Design.pure_matching_separator
+#print axioms Mod6Statements.Design.pure_matching_linear
+#print axioms Mod6Statements.Design.pure_matching_weakOR
+#print axioms Mod6Statements.Design.pure_matching_weakOR_linear
+#print axioms Mod6Statements.Design.pure_quartic_separator
+#print axioms Mod6Statements.Design.pure_quartic_weakOR
+
+
+/-! Quadratic blocks. Cliques, matchings, and one-product forms. -/
+#print axioms Mod6Statements.Design.gateAt_mono
+#print axioms Mod6Statements.Design.block_xor_gate
+#print axioms Mod6Statements.Design.low_subst
+#print axioms Mod6Statements.Design.gate_subst
+#print axioms Mod6Statements.Design.cliqueQuad_quadratic
+#print axioms Mod6Statements.Design.clique_gate
+#print axioms Mod6Statements.Design.clique_not_five
+#print axioms Mod6Statements.Design.clique_gate_exact
+#print axioms Mod6Statements.Design.clique_origin
+#print axioms Mod6Statements.Design.clique_third_sharp
+#print axioms Mod6Statements.Design.clique_minor_gate
+#print axioms Mod6Statements.Design.match_gate
+#print axioms Mod6Statements.Design.match_origin
+#print axioms Mod6Statements.Design.clique_match_block
+#print axioms Mod6Statements.Design.linear_block_eleven
+#print axioms Mod6Statements.Design.linear_block_origin
+#print axioms Mod6Statements.Design.one_product_gate_eleven
+#print axioms Mod6Statements.Design.one_product_basis_not_costly
+#print axioms Mod6Statements.Design.linear_basis_not_costly
+
+
+-- FanoRank: coordinate structure for arbitrary polar rank.
+-- Rank is even and at most 2*((N-1)/2); pairs occur 0 or 4 times.
+#print axioms Mod6Statements.Design.gate_of_live_coords
+#print axioms Mod6Statements.Design.costly_live_coords
+#print axioms Mod6Statements.Design.bilinear_vanishing_gate
+#print axioms Mod6Statements.Design.fano_derivative_sum
+#print axioms Mod6Statements.Design.fano_pair_multiplicity
+#print axioms Mod6Statements.Design.fano_edge_sum
+#print axioms Mod6Statements.Design.fano_edge_sum_le
+#print axioms Mod6Statements.Design.fano_edge_sum_twelve
+#print axioms Mod6Statements.Design.deriv_polar_rank_even
+#print axioms Mod6Statements.Design.deriv_polar_rank_le
+#print axioms Mod6Statements.Design.deriv_polar_rank_at_twelve
+
+
+/-! Quartic origin degree. Every quartic on at most twenty variables has
+origin degree at least `⌊M / 7⌋`. The symmetric quartic `e₁ + e₄` has
+origin degree at least `⌊M / 8⌋` for every `M`, by a block-constant character. -/
+#print axioms Mod6Statements.quartic_fin9_not_originLE_one
+#print axioms Mod6Statements.quartic_origin_ge_two
+#print axioms Mod6Statements.quartic_not_originLE_zero
+#print axioms Mod6Statements.quartic_small_seventh
+#print axioms Mod6Statements.quartic_weakOR_seventh
+#print axioms Mod6Statements.e1e4_origin_ge_eighth
+#print axioms Mod6Statements.e1e4_weakOR_eighth
+
+
+/-! Symmetric quartic `σ₁ + σ₄`. Origin degree exactly 2 for `7 ≤ M ≤ 14`,
+and the ratio `2/14` is strictly below the ten-variable extremal ratio `2/10`. -/
+#print axioms Mod6Statements.symQuartic_originSep
+#print axioms Mod6Statements.symQuartic_originLE_two
+#print axioms Mod6Statements.symQuartic_not_originLE_one
+#print axioms Mod6Statements.symQuartic_origin_degree_eq_two
+#print axioms Mod6Statements.symQuartic_degree_four
+#print axioms Mod6Statements.symQuartic_ratio_lt_ten
+#print axioms Mod6Statements.symQuartic_fourteen

@@ -43,4 +43,11 @@ import Mod6WeakOR.SliceCombination
 import Mod6WeakOR.CubicExtremals
 import Mod6WeakOR.CubicLower
 import Mod6WeakOR.QuarticExtremals
+import Mod6WeakOR.FanoFour
+import Mod6WeakOR.BlockSep
+import Mod6WeakOR.QuadBlocks
+import Mod6WeakOR.FanoRank
+import Mod6WeakOR.QuarticLinear
+import Mod6WeakOR.QuarticEighth
+import Mod6WeakOR.SymQuartic
 import Mod6WeakOR.Axioms

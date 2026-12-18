@@ -160,8 +160,11 @@ bound if the one-product condition holds on the ones of $q$.
 
 ## Three parity constraints
 
-**Checked independently of Lean.** [The sign check](experiments/three_parity.py)
-enumerates all 128 subsets of the seven nonzero column types in
+**Proved in Lean** as `three_parity_gate` and `flat_parity_gate` in
+[FanoFour.lean](Mod6WeakOR/FanoFour.lean). The same 128-subset sign
+search is a kernel `decide`, matching
+[the script](experiments/three_parity.py).
+The script enumerates all 128 subsets of the seven nonzero column types in
 $\mathbb F_2^3$. For each type, pair its copies and split each pair
 between the two halves. Let $O$ be the set of types of odd multiplicity.
 The minimum possible maximum imbalance over the eight characters is
@@ -195,26 +198,31 @@ basis and multilinear monomials span the same degree filtration since
 their change of basis is triangular with nonzero diagonal. This
 obstruction concerns a gate supported in a particular kernel.
 
-**Paper consequence for the next rank, outside the Lean audit.**
-Suppose each of the seven quadratics $Q_a$ has binary polar rank at
-most four. A zero unit, or two mutually orthogonal zero units, span a
-totally isotropic subspace for the alternating polar form. Extend it to
-a maximal isotropic space $W$. Its codimension is half the polar rank,
-since $W$ contains the radical and $W=W^\perp$. On $W$ the quadratic
-is linear. Its kernel there has codimension at most three in the whole
-cube and contains the chosen units. Use its defining equations, padded
-to three rows as needed, in the sign check.
+**Proved in Lean — what the gate gives, and what it does not.**
+`three_parity_gate` turns three linear forms whose common kernel lies
+in the zero set of $Q$ into a gate of degree $G(M)$, whenever there
+are at least two zero columns, or one zero column and $4\nmid M$.
+`flat_parity_gate` improves the odd-type imbalance from $3$ to $1$
+when every column type lies in a fixed coordinate $2$-flat, so a
+single zero column fits at every arity, including multiples of four.
+`gated_separator` and `gated_weakOR` are degree-blind: if every
+positive derivative admits some gate of degree $G(M)$, then
+$M/4\le K$ and a weak-OR pair satisfies $M\le 8b+3$. The factor
+$2^d$ does not appear in these two statements.
 
-Consequently if $4\nmid M$, the seven-shift cover supplies a unit
-that already contradicts expensiveness. For $4\mid M$, the zero
-units of an expensive derivative must be pairwise nonorthogonal.
-On $s$ such units the polar matrix is $J+I$, of rank at least $s-1$,
-so $s\le5$. Covering all units now gives $M\le35$.
-Thus a plane with all seven polar ranks at most four can only remain
-a candidate at multiples of four up to 32. Run
-`python3 experiments/three_parity.py` to reproduce the finite calculation.
-
-**Open.** Full Fano exclusion for high polar ranks remains unresolved.
-The next step is to use the common trilinear form across the seven
-derivatives to force compatible isotropic coordinate sets. The
-individual column bounds lose force when nearly every column is distinct.
+**Still open.** Extracting those three forms from the polar form is
+not a theorem at any rank, including rank at most two. A zero unit of a rank-at-most-four
+form sits in an isotropic subspace of codimension at most two, and the
+quadratic is linear there, so its kernel has codimension at most three.
+That identification is the missing step between `flat_parity_gate` and
+an unconditional bound. Until it is formalized, a Fano plane of
+expensive derivatives of polar rank exactly four can remain only at
+$M\in\{12,16,20,24,28,32\}$: one zero unit is not enough when $4\mid M$,
+two orthogonal zero units would be, and a pairwise nonorthogonal set of
+zero units has size at most five because the polar matrix is $J+I$.
+The seven-shift cover then forces $M\le 35$, hence $M\le 32$ when
+$4\mid M$. The coupled laws (the seven derivatives sum to zero, each
+pair of coordinates appears in $0$ or $4$ of them, and each coordinate
+is a zero of an odd number of them) are compatible with that list.
+They do not by themselves rule the six arities out. Run
+`python3 experiments/three_parity.py` to reproduce the sign table.

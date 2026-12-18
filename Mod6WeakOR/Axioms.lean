@@ -45,6 +45,7 @@ import Mod6WeakOR.FanoRank
 import Mod6WeakOR.QuarticLinear
 import Mod6WeakOR.QuarticEighth
 import Mod6WeakOR.SymQuartic
+import Mod6WeakOR.WittIsotropic
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -586,6 +587,22 @@ statements need only that every positive derivative admits some gate. -/
 #print axioms Mod6Statements.Design.deriv_polar_rank_even
 #print axioms Mod6Statements.Design.deriv_polar_rank_le
 #print axioms Mod6Statements.Design.deriv_polar_rank_at_twelve
+
+
+/-! Witt isotropic subspaces. Rank `2r` gives an isotropic subspace of
+codimension `r`; the derivative is linear there. Polar rank `≤ 4` is three
+linear forms, and zero columns feed `three_parity_gate`. -/
+#print axioms Mod6Statements.Design.hamming_sign_degree
+#print axioms Mod6Statements.Design.hamming_sign_not_degree_one
+#print axioms Mod6Statements.Design.witt_maximal_isotropic
+#print axioms Mod6Statements.Design.witt_deriv_isotropic
+#print axioms Mod6Statements.Design.isotropic_deriv_linear
+#print axioms Mod6Statements.Design.witt_deriv_vanish
+#print axioms Mod6Statements.Design.witt_rank_le_four_forms
+#print axioms Mod6Statements.Design.witt_rank_six_vanish
+#print axioms Mod6Statements.Design.witt_zero_column_gate
+#print axioms Mod6Statements.Design.witt_forms_weakOR
+#print axioms Mod6Statements.Design.witt_zero_column_weakOR
 
 
 /-! Quartic origin degree. Every quartic on at most twenty variables has

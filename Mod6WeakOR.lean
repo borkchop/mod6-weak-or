@@ -50,4 +50,5 @@ import Mod6WeakOR.FanoRank
 import Mod6WeakOR.QuarticLinear
 import Mod6WeakOR.QuarticEighth
 import Mod6WeakOR.SymQuartic
+import Mod6WeakOR.WittIsotropic
 import Mod6WeakOR.Axioms

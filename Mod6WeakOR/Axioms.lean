@@ -51,6 +51,8 @@ import Mod6WeakOR.PolarRankFour
 import Mod6WeakOR.CoupledEquiv
 import Mod6WeakOR.FlatWeightSharp
 import Mod6WeakOR.QuarticFifth
+import Mod6WeakOR.PinnedWitt
+import Mod6WeakOR.PolarRankTwoComplete
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -693,3 +695,27 @@ feed `gated_weakOR`. -/
 #print axioms Mod6Statements.Design.span_rank_two_weakOR
 #print axioms Mod6Statements.Design.orTwo_polar_rank
 #print axioms Mod6Statements.Design.hot_orTwo_degree
+
+-- PinnedWitt
+#print axioms Mod6Statements.Design.quotient_forms
+#print axioms Mod6Statements.Design.pin_isotropic
+#print axioms Mod6Statements.Design.pinned_deriv_forms
+#print axioms Mod6Statements.Design.pinned_two_gate
+#print axioms Mod6Statements.Design.pinned_four_gate
+#print axioms Mod6Statements.Design.pinned_separator
+#print axioms Mod6Statements.Design.polar_rank_two_weakOR
+#print axioms Mod6Statements.Design.polar_rank_four_off_four
+
+-- PolarRankTwoComplete
+#print axioms Mod6Statements.Design.gate_on_kernel
+#print axioms Mod6Statements.Design.one_product_off_four
+#print axioms Mod6Statements.Design.polar_rank_two_gate
+#print axioms Mod6Statements.Design.three_forms_large_residue
+#print axioms Mod6Statements.Design.polar_rank_four_gate
+#print axioms Mod6Statements.Design.two_products_large_residue
+#print axioms Mod6Statements.Design.pin_product
+#print axioms Mod6Statements.Design.two_products_zero_unit
+#print axioms Mod6Statements.Design.two_products_remaining
+#print axioms Mod6Statements.Design.polarRank_pullback
+#print axioms Mod6Statements.Design.eval_padFirst
+#print axioms Mod6Statements.Design.polar_rank_four_weakOR

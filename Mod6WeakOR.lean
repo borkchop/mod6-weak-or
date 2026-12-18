@@ -56,4 +56,6 @@ import Mod6WeakOR.PolarRankFour
 import Mod6WeakOR.CoupledEquiv
 import Mod6WeakOR.FlatWeightSharp
 import Mod6WeakOR.QuarticFifth
+import Mod6WeakOR.PinnedWitt
+import Mod6WeakOR.PolarRankTwoComplete
 import Mod6WeakOR.Axioms

@@ -19,6 +19,7 @@ import Mod6WeakOR.RefitObstruction
 import Mod6WeakOR.Mod3Bridge
 import Mod6WeakOR.WeightLayer
 import Mod6WeakOR.CoupledGap
+import Mod6WeakOR.SharpLinear
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -264,3 +265,8 @@ indicator degree equals the number of points. -/
 #print axioms Mod6Statements.tb5_weakORPair
 #print axioms Mod6Statements.tb5_no_degree_one_partner
 #print axioms Mod6Statements.tb5_square_gap
+
+/-! Sharp linear separator and the mod-4 cubic witness. -/
+#print axioms Mod6Statements.linearParity_separator_degree_ge
+#print axioms Mod6Statements.linearParity_card_le
+#print axioms Mod6Statements.qLinear_card_le_sharp

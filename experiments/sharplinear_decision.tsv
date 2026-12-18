@@ -1,0 +1,249 @@
+test_id	family	r	N	params	K_lower	K_upper	K	d	N_over_K	excess_3K	excess_4K	pivot	metric	result	notes
+T0001	all_quad	2	3	exhaustive 64			1		3.0000	0	-1		min_K	no_violation	need K>=1 for N<=3K+2; hist 1:36 2:27 3:1; violations=0
+T0002	all_quad	2	4	exhaustive 1024			1		4.0000	1	0		min_K	no_violation	need K>=1 for N<=3K+2; hist 1:11 2:907 3:105 4:1; violations=0
+T0003	all_quad	2	5	exhaustive 32768			2		2.5000	-1	-3		min_K	no_violation	need K>=1 for N<=3K+2; hist 2:12424 3:19983 4:360 5:1; violations=0
+T0004	all_quad	2	4	all a in F3^N		1							exists_K_le_1	exists	witnesses=16; for N>=5 no quadratic has separator degree <=1, so with t(N)=ceil((N-2)/3)<=2 the bound N<=3K+2 holds for all quadratics on N<=8
+T0005	all_quad	2	5	all a in F3^N									exists_K_le_1	none	witnesses=0; for N>=5 no quadratic has separator degree <=1, so with t(N)=ceil((N-2)/3)<=2 the bound N<=3K+2 holds for all quadratics on N<=8
+T0006	all_quad	2	6	all a in F3^N									exists_K_le_1	none	witnesses=0; for N>=5 no quadratic has separator degree <=1, so with t(N)=ceil((N-2)/3)<=2 the bound N<=3K+2 holds for all quadratics on N<=8
+T0007	all_quad	2	7	all a in F3^N									exists_K_le_1	none	witnesses=0; for N>=5 no quadratic has separator degree <=1, so with t(N)=ceil((N-2)/3)<=2 the bound N<=3K+2 holds for all quadratics on N<=8
+T0008	all_quad	2	8	all a in F3^N									exists_K_le_1	none	witnesses=0; for N>=5 no quadratic has separator degree <=1, so with t(N)=ceil((N-2)/3)<=2 the bound N<=3K+2 holds for all quadratics on N<=8
+T0009	all_cubic	3	4	exists degree-1 F3 separator		1							exists_K_le_1	exists	max N with a cubic of separator degree 1 is 7 = 4*1+3
+T0010	all_cubic	3	5	exists degree-1 F3 separator		1							exists_K_le_1	exists	max N with a cubic of separator degree 1 is 7 = 4*1+3
+T0011	all_cubic	3	6	exists degree-1 F3 separator		1							exists_K_le_1	exists	max N with a cubic of separator degree 1 is 7 = 4*1+3
+T0012	all_cubic	3	7	exists degree-1 F3 separator		1							exists_K_le_1	exists	max N with a cubic of separator degree 1 is 7 = 4*1+3
+T0013	all_cubic	3	8	exists degree-1 F3 separator									exists_K_le_1	none	max N with a cubic of separator degree 1 is 7 = 4*1+3
+T0014	all_cubic	3	9	exists degree-1 F3 separator									exists_K_le_1	none	max N with a cubic of separator degree 1 is 7 = 4*1+3
+T0015	all_cubic	3	10	exists degree-1 F3 separator									exists_K_le_1	none	max N with a cubic of separator degree 1 is 7 = 4*1+3
+T0016	quad_sum	2	8	e2+e2 blocks 4+4			4		2.0000	-4	-8		exact_small	above_extremal	disjoint sums have larger K than one complete e2
+T0017	quad_sum	2	12	three e2 blocks of 4			5		2.4000	-3	-8		exact_small	above_extremal	disjoint sums have larger K than one complete e2
+T0018	quad_sum	2	8	hyperbolic matching			4		2.0000	-4	-8		exact_small	above_extremal	disjoint sums have larger K than one complete e2
+T0019	quad_sample	2	9	random+GL(e2)+GL(e1+e2)+structured	3								sample_K_ge_3	no_K_le_2	tested>=276; threshold for N<=3K+2 is K>=3
+T0020	quad_sample	2	10	random+GL(e2)+GL(e1+e2)+structured	3								sample_K_ge_3	no_K_le_2	tested>=126; threshold for N<=3K+2 is K>=3
+T0021	quad_sample	2	11	random+GL(e2)+GL(e1+e2)+structured	3								sample_K_ge_3	no_K_le_2	tested>=206; threshold for N<=3K+2 is K>=3
+T0022	e1	1	0	pair_upper=0 weight_dual=0 via=pair_dual	0	0	0		0	0	0		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0023	e1	1	1	pair_upper=0 weight_dual=0 via=pair_dual	0	0	0		inf	1	1		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0024	e1	1	2	pair_upper=1 weight_dual=1 via=pair_dual	1	1	1		2.0000	-1	-2		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0025	e1	1	3	pair_upper=1 weight_dual=1 via=pair_dual	1	1	1		3.0000	0	-1		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0026	e1	1	4	pair_upper=2 weight_dual=1 via=gap	1	2							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0027	e1	1	5	pair_upper=2 weight_dual=2 via=pair_dual	2	2	2		2.5000	-1	-3		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0028	e1	1	6	pair_upper=3 weight_dual=3 via=pair_dual	3	3	3		2.0000	-3	-6		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0029	e1	1	7	pair_upper=3 weight_dual=3 via=pair_dual	3	3	3		2.3333	-2	-5		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0030	e1	1	8	pair_upper=4 weight_dual=4 via=pair_dual	4	4	4		2.0000	-4	-8		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0031	e1	1	9	pair_upper=4 weight_dual=1 via=gap	1	4							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0032	e1	1	10	pair_upper=5 weight_dual=1 via=gap	1	5							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0033	e1	1	11	pair_upper=5 weight_dual=2 via=gap	2	5							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0034	e1	1	12	pair_upper=6 weight_dual=3 via=gap	3	6							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0035	e1	1	13	pair_upper=6 weight_dual=4 via=gap	4	6							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0036	e1	1	14	pair_upper=7 weight_dual=5 via=gap	5	7							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0037	e1	1	15	pair_upper=7 weight_dual=6 via=gap	6	7							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0038	e1	1	16	pair_upper=8 weight_dual=7 via=gap	7	8							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0039	e1	1	17	pair_upper=8 weight_dual=8 via=pair_dual	8	8	8		2.1250	-7	-15		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0040	e1	1	18	pair_upper=9 weight_dual=9 via=pair_dual	9	9	9		2.0000	-9	-18		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0041	e1	1	19	pair_upper=9 weight_dual=9 via=pair_dual	9	9	9		2.1111	-8	-17		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0042	e1	1	20	pair_upper=10 weight_dual=10 via=pair_dual	10	10	10		2.0000	-10	-20		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0043	e1	1	21	pair_upper=10 weight_dual=9 via=gap	9	10							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0044	e1	1	22	pair_upper=11 weight_dual=10 via=gap	10	11							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0045	e1	1	23	pair_upper=11 weight_dual=11 via=pair_dual	11	11	11		2.0909	-10	-21		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0046	e1	1	24	pair_upper=12 weight_dual=12 via=pair_dual	12	12	12		2.0000	-12	-24		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0047	e1	1	25	pair_upper=12 weight_dual=12 via=pair_dual	12	12	12		2.0833	-11	-23		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0048	e1	1	26	pair_upper=13 weight_dual=13 via=pair_dual	13	13	13		2.0000	-13	-26		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0049	e1	1	27	pair_upper=13 weight_dual=1 via=gap	1	13							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0050	e1	1	28	pair_upper=14 weight_dual=1 via=gap	1	14							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0051	e1	1	29	pair_upper=14 weight_dual=2 via=gap	2	14							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0052	e1	1	30	pair_upper=15 weight_dual=3 via=gap	3	15							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0053	e1	1	31	pair_upper=15 weight_dual=4 via=gap	4	15							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0054	e1	1	32	pair_upper=16 weight_dual=5 via=gap	5	16							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0055	e1	1	33	pair_upper=16 weight_dual=6 via=gap	6	16							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0056	e1	1	34	pair_upper=17 weight_dual=7 via=gap	7	17							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0057	e1	1	35	pair_upper=17 weight_dual=8 via=gap	8	17							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0058	e2	2	0	pair_upper=0 weight_dual=0 via=pair_dual	0	0	0		0	0	0		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0059	e2	2	1	pair_upper=1 weight_dual=1 via=pair_dual	1	1	1		1.0000	-2	-3		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0060	e2	2	2	pair_upper=1 weight_dual=1 via=pair_dual	1	1	1		2.0000	-1	-2		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0061	e2	2	3	pair_upper=1 weight_dual=1 via=pair_dual	1	1	1		3.0000	0	-1		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0062	e2	2	4	pair_upper=1 weight_dual=1 via=pair_dual	1	1	1		4.0000	1	0		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0063	e2	2	5	pair_upper=2 weight_dual=2 via=pair_dual	2	2	2		2.5000	-1	-3		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0064	e2	2	6	pair_upper=2 weight_dual=1 via=block_dual	2	2	2		3.0000	0	-2		separator_degree	EXACT	certified via block_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0065	e2	2	7	pair_upper=2 weight_dual=1 via=block_dual	2	2	2		3.5000	1	-1		separator_degree	EXACT	certified via block_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0066	e2	2	8	pair_upper=2 weight_dual=2 via=pair_dual	2	2	2		4.0000	2	0		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0067	e2	2	9	pair_upper=3 weight_dual=3 via=pair_dual	3	3	3		3.0000	0	-3		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0068	e2	2	10	pair_upper=4 weight_dual=4 via=pair_dual	4	4	4		2.5000	-2	-6		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0069	e2	2	11	pair_upper=5 weight_dual=5 via=pair_dual	5	5	5		2.2000	-4	-9		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0070	e2	2	12	pair_upper=7 weight_dual=6 via=block_dual	6	6	6		2.0000	-6	-12		separator_degree	EXACT	certified via block_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0071	e2	2	13	pair_upper=8 weight_dual=7 via=block_dual	7	7	7		1.8571	-8	-15		separator_degree	EXACT	certified via block_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0072	e2	2	14	pair_upper=8 weight_dual=8 via=pair_dual	8	8	8		1.7500	-10	-18		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0073	e2	2	15	pair_upper=9 weight_dual=9 via=pair_dual	9	9	9		1.6667	-12	-21		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0074	e2	2	16	pair_upper=10 weight_dual=10 via=pair_dual	10	10	10		1.6000	-14	-24		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0075	e2	2	17	pair_upper=11 weight_dual=11 via=pair_dual	11	11	11		1.5455	-16	-27		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0076	e2	2	18	pair_upper=11 weight_dual=6 via=block_dual	11	11	11		1.6364	-15	-26		separator_degree	EXACT	certified via block_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0077	e2	2	19	pair_upper=11 weight_dual=7 via=gap	7	11							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0078	e2	2	20	pair_upper=11 weight_dual=8 via=gap	8	11							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0079	e2	2	21	pair_upper=12 weight_dual=9 via=gap	9	12							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0080	e2	2	22	pair_upper=12 weight_dual=10 via=block_dual	12	12	12		1.8333	-14	-26		separator_degree	EXACT	certified via block_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0081	e2	2	23	pair_upper=12 weight_dual=10 via=gap	10	12							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0082	e2	2	24	pair_upper=12 weight_dual=11 via=block_dual	12	12	12		2.0000	-12	-24		separator_degree	EXACT	certified via block_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0083	e2	2	25	pair_upper=13 weight_dual=12 via=block_dual	13	13	13		1.9231	-14	-27		separator_degree	EXACT	certified via block_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0084	e2	2	26	pair_upper=13 weight_dual=13 via=pair_dual	13	13	13		2.0000	-13	-26		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0085	e2	2	27	pair_upper=13 weight_dual=1 via=gap	1	13							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0086	e2	2	28	pair_upper=13 weight_dual=1 via=gap	1	13							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0087	e2	2	29	pair_upper=14 weight_dual=2 via=gap	2	14							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0088	e2	2	30	pair_upper=14 weight_dual=1 via=block_dual	14	14	14		2.1429	-12	-26		separator_degree	EXACT	certified via block_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0089	e2	2	31	pair_upper=14 weight_dual=1 via=gap	1	14							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0090	e2	2	32	pair_upper=14 weight_dual=2 via=gap	2	14							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0091	e2	2	33	pair_upper=15 weight_dual=3 via=gap	3	15							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0092	e2	2	34	pair_upper=15 weight_dual=4 via=gap	4	15							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0093	e2	2	35	pair_upper=15 weight_dual=5 via=gap	5	15							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0094	e1+e2	2	0	pair_upper=0 weight_dual=0 via=pair_dual	0	0	0		0	0	0		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0095	e1+e2	2	1	pair_upper=0 weight_dual=0 via=pair_dual	0	0	0		inf	1	1		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0096	e1+e2	2	2	pair_upper=0 weight_dual=0 via=pair_dual	0	0	0		inf	2	2		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0097	e1+e2	2	3	pair_upper=1 weight_dual=1 via=pair_dual	1	1	1		3.0000	0	-1		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0098	e1+e2	2	4	pair_upper=2 weight_dual=2 via=pair_dual	2	2	2		2.0000	-2	-4		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0099	e1+e2	2	5	pair_upper=3 weight_dual=3 via=pair_dual	3	3	3		1.6667	-4	-7		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0100	e1+e2	2	6	pair_upper=3 weight_dual=2 via=block_dual	3	3	3		2.0000	-3	-6		separator_degree	EXACT	certified via block_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0101	e1+e2	2	7	pair_upper=4 weight_dual=3 via=block_dual	4	4	4		1.7500	-5	-9		separator_degree	EXACT	certified via block_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0102	e1+e2	2	8	pair_upper=4 weight_dual=4 via=pair_dual	4	4	4		2.0000	-4	-8		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0103	e1+e2	2	9	pair_upper=4 weight_dual=1 via=gap	1	4							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0104	e1+e2	2	10	pair_upper=4 weight_dual=1 via=gap	1	4							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0105	e1+e2	2	11	pair_upper=5 weight_dual=1 via=gap	1	5							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0106	e1+e2	2	12	pair_upper=5 weight_dual=2 via=block_dual	5	5	5		2.4000	-3	-8		separator_degree	EXACT	certified via block_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0107	e1+e2	2	13	pair_upper=5 weight_dual=3 via=block_dual	5	5	5		2.6000	-2	-7		separator_degree	EXACT	certified via block_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0108	e1+e2	2	14	pair_upper=5 weight_dual=3 via=gap	3	5							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0109	e1+e2	2	15	pair_upper=6 weight_dual=4 via=gap	4	6							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0110	e1+e2	2	16	pair_upper=6 weight_dual=5 via=gap	5	6							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0111	e1+e2	2	17	pair_upper=6 weight_dual=6 via=pair_dual	6	6	6		2.8333	-1	-7		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0112	e1+e2	2	18	pair_upper=6 weight_dual=1 via=block_dual	6	6	6		3.0000	0	-6		separator_degree	EXACT	certified via block_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0113	e1+e2	2	19	pair_upper=7 weight_dual=1 via=gap	1	7							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0114	e1+e2	2	20	pair_upper=7 weight_dual=2 via=gap	2	7							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0115	e1+e2	2	21	pair_upper=7 weight_dual=3 via=gap	3	7							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0116	e1+e2	2	22	pair_upper=7 weight_dual=4 via=block_dual	7	7	7		3.1429	1	-6		separator_degree	EXACT	certified via block_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0117	e1+e2	2	23	pair_upper=8 weight_dual=5 via=gap	5	8							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0118	e1+e2	2	24	pair_upper=8 weight_dual=6 via=block_dual	8	8	8		3.0000	0	-8		separator_degree	EXACT	certified via block_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0119	e1+e2	2	25	pair_upper=8 weight_dual=7 via=block_dual	8	8	8		3.1250	1	-7		separator_degree	EXACT	certified via block_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0120	e1+e2	2	26	pair_upper=8 weight_dual=8 via=pair_dual	8	8	8		3.2500	2	-6		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0121	e1+e2	2	27	pair_upper=9 weight_dual=9 via=pair_dual	9	9	9		3.0000	0	-9		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0122	e1+e2	2	28	pair_upper=10 weight_dual=10 via=pair_dual	10	10	10		2.8000	-2	-12		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0123	e1+e2	2	29	pair_upper=11 weight_dual=11 via=pair_dual	11	11	11		2.6364	-4	-15		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0124	e1+e2	2	30	pair_upper=13 weight_dual=12 via=block_dual	12	12	12		2.5000	-6	-18		separator_degree	EXACT	certified via block_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0125	e1+e2	2	31	pair_upper=14 weight_dual=13 via=gap	13	14							separator_degree	gap	certified via gap; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0126	e1+e2	2	32	pair_upper=14 weight_dual=14 via=pair_dual	14	14	14		2.2857	-10	-24		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0127	e1+e2	2	33	pair_upper=15 weight_dual=15 via=pair_dual	15	15	15		2.2000	-12	-27		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0128	e1+e2	2	34	pair_upper=16 weight_dual=16 via=pair_dual	16	16	16		2.1250	-14	-30		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0129	e1+e2	2	35	pair_upper=17 weight_dual=17 via=pair_dual	17	17	17		2.0588	-16	-33		separator_degree	EXACT	certified via pair_dual; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0130	e1+e2+e3	3	0	pair_upper=0 weight_dual=0 via=quad_block+pair	0	0	0		0	0	0		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0131	e1+e2+e3	3	1	pair_upper=0 weight_dual=0 via=quad_block+pair	0	0	0		inf	1	1		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0132	e1+e2+e3	3	2	pair_upper=0 weight_dual=0 via=quad_block+pair	0	0	0		inf	2	2		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0133	e1+e2+e3	3	3	pair_upper=0 weight_dual=0 via=quad_block+pair	0	0	0		inf	3	3		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0134	e1+e2+e3	3	4	pair_upper=1 weight_dual=1 via=quad_block+pair	1	1	1		4.0000	1	0		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0135	e1+e2+e3	3	5	pair_upper=1 weight_dual=1 via=quad_block+pair	1	1	1		5.0000	2	1		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0136	e1+e2+e3	3	6	pair_upper=1 weight_dual=1 via=quad_block+pair	1	1	1		6.0000	3	2		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0137	e1+e2+e3	3	7	pair_upper=1 weight_dual=1 via=quad_block+pair	1	1	1		7.0000	4	3		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0138	e1+e2+e3	3	8	pair_upper=2 weight_dual=2 via=quad_block+pair	2	2	2		4.0000	2	0		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0139	e1+e2+e3	3	9	pair_upper=2 weight_dual=1 via=quad_block+pair	2	2	2		4.5000	3	1		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0140	e1+e2+e3	3	10	pair_upper=2 weight_dual=1 via=quad_block+pair	2	2	2		5.0000	4	2		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0141	e1+e2+e3	3	11	pair_upper=2 weight_dual=1 via=quad_block+pair	2	2	2		5.5000	5	3		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0142	e1+e2+e3	3	12	pair_upper=3 weight_dual=1 via=quad_block+pair	3	3	3		4.0000	3	0		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0143	e1+e2+e3	3	13	pair_upper=3 weight_dual=2 via=quad_block+pair	3	3	3		4.3333	4	1		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0144	e1+e2+e3	3	14	pair_upper=3 weight_dual=3 via=quad_block+pair	3	3	3		4.6667	5	2		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0145	e1+e2+e3	3	15	pair_upper=3 weight_dual=2 via=quad_block+pair	3	3	3		5.0000	6	3		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0146	e1+e2+e3	3	16	pair_upper=4 weight_dual=3 via=quad_block+pair	4	4	4		4.0000	4	0		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0147	e1+e2+e3	3	17	pair_upper=4 weight_dual=4 via=quad_block+pair	4	4	4		4.2500	5	1		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0148	e1+e2+e3	3	18	pair_upper=4 weight_dual=1 via=quad_block+pair	4	4	4		4.5000	6	2		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0149	e1+e2+e3	3	19	pair_upper=4 weight_dual=1 via=quad_block+pair	4	4	4		4.7500	7	3		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0150	e1+e2+e3	3	20	pair_upper=5 weight_dual=1 via=quad_block+pair	5	5	5		4.0000	5	0		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0151	e1+e2+e3	3	21	pair_upper=5 weight_dual=2 via=quad_block+pair	5	5	5		4.2000	6	1		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0152	e1+e2+e3	3	22	pair_upper=5 weight_dual=3 via=quad_block+pair	5	5	5		4.4000	7	2		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0153	e1+e2+e3	3	23	pair_upper=5 weight_dual=3 via=quad_block+pair	5	5	5		4.6000	8	3		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0154	e1+e2+e3	3	24	pair_upper=6 weight_dual=4 via=quad_block+pair	6	6	6		4.0000	6	0		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0155	e1+e2+e3	3	25	pair_upper=6 weight_dual=5 via=quad_block+pair	6	6	6		4.1667	7	1		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0156	e1+e2+e3	3	26	pair_upper=6 weight_dual=6 via=quad_block+pair	6	6	6		4.3333	8	2		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0157	e1+e2+e3	3	27	pair_upper=6 weight_dual=1 via=quad_block+pair	6	6	6		4.5000	9	3		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0158	e1+e2+e3	3	28	pair_upper=7 weight_dual=1 via=quad_block+pair	7	7	7		4.0000	7	0		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0159	e1+e2+e3	3	29	pair_upper=7 weight_dual=1 via=quad_block+pair	7	7	7		4.1429	8	1		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0160	e1+e2+e3	3	30	pair_upper=7 weight_dual=1 via=quad_block+pair	7	7	7		4.2857	9	2		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0161	e1+e2+e3	3	31	pair_upper=7 weight_dual=1 via=quad_block+pair	7	7	7		4.4286	10	3		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0162	e1+e2+e3	3	32	pair_upper=8 weight_dual=2 via=quad_block+pair	8	8	8		4.0000	8	0		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0163	e1+e2+e3	3	33	pair_upper=8 weight_dual=1 via=quad_block+pair	8	8	8		4.1250	9	1		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0164	e1+e2+e3	3	34	pair_upper=8 weight_dual=1 via=quad_block+pair	8	8	8		4.2500	10	2		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0165	e1+e2+e3	3	35	pair_upper=8 weight_dual=2 via=quad_block+pair	8	8	8		4.3750	11	3		separator_degree	EXACT	certified via quad_block+pair; a matching dual or quadruple-block lower bound rules out every polynomial of smaller degree
+T0166	e1+e2+e3	3	0	symmetric partner			0	0	0				partner_degree	d_sym	K=floor(N/4)=0; ceil(K/2)=0; 8d+3=3; tight_8d+3=False
+T0167	e1+e2+e3	3	1	symmetric partner			0	0	inf				partner_degree	d_sym	K=floor(N/4)=0; ceil(K/2)=0; 8d+3=3; tight_8d+3=False
+T0168	e1+e2+e3	3	2	symmetric partner			0	0	inf				partner_degree	d_sym	K=floor(N/4)=0; ceil(K/2)=0; 8d+3=3; tight_8d+3=False
+T0169	e1+e2+e3	3	3	symmetric partner			0	0	inf				partner_degree	d_sym	K=floor(N/4)=0; ceil(K/2)=0; 8d+3=3; tight_8d+3=True
+T0170	e1+e2+e3	3	4	symmetric partner			1	1	4.0000				partner_degree	d_sym	K=floor(N/4)=1; ceil(K/2)=1; 8d+3=11; tight_8d+3=False
+T0171	e1+e2+e3	3	5	symmetric partner			1	1	5.0000				partner_degree	d_sym	K=floor(N/4)=1; ceil(K/2)=1; 8d+3=11; tight_8d+3=False
+T0172	e1+e2+e3	3	6	symmetric partner			1	1	6.0000				partner_degree	d_sym	K=floor(N/4)=1; ceil(K/2)=1; 8d+3=11; tight_8d+3=False
+T0173	e1+e2+e3	3	7	symmetric partner			1	1	7.0000				partner_degree	d_sym	K=floor(N/4)=1; ceil(K/2)=1; 8d+3=11; tight_8d+3=False
+T0174	e1+e2+e3	3	8	symmetric partner			2	1	4.0000				partner_degree	d_sym	K=floor(N/4)=2; ceil(K/2)=1; 8d+3=11; tight_8d+3=False
+T0175	e1+e2+e3	3	9	symmetric partner			2	1	4.5000				partner_degree	d_sym	K=floor(N/4)=2; ceil(K/2)=1; 8d+3=11; tight_8d+3=False
+T0176	e1+e2+e3	3	10	symmetric partner			2	1	5.0000				partner_degree	d_sym	K=floor(N/4)=2; ceil(K/2)=1; 8d+3=11; tight_8d+3=False
+T0177	e1+e2+e3	3	11	symmetric partner			2	1	5.5000				partner_degree	d_sym	K=floor(N/4)=2; ceil(K/2)=1; 8d+3=11; tight_8d+3=True
+T0178	e1+e2+e3	3	12	symmetric partner			3	3	4.0000				partner_degree	d_sym	K=floor(N/4)=3; ceil(K/2)=2; 8d+3=27; tight_8d+3=False
+T0179	e1+e2+e3	3	13	symmetric partner			3	3	4.3333				partner_degree	d_sym	K=floor(N/4)=3; ceil(K/2)=2; 8d+3=27; tight_8d+3=False
+T0180	e1+e2+e3	3	14	symmetric partner			3	3	4.6667				partner_degree	d_sym	K=floor(N/4)=3; ceil(K/2)=2; 8d+3=27; tight_8d+3=False
+T0181	e1+e2+e3	3	15	symmetric partner			3	3	5.0000				partner_degree	d_sym	K=floor(N/4)=3; ceil(K/2)=2; 8d+3=27; tight_8d+3=False
+T0182	e1+e2+e3	3	16	symmetric partner			4	3	4.0000				partner_degree	d_sym	K=floor(N/4)=4; ceil(K/2)=2; 8d+3=27; tight_8d+3=False
+T0183	e1+e2+e3	3	17	symmetric partner			4	3	4.2500				partner_degree	d_sym	K=floor(N/4)=4; ceil(K/2)=2; 8d+3=27; tight_8d+3=False
+T0184	e1+e2+e3	3	18	symmetric partner			4	3	4.5000				partner_degree	d_sym	K=floor(N/4)=4; ceil(K/2)=2; 8d+3=27; tight_8d+3=False
+T0185	e1+e2+e3	3	19	symmetric partner			4	3	4.7500				partner_degree	d_sym	K=floor(N/4)=4; ceil(K/2)=2; 8d+3=27; tight_8d+3=False
+T0186	e1+e2+e3	3	20	symmetric partner			5	3	4.0000				partner_degree	d_sym	K=floor(N/4)=5; ceil(K/2)=3; 8d+3=27; tight_8d+3=False
+T0187	e1+e2+e3	3	21	symmetric partner			5	3	4.2000				partner_degree	d_sym	K=floor(N/4)=5; ceil(K/2)=3; 8d+3=27; tight_8d+3=False
+T0188	e1+e2+e3	3	22	symmetric partner			5	3	4.4000				partner_degree	d_sym	K=floor(N/4)=5; ceil(K/2)=3; 8d+3=27; tight_8d+3=False
+T0189	e1+e2+e3	3	23	symmetric partner			5	3	4.6000				partner_degree	d_sym	K=floor(N/4)=5; ceil(K/2)=3; 8d+3=27; tight_8d+3=False
+T0190	e1+e2+e3	3	24	symmetric partner			6	3	4.0000				partner_degree	d_sym	K=floor(N/4)=6; ceil(K/2)=3; 8d+3=27; tight_8d+3=False
+T0191	e1+e2+e3	3	25	symmetric partner			6	3	4.1667				partner_degree	d_sym	K=floor(N/4)=6; ceil(K/2)=3; 8d+3=27; tight_8d+3=False
+T0192	e1+e2+e3	3	26	symmetric partner			6	3	4.3333				partner_degree	d_sym	K=floor(N/4)=6; ceil(K/2)=3; 8d+3=27; tight_8d+3=False
+T0193	e1+e2+e3	3	27	symmetric partner			6	3	4.5000				partner_degree	d_sym	K=floor(N/4)=6; ceil(K/2)=3; 8d+3=27; tight_8d+3=True
+T0194	e1+e2+e3	3	28	symmetric partner			7	4	4.0000				partner_degree	d_sym	K=floor(N/4)=7; ceil(K/2)=4; 8d+3=35; tight_8d+3=False
+T0195	e1+e2+e3	3	29	symmetric partner			7	4	4.1429				partner_degree	d_sym	K=floor(N/4)=7; ceil(K/2)=4; 8d+3=35; tight_8d+3=False
+T0196	e1+e2+e3	3	30	symmetric partner			7	4	4.2857				partner_degree	d_sym	K=floor(N/4)=7; ceil(K/2)=4; 8d+3=35; tight_8d+3=False
+T0197	e1+e2+e3	3	31	symmetric partner			7	4	4.4286				partner_degree	d_sym	K=floor(N/4)=7; ceil(K/2)=4; 8d+3=35; tight_8d+3=False
+T0198	e1+e2+e3	3	32	symmetric partner			8	5	4.0000				partner_degree	d_sym	K=floor(N/4)=8; ceil(K/2)=4; 8d+3=43; tight_8d+3=False
+T0199	e1+e2+e3	3	33	symmetric partner			8	5	4.1250				partner_degree	d_sym	K=floor(N/4)=8; ceil(K/2)=4; 8d+3=43; tight_8d+3=False
+T0200	e1+e2+e3	3	34	symmetric partner			8	5	4.2500				partner_degree	d_sym	K=floor(N/4)=8; ceil(K/2)=4; 8d+3=43; tight_8d+3=False
+T0201	e1+e2+e3	3	35	symmetric partner			8	5	4.3750				partner_degree	d_sym	K=floor(N/4)=8; ceil(K/2)=4; 8d+3=43; tight_8d+3=False
+T0202	e1+e2+e3	3		det C(4j,k) mod 3, D=1..40									binomial_det	all_units	integer det equals 4^{D(D+1)/2} ≡ 1 (mod 3); symmetric separator of degree floor(N/4) exists
+T0203	linear_parity	1	1	s=0 f=1			1		1.0000		-1		exact_K	match	claim f+floor(s/2)=1; N-(2K+1)=-2
+T0204	linear_parity	1	2	s=0 f=2			2		1.0000		-2		exact_K	match	claim f+floor(s/2)=2; N-(2K+1)=-3
+T0205	linear_parity	1	3	s=0 f=3			3		1.0000		-3		exact_K	match	claim f+floor(s/2)=3; N-(2K+1)=-4
+T0206	linear_parity	1	4	s=0 f=4			4		1.0000		-4		exact_K	match	claim f+floor(s/2)=4; N-(2K+1)=-5
+T0207	linear_parity	1	5	s=0 f=5			5		1.0000		-5		exact_K	match	claim f+floor(s/2)=5; N-(2K+1)=-6
+T0208	linear_parity	1	1	s=1 f=0			0		inf		1		exact_K	match	claim f+floor(s/2)=0; N-(2K+1)=0
+T0209	linear_parity	1	2	s=1 f=1			1		2.0000		0		exact_K	match	claim f+floor(s/2)=1; N-(2K+1)=-1
+T0210	linear_parity	1	3	s=1 f=2			2		1.5000		-1		exact_K	match	claim f+floor(s/2)=2; N-(2K+1)=-2
+T0211	linear_parity	1	4	s=1 f=3			3		1.3333		-2		exact_K	match	claim f+floor(s/2)=3; N-(2K+1)=-3
+T0212	linear_parity	1	5	s=1 f=4			4		1.2500		-3		exact_K	match	claim f+floor(s/2)=4; N-(2K+1)=-4
+T0213	linear_parity	1	6	s=1 f=5			5		1.2000		-4		exact_K	match	claim f+floor(s/2)=5; N-(2K+1)=-5
+T0214	linear_parity	1	2	s=2 f=0			1		2.0000		0		exact_K	match	claim f+floor(s/2)=1; N-(2K+1)=-1
+T0215	linear_parity	1	3	s=2 f=1			2		1.5000		-1		exact_K	match	claim f+floor(s/2)=2; N-(2K+1)=-2
+T0216	linear_parity	1	4	s=2 f=2			3		1.3333		-2		exact_K	match	claim f+floor(s/2)=3; N-(2K+1)=-3
+T0217	linear_parity	1	5	s=2 f=3			4		1.2500		-3		exact_K	match	claim f+floor(s/2)=4; N-(2K+1)=-4
+T0218	linear_parity	1	6	s=2 f=4			5		1.2000		-4		exact_K	match	claim f+floor(s/2)=5; N-(2K+1)=-5
+T0219	linear_parity	1	7	s=2 f=5			6		1.1667		-5		exact_K	match	claim f+floor(s/2)=6; N-(2K+1)=-6
+T0220	linear_parity	1	3	s=3 f=0			1		3.0000		1		exact_K	match	claim f+floor(s/2)=1; N-(2K+1)=0
+T0221	linear_parity	1	4	s=3 f=1			2		2.0000		0		exact_K	match	claim f+floor(s/2)=2; N-(2K+1)=-1
+T0222	linear_parity	1	5	s=3 f=2			3		1.6667		-1		exact_K	match	claim f+floor(s/2)=3; N-(2K+1)=-2
+T0223	linear_parity	1	6	s=3 f=3			4		1.5000		-2		exact_K	match	claim f+floor(s/2)=4; N-(2K+1)=-3
+T0224	linear_parity	1	7	s=3 f=4			5		1.4000		-3		exact_K	match	claim f+floor(s/2)=5; N-(2K+1)=-4
+T0225	linear_parity	1	8	s=3 f=5			6		1.3333		-4		exact_K	match	claim f+floor(s/2)=6; N-(2K+1)=-5
+T0226	linear_parity	1	4	s=4 f=0			2		2.0000		0		exact_K	match	claim f+floor(s/2)=2; N-(2K+1)=-1
+T0227	linear_parity	1	5	s=4 f=1			3		1.6667		-1		exact_K	match	claim f+floor(s/2)=3; N-(2K+1)=-2
+T0228	linear_parity	1	6	s=4 f=2			4		1.5000		-2		exact_K	match	claim f+floor(s/2)=4; N-(2K+1)=-3
+T0229	linear_parity	1	7	s=4 f=3			5		1.4000		-3		exact_K	match	claim f+floor(s/2)=5; N-(2K+1)=-4
+T0230	linear_parity	1	8	s=4 f=4			6		1.3333		-4		exact_K	match	claim f+floor(s/2)=6; N-(2K+1)=-5
+T0231	linear_parity	1	9	s=4 f=5			7		1.2857		-5		exact_K	match	claim f+floor(s/2)=7; N-(2K+1)=-6
+T0232	linear_parity	1	5	s=5 f=0			2		2.5000		1		exact_K	match	claim f+floor(s/2)=2; N-(2K+1)=0
+T0233	linear_parity	1	6	s=5 f=1			3		2.0000		0		exact_K	match	claim f+floor(s/2)=3; N-(2K+1)=-1
+T0234	linear_parity	1	7	s=5 f=2			4		1.7500		-1		exact_K	match	claim f+floor(s/2)=4; N-(2K+1)=-2
+T0235	linear_parity	1	8	s=5 f=3			5		1.6000		-2		exact_K	match	claim f+floor(s/2)=5; N-(2K+1)=-3
+T0236	linear_parity	1	9	s=5 f=4			6		1.5000		-3		exact_K	match	claim f+floor(s/2)=6; N-(2K+1)=-4
+T0237	linear_parity	1	10	s=5 f=5			7		1.4286		-4		exact_K	match	claim f+floor(s/2)=7; N-(2K+1)=-5
+T0238	linear_parity	1	6	s=6 f=0			3		2.0000		0		exact_K	match	claim f+floor(s/2)=3; N-(2K+1)=-1
+T0239	linear_parity	1	7	s=6 f=1			4		1.7500		-1		exact_K	match	claim f+floor(s/2)=4; N-(2K+1)=-2
+T0240	linear_parity	1	8	s=6 f=2			5		1.6000		-2		exact_K	match	claim f+floor(s/2)=5; N-(2K+1)=-3
+T0241	linear_parity	1	9	s=6 f=3			6		1.5000		-3		exact_K	match	claim f+floor(s/2)=6; N-(2K+1)=-4
+T0242	linear_parity	1	10	s=6 f=4			7		1.4286		-4		exact_K	match	claim f+floor(s/2)=7; N-(2K+1)=-5
+T0243	linear_parity	1	11	s=6 f=5			8		1.3750		-5		exact_K	match	claim f+floor(s/2)=8; N-(2K+1)=-6
+T0244	linear_parity	1	7	s=7 f=0			3		2.3333		1		exact_K	match	claim f+floor(s/2)=3; N-(2K+1)=0
+T0245	linear_parity	1	8	s=7 f=1			4		2.0000		0		exact_K	match	claim f+floor(s/2)=4; N-(2K+1)=-1
+T0246	linear_parity	1	9	s=7 f=2			5		1.8000		-1		exact_K	match	claim f+floor(s/2)=5; N-(2K+1)=-2
+T0247	linear_parity	1	10	s=7 f=3			6		1.6667		-2		exact_K	match	claim f+floor(s/2)=6; N-(2K+1)=-3
+T0248	linear_parity	1	11	s=7 f=4			7		1.5714		-3		exact_K	match	claim f+floor(s/2)=7; N-(2K+1)=-4

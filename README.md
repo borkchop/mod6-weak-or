@@ -232,3 +232,14 @@ sharp in complementary regimes: equality with `floor(N / m)` whenever
 power of `3`. On the BBR layers `m = 2^s` the resulting pair degree is
 `Θ(√N)`, not a break of `Ω(log N)`.
 
+
+## Cloud wave2c (e878709)
+
+* `qLinear_card_le_sharp`: the same hypothesis gives the sharp bound
+  `N ≤ 4d + 1`. A linear parity on `s` coordinates with `f` free coordinates
+  has separator degree `K ≥ f + ⌊s/2⌋` (`linearParity_separator_degree_ge`),
+  hence `N ≤ 2K + 1` (`linearParity_card_le`). Since `1 - F²` is a separator
+  of degree at most `2d`, `K ≤ 2d` and `N ≤ 4d + 1`. Equality holds for the
+  pure parity on `2K + 1` coordinates.
+* `Mod6WeakOR/SharpLinear.lean`: sharp linear separator degree
+  `f + floor(s/2)` and `qLinear_card_le_sharp` (`N ≤ 4d + 1`).

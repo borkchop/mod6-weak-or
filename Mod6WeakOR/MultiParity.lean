@@ -184,7 +184,7 @@ theorem half_shift (O : Finset (Point m)) (B : Point m → Finset (Point m))
   have h2 := hw u
   omega
 
-/-- Any `m` binary equations, with `z` zero columns, admit a gate of degree
+/-- Any `m` binary equations with `z` zero columns give a gate of degree
 `⌊(N - z + 2^(m-1))/2⌋`. -/
 theorem multi_parity_gate (hm : 0 < m) (L : Point N →ₗ[ZMod 2] (Point m))
     {Q : Point N → ZMod 2} (hz : ∀ x, L x = 0 → Q x = 0) :
@@ -252,7 +252,7 @@ theorem five_shift (O : Finset (Point 5)) (B : Point 5 → Finset (Point 5))
   have := hw u
   omega
 
-/-- Five binary equations, with `z` zero columns, admit a gate of degree
+/-- Five binary equations with `z` zero columns give a gate of degree
 `⌊(N - z + 9)/2⌋`. -/
 theorem five_parity_gate {N : ℕ} (L : Point N →ₗ[ZMod 2] (Point 5))
     {Q : Point N → ZMod 2} (hz : ∀ x, L x = 0 → Q x = 0) :

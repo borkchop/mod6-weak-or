@@ -62,6 +62,9 @@ import Mod6WeakOR.QuarticSixthAllM
 import Mod6WeakOR.CubicNonFlat
 import Mod6WeakOR.ShiftGainScaling
 import Mod6WeakOR.CubicIntegrability
+import Mod6WeakOR.TwistCorrelation
+import Mod6WeakOR.LayerCorrelation
+import Mod6WeakOR.ActiveSlice
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -823,3 +826,66 @@ and its core-zero face is parity. -/
 #print axioms Mod6Statements.Design.witnessQ_origin
 #print axioms Mod6Statements.Design.witness_face_parity
 #print axioms Mod6Statements.Design.witness_not_fold
+
+-- TwistCorrelation
+#print axioms Mod6Statements.Design.Twist.lin_diff
+#print axioms Mod6Statements.Design.Twist.some_char
+#print axioms Mod6Statements.Design.Twist.parity_cost
+#print axioms Mod6Statements.Design.Twist.difference_gate
+#print axioms Mod6Statements.Design.Twist.linear_distance
+#print axioms Mod6Statements.Design.Twist.diameter
+#print axioms Mod6Statements.Design.Twist.exceptional_card
+#print axioms Mod6Statements.Design.Twist.weighted_ball
+#print axioms Mod6Statements.Design.Twist.exceptional_volume
+#print axioms Mod6Statements.Design.Twist.permute_low
+#print axioms Mod6Statements.Design.Twist.permute_sep
+#print axioms Mod6Statements.Design.Twist.permutation_weakOR
+#print axioms Mod6Statements.Design.Twist.corr_low
+#print axioms Mod6Statements.Design.Twist.corr_transform
+#print axioms Mod6Statements.Design.Twist.corr_nonzero
+#print axioms Mod6Statements.Design.Twist.corr_detects
+#print axioms Mod6Statements.Design.Twist.many_directions
+#print axioms Mod6Statements.Design.Twist.separator_directions
+#print axioms Mod6Statements.Design.Twist.detected_polar
+#print axioms Mod6Statements.Design.Twist.quadratic_gate_directions
+#print axioms Mod6Statements.Design.Twist.polar_fiber
+#print axioms Mod6Statements.Design.Twist.quadratic_gate_volume
+#print axioms Mod6Statements.Design.Twist.quadratic_gate_rank
+#print axioms Mod6Statements.Design.Twist.quadratic_distance
+#print axioms Mod6Statements.Design.Twist.quadratic_permutation_weakOR
+
+-- LayerCorrelation
+#print axioms Mod6Statements.Design.Layer.lucas_filter
+#print axioms Mod6Statements.Design.Layer.mask_low
+#print axioms Mod6Statements.Design.Layer.dual_origin
+#print axioms Mod6Statements.Design.Layer.dual_support
+#print axioms Mod6Statements.Design.Layer.dual_moments
+#print axioms Mod6Statements.Design.Layer.excludes_separator
+#print axioms Mod6Statements.Design.Layer.weakOR_bound
+
+-- ActiveSlice
+#print axioms Mod6Statements.Design.Slice.proj_eq
+#print axioms Mod6Statements.Design.Slice.difference_low
+#print axioms Mod6Statements.Design.Slice.overlap
+#print axioms Mod6Statements.Design.Slice.active_descent
+#print axioms Mod6Statements.Design.Slice.parallel_lower
+#print axioms Mod6Statements.Design.Slice.blocks_exist
+#print axioms Mod6Statements.Design.Slice.Blocks.iA
+#print axioms Mod6Statements.Design.Slice.Blocks.iB
+#print axioms Mod6Statements.Design.Slice.Blocks.binary_eval
+#print axioms Mod6Statements.Design.Slice.Blocks.pick_low
+#print axioms Mod6Statements.Design.Slice.Blocks.pick_bool
+#print axioms Mod6Statements.Design.Slice.Blocks.pick_zero
+#print axioms Mod6Statements.Design.Slice.Blocks.pick_sep
+#print axioms Mod6Statements.Design.Slice.Blocks.off_A
+#print axioms Mod6Statements.Design.Slice.Blocks.off_i
+#print axioms Mod6Statements.Design.Slice.Blocks.axis_zero
+#print axioms Mod6Statements.Design.Slice.Blocks.opposite_out
+#print axioms Mod6Statements.Design.Slice.Blocks.opposite_zero
+#print axioms Mod6Statements.Design.Slice.Blocks.minimum
+#print axioms Mod6Statements.Design.Slice.Blocks.pivot_active
+#print axioms Mod6Statements.Design.Slice.Blocks.pivot_derivative
+#print axioms Mod6Statements.Design.Slice.Blocks.partner
+#print axioms Mod6Statements.Design.Slice.Blocks.binary_top
+#print axioms Mod6Statements.Design.Slice.Blocks.partner_top
+#print axioms Mod6Statements.Design.Slice.sharp_unit

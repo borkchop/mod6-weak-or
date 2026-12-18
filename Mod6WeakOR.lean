@@ -22,4 +22,5 @@ import Mod6WeakOR.Mod3Bridge
 import Mod6WeakOR.WeightLayer
 import Mod6WeakOR.CoupledGap
 import Mod6WeakOR.SharpLinear
+import Mod6WeakOR.Wave3Symmetric
 import Mod6WeakOR.Axioms

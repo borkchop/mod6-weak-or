@@ -20,6 +20,7 @@ import Mod6WeakOR.Mod3Bridge
 import Mod6WeakOR.WeightLayer
 import Mod6WeakOR.CoupledGap
 import Mod6WeakOR.SharpLinear
+import Mod6WeakOR.Wave3Symmetric
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -270,3 +271,18 @@ indicator degree equals the number of points. -/
 #print axioms Mod6Statements.linearParity_separator_degree_ge
 #print axioms Mod6Statements.linearParity_card_le
 #print axioms Mod6Statements.qLinear_card_le_sharp
+
+/-! Wave 3: symmetric regime r = d. -/
+#print axioms Mod6Statements.elemSym4_coordinate_degree_stays
+#print axioms Mod6Statements.elemSym4_first_moment_at_two
+#print axioms Mod6Statements.elemSym4_first_moment_at_three
+#print axioms Mod6Statements.ct_budget_dim_le
+#print axioms Mod6Statements.ct_scale_degree_one_survives
+#print axioms Mod6Statements.ct_scale_entropy_allows_one
+#print axioms Mod6Statements.axKatz_exponent_exceeds_subspace_budget
+#print axioms Mod6Statements.blockBudget_quadratic_threshold
+#print axioms Mod6Statements.density_not_difference_closed
+#print axioms Mod6Statements.matching_weakOR_of_le_five
+#print axioms Mod6Statements.matching_fails_of_ge_six
+#print axioms Mod6Statements.matching_not_symmetric
+#print axioms Mod6Statements.matching10_degree_lt_sqrt

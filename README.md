@@ -243,3 +243,34 @@ power of `3`. On the BBR layers `m = 2^s` the resulting pair degree is
   pure parity on `2K + 1` coordinates.
 * `Mod6WeakOR/SharpLinear.lean`: sharp linear separator degree
   `f + floor(s/2)` and `qLinear_card_le_sharp` (`N ≤ 4d + 1`).
+
+## Cloud wave3c (f7f641e)
+
+* `Mod6WeakOR/Wave3Symmetric.lean`: the diagonal regime `r = d`.
+
+## Wave 3: symmetric regime
+
+Neither attack improves the `Ω(log N)` lower bound to `ω(log N)`.
+
+* `elemSym4_coordinate_degree_stays`: `e₄` stays degree 4 on every coordinate
+  subcube of width at least 4.
+* `elemSym4_first_moment_at_two` and `elemSym4_first_moment_at_three`: a
+  random restriction has expected surviving degree-4 monomials `< 1` at
+  expected width 2, and `≥ 1` at expected width 3 for every `N ≥ 7`.
+* `ct_budget_dim_le` and `ct_scale_degree_one_survives`: on the scale
+  `N = d · 2^d`, the Cohen–Tal budget only reaches dimension `d + 1`, and
+  `2^{d+1}` still fits in the degree-`≤ 2` monomial span. Separator degree 1
+  is not ruled out. `ct_scale_entropy_allows_one` is the same fact in the
+  form of the entropy step.
+* `axKatz_exponent_exceeds_subspace_budget`: the Ax–Katz exponent on that
+  scale is `2^d - 1`, not a subspace dimension.
+  `density_not_difference_closed` is a zero set of size 8 that is not closed
+  under symmetric difference.
+* `blockBudget_quadratic_threshold`: `20d + 10` blocks, one past
+  `quadratic_weakORPair_card_le_linear`, cost more than `d · 2^d` variables.
+  The binomial lower bound is at least `19^d`.
+* `matching_weakOR_of_le_five`, `matching_fails_of_ge_six`,
+  `matching10_degree_lt_sqrt`: the disjoint-pair polynomial is a weak-OR pair
+  for at most five pairs. At `N = 10`, `max(deg q, o_{F3}) ≤ 2 < √10`.
+  It is not symmetric and not linear. Six or more pairs have a nonempty
+  common zero, so the pattern is not an `o(√N)` family.

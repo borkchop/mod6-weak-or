@@ -58,4 +58,6 @@ import Mod6WeakOR.FlatWeightSharp
 import Mod6WeakOR.QuarticFifth
 import Mod6WeakOR.PinnedWitt
 import Mod6WeakOR.PolarRankTwoComplete
+import Mod6WeakOR.FourParity
+import Mod6WeakOR.PolarRankSix
 import Mod6WeakOR.Axioms

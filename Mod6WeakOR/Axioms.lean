@@ -53,6 +53,8 @@ import Mod6WeakOR.FlatWeightSharp
 import Mod6WeakOR.QuarticFifth
 import Mod6WeakOR.PinnedWitt
 import Mod6WeakOR.PolarRankTwoComplete
+import Mod6WeakOR.FourParity
+import Mod6WeakOR.PolarRankSix
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -719,3 +721,35 @@ feed `gated_weakOR`. -/
 #print axioms Mod6Statements.Design.polarRank_pullback
 #print axioms Mod6Statements.Design.eval_padFirst
 #print axioms Mod6Statements.Design.polar_rank_four_weakOR
+
+-- FourParity
+#print axioms Mod6Statements.Design.FourParity.tail_small
+#print axioms Mod6Statements.Design.FourParity.bad_card
+#print axioms Mod6Statements.Design.FourParity.shift_exists
+#print axioms Mod6Statements.Design.FourParity.hit_small
+#print axioms Mod6Statements.Design.FourParity.char_cancel
+#print axioms Mod6Statements.Design.FourParity.gate_from_rows
+#print axioms Mod6Statements.Design.FourParity.fiber_sum
+#print axioms Mod6Statements.Design.FourParity.split_fibers
+#print axioms Mod6Statements.Design.FourParity.shifted_piece
+#print axioms Mod6Statements.Design.FourParity.piece_count
+#print axioms Mod6Statements.Design.FourParity.four_parity_gate
+
+-- PolarRankSix
+#print axioms Mod6Statements.Design.six_kernel
+#print axioms Mod6Statements.Design.pinned_six_gate
+#print axioms Mod6Statements.Design.six_pinned_separator
+#print axioms Mod6Statements.Design.kernel_capacity
+#print axioms Mod6Statements.Design.active_derivative_one
+#print axioms Mod6Statements.Design.zero_capacity
+#print axioms Mod6Statements.Design.repivot_zero
+#print axioms Mod6Statements.Design.repivot_cases
+#print axioms Mod6Statements.Design.value_on_fiber
+#print axioms Mod6Statements.Design.zero_fiber_capacity
+#print axioms Mod6Statements.Design.six_zero_bits
+#print axioms Mod6Statements.Design.hit_large_fiber
+#print axioms Mod6Statements.Design.fiber_cover
+#print axioms Mod6Statements.Design.six_fiber_bound
+#print axioms Mod6Statements.Design.six_density_separator
+#print axioms Mod6Statements.Design.polar_rank_six_weakOR
+#print axioms Mod6Statements.Design.polar_rank_six_density_weakOR

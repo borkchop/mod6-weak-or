@@ -62,6 +62,7 @@ import Mod6WeakOR.QuarticSixthAllM
 import Mod6WeakOR.CubicNonFlat
 import Mod6WeakOR.ShiftGainScaling
 import Mod6WeakOR.CubicIntegrability
+import Mod6WeakOR.DerivativeBlockLower
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -823,3 +824,15 @@ and its core-zero face is parity. -/
 #print axioms Mod6Statements.Design.witnessQ_origin
 #print axioms Mod6Statements.Design.witness_face_parity
 #print axioms Mod6Statements.Design.witness_not_fold
+/-! Unconditional square-root degree for every normalized binary polynomial.
+No polar-rank hypothesis: Chevalley–Warning on disjoint chunks, then
+derivative reduction down to a quadratic. -/
+#print axioms Mod6Statements.f2_chevalley_nonzero
+#print axioms Mod6Statements.quad_disjoint_zero_subcube
+#print axioms Mod6Statements.disjoint_zero_subcube_o_ge
+#print axioms Mod6Statements.quad_o_sqrt_lower
+#print axioms Mod6Statements.deriv_separator_reduction
+#print axioms Mod6Statements.cubic_o_sqrt_lower
+#print axioms Mod6Statements.cubic_weakOR_sqrt_lower
+#print axioms Mod6Statements.poly_o_sqrt_lower
+#print axioms Mod6Statements.poly_weakOR_sqrt_lower

@@ -17,6 +17,7 @@ import Mod6WeakOR.SupportRank
 import Mod6WeakOR.KernelAcid
 import Mod6WeakOR.RefitObstruction
 import Mod6WeakOR.Mod3Bridge
+import Mod6WeakOR.WeightLayer
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -246,3 +247,11 @@ indicator degree equals the number of points. -/
 #print axioms Mod6Statements.const_zero_of_dual
 #print axioms Mod6Statements.no_obstruction_degree_le_9
 #print axioms Mod6Statements.f3Obstruction_degree_28
+
+/-! Weight-layer origin degree (global F₃ Hilbert attack). -/
+#print axioms Mod6Statements.weightMultiple_origin_degree_ge
+#print axioms Mod6Statements.weightMultiple_origin_degree_le
+#print axioms Mod6Statements.choose_pow3_decomp
+#print axioms Mod6Statements.choose_pow3_zmod
+#print axioms Mod6Statements.choose_pow3_middle
+#print axioms Mod6Statements.fullWeight_origin_degree_eq

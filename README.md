@@ -207,3 +207,28 @@ The sources contain no `sorry` or `native_decide`.
 ## License
 
 Apache License 2.0. See `LICENSE`.
+
+## Cloud wave2a (894f7d4)
+
+### Weight-layer origin degree
+
+* `weightMultiple_origin_degree_ge`: over `ZMod 3`, the origin indicator
+  on sets of cardinality divisible by `m` has degree at least
+  `floor(N / m)`.
+* `weightMultiple_origin_degree_le`: the same indicator has degree at
+  most `(N + 1) - m`.
+* `choose_pow3_decomp`: Lucas's theorem at scale `3^a`,
+  `C(3^a α + β, 3^a s + c) ≡ C(α, s) C(β, c) (mod 3)` for
+  `β, c < 3^a`.
+* `choose_pow3_middle`: `C(3^a, j) ≡ 0 (mod 3)` for `0 < j < 3^a`,
+  so a symmetric polynomial of degree `< 3^a` cannot separate weight
+  `3^a` from the origin.
+* `fullWeight_origin_degree_eq`: the origin indicator of
+  `{∅, univ}` has degree exactly `1`.
+
+The experiments in `experiments/decision.tsv` show these bounds are
+sharp in complementary regimes: equality with `floor(N / m)` whenever
+`3` does not divide `m`, and equality with `(N + 1) - m` when `m` is a
+power of `3`. On the BBR layers `m = 2^s` the resulting pair degree is
+`Θ(√N)`, not a break of `Ω(log N)`.
+

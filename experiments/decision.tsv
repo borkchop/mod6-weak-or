@@ -1,0 +1,169 @@
+test_id	family	N	param	deg_q	absZ	o_F3	o_exact	o_sym	o_R	embed	free_ub	comm_rank	fourier_deg	H	H_K	af	coord	pred	match	verdict	pivot
+wm-1-1	weightmod	1	1	0	2	1	1	1	1	1	1	1	0	2	1	1	1	1	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-2-1	weightmod	2	1	0	4	2	1	2	2	2	2	1	0	4	2	2	2	2	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-2-2	weightmod	2	2	1	2	1	1	1	1	1	1	2	2	2	1	1	0	1	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-3-1	weightmod	3	1	0	8	3	1	3	3	3	3	1	0	8	3	3	3	3	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-3-2	weightmod	3	2	1	4	1	1	1	1	1	2	2	3	4	1	1	0	1	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-3-3	weightmod	3	3	2	2	1	1	3	1	1	1	4	2	2	1	1	0	1	1	sharp_pow3	m=3^a: o_F3=(N+1)-m, above the block bound floor(N/m); symmetric Lucas degree is strictly larger when N is a multiple of m
+wm-4-1	weightmod	4	1	0	16	4	1	4	4	4	4	1	0	16	4	4	4	4	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-4-2	weightmod	4	2	1	8	2	1	2	2	2	3	2	4	8	2	1	0	2	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-4-3	weightmod	4	3	4	5	2	1	3	1	1	2	11	2	5	2	1	0	2	1	sharp_pow3	m=3^a: o_F3=(N+1)-m, above the block bound floor(N/m); symmetric Lucas degree is strictly larger when N is a multiple of m
+wm-4-4	weightmod	4	4	3	2	1	1	1	1	1	1	8	4	2	1	1	0	1	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-5-1	weightmod	5	1	0	32	5	1	5	5	5	5	1	0	32	5	5	5	5	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-5-2	weightmod	5	2	1	16	2	1	2	2	2	4	2	5	16	2	1	0	2	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-5-3	weightmod	5	3	5	11	3	1	3	1	1	3	16	2	11	3	1	0	3	1	sharp_pow3	m=3^a: o_F3=(N+1)-m, above the block bound floor(N/m); symmetric Lucas degree is strictly larger when N is a multiple of m
+wm-5-4	weightmod	5	4	3	6	1	1	1	1	1	2	30	4	6	1	1	0	1	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-5-5	weightmod	5	5	4	2	1	1	1	1	1	1	16	4	2	1	1	0	1	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-6-1	weightmod	6	1	0	64	6	1	6	6	6	6	1	0	64	6	6	6	6	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-6-2	weightmod	6	2	1	32	3	1	3	3	3	5	2	6	32	3	1	0	3	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-6-3	weightmod	6	3	5	22	4	1	6	2	2	4	16	2	22	4	1	0	4	1	sharp_pow3	m=3^a: o_F3=(N+1)-m, above the block bound floor(N/m); symmetric Lucas degree is strictly larger when N is a multiple of m
+wm-6-4	weightmod	6	4	3	16	1	1	1	1	1	3	34	6	7	1	1	0	1	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-6-5	weightmod	6	5	6	7	1	1	1	1	1	2	43	6	7	1	1	0	1	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-6-6	weightmod	6	6	5	2	1	1	3	1	1	1	32	6	2	1	1	0		1	mixed_modulus	m has a factor 3 and another prime: o sits strictly between floor(N/m) and (N+1)-m on some N
+wm-7-1	weightmod	7	1	0	128	7	1	7	7	7	7	1	0	128	7	7	7	7	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-7-2	weightmod	7	2	1	64	3	1	3	3	3	6	2	7	64	3	1	0	3	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-7-3	weightmod	7	3	7	43	5	1	6	2	2	5	29	2	43	5	1	0	5	1	sharp_pow3	m=3^a: o_F3=(N+1)-m, above the block bound floor(N/m); symmetric Lucas degree is strictly larger when N is a multiple of m
+wm-7-4	weightmod	7	4	3	36	1	1	1	1	1	4	126	6	8	1	1	0	1	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-7-5	weightmod	7	5	6	22	1	1	1	1	1	3	107	7	8	1	1	0	1	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-7-6	weightmod	7	6	5	8	2	1	3	1	1	2	58	7	8	2	1	0		1	mixed_modulus	m has a factor 3 and another prime: o sits strictly between floor(N/m) and (N+1)-m on some N
+wm-7-7	weightmod	7	7	6	2	1	1	1	1	1	1	64	6	2	1	1	0	1	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-8-1	weightmod	8	1	0	256	8	1	8	8	8	8	1	0	256	8	8	8	8	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-8-2	weightmod	8	2	1	128	4	1	4	4	4	7	2	8	128	4	1	0	4	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-8-3	weightmod	8	3	8	85	6	1	6	2	2	6	37	2	85	6	1	0	6	1	sharp_pow3	m=3^a: o_F3=(N+1)-m, above the block bound floor(N/m); symmetric Lucas degree is strictly larger when N is a multiple of m
+wm-8-4	weightmod	8	4	3	72	2	1	2	2	2	5	126	6	30	2	1	0	2	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-8-5	weightmod	8	5	8	57	1	1	1	1	1	4	219	8	9	1	1	0	1	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-8-6	weightmod	8	6	8	29	3	1	3	1	1	3	74	8	29	3	1	0		1	mixed_modulus	m has a factor 3 and another prime: o sits strictly between floor(N/m) and (N+1)-m on some N
+wm-8-7	weightmod	8	7	8	9	1	1	1	1	1	2	171	8	9	1	1	0	1	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-8-8	weightmod	8	8	7	2	1	1	1	1	1	1	128	8	2	1	1	0	1	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-9-1	weightmod	9	1	0	512	9	1	9	9	9	9	1	0	512	9	9	9	9	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-9-2	weightmod	9	2	1	256	4	1	4	4	4	8	2	9	256	4	1	0	4	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-9-3	weightmod	9	3	8	170	7	1	9	3	3	7	37	2	170	7	1	0	7	1	sharp_pow3	m=3^a: o_F3=(N+1)-m, above the block bound floor(N/m); symmetric Lucas degree is strictly larger when N is a multiple of m
+wm-9-4	weightmod	9	4	3	136	2	1	2	2	2	6	512	9	46	2	1	0	2	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-9-5	weightmod	9	5	9	127	1	1	1	1	1	5	467	9	10	1	1	0	1	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-9-6	weightmod	9	6	9	85	3	1	3	1	1	4	74	9	85	3	1	0		1	mixed_modulus	m has a factor 3 and another prime: o sits strictly between floor(N/m) and (N+1)-m on some N
+wm-9-7	weightmod	9	7	9	37	1	1	1	1	1	3	341	9	10	1	1	0	1	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-9-8	weightmod	9	8	7	10	1	1	1	1	1	2	422	9	10	1	1	0	1	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-9-9	weightmod	9	9	8	2	1	1	9	1	1	1	256	8	2	1	1	0	1	1	sharp_pow3	m=3^a: o_F3=(N+1)-m, above the block bound floor(N/m); symmetric Lucas degree is strictly larger when N is a multiple of m
+wm-10-1	weightmod	10	1	0	1024	10	1	10	10	10	10	1	0	1024	10	10	10	10	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-10-2	weightmod	10	2	1	512	5	1	5	5	5	9	2	10	512	5	1	0	5	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-10-3	weightmod	10	3	10	341	8	1	9	3	3	8	56	2	341	8	1	0	8	1	sharp_pow3	m=3^a: o_F3=(N+1)-m, above the block bound floor(N/m); symmetric Lucas degree is strictly larger when N is a multiple of m
+wm-10-4	weightmod	10	4	3	256	2	1	2	2	2	7	514	10	56	2	1	0	2	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-10-5	weightmod	10	5	9	254	2	1	2	2	2	6	467	10	47	2	1	0	2	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-10-6	weightmod	10	6	10	211	3	1	3	1	1	5	112	10	121	3	1	0		1	mixed_modulus	m has a factor 3 and another prime: o sits strictly between floor(N/m) and (N+1)-m on some N
+wm-10-7	weightmod	10	7	10	121	1	1	1	1	1	4	649	10	11	1	1	0	1	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-10-8	weightmod	10	8	7	46	1	1	1	1	1	3	772	10	11	1	1	0	1	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-10-9	weightmod	10	9	10	11	2	1	9	1	1	2	683	8	11	2	1	0	2	1	sharp_pow3	m=3^a: o_F3=(N+1)-m, above the block bound floor(N/m); symmetric Lucas degree is strictly larger when N is a multiple of m
+wm-10-10	weightmod	10	10	9	2	1	1	1	1	1	1	512	10	2	1	1	0	1	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-11-1	weightmod	11	1	0	2048	11	1	11	11	11	11	1	0	2048	11	11	11	11	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-11-2	weightmod	11	2	1	1024	5	1	5	5	5	10	2	11	1024	5	1	0	5	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-11-3	weightmod	11	3	11	683	9	1	9	3	3	9	67	2	683	9	1	0	9	1	sharp_pow3	m=3^a: o_F3=(N+1)-m, above the block bound floor(N/m); symmetric Lucas degree is strictly larger when N is a multiple of m
+wm-11-4	weightmod	11	4	3	496	2	1	2	2	2	8	2048	11	67	2	1	0	2	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-11-5	weightmod	11	5	9	474	2	1	2	2	2	7	1551	10	67	2	1	0	2	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-11-6	weightmod	11	6	11	463	3	1	3	1	1	6	134	11	166	3	1	0		1	mixed_modulus	m has a factor 3 and another prime: o sits strictly between floor(N/m) and (N+1)-m on some N
+wm-11-7	weightmod	11	7	11	331	1	1	1	1	1	5	1421	11	12	1	1	0	1	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-11-8	weightmod	11	8	7	166	1	1	1	1	1	4	794	11	12	1	1	0	1	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-11-9	weightmod	11	9	10	56	3	1	9	1	1	3	1024	8	56	3	1	0	3	1	sharp_pow3	m=3^a: o_F3=(N+1)-m, above the block bound floor(N/m); symmetric Lucas degree is strictly larger when N is a multiple of m
+wm-11-10	weightmod	11	10	9	12	1	1	1	1	1	2	1122	10	12	1	1	0	1	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-11-11	weightmod	11	11	10	2	1	1	1	1	1	1	1024	10	2	1	1	0	1	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-12-1	weightmod	12	1	0	4096	12	1	12	12	12	12	1	0	4096	12	12	12	12	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-12-2	weightmod	12	2	1	2048	6	1	6	6	6	11	2	12	2048	6	1	0	6	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-12-3	weightmod	12	3	11	1366	10	1	12	4	4	10	67	2	1366	10	1	0	10	1	sharp_pow3	m=3^a: o_F3=(N+1)-m, above the block bound floor(N/m); symmetric Lucas degree is strictly larger when N is a multiple of m
+wm-12-4	weightmod	12	4	3	992	3	1	3	3	3	9	2048	12	288	3	1	0	3	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-12-5	weightmod	12	5	12	859	2	1	2	2	2	8	3172	12	79	2	1	0	2	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-12-6	weightmod	12	6	11	926	4	1	6	2	2	7	134	12	497	4	1	0		1	mixed_modulus	m has a factor 3 and another prime: o sits strictly between floor(N/m) and (N+1)-m on some N
+wm-12-7	weightmod	12	7	12	793	1	1	1	1	1	6	2809	12	13	1	1	0	1	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-12-8	weightmod	12	8	7	496	1	1	1	1	1	5	4096	12	13	1	1	0	1	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-12-9	weightmod	12	9	12	221	4	1	9	1	1	4	3005	8	221	4	1	0	4	1	sharp_pow3	m=3^a: o_F3=(N+1)-m, above the block bound floor(N/m); symmetric Lucas degree is strictly larger when N is a multiple of m
+wm-12-10	weightmod	12	10	12	67	1	1	1	1	1	3	2974	12	13	1	1	0	1	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-12-11	weightmod	12	11	12	13	1	1	1	1	1	2	2731	12	13	1	1	0	1	1	sharp_coprime	3 not div m: o_F3=floor(N/m)=o_sym; non-symmetric does not beat the symmetric binomial interpolant
+wm-12-12	weightmod	12	12	11	2	1	1	3	1	1	1	2048	12	2	1	1	0		1	mixed_modulus	m has a factor 3 and another prime: o sits strictly between floor(N/m) and (N+1)-m on some N
+sym-16-2	sym_only	16	2					8	8	8	15								1	sym_agrees_embed	symmetric F3 degree equals floor(N/m) when 3 does not divide m; when m is a power of 3, symmetric degree is m*floor(N/m), blinded by Lucas
+sym-16-4	sym_only	16	4					4	4	4	13								1	sym_agrees_embed	symmetric F3 degree equals floor(N/m) when 3 does not divide m; when m is a power of 3, symmetric degree is m*floor(N/m), blinded by Lucas
+sym-16-8	sym_only	16	8					2	2	2	9								1	sym_agrees_embed	symmetric F3 degree equals floor(N/m) when 3 does not divide m; when m is a power of 3, symmetric degree is m*floor(N/m), blinded by Lucas
+sym-16-3	sym_only	16	3					15	5	5	14								1	sym_lucas	symmetric F3 degree equals floor(N/m) when 3 does not divide m; when m is a power of 3, symmetric degree is m*floor(N/m), blinded by Lucas
+sym-16-9	sym_only	16	9					9	1	1	8								1	sym_lucas	symmetric F3 degree equals floor(N/m) when 3 does not divide m; when m is a power of 3, symmetric degree is m*floor(N/m), blinded by Lucas
+sym-20-2	sym_only	20	2					10	10	10	19								1	sym_agrees_embed	symmetric F3 degree equals floor(N/m) when 3 does not divide m; when m is a power of 3, symmetric degree is m*floor(N/m), blinded by Lucas
+sym-20-4	sym_only	20	4					5	5	5	17								1	sym_agrees_embed	symmetric F3 degree equals floor(N/m) when 3 does not divide m; when m is a power of 3, symmetric degree is m*floor(N/m), blinded by Lucas
+sym-20-8	sym_only	20	8					2	2	2	13								1	sym_agrees_embed	symmetric F3 degree equals floor(N/m) when 3 does not divide m; when m is a power of 3, symmetric degree is m*floor(N/m), blinded by Lucas
+sym-20-3	sym_only	20	3					18	6	6	18								1	sym_lucas	symmetric F3 degree equals floor(N/m) when 3 does not divide m; when m is a power of 3, symmetric degree is m*floor(N/m), blinded by Lucas
+sym-20-9	sym_only	20	9					18	2	2	12								1	sym_lucas	symmetric F3 degree equals floor(N/m) when 3 does not divide m; when m is a power of 3, symmetric degree is m*floor(N/m), blinded by Lucas
+sym-24-2	sym_only	24	2					12	12	12	23								1	sym_agrees_embed	symmetric F3 degree equals floor(N/m) when 3 does not divide m; when m is a power of 3, symmetric degree is m*floor(N/m), blinded by Lucas
+sym-24-4	sym_only	24	4					6	6	6	21								1	sym_agrees_embed	symmetric F3 degree equals floor(N/m) when 3 does not divide m; when m is a power of 3, symmetric degree is m*floor(N/m), blinded by Lucas
+sym-24-8	sym_only	24	8					3	3	3	17								1	sym_agrees_embed	symmetric F3 degree equals floor(N/m) when 3 does not divide m; when m is a power of 3, symmetric degree is m*floor(N/m), blinded by Lucas
+sym-24-3	sym_only	24	3					24	8	8	22								1	sym_lucas	symmetric F3 degree equals floor(N/m) when 3 does not divide m; when m is a power of 3, symmetric degree is m*floor(N/m), blinded by Lucas
+sym-24-9	sym_only	24	9					18	2	2	16								1	sym_lucas	symmetric F3 degree equals floor(N/m) when 3 does not divide m; when m is a power of 3, symmetric degree is m*floor(N/m), blinded by Lucas
+sym-27-2	sym_only	27	2					13	13	13	26								1	sym_agrees_embed	symmetric F3 degree equals floor(N/m) when 3 does not divide m; when m is a power of 3, symmetric degree is m*floor(N/m), blinded by Lucas
+sym-27-4	sym_only	27	4					6	6	6	24								1	sym_agrees_embed	symmetric F3 degree equals floor(N/m) when 3 does not divide m; when m is a power of 3, symmetric degree is m*floor(N/m), blinded by Lucas
+sym-27-8	sym_only	27	8					3	3	3	20								1	sym_agrees_embed	symmetric F3 degree equals floor(N/m) when 3 does not divide m; when m is a power of 3, symmetric degree is m*floor(N/m), blinded by Lucas
+sym-27-3	sym_only	27	3					27	9	9	25								1	sym_lucas	symmetric F3 degree equals floor(N/m) when 3 does not divide m; when m is a power of 3, symmetric degree is m*floor(N/m), blinded by Lucas
+sym-27-9	sym_only	27	9					27	3	3	19								1	sym_lucas	symmetric F3 degree equals floor(N/m) when 3 does not divide m; when m is a power of 3, symmetric degree is m*floor(N/m), blinded by Lucas
+sym-27-27	sym_only	27	27					27	1	1	1								1	sym_lucas	symmetric F3 degree equals floor(N/m) when 3 does not divide m; when m is a power of 3, symmetric degree is m*floor(N/m), blinded by Lucas
+sym-28-2	sym_only	28	2					14	14	14	27								1	sym_agrees_embed	symmetric F3 degree equals floor(N/m) when 3 does not divide m; when m is a power of 3, symmetric degree is m*floor(N/m), blinded by Lucas
+sym-28-4	sym_only	28	4					7	7	7	25								1	sym_agrees_embed	symmetric F3 degree equals floor(N/m) when 3 does not divide m; when m is a power of 3, symmetric degree is m*floor(N/m), blinded by Lucas
+sym-28-8	sym_only	28	8					3	3	3	21								1	sym_agrees_embed	symmetric F3 degree equals floor(N/m) when 3 does not divide m; when m is a power of 3, symmetric degree is m*floor(N/m), blinded by Lucas
+sym-28-3	sym_only	28	3					27	9	9	26								1	sym_lucas	symmetric F3 degree equals floor(N/m) when 3 does not divide m; when m is a power of 3, symmetric degree is m*floor(N/m), blinded by Lucas
+sym-28-9	sym_only	28	9					27	3	3	20								1	sym_lucas	symmetric F3 degree equals floor(N/m) when 3 does not divide m; when m is a power of 3, symmetric degree is m*floor(N/m), blinded by Lucas
+sym-28-27	sym_only	28	27					27	1	1	2								1	sym_lucas	symmetric F3 degree equals floor(N/m) when 3 does not divide m; when m is a power of 3, symmetric degree is m*floor(N/m), blinded by Lucas
+sym-32-2	sym_only	32	2					16	16	16	31								1	sym_agrees_embed	symmetric F3 degree equals floor(N/m) when 3 does not divide m; when m is a power of 3, symmetric degree is m*floor(N/m), blinded by Lucas
+sym-32-4	sym_only	32	4					8	8	8	29								1	sym_agrees_embed	symmetric F3 degree equals floor(N/m) when 3 does not divide m; when m is a power of 3, symmetric degree is m*floor(N/m), blinded by Lucas
+sym-32-8	sym_only	32	8					4	4	4	25								1	sym_agrees_embed	symmetric F3 degree equals floor(N/m) when 3 does not divide m; when m is a power of 3, symmetric degree is m*floor(N/m), blinded by Lucas
+sym-32-3	sym_only	32	3					30	10	10	30								1	sym_lucas	symmetric F3 degree equals floor(N/m) when 3 does not divide m; when m is a power of 3, symmetric degree is m*floor(N/m), blinded by Lucas
+sym-32-9	sym_only	32	9					27	3	3	24								1	sym_lucas	symmetric F3 degree equals floor(N/m) when 3 does not divide m; when m is a power of 3, symmetric degree is m*floor(N/m), blinded by Lucas
+sym-32-27	sym_only	32	27					27	1	1	6								1	sym_lucas	symmetric F3 degree equals floor(N/m) when 3 does not divide m; when m is a power of 3, symmetric degree is m*floor(N/m), blinded by Lucas
+bbr-6	bbr_degree	6																3	1	theta_sqrt	sharp layer degree gives pair degree <= 3; classical CRT balancing gives 3; both Theta(sqrt N), not o(sqrt) and not omega(log)
+bbr-8	bbr_degree	8																3	1	theta_sqrt	sharp layer degree gives pair degree <= 3; classical CRT balancing gives 3; both Theta(sqrt N), not o(sqrt) and not omega(log)
+bbr-9	bbr_degree	9																3	1	theta_sqrt	sharp layer degree gives pair degree <= 3; classical CRT balancing gives 3; both Theta(sqrt N), not o(sqrt) and not omega(log)
+bbr-12	bbr_degree	12																3	1	theta_sqrt	sharp layer degree gives pair degree <= 3; classical CRT balancing gives 7; both Theta(sqrt N), not o(sqrt) and not omega(log)
+bbr-16	bbr_degree	16																4	1	theta_sqrt	sharp layer degree gives pair degree <= 4; classical CRT balancing gives 7; both Theta(sqrt N), not o(sqrt) and not omega(log)
+bbr-24	bbr_degree	24																6	1	theta_sqrt	sharp layer degree gives pair degree <= 6; classical CRT balancing gives 8; both Theta(sqrt N), not o(sqrt) and not omega(log)
+bbr-27	bbr_degree	27																6	1	theta_sqrt	sharp layer degree gives pair degree <= 6; classical CRT balancing gives 8; both Theta(sqrt N), not o(sqrt) and not omega(log)
+bbr-32	bbr_degree	32																7	1	theta_sqrt	sharp layer degree gives pair degree <= 7; classical CRT balancing gives 8; both Theta(sqrt N), not o(sqrt) and not omega(log)
+bbr-48	bbr_degree	48																7	1	theta_sqrt	sharp layer degree gives pair degree <= 7; classical CRT balancing gives 8; both Theta(sqrt N), not o(sqrt) and not omega(log)
+bbr-64	bbr_degree	64																8	1	theta_sqrt	sharp layer degree gives pair degree <= 8; classical CRT balancing gives 8; both Theta(sqrt N), not o(sqrt) and not omega(log)
+bbr-100	bbr_degree	100																12	1	theta_sqrt	sharp layer degree gives pair degree <= 12; classical CRT balancing gives 15; both Theta(sqrt N), not o(sqrt) and not omega(log)
+bbr-1000	bbr_degree	1000																31	1	theta_sqrt	sharp layer degree gives pair degree <= 31; classical CRT balancing gives 63; both Theta(sqrt N), not o(sqrt) and not omega(log)
+cw-N12	chevalley_warning	12	s=2	3		3	1	3	3	3	9					1	0	3	1	cw_killed	deg q + deg F = 3+3 = 6 < 12 = N, but the only common boolean zero is the origin (weight divisible by both 4 and the F3 separator). A Chevalley-Warning degree-sum < N test does not apply across F2 x F3
+af-even-N12	alon_furedi	12	m=2	1	2048	6	1	6	6	6	11	2	12	2048	6	1	0	6	1	af_and_rank_killed	Alon-Furedi on the cube only forces o>=1, and the F3 communication rank of 1_{x XOR y even} is 2, while the origin degree is 6. Rank and AF do not recover the block bound
+reg-vs-o-N12-m4	hilbert_regularity	12	m=4	3	992	3	1	3	3	3	9	2048	12	288	3	1	0	3	1	regularity_strictly_above_o	H(<=3)=288 < |Z|=992, so the quotient is not yet spanned when the origin indicator appears. Cayley-Bacharach on the full regularity is strictly stronger than the origin degree and is not a lower bound for o
+rand-8-2-1	random	8	deg<=2	2	120	4	1			3		255	8	120	4	1	1	3		random_sample	U(N)=3; this sample o=4 (exact 1), embed_lb=3. Random degree-2 zero sets are not forced above the BBR balance
+rand-8-2-2	random	8	deg<=2	2	112	4	1			3		64	7	112	4	1	1	3		random_sample	U(N)=3; this sample o=4 (exact 1), embed_lb=3. Random degree-2 zero sets are not forced above the BBR balance
+rand-8-2-3	random	8	deg<=2	2	128	4	1			4		65	7	128	4	1	3	3		random_sample	U(N)=3; this sample o=4 (exact 1), embed_lb=4. Random degree-2 zero sets are not forced above the BBR balance
+rand-8-2-4	random	8	deg<=2	2	136	4	1			4		256	8	136	4	2	2	3		random_sample	U(N)=3; this sample o=4 (exact 1), embed_lb=4. Random degree-2 zero sets are not forced above the BBR balance
+rand-8-2-5	random	8	deg<=2	2	120	4	1			3		255	8	120	4	1	1	3		random_sample	U(N)=3; this sample o=4 (exact 1), embed_lb=3. Random degree-2 zero sets are not forced above the BBR balance
+rand-8-2-6	random	8	deg<=2	2	136	4	1			4		256	8	136	4	2	3	3		random_sample	U(N)=3; this sample o=4 (exact 1), embed_lb=4. Random degree-2 zero sets are not forced above the BBR balance
+rand-8-2-7	random	8	deg<=2	2	128	4	1			4		65	7	128	4	1	2	3		random_sample	U(N)=3; this sample o=4 (exact 1), embed_lb=4. Random degree-2 zero sets are not forced above the BBR balance
+rand-8-2-8	random	8	deg<=2	2	136	4	1			4		256	8	136	4	2	2	3		random_sample	U(N)=3; this sample o=4 (exact 1), embed_lb=4. Random degree-2 zero sets are not forced above the BBR balance
+rand-8-2-9	random	8	deg<=2	2	120	4	1			3		255	8	120	4	1	1	3		random_sample	U(N)=3; this sample o=4 (exact 1), embed_lb=3. Random degree-2 zero sets are not forced above the BBR balance
+rand-8-2-10	random	8	deg<=2	2	120	4	1			3		255	8	120	4	1	3	3		random_sample	U(N)=3; this sample o=4 (exact 1), embed_lb=3. Random degree-2 zero sets are not forced above the BBR balance
+rand-8-2-11	random	8	deg<=2	2	136	4	1			4		256	8	136	4	2	2	3		random_sample	U(N)=3; this sample o=4 (exact 1), embed_lb=4. Random degree-2 zero sets are not forced above the BBR balance
+rand-8-2-12	random	8	deg<=2	2	120	4	1			3		255	8	120	4	1	2	3		random_sample	U(N)=3; this sample o=4 (exact 1), embed_lb=3. Random degree-2 zero sets are not forced above the BBR balance
+rand-sum-8-2	random_summary	8	deg<=2	2		4	1											3	0	random_min_o	min exact o among 12 samples is 4; median 4; U(N)=3
+rand-8-3-1	random	8	deg<=3	3	128	4	1			3		149	7	128	4	1	1	3		random_sample	U(N)=3; this sample o=4 (exact 1), embed_lb=3. Random degree-3 zero sets are not forced above the BBR balance
+rand-8-3-2	random	8	deg<=3	3	128	4	1			3		152	7	128	4	1	1	3		random_sample	U(N)=3; this sample o=4 (exact 1), embed_lb=3. Random degree-3 zero sets are not forced above the BBR balance
+rand-8-3-3	random	8	deg<=3	3	124	4	1			3		193	8	124	4	1	2	3		random_sample	U(N)=3; this sample o=4 (exact 1), embed_lb=3. Random degree-3 zero sets are not forced above the BBR balance
+rand-8-3-4	random	8	deg<=3	3	132	4	1			3		189	8	132	4	2	2	3		random_sample	U(N)=3; this sample o=4 (exact 1), embed_lb=3. Random degree-3 zero sets are not forced above the BBR balance
+rand-8-3-5	random	8	deg<=3	3	124	4	1			3		193	7	124	4	1	2	3		random_sample	U(N)=3; this sample o=4 (exact 1), embed_lb=3. Random degree-3 zero sets are not forced above the BBR balance
+rand-8-3-6	random	8	deg<=3	3	148	4	1			4		184	8	148	4	2	3	3		random_sample	U(N)=3; this sample o=4 (exact 1), embed_lb=4. Random degree-3 zero sets are not forced above the BBR balance
+rand-8-3-7	random	8	deg<=3	3	132	4	1			3		189	8	132	4	2	2	3		random_sample	U(N)=3; this sample o=4 (exact 1), embed_lb=3. Random degree-3 zero sets are not forced above the BBR balance
+rand-8-3-8	random	8	deg<=3	3	128	4	1			3		152	8	128	4	1	1	3		random_sample	U(N)=3; this sample o=4 (exact 1), embed_lb=3. Random degree-3 zero sets are not forced above the BBR balance
+rand-sum-8-3	random_summary	8	deg<=3	3		4	1											3	0	random_min_o	min exact o among 8 samples is 4; median 4; U(N)=3
+rand-10-2-1	random	10	deg<=2	2	512	5	0			4		257	9	386	4	1	1	3		random_sample	U(N)=3; this sample o=5 (exact 0), embed_lb=4. Random degree-2 zero sets are not forced above the BBR balance
+rand-10-2-2	random	10	deg<=2	2	480	5	0			4		255	9	386	4	1	2	3		random_sample	U(N)=3; this sample o=5 (exact 0), embed_lb=4. Random degree-2 zero sets are not forced above the BBR balance
+rand-10-2-3	random	10	deg<=2	2	512	5	0			4		257	10	386	4	1	4	3		random_sample	U(N)=3; this sample o=5 (exact 0), embed_lb=4. Random degree-2 zero sets are not forced above the BBR balance
+rand-10-2-4	random	10	deg<=2	2	528	5	0			5		1023	10	386	4	2	2	3		random_sample	U(N)=3; this sample o=5 (exact 0), embed_lb=5. Random degree-2 zero sets are not forced above the BBR balance
+rand-10-2-5	random	10	deg<=2	2	496	5	0			4		1024	10	386	4	1	2	3		random_sample	U(N)=3; this sample o=5 (exact 0), embed_lb=4. Random degree-2 zero sets are not forced above the BBR balance
+rand-10-2-6	random	10	deg<=2	2	512	5	0			5		257	10	383	4	1	4	3		random_sample	U(N)=3; this sample o=5 (exact 0), embed_lb=5. Random degree-2 zero sets are not forced above the BBR balance
+rand-10-2-7	random	10	deg<=2	2	512	5	0			5		257	9	386	4	1	3	3		random_sample	U(N)=3; this sample o=5 (exact 0), embed_lb=5. Random degree-2 zero sets are not forced above the BBR balance
+rand-10-2-8	random	10	deg<=2	2	512	5	0			5		257	9	386	4	1	3	3		random_sample	U(N)=3; this sample o=5 (exact 0), embed_lb=5. Random degree-2 zero sets are not forced above the BBR balance
+rand-10-3-1	random	10	deg<=3	3	520	5	1			4		682	10	520	5	2	1	3		random_sample	U(N)=3; this sample o=5 (exact 1), embed_lb=4. Random degree-3 zero sets are not forced above the BBR balance
+rand-10-3-2	random	10	deg<=3	3	528	5	1			4		687	9	528	5	2	3	3		random_sample	U(N)=3; this sample o=5 (exact 1), embed_lb=4. Random degree-3 zero sets are not forced above the BBR balance
+rand-10-3-3	random	10	deg<=3	3	488	5	1			4		707	9	488	5	1	2	3		random_sample	U(N)=3; this sample o=5 (exact 1), embed_lb=4. Random degree-3 zero sets are not forced above the BBR balance
+rand-10-3-4	random	10	deg<=3	3	528	5	1			4		660	10	528	5	2	3	3		random_sample	U(N)=3; this sample o=5 (exact 1), embed_lb=4. Random degree-3 zero sets are not forced above the BBR balance
+rand-10-3-5	random	10	deg<=3	3	496	5	1			4		688	10	496	5	1	2	3		random_sample	U(N)=3; this sample o=5 (exact 1), embed_lb=4. Random degree-3 zero sets are not forced above the BBR balance
+rand-10-3-6	random	10	deg<=3	3	552	5	1			4		681	9	552	5	2	3	3		random_sample	U(N)=3; this sample o=5 (exact 1), embed_lb=4. Random degree-3 zero sets are not forced above the BBR balance
+rand-sum-10-3	random_summary	10	deg<=3	3		5	1											3	0	random_min_o	min exact o among 6 samples is 5; median 5; U(N)=3
+elem-8-1	elem_symmetric	8	1	1	128	4	1			4		2	8	128	4	1	0			elem_zero_set	Z(e_r) contains a coordinate cube of dimension r-1 when r=2^t, and the measured origin degree is at least that cube; it does not drop to O(log N) below the block scale
+elem-8-2	elem_symmetric	8	2	2	136	2	1			2		256	8	37	2	2	1			elem_zero_set	Z(e_r) contains a coordinate cube of dimension r-1 when r=2^t, and the measured origin degree is at least that cube; it does not drop to O(log N) below the block scale
+elem-8-4	elem_symmetric	8	4	4	94	4	1			3		136	8	94	4	1	3			elem_zero_set	Z(e_r) contains a coordinate cube of dimension r-1 when r=2^t, and the measured origin degree is at least that cube; it does not drop to O(log N) below the block scale
+elem-10-4	elem_symmetric	10	4	4	232	6	1			3		496	8	232	6	1	3			elem_zero_set	Z(e_r) contains a coordinate cube of dimension r-1 when r=2^t, and the measured origin degree is at least that cube; it does not drop to O(log N) below the block scale
+elem-12-4	elem_symmetric	12	4	4	1092	7	1			4		4095	12	1092	7	1	3			elem_zero_set	Z(e_r) contains a coordinate cube of dimension r-1 when r=2^t, and the measured origin degree is at least that cube; it does not drop to O(log N) below the block scale

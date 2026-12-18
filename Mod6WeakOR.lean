@@ -20,4 +20,5 @@ import Mod6WeakOR.KernelAcid
 import Mod6WeakOR.RefitObstruction
 import Mod6WeakOR.Mod3Bridge
 import Mod6WeakOR.WeightLayer
+import Mod6WeakOR.CoupledGap
 import Mod6WeakOR.Axioms

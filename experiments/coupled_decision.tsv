@@ -1,0 +1,1027 @@
+test	family	N	deg_q	deg_F	pivot	metric	value	detail
+bound_compare	asymptotic	8				single_pivot_d_lower	2	from N<=d*2^{d+1}+d
+bound_compare	asymptotic	8				bbr_sym_d_upper	3	max(2^a-1,3^b-1) with 2^a*3^b>N
+bound_compare	asymptotic	8				log2_N	3.0000	
+bound_compare	asymptotic	8				sqrt_N	2.8284	
+bound_compare	asymptotic	9				single_pivot_d_lower	2	from N<=d*2^{d+1}+d
+bound_compare	asymptotic	9				bbr_sym_d_upper	3	max(2^a-1,3^b-1) with 2^a*3^b>N
+bound_compare	asymptotic	9				log2_N	3.1699	
+bound_compare	asymptotic	9				sqrt_N	3.0000	
+bound_compare	asymptotic	10				single_pivot_d_lower	2	from N<=d*2^{d+1}+d
+bound_compare	asymptotic	10				bbr_sym_d_upper	3	max(2^a-1,3^b-1) with 2^a*3^b>N
+bound_compare	asymptotic	10				log2_N	3.3219	
+bound_compare	asymptotic	10				sqrt_N	3.1623	
+bound_compare	asymptotic	11				single_pivot_d_lower	2	from N<=d*2^{d+1}+d
+bound_compare	asymptotic	11				bbr_sym_d_upper	3	max(2^a-1,3^b-1) with 2^a*3^b>N
+bound_compare	asymptotic	11				log2_N	3.4594	
+bound_compare	asymptotic	11				sqrt_N	3.3166	
+bound_compare	asymptotic	12				single_pivot_d_lower	2	from N<=d*2^{d+1}+d
+bound_compare	asymptotic	12				bbr_sym_d_upper	7	max(2^a-1,3^b-1) with 2^a*3^b>N
+bound_compare	asymptotic	12				log2_N	3.5850	
+bound_compare	asymptotic	12				sqrt_N	3.4641	
+bound_compare	asymptotic	13				single_pivot_d_lower	2	from N<=d*2^{d+1}+d
+bound_compare	asymptotic	13				bbr_sym_d_upper	7	max(2^a-1,3^b-1) with 2^a*3^b>N
+bound_compare	asymptotic	13				log2_N	3.7004	
+bound_compare	asymptotic	13				sqrt_N	3.6056	
+bound_compare	asymptotic	14				single_pivot_d_lower	2	from N<=d*2^{d+1}+d
+bound_compare	asymptotic	14				bbr_sym_d_upper	7	max(2^a-1,3^b-1) with 2^a*3^b>N
+bound_compare	asymptotic	14				log2_N	3.8074	
+bound_compare	asymptotic	14				sqrt_N	3.7417	
+bound_compare	asymptotic	15				single_pivot_d_lower	2	from N<=d*2^{d+1}+d
+bound_compare	asymptotic	15				bbr_sym_d_upper	7	max(2^a-1,3^b-1) with 2^a*3^b>N
+bound_compare	asymptotic	15				log2_N	3.9069	
+bound_compare	asymptotic	15				sqrt_N	3.8730	
+bound_compare	asymptotic	16				single_pivot_d_lower	2	from N<=d*2^{d+1}+d
+bound_compare	asymptotic	16				bbr_sym_d_upper	7	max(2^a-1,3^b-1) with 2^a*3^b>N
+bound_compare	asymptotic	16				log2_N	4.0000	
+bound_compare	asymptotic	16				sqrt_N	4.0000	
+bound_compare	asymptotic	20				single_pivot_d_lower	3	from N<=d*2^{d+1}+d
+bound_compare	asymptotic	20				bbr_sym_d_upper	7	max(2^a-1,3^b-1) with 2^a*3^b>N
+bound_compare	asymptotic	20				log2_N	4.3219	
+bound_compare	asymptotic	20				sqrt_N	4.4721	
+bound_compare	asymptotic	24				single_pivot_d_lower	3	from N<=d*2^{d+1}+d
+bound_compare	asymptotic	24				bbr_sym_d_upper	8	max(2^a-1,3^b-1) with 2^a*3^b>N
+bound_compare	asymptotic	24				log2_N	4.5850	
+bound_compare	asymptotic	24				sqrt_N	4.8990	
+bound_compare	asymptotic	32				single_pivot_d_lower	3	from N<=d*2^{d+1}+d
+bound_compare	asymptotic	32				bbr_sym_d_upper	8	max(2^a-1,3^b-1) with 2^a*3^b>N
+bound_compare	asymptotic	32				log2_N	5.0000	
+bound_compare	asymptotic	32				sqrt_N	5.6569	
+bound_compare	asymptotic	64				single_pivot_d_lower	4	from N<=d*2^{d+1}+d
+bound_compare	asymptotic	64				bbr_sym_d_upper	8	max(2^a-1,3^b-1) with 2^a*3^b>N
+bound_compare	asymptotic	64				log2_N	6.0000	
+bound_compare	asymptotic	64				sqrt_N	8.0000	
+bound_compare	asymptotic	128				single_pivot_d_lower	4	from N<=d*2^{d+1}+d
+bound_compare	asymptotic	128				bbr_sym_d_upper	15	max(2^a-1,3^b-1) with 2^a*3^b>N
+bound_compare	asymptotic	128				log2_N	7.0000	
+bound_compare	asymptotic	128				sqrt_N	11.3137	
+bound_compare	asymptotic	256				single_pivot_d_lower	5	from N<=d*2^{d+1}+d
+bound_compare	asymptotic	256				bbr_sym_d_upper	26	max(2^a-1,3^b-1) with 2^a*3^b>N
+bound_compare	asymptotic	256				log2_N	8.0000	
+bound_compare	asymptotic	256				sqrt_N	16.0000	
+bound_compare	asymptotic	1024				single_pivot_d_lower	7	from N<=d*2^{d+1}+d
+bound_compare	asymptotic	1024				bbr_sym_d_upper	63	max(2^a-1,3^b-1) with 2^a*3^b>N
+bound_compare	asymptotic	1024				log2_N	10.0000	
+bound_compare	asymptotic	1024				sqrt_N	32.0000	
+killed_routes	compare	16	3	1	cubic_subspace	degF_lower_if_degq<=3	1	from cubic_weakORPair_degree_lower shape
+killed_routes	compare	16	2	2	single_pivot	deg_lower_symmetric	2	N<=d*2^{d+1}+d
+killed_routes	compare	32	3	1	cubic_subspace	degF_lower_if_degq<=3	1	from cubic_weakORPair_degree_lower shape
+killed_routes	compare	32	3	3	single_pivot	deg_lower_symmetric	3	N<=d*2^{d+1}+d
+killed_routes	compare	64	3	1	cubic_subspace	degF_lower_if_degq<=3	1	from cubic_weakORPair_degree_lower shape
+killed_routes	compare	64	4	4	single_pivot	deg_lower_symmetric	4	N<=d*2^{d+1}+d
+killed_routes	compare	256	3	1	cubic_subspace	degF_lower_if_degq<=3	1	from cubic_weakORPair_degree_lower shape
+killed_routes	compare	256	5	5	single_pivot	deg_lower_symmetric	5	N<=d*2^{d+1}+d
+killed_routes	compare	1024	3	1	cubic_subspace	degF_lower_if_degq<=3	1	from cubic_weakORPair_degree_lower shape
+killed_routes	compare	1024	7	7	single_pivot	deg_lower_symmetric	7	N<=d*2^{d+1}+d
+killed_routes	compare	4096	3	2	cubic_subspace	degF_lower_if_degq<=3	2	from cubic_weakORPair_degree_lower shape
+killed_routes	compare	4096	8	8	single_pivot	deg_lower_symmetric	8	N<=d*2^{d+1}+d
+gap	full_cube	8	0	4		o_F3	8	unique origin indicator
+gap	full_cube	8	0	4		nu	4	power-of-two square construction
+gap	full_cube	8	0	4		ceil_o_over_2	4	
+gap	full_cube	8	0	4		gap	0	certified by construction + indicator degree
+witness	full_cube	8	0	4	pow2_square	zeros	1	
+f3_line_sum	full_cube	8		4	xor	mismatches	0	checked=8192
+f3_line_sum	full_cube	8			xor	collapses_to_derivative	1	2a=0 on the boolean cube, so the 3-point sum equals Delta_a
+gap	full_cube	16	0	8		o_F3	16	unique origin indicator
+gap	full_cube	16	0	8		nu	8	power-of-two square construction
+gap	full_cube	16	0	8		ceil_o_over_2	8	
+gap	full_cube	16	0	8		gap	0	certified by construction + indicator degree
+witness	full_cube	16	0	8	pow2_square	zeros	1	
+n4_exhaustive	all_subsets	4				n_subsets	32768	seconds=18.41
+n4_exhaustive	all_subsets	4				n_gaps	6157	
+n4_exhaustive	all_subsets	4				max_gap	1	
+n4_exhaustive	all_subsets	4	2			n_gaps_at_deg_q	130	
+n4_exhaustive	all_subsets	4	3			n_gaps_at_deg_q	2800	
+n4_exhaustive	all_subsets	4	4			n_gaps_at_deg_q	3227	
+n4_gap_example	all_subsets	4		2		gap	1	o=2 nu=2 points=[0, 1, 2, 3, 4, 5, 7]
+n4_gap_example	all_subsets	4		2		gap	1	o=2 nu=2 points=[0, 1, 2, 3, 4, 6, 7]
+n4_gap_example	all_subsets	4		2		gap	1	o=2 nu=2 points=[0, 1, 2, 4, 5, 6, 7]
+n4_gap_example	all_subsets	4		2		gap	1	o=2 nu=2 points=[0, 1, 2, 3, 4, 5, 7, 8]
+n4_gap_example	all_subsets	4		2		gap	1	o=2 nu=2 points=[0, 1, 2, 3, 4, 6, 7, 8]
+n4_gap_example	all_subsets	4		2		gap	1	o=2 nu=2 points=[0, 1, 2, 4, 5, 6, 7, 8]
+n4_gap_example	all_subsets	4		2		gap	1	o=2 nu=2 points=[0, 1, 2, 3, 4, 5, 7, 9]
+n4_gap_example	all_subsets	4		2		gap	1	o=2 nu=2 points=[0, 1, 2, 3, 4, 6, 7, 9]
+tb_shape	tb_quadratic	4	2	2	matching	common_zeros	1	1 means OR
+tb_shape	tb_quadratic	4	2	2	matching	represents_OR	1	
+lift	tb_quadratic_N4	4	2	2	H=3q+2F	deg_mod6	2	
+lift	tb_quadratic_N4	4	2	2	H=3q+4F^2	deg_mod6	4	
+lift	tb_quadratic_N4	4	2	2	q_boolean_lift	deg_Z	4	degree of the 0-1 function of q over Z
+lift	tb_quadratic_N4	4	2	2		common_zeros	1	
+lift	tb_quadratic_N4	4	2	2		squaring_degree_ratio	4/2	deg(3q+4F^2) versus deg(3q+2F)
+f3_line_sum	tb_quadratic_N4	4		2	xor	mismatches	0	checked=240
+f3_line_sum	tb_quadratic_N4	4			xor	collapses_to_derivative	1	2a=0 on the boolean cube, so the 3-point sum equals Delta_a
+deriv	tb_quadratic_N4	4	2	2		common_zeros	1	includes origin
+deriv_pivot	tb_quadratic_N4	4	2	2	e0	deriv_common_zeros	4	face_size=8
+deriv_pivot	tb_quadratic_N4	4	2	2	e1	deriv_common_zeros	4	face_size=8
+deriv_pivot	tb_quadratic_N4	4	2	2	e2	deriv_common_zeros	4	face_size=8
+deriv_pivot	tb_quadratic_N4	4	2	2	e3	deriv_common_zeros	4	face_size=8
+deriv	tb_quadratic_N4	4	2	2	best_coordinate	min_deriv_common_zeros	4	
+deriv	tb_quadratic_N4	4	2	2	worst_coordinate	max_deriv_common_zeros	4	
+deriv_pivot	tb_quadratic_N4	4	2	2	e0+e1	mixed2_common_zeros	4	face_size=4
+deriv_pivot	tb_quadratic_N4	4	2	2	e0+e2	mixed2_common_zeros	4	face_size=4
+deriv_pivot	tb_quadratic_N4	4	2	2	e0+e3	mixed2_common_zeros	0	face_size=4
+deriv_pivot	tb_quadratic_N4	4	2	2	e1+e2	mixed2_common_zeros	0	face_size=4
+deriv_pivot	tb_quadratic_N4	4	2	2	e1+e3	mixed2_common_zeros	4	face_size=4
+deriv_pivot	tb_quadratic_N4	4	2	2	e2+e3	mixed2_common_zeros	4	face_size=4
+deriv	tb_quadratic_N4	4	2	2	best_pair	min_mixed2_common_zeros	0	
+block_rank	tb_quadratic_N4	4		2	split_2_2	rank_F	3	
+block_rank	tb_quadratic_N4	4		2	split_2_2	rank_F_on_Zq	4	F zeroed off Z(q)
+block_rank	tb_quadratic_N4	4		2	split_2_2	monomial_rank_cap	4	sum_{j<=deg F} C(L,j)
+discrepancy	tb_quadratic_N4	4		2	Z(q)	F_value_0	1	
+discrepancy	tb_quadratic_N4	4		2	Z(q)	F_value_1	0	
+discrepancy	tb_quadratic_N4	4		2	Z(q)	F_value_2	9	
+discrepancy	tb_quadratic_N4	4		2	Z(q)	bias_abs	8.5440	|Z|=10
+discrepancy	tb_quadratic_N4	4		2	Z(q)	bias_over_Z	0.854400	
+separator	tb_quadratic_N4	4	2			o_F3	2	|Z|=10
+linear_partner	tb_quadratic_N4	4	2	1		exists	1	nodes=17
+witness	tb_quadratic_N4	4	2	2		nonvanishes_on_Z	1	
+gap	tb_quadratic_N4	4	2	2	Z(q)	F_image_nonzero	2	monochrome image lets 1+F separate at degree deg F
+gap	tb_quadratic_N4	4	2	2		nu	1	certified
+gap	tb_quadratic_N4	4	2	2		ceil_o_over_2	1	
+gap	tb_quadratic_N4	4	2	2		gap	0	certified
+tb_shape	tb_quadratic	5	2	2	matching	common_zeros	1	1 means OR
+tb_shape	tb_quadratic	5	2	2	matching	represents_OR	1	
+lift	tb_quadratic_N5	5	2	2	H=3q+2F	deg_mod6	2	
+lift	tb_quadratic_N5	5	2	2	H=3q+4F^2	deg_mod6	4	
+lift	tb_quadratic_N5	5	2	2	q_boolean_lift	deg_Z	5	degree of the 0-1 function of q over Z
+lift	tb_quadratic_N5	5	2	2		common_zeros	1	
+lift	tb_quadratic_N5	5	2	2		squaring_degree_ratio	4/2	deg(3q+4F^2) versus deg(3q+2F)
+f3_line_sum	tb_quadratic_N5	5		2	xor	mismatches	0	checked=992
+f3_line_sum	tb_quadratic_N5	5			xor	collapses_to_derivative	1	2a=0 on the boolean cube, so the 3-point sum equals Delta_a
+deriv	tb_quadratic_N5	5	2	2		common_zeros	1	includes origin
+deriv_pivot	tb_quadratic_N5	5	2	2	e0	deriv_common_zeros	8	face_size=16
+deriv_pivot	tb_quadratic_N5	5	2	2	e1	deriv_common_zeros	8	face_size=16
+deriv_pivot	tb_quadratic_N5	5	2	2	e2	deriv_common_zeros	0	face_size=16
+deriv_pivot	tb_quadratic_N5	5	2	2	e3	deriv_common_zeros	8	face_size=16
+deriv_pivot	tb_quadratic_N5	5	2	2	e4	deriv_common_zeros	8	face_size=16
+deriv	tb_quadratic_N5	5	2	2	best_coordinate	min_deriv_common_zeros	0	
+deriv	tb_quadratic_N5	5	2	2	worst_coordinate	max_deriv_common_zeros	8	
+deriv_pivot	tb_quadratic_N5	5	2	2	e0+e1	mixed2_common_zeros	8	face_size=8
+deriv_pivot	tb_quadratic_N5	5	2	2	e0+e2	mixed2_common_zeros	8	face_size=8
+deriv_pivot	tb_quadratic_N5	5	2	2	e0+e3	mixed2_common_zeros	8	face_size=8
+deriv_pivot	tb_quadratic_N5	5	2	2	e0+e4	mixed2_common_zeros	0	face_size=8
+deriv_pivot	tb_quadratic_N5	5	2	2	e1+e2	mixed2_common_zeros	8	face_size=8
+deriv_pivot	tb_quadratic_N5	5	2	2	e1+e3	mixed2_common_zeros	0	face_size=8
+deriv_pivot	tb_quadratic_N5	5	2	2	e1+e4	mixed2_common_zeros	8	face_size=8
+deriv_pivot	tb_quadratic_N5	5	2	2	e2+e3	mixed2_common_zeros	8	face_size=8
+deriv_pivot	tb_quadratic_N5	5	2	2	e2+e4	mixed2_common_zeros	8	face_size=8
+deriv_pivot	tb_quadratic_N5	5	2	2	e3+e4	mixed2_common_zeros	8	face_size=8
+deriv	tb_quadratic_N5	5	2	2	best_pair	min_mixed2_common_zeros	0	
+block_rank	tb_quadratic_N5	5		2	split_2_3	rank_F	3	
+block_rank	tb_quadratic_N5	5		2	split_2_3	rank_F_on_Zq	4	F zeroed off Z(q)
+block_rank	tb_quadratic_N5	5		2	split_2_3	monomial_rank_cap	4	sum_{j<=deg F} C(L,j)
+discrepancy	tb_quadratic_N5	5		2	Z(q)	F_value_0	1	
+discrepancy	tb_quadratic_N5	5		2	Z(q)	F_value_1	0	
+discrepancy	tb_quadratic_N5	5		2	Z(q)	F_value_2	15	
+discrepancy	tb_quadratic_N5	5		2	Z(q)	bias_abs	14.5258	|Z|=16
+discrepancy	tb_quadratic_N5	5		2	Z(q)	bias_over_Z	0.907865	
+separator	tb_quadratic_N5	5	2			o_F3	2	|Z|=16
+linear_partner	tb_quadratic_N5	5	2	1		exists	0	nodes=72
+witness	tb_quadratic_N5	5	2	2		nonvanishes_on_Z	1	
+gap	tb_quadratic_N5	5	2	2	Z(q)	F_image_nonzero	2	monochrome image lets 1+F separate at degree deg F
+gap	tb_quadratic_N5	5	2	2		nu	2	certified
+gap	tb_quadratic_N5	5	2	2		ceil_o_over_2	1	
+gap	tb_quadratic_N5	5	2	2		gap	1	certified
+gap	tb_quadratic_N5	5	2	2		STRICT_GAP	1	o=2 nu=2
+tb_shape	tb_quadratic	6	2	2	matching	common_zeros	1	1 means OR
+tb_shape	tb_quadratic	6	2	2	matching	represents_OR	1	
+lift	tb_quadratic_N6	6	2	2	H=3q+2F	deg_mod6	2	
+lift	tb_quadratic_N6	6	2	2	H=3q+4F^2	deg_mod6	4	
+lift	tb_quadratic_N6	6	2	2	q_boolean_lift	deg_Z	6	degree of the 0-1 function of q over Z
+lift	tb_quadratic_N6	6	2	2		common_zeros	1	
+lift	tb_quadratic_N6	6	2	2		squaring_degree_ratio	4/2	deg(3q+4F^2) versus deg(3q+2F)
+f3_line_sum	tb_quadratic_N6	6		2	xor	mismatches	0	checked=4032
+f3_line_sum	tb_quadratic_N6	6			xor	collapses_to_derivative	1	2a=0 on the boolean cube, so the 3-point sum equals Delta_a
+deriv	tb_quadratic_N6	6	2	2		common_zeros	1	includes origin
+deriv_pivot	tb_quadratic_N6	6	2	2	e0	deriv_common_zeros	16	face_size=32
+deriv_pivot	tb_quadratic_N6	6	2	2	e1	deriv_common_zeros	16	face_size=32
+deriv_pivot	tb_quadratic_N6	6	2	2	e2	deriv_common_zeros	16	face_size=32
+deriv_pivot	tb_quadratic_N6	6	2	2	e3	deriv_common_zeros	16	face_size=32
+deriv_pivot	tb_quadratic_N6	6	2	2	e4	deriv_common_zeros	16	face_size=32
+deriv_pivot	tb_quadratic_N6	6	2	2	e5	deriv_common_zeros	16	face_size=32
+deriv	tb_quadratic_N6	6	2	2	best_coordinate	min_deriv_common_zeros	16	
+deriv	tb_quadratic_N6	6	2	2	worst_coordinate	max_deriv_common_zeros	16	
+deriv_pivot	tb_quadratic_N6	6	2	2	e0+e1	mixed2_common_zeros	16	face_size=16
+deriv_pivot	tb_quadratic_N6	6	2	2	e0+e2	mixed2_common_zeros	16	face_size=16
+deriv_pivot	tb_quadratic_N6	6	2	2	e0+e3	mixed2_common_zeros	16	face_size=16
+deriv_pivot	tb_quadratic_N6	6	2	2	e0+e4	mixed2_common_zeros	16	face_size=16
+deriv_pivot	tb_quadratic_N6	6	2	2	e0+e5	mixed2_common_zeros	0	face_size=16
+deriv_pivot	tb_quadratic_N6	6	2	2	e1+e2	mixed2_common_zeros	16	face_size=16
+deriv_pivot	tb_quadratic_N6	6	2	2	e1+e3	mixed2_common_zeros	16	face_size=16
+deriv_pivot	tb_quadratic_N6	6	2	2	e1+e4	mixed2_common_zeros	0	face_size=16
+deriv_pivot	tb_quadratic_N6	6	2	2	e1+e5	mixed2_common_zeros	16	face_size=16
+deriv_pivot	tb_quadratic_N6	6	2	2	e2+e3	mixed2_common_zeros	0	face_size=16
+deriv_pivot	tb_quadratic_N6	6	2	2	e2+e4	mixed2_common_zeros	16	face_size=16
+deriv_pivot	tb_quadratic_N6	6	2	2	e2+e5	mixed2_common_zeros	16	face_size=16
+deriv_pivot	tb_quadratic_N6	6	2	2	e3+e4	mixed2_common_zeros	16	face_size=16
+deriv_pivot	tb_quadratic_N6	6	2	2	e3+e5	mixed2_common_zeros	16	face_size=16
+deriv_pivot	tb_quadratic_N6	6	2	2	e4+e5	mixed2_common_zeros	16	face_size=16
+deriv	tb_quadratic_N6	6	2	2	best_pair	min_mixed2_common_zeros	0	
+block_rank	tb_quadratic_N6	6		2	split_3_3	rank_F	3	
+block_rank	tb_quadratic_N6	6		2	split_3_3	rank_F_on_Zq	6	F zeroed off Z(q)
+block_rank	tb_quadratic_N6	6		2	split_3_3	monomial_rank_cap	7	sum_{j<=deg F} C(L,j)
+discrepancy	tb_quadratic_N6	6		2	Z(q)	F_value_0	1	
+discrepancy	tb_quadratic_N6	6		2	Z(q)	F_value_1	0	
+discrepancy	tb_quadratic_N6	6		2	Z(q)	F_value_2	27	
+discrepancy	tb_quadratic_N6	6		2	Z(q)	bias_abs	26.5141	|Z|=28
+discrepancy	tb_quadratic_N6	6		2	Z(q)	bias_over_Z	0.946934	
+separator	tb_quadratic_N6	6	2			o_F3	2	|Z|=28
+linear_partner	tb_quadratic_N6	6	2	1		exists	0	nodes=72
+witness	tb_quadratic_N6	6	2	2		nonvanishes_on_Z	1	
+gap	tb_quadratic_N6	6	2	2	Z(q)	F_image_nonzero	2	monochrome image lets 1+F separate at degree deg F
+gap	tb_quadratic_N6	6	2	2		nu	2	certified
+gap	tb_quadratic_N6	6	2	2		ceil_o_over_2	1	
+gap	tb_quadratic_N6	6	2	2		gap	1	certified
+gap	tb_quadratic_N6	6	2	2		STRICT_GAP	1	o=2 nu=2
+tb_shape	tb_quadratic	7	2	2	matching	common_zeros	1	1 means OR
+tb_shape	tb_quadratic	7	2	2	matching	represents_OR	1	
+lift	tb_quadratic_N7	7	2	2	H=3q+2F	deg_mod6	2	
+lift	tb_quadratic_N7	7	2	2	H=3q+4F^2	deg_mod6	4	
+lift	tb_quadratic_N7	7	2	2	q_boolean_lift	deg_Z	7	degree of the 0-1 function of q over Z
+lift	tb_quadratic_N7	7	2	2		common_zeros	1	
+lift	tb_quadratic_N7	7	2	2		squaring_degree_ratio	4/2	deg(3q+4F^2) versus deg(3q+2F)
+f3_line_sum	tb_quadratic_N7	7		2	xor	mismatches	0	checked=4096
+f3_line_sum	tb_quadratic_N7	7			xor	collapses_to_derivative	1	2a=0 on the boolean cube, so the 3-point sum equals Delta_a
+deriv	tb_quadratic_N7	7	2	2		common_zeros	1	includes origin
+deriv_pivot	tb_quadratic_N7	7	2	2	e0	deriv_common_zeros	32	face_size=64
+deriv_pivot	tb_quadratic_N7	7	2	2	e1	deriv_common_zeros	32	face_size=64
+deriv_pivot	tb_quadratic_N7	7	2	2	e2	deriv_common_zeros	32	face_size=64
+deriv_pivot	tb_quadratic_N7	7	2	2	e3	deriv_common_zeros	0	face_size=64
+deriv_pivot	tb_quadratic_N7	7	2	2	e4	deriv_common_zeros	32	face_size=64
+deriv_pivot	tb_quadratic_N7	7	2	2	e5	deriv_common_zeros	32	face_size=64
+deriv_pivot	tb_quadratic_N7	7	2	2	e6	deriv_common_zeros	32	face_size=64
+deriv	tb_quadratic_N7	7	2	2	best_coordinate	min_deriv_common_zeros	0	
+deriv	tb_quadratic_N7	7	2	2	worst_coordinate	max_deriv_common_zeros	32	
+deriv_pivot	tb_quadratic_N7	7	2	2	e0+e1	mixed2_common_zeros	32	face_size=32
+deriv_pivot	tb_quadratic_N7	7	2	2	e0+e2	mixed2_common_zeros	32	face_size=32
+deriv_pivot	tb_quadratic_N7	7	2	2	e0+e3	mixed2_common_zeros	32	face_size=32
+deriv_pivot	tb_quadratic_N7	7	2	2	e0+e4	mixed2_common_zeros	32	face_size=32
+deriv_pivot	tb_quadratic_N7	7	2	2	e0+e5	mixed2_common_zeros	32	face_size=32
+deriv_pivot	tb_quadratic_N7	7	2	2	e0+e6	mixed2_common_zeros	0	face_size=32
+deriv_pivot	tb_quadratic_N7	7	2	2	e1+e2	mixed2_common_zeros	32	face_size=32
+deriv_pivot	tb_quadratic_N7	7	2	2	e1+e3	mixed2_common_zeros	32	face_size=32
+deriv_pivot	tb_quadratic_N7	7	2	2	e1+e4	mixed2_common_zeros	32	face_size=32
+deriv_pivot	tb_quadratic_N7	7	2	2	e1+e5	mixed2_common_zeros	0	face_size=32
+deriv_pivot	tb_quadratic_N7	7	2	2	e1+e6	mixed2_common_zeros	32	face_size=32
+deriv_pivot	tb_quadratic_N7	7	2	2	e2+e3	mixed2_common_zeros	32	face_size=32
+deriv_pivot	tb_quadratic_N7	7	2	2	e2+e4	mixed2_common_zeros	0	face_size=32
+deriv_pivot	tb_quadratic_N7	7	2	2	e2+e5	mixed2_common_zeros	32	face_size=32
+deriv_pivot	tb_quadratic_N7	7	2	2	e2+e6	mixed2_common_zeros	32	face_size=32
+deriv_pivot	tb_quadratic_N7	7	2	2	e3+e4	mixed2_common_zeros	32	face_size=32
+deriv_pivot	tb_quadratic_N7	7	2	2	e3+e5	mixed2_common_zeros	32	face_size=32
+deriv_pivot	tb_quadratic_N7	7	2	2	e3+e6	mixed2_common_zeros	32	face_size=32
+deriv_pivot	tb_quadratic_N7	7	2	2	e4+e5	mixed2_common_zeros	32	face_size=32
+deriv_pivot	tb_quadratic_N7	7	2	2	e4+e6	mixed2_common_zeros	32	face_size=32
+deriv_pivot	tb_quadratic_N7	7	2	2	e5+e6	mixed2_common_zeros	32	face_size=32
+deriv	tb_quadratic_N7	7	2	2	best_pair	min_mixed2_common_zeros	0	
+block_rank	tb_quadratic_N7	7		2	split_3_4	rank_F	4	
+block_rank	tb_quadratic_N7	7		2	split_3_4	rank_F_on_Zq	8	F zeroed off Z(q)
+block_rank	tb_quadratic_N7	7		2	split_3_4	monomial_rank_cap	7	sum_{j<=deg F} C(L,j)
+discrepancy	tb_quadratic_N7	7		2	Z(q)	F_value_0	1	
+discrepancy	tb_quadratic_N7	7		2	Z(q)	F_value_1	27	
+discrepancy	tb_quadratic_N7	7		2	Z(q)	F_value_2	36	
+discrepancy	tb_quadratic_N7	7		2	Z(q)	bias_abs	31.4802	|Z|=64
+discrepancy	tb_quadratic_N7	7		2	Z(q)	bias_over_Z	0.491877	
+separator	tb_quadratic_N7	7	2			o_F3	3	|Z|=64
+linear_partner	tb_quadratic_N7	7	2	1		exists	0	nodes=60
+witness	tb_quadratic_N7	7	2	2		nonvanishes_on_Z	1	
+gap	tb_quadratic_N7	7	2	2	Z(q)	F_image_nonzero	1,2	monochrome image lets 1+F separate at degree deg F
+gap	tb_quadratic_N7	7	2	2		nu	2	certified
+gap	tb_quadratic_N7	7	2	2		ceil_o_over_2	2	
+gap	tb_quadratic_N7	7	2	2		gap	0	certified
+tb_shape	tb_quadratic	8	2	2	matching	common_zeros	1	1 means OR
+tb_shape	tb_quadratic	8	2	2	matching	represents_OR	1	
+lift	tb_quadratic_N8	8	2	2	H=3q+2F	deg_mod6	2	
+lift	tb_quadratic_N8	8	2	2	H=3q+4F^2	deg_mod6	4	
+lift	tb_quadratic_N8	8	2	2	q_boolean_lift	deg_Z	8	degree of the 0-1 function of q over Z
+lift	tb_quadratic_N8	8	2	2		common_zeros	1	
+lift	tb_quadratic_N8	8	2	2		squaring_degree_ratio	4/2	deg(3q+4F^2) versus deg(3q+2F)
+f3_line_sum	tb_quadratic_N8	8		2	xor	mismatches	0	checked=8192
+f3_line_sum	tb_quadratic_N8	8			xor	collapses_to_derivative	1	2a=0 on the boolean cube, so the 3-point sum equals Delta_a
+deriv	tb_quadratic_N8	8	2	2		common_zeros	1	includes origin
+deriv_pivot	tb_quadratic_N8	8	2	2	e0	deriv_common_zeros	64	face_size=128
+deriv_pivot	tb_quadratic_N8	8	2	2	e1	deriv_common_zeros	64	face_size=128
+deriv_pivot	tb_quadratic_N8	8	2	2	e2	deriv_common_zeros	64	face_size=128
+deriv_pivot	tb_quadratic_N8	8	2	2	e3	deriv_common_zeros	64	face_size=128
+deriv_pivot	tb_quadratic_N8	8	2	2	e4	deriv_common_zeros	64	face_size=128
+deriv_pivot	tb_quadratic_N8	8	2	2	e5	deriv_common_zeros	64	face_size=128
+deriv_pivot	tb_quadratic_N8	8	2	2	e6	deriv_common_zeros	64	face_size=128
+deriv_pivot	tb_quadratic_N8	8	2	2	e7	deriv_common_zeros	64	face_size=128
+deriv	tb_quadratic_N8	8	2	2	best_coordinate	min_deriv_common_zeros	64	
+deriv	tb_quadratic_N8	8	2	2	worst_coordinate	max_deriv_common_zeros	64	
+deriv_pivot	tb_quadratic_N8	8	2	2	e0+e1	mixed2_common_zeros	64	face_size=64
+deriv_pivot	tb_quadratic_N8	8	2	2	e0+e2	mixed2_common_zeros	64	face_size=64
+deriv_pivot	tb_quadratic_N8	8	2	2	e0+e3	mixed2_common_zeros	64	face_size=64
+deriv_pivot	tb_quadratic_N8	8	2	2	e0+e4	mixed2_common_zeros	64	face_size=64
+deriv_pivot	tb_quadratic_N8	8	2	2	e0+e5	mixed2_common_zeros	64	face_size=64
+deriv_pivot	tb_quadratic_N8	8	2	2	e0+e6	mixed2_common_zeros	64	face_size=64
+deriv_pivot	tb_quadratic_N8	8	2	2	e0+e7	mixed2_common_zeros	0	face_size=64
+deriv_pivot	tb_quadratic_N8	8	2	2	e1+e2	mixed2_common_zeros	64	face_size=64
+deriv_pivot	tb_quadratic_N8	8	2	2	e1+e3	mixed2_common_zeros	64	face_size=64
+deriv_pivot	tb_quadratic_N8	8	2	2	e1+e4	mixed2_common_zeros	64	face_size=64
+deriv_pivot	tb_quadratic_N8	8	2	2	e1+e5	mixed2_common_zeros	64	face_size=64
+deriv_pivot	tb_quadratic_N8	8	2	2	e1+e6	mixed2_common_zeros	0	face_size=64
+deriv_pivot	tb_quadratic_N8	8	2	2	e1+e7	mixed2_common_zeros	64	face_size=64
+deriv_pivot	tb_quadratic_N8	8	2	2	e2+e3	mixed2_common_zeros	64	face_size=64
+deriv_pivot	tb_quadratic_N8	8	2	2	e2+e4	mixed2_common_zeros	64	face_size=64
+deriv_pivot	tb_quadratic_N8	8	2	2	e2+e5	mixed2_common_zeros	0	face_size=64
+deriv_pivot	tb_quadratic_N8	8	2	2	e2+e6	mixed2_common_zeros	64	face_size=64
+deriv_pivot	tb_quadratic_N8	8	2	2	e2+e7	mixed2_common_zeros	64	face_size=64
+deriv_pivot	tb_quadratic_N8	8	2	2	e3+e4	mixed2_common_zeros	0	face_size=64
+deriv_pivot	tb_quadratic_N8	8	2	2	e3+e5	mixed2_common_zeros	64	face_size=64
+deriv_pivot	tb_quadratic_N8	8	2	2	e3+e6	mixed2_common_zeros	64	face_size=64
+deriv_pivot	tb_quadratic_N8	8	2	2	e3+e7	mixed2_common_zeros	64	face_size=64
+deriv_pivot	tb_quadratic_N8	8	2	2	e4+e5	mixed2_common_zeros	64	face_size=64
+deriv_pivot	tb_quadratic_N8	8	2	2	e4+e6	mixed2_common_zeros	64	face_size=64
+deriv_pivot	tb_quadratic_N8	8	2	2	e4+e7	mixed2_common_zeros	64	face_size=64
+deriv_pivot	tb_quadratic_N8	8	2	2	e5+e6	mixed2_common_zeros	64	face_size=64
+deriv_pivot	tb_quadratic_N8	8	2	2	e5+e7	mixed2_common_zeros	64	face_size=64
+deriv_pivot	tb_quadratic_N8	8	2	2	e6+e7	mixed2_common_zeros	64	face_size=64
+deriv	tb_quadratic_N8	8	2	2	best_pair	min_mixed2_common_zeros	0	
+block_rank	tb_quadratic_N8	8		2	split_4_4	rank_F	5	
+block_rank	tb_quadratic_N8	8		2	split_4_4	rank_F_on_Zq	10	F zeroed off Z(q)
+block_rank	tb_quadratic_N8	8		2	split_4_4	monomial_rank_cap	11	sum_{j<=deg F} C(L,j)
+discrepancy	tb_quadratic_N8	8		2	Z(q)	F_value_0	1	
+discrepancy	tb_quadratic_N8	8		2	Z(q)	F_value_1	81	
+discrepancy	tb_quadratic_N8	8		2	Z(q)	F_value_2	54	
+discrepancy	tb_quadratic_N8	8		2	Z(q)	bias_abs	70.4911	|Z|=136
+discrepancy	tb_quadratic_N8	8		2	Z(q)	bias_over_Z	0.518317	
+separator	tb_quadratic_N8	8	2			o_F3	4	|Z|=136
+linear_partner	tb_quadratic_N8	8	2	1		exists	0	nodes=60
+witness	tb_quadratic_N8	8	2	2		nonvanishes_on_Z	1	
+gap	tb_quadratic_N8	8	2	2	Z(q)	F_image_nonzero	1,2	monochrome image lets 1+F separate at degree deg F
+gap	tb_quadratic_N8	8	2	2		nu	2	certified
+gap	tb_quadratic_N8	8	2	2		ceil_o_over_2	2	
+gap	tb_quadratic_N8	8	2	2		gap	0	certified
+tb_shape	tb_quadratic	9	2	2	matching	common_zeros	1	1 means OR
+tb_shape	tb_quadratic	9	2	2	matching	represents_OR	1	
+lift	tb_quadratic_N9	9	2	2	H=3q+2F	deg_mod6	2	
+lift	tb_quadratic_N9	9	2	2	H=3q+4F^2	deg_mod6	4	
+lift	tb_quadratic_N9	9	2	2	q_boolean_lift	deg_Z	9	degree of the 0-1 function of q over Z
+lift	tb_quadratic_N9	9	2	2		common_zeros	1	
+lift	tb_quadratic_N9	9	2	2		squaring_degree_ratio	4/2	deg(3q+4F^2) versus deg(3q+2F)
+f3_line_sum	tb_quadratic_N9	9		2	xor	mismatches	0	checked=16384
+f3_line_sum	tb_quadratic_N9	9			xor	collapses_to_derivative	1	2a=0 on the boolean cube, so the 3-point sum equals Delta_a
+deriv	tb_quadratic_N9	9	2	2		common_zeros	1	includes origin
+deriv_pivot	tb_quadratic_N9	9	2	2	e0	deriv_common_zeros	128	face_size=256
+deriv_pivot	tb_quadratic_N9	9	2	2	e1	deriv_common_zeros	128	face_size=256
+deriv_pivot	tb_quadratic_N9	9	2	2	e2	deriv_common_zeros	128	face_size=256
+deriv_pivot	tb_quadratic_N9	9	2	2	e3	deriv_common_zeros	128	face_size=256
+deriv_pivot	tb_quadratic_N9	9	2	2	e4	deriv_common_zeros	0	face_size=256
+deriv_pivot	tb_quadratic_N9	9	2	2	e5	deriv_common_zeros	128	face_size=256
+deriv_pivot	tb_quadratic_N9	9	2	2	e6	deriv_common_zeros	128	face_size=256
+deriv_pivot	tb_quadratic_N9	9	2	2	e7	deriv_common_zeros	128	face_size=256
+deriv_pivot	tb_quadratic_N9	9	2	2	e8	deriv_common_zeros	128	face_size=256
+deriv	tb_quadratic_N9	9	2	2	best_coordinate	min_deriv_common_zeros	0	
+deriv	tb_quadratic_N9	9	2	2	worst_coordinate	max_deriv_common_zeros	128	
+deriv_pivot	tb_quadratic_N9	9	2	2	e0+e1	mixed2_common_zeros	128	face_size=128
+deriv_pivot	tb_quadratic_N9	9	2	2	e0+e2	mixed2_common_zeros	128	face_size=128
+deriv_pivot	tb_quadratic_N9	9	2	2	e0+e3	mixed2_common_zeros	128	face_size=128
+deriv_pivot	tb_quadratic_N9	9	2	2	e0+e4	mixed2_common_zeros	128	face_size=128
+deriv_pivot	tb_quadratic_N9	9	2	2	e0+e5	mixed2_common_zeros	128	face_size=128
+deriv_pivot	tb_quadratic_N9	9	2	2	e0+e6	mixed2_common_zeros	128	face_size=128
+deriv_pivot	tb_quadratic_N9	9	2	2	e0+e7	mixed2_common_zeros	128	face_size=128
+deriv_pivot	tb_quadratic_N9	9	2	2	e0+e8	mixed2_common_zeros	0	face_size=128
+deriv_pivot	tb_quadratic_N9	9	2	2	e1+e2	mixed2_common_zeros	128	face_size=128
+deriv_pivot	tb_quadratic_N9	9	2	2	e1+e3	mixed2_common_zeros	128	face_size=128
+deriv_pivot	tb_quadratic_N9	9	2	2	e1+e4	mixed2_common_zeros	128	face_size=128
+deriv_pivot	tb_quadratic_N9	9	2	2	e1+e5	mixed2_common_zeros	128	face_size=128
+deriv_pivot	tb_quadratic_N9	9	2	2	e1+e6	mixed2_common_zeros	128	face_size=128
+deriv_pivot	tb_quadratic_N9	9	2	2	e1+e7	mixed2_common_zeros	0	face_size=128
+deriv_pivot	tb_quadratic_N9	9	2	2	e1+e8	mixed2_common_zeros	128	face_size=128
+deriv_pivot	tb_quadratic_N9	9	2	2	e2+e3	mixed2_common_zeros	128	face_size=128
+deriv_pivot	tb_quadratic_N9	9	2	2	e2+e4	mixed2_common_zeros	128	face_size=128
+deriv_pivot	tb_quadratic_N9	9	2	2	e2+e5	mixed2_common_zeros	128	face_size=128
+deriv_pivot	tb_quadratic_N9	9	2	2	e2+e6	mixed2_common_zeros	0	face_size=128
+deriv_pivot	tb_quadratic_N9	9	2	2	e2+e7	mixed2_common_zeros	128	face_size=128
+deriv_pivot	tb_quadratic_N9	9	2	2	e2+e8	mixed2_common_zeros	128	face_size=128
+deriv_pivot	tb_quadratic_N9	9	2	2	e3+e4	mixed2_common_zeros	128	face_size=128
+deriv_pivot	tb_quadratic_N9	9	2	2	e3+e5	mixed2_common_zeros	0	face_size=128
+deriv_pivot	tb_quadratic_N9	9	2	2	e3+e6	mixed2_common_zeros	128	face_size=128
+deriv_pivot	tb_quadratic_N9	9	2	2	e3+e7	mixed2_common_zeros	128	face_size=128
+deriv_pivot	tb_quadratic_N9	9	2	2	e3+e8	mixed2_common_zeros	128	face_size=128
+deriv_pivot	tb_quadratic_N9	9	2	2	e4+e5	mixed2_common_zeros	128	face_size=128
+deriv_pivot	tb_quadratic_N9	9	2	2	e4+e6	mixed2_common_zeros	128	face_size=128
+deriv_pivot	tb_quadratic_N9	9	2	2	e4+e7	mixed2_common_zeros	128	face_size=128
+deriv_pivot	tb_quadratic_N9	9	2	2	e4+e8	mixed2_common_zeros	128	face_size=128
+deriv_pivot	tb_quadratic_N9	9	2	2	e5+e6	mixed2_common_zeros	128	face_size=128
+deriv_pivot	tb_quadratic_N9	9	2	2	e5+e7	mixed2_common_zeros	128	face_size=128
+deriv_pivot	tb_quadratic_N9	9	2	2	e5+e8	mixed2_common_zeros	128	face_size=128
+deriv_pivot	tb_quadratic_N9	9	2	2	e6+e7	mixed2_common_zeros	128	face_size=128
+deriv_pivot	tb_quadratic_N9	9	2	2	e6+e8	mixed2_common_zeros	128	face_size=128
+deriv_pivot	tb_quadratic_N9	9	2	2	e7+e8	mixed2_common_zeros	128	face_size=128
+deriv	tb_quadratic_N9	9	2	2	best_pair	min_mixed2_common_zeros	0	
+block_rank	tb_quadratic_N9	9		2	split_4_5	rank_F	5	
+block_rank	tb_quadratic_N9	9		2	split_4_5	rank_F_on_Zq	16	F zeroed off Z(q)
+block_rank	tb_quadratic_N9	9		2	split_4_5	monomial_rank_cap	11	sum_{j<=deg F} C(L,j)
+discrepancy	tb_quadratic_N9	9		2	Z(q)	F_value_0	1	
+discrepancy	tb_quadratic_N9	9		2	Z(q)	F_value_1	189	
+discrepancy	tb_quadratic_N9	9		2	Z(q)	F_value_2	66	
+discrepancy	tb_quadratic_N9	9		2	Z(q)	bias_abs	165.3753	|Z|=256
+discrepancy	tb_quadratic_N9	9		2	Z(q)	bias_over_Z	0.645997	
+separator	tb_quadratic_N9	9	2			o_F3	4	|Z|=256
+linear_partner	tb_quadratic_N9	9	2	1		exists	0	nodes=66
+witness	tb_quadratic_N9	9	2	2		nonvanishes_on_Z	1	
+gap	tb_quadratic_N9	9	2	2	Z(q)	F_image_nonzero	1,2	monochrome image lets 1+F separate at degree deg F
+gap	tb_quadratic_N9	9	2	2		nu	2	certified
+gap	tb_quadratic_N9	9	2	2		ceil_o_over_2	2	
+gap	tb_quadratic_N9	9	2	2		gap	0	certified
+tb_shape	tb_quadratic	10	2	2	matching	common_zeros	1	1 means OR
+tb_shape	tb_quadratic	10	2	2	matching	represents_OR	1	
+lift	tb_quadratic_N10	10	2	2	H=3q+2F	deg_mod6	2	
+lift	tb_quadratic_N10	10	2	2	H=3q+4F^2	deg_mod6	4	
+lift	tb_quadratic_N10	10	2	2	q_boolean_lift	deg_Z	10	degree of the 0-1 function of q over Z
+lift	tb_quadratic_N10	10	2	2		common_zeros	1	
+lift	tb_quadratic_N10	10	2	2		squaring_degree_ratio	4/2	deg(3q+4F^2) versus deg(3q+2F)
+f3_line_sum	tb_quadratic_N10	10		2	xor	mismatches	0	checked=32768
+f3_line_sum	tb_quadratic_N10	10			xor	collapses_to_derivative	1	2a=0 on the boolean cube, so the 3-point sum equals Delta_a
+deriv	tb_quadratic_N10	10	2	2		common_zeros	1	includes origin
+deriv_pivot	tb_quadratic_N10	10	2	2	e0	deriv_common_zeros	256	face_size=512
+deriv_pivot	tb_quadratic_N10	10	2	2	e1	deriv_common_zeros	256	face_size=512
+deriv_pivot	tb_quadratic_N10	10	2	2	e2	deriv_common_zeros	256	face_size=512
+deriv_pivot	tb_quadratic_N10	10	2	2	e3	deriv_common_zeros	256	face_size=512
+deriv_pivot	tb_quadratic_N10	10	2	2	e4	deriv_common_zeros	256	face_size=512
+deriv_pivot	tb_quadratic_N10	10	2	2	e5	deriv_common_zeros	256	face_size=512
+deriv_pivot	tb_quadratic_N10	10	2	2	e6	deriv_common_zeros	256	face_size=512
+deriv_pivot	tb_quadratic_N10	10	2	2	e7	deriv_common_zeros	256	face_size=512
+deriv_pivot	tb_quadratic_N10	10	2	2	e8	deriv_common_zeros	256	face_size=512
+deriv_pivot	tb_quadratic_N10	10	2	2	e9	deriv_common_zeros	256	face_size=512
+deriv	tb_quadratic_N10	10	2	2	best_coordinate	min_deriv_common_zeros	256	
+deriv	tb_quadratic_N10	10	2	2	worst_coordinate	max_deriv_common_zeros	256	
+deriv_pivot	tb_quadratic_N10	10	2	2	e7+e9	mixed2_common_zeros	256	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e0+e6	mixed2_common_zeros	256	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e0+e9	mixed2_common_zeros	0	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e0+e2	mixed2_common_zeros	256	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e0+e8	mixed2_common_zeros	256	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e5+e8	mixed2_common_zeros	256	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e3+e8	mixed2_common_zeros	256	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e5+e6	mixed2_common_zeros	256	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e6+e9	mixed2_common_zeros	256	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e0+e5	mixed2_common_zeros	256	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e4+e8	mixed2_common_zeros	256	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e1+e5	mixed2_common_zeros	256	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e1+e9	mixed2_common_zeros	256	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e5+e9	mixed2_common_zeros	256	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e3+e6	mixed2_common_zeros	0	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e6+e8	mixed2_common_zeros	256	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e2+e6	mixed2_common_zeros	256	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e1+e6	mixed2_common_zeros	256	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e0+e3	mixed2_common_zeros	256	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e3+e4	mixed2_common_zeros	256	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e7+e8	mixed2_common_zeros	256	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e1+e8	mixed2_common_zeros	0	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e0+e1	mixed2_common_zeros	256	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e2+e7	mixed2_common_zeros	0	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e0+e7	mixed2_common_zeros	256	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e2+e5	mixed2_common_zeros	256	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e2+e3	mixed2_common_zeros	256	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e1+e4	mixed2_common_zeros	256	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e4+e6	mixed2_common_zeros	256	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e4+e7	mixed2_common_zeros	256	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e1+e2	mixed2_common_zeros	256	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e4+e9	mixed2_common_zeros	256	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e4+e5	mixed2_common_zeros	0	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e1+e7	mixed2_common_zeros	256	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e5+e7	mixed2_common_zeros	256	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e2+e8	mixed2_common_zeros	256	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e2+e9	mixed2_common_zeros	256	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e3+e7	mixed2_common_zeros	256	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e8+e9	mixed2_common_zeros	256	face_size=256
+deriv_pivot	tb_quadratic_N10	10	2	2	e0+e4	mixed2_common_zeros	256	face_size=256
+deriv	tb_quadratic_N10	10	2	2	best_pair	min_mixed2_common_zeros	0	
+block_rank	tb_quadratic_N10	10		2	split_5_5	rank_F	6	
+block_rank	tb_quadratic_N10	10		2	split_5_5	rank_F_on_Zq	26	F zeroed off Z(q)
+block_rank	tb_quadratic_N10	10		2	split_5_5	monomial_rank_cap	16	sum_{j<=deg F} C(L,j)
+discrepancy	tb_quadratic_N10	10		2	Z(q)	F_value_0	1	
+discrepancy	tb_quadratic_N10	10		2	Z(q)	F_value_1	405	
+discrepancy	tb_quadratic_N10	10		2	Z(q)	F_value_2	90	
+discrepancy	tb_quadratic_N10	10		2	Z(q)	bias_abs	367.6697	|Z|=496
+discrepancy	tb_quadratic_N10	10		2	Z(q)	bias_over_Z	0.741270	
+separator	tb_quadratic_N10	10	2			o_F3	4	|Z|=496
+linear_partner	tb_quadratic_N10	10	2	1		exists	0	nodes=66
+witness	tb_quadratic_N10	10	2	2		nonvanishes_on_Z	1	
+gap	tb_quadratic_N10	10	2	2	Z(q)	F_image_nonzero	1,2	monochrome image lets 1+F separate at degree deg F
+gap	tb_quadratic_N10	10	2	2		nu	2	certified
+gap	tb_quadratic_N10	10	2	2		ceil_o_over_2	2	
+gap	tb_quadratic_N10	10	2	2		gap	0	certified
+tb_shape	tb_quadratic	11	2	2	matching	common_zeros	244	1 means OR
+tb_shape	tb_quadratic	11	2	2	matching	represents_OR	0	
+tb_shape	tb_quadratic	12	2	2	matching	common_zeros	730	1 means OR
+tb_shape	tb_quadratic	12	2	2	matching	represents_OR	0	
+tb_shape	tb_quadratic	13	2	2	matching	common_zeros	2188	1 means OR
+tb_shape	tb_quadratic	13	2	2	matching	represents_OR	0	
+tb_shape	tb_quadratic	14	2	2	matching	common_zeros	5104	1 means OR
+tb_shape	tb_quadratic	14	2	2	matching	represents_OR	0	
+tb_shape	tb_quadratic	15	2	2	matching	common_zeros	10207	1 means OR
+tb_shape	tb_quadratic	15	2	2	matching	represents_OR	0	
+tb_shape	tb_quadratic	16	2	2	matching	common_zeros	20413	1 means OR
+tb_shape	tb_quadratic	16	2	2	matching	represents_OR	0	
+anneal_deg2	quadratic_search	8	2	2		best_common_zeros	1	seconds=0.0 steps_cap=4000
+lift	anneal_deg2_N8	8	2	2	H=3q+2F	deg_mod6	2	
+lift	anneal_deg2_N8	8	2	2	H=3q+4F^2	deg_mod6	4	
+lift	anneal_deg2_N8	8	2	2	q_boolean_lift	deg_Z	8	degree of the 0-1 function of q over Z
+lift	anneal_deg2_N8	8	2	2		common_zeros	1	
+lift	anneal_deg2_N8	8	2	2		squaring_degree_ratio	4/2	deg(3q+4F^2) versus deg(3q+2F)
+block_rank	anneal_deg2_N8	8		2	split_4_4	rank_F	5	
+block_rank	anneal_deg2_N8	8		2	split_4_4	rank_F_on_Zq	10	F zeroed off Z(q)
+block_rank	anneal_deg2_N8	8		2	split_4_4	monomial_rank_cap	11	sum_{j<=deg F} C(L,j)
+discrepancy	anneal_deg2_N8	8		2	Z(q)	F_value_0	1	
+discrepancy	anneal_deg2_N8	8		2	Z(q)	F_value_1	81	
+discrepancy	anneal_deg2_N8	8		2	Z(q)	F_value_2	54	
+discrepancy	anneal_deg2_N8	8		2	Z(q)	bias_abs	70.4911	|Z|=136
+discrepancy	anneal_deg2_N8	8		2	Z(q)	bias_over_Z	0.518317	
+separator	anneal_deg2_N8	8	2			o_F3	gt:3	|Z|=136
+linear_partner	anneal_deg2_N8	8	2	1		exists	0	nodes=60
+witness	anneal_deg2_N8	8	2	2		nonvanishes_on_Z	1	
+gap	anneal_deg2_N8	8	2	2	Z(q)	F_image_nonzero	1,2	monochrome image lets 1+F separate at degree deg F
+gap	anneal_deg2_N8	8	2	2		status	incomplete	separator cap or bad witness
+anneal_deg2	quadratic_search	10	2	2		best_common_zeros	1	seconds=0.0 steps_cap=3000
+lift	anneal_deg2_N10	10	2	2	H=3q+2F	deg_mod6	2	
+lift	anneal_deg2_N10	10	2	2	H=3q+4F^2	deg_mod6	4	
+lift	anneal_deg2_N10	10	2	2	q_boolean_lift	deg_Z	10	degree of the 0-1 function of q over Z
+lift	anneal_deg2_N10	10	2	2		common_zeros	1	
+lift	anneal_deg2_N10	10	2	2		squaring_degree_ratio	4/2	deg(3q+4F^2) versus deg(3q+2F)
+block_rank	anneal_deg2_N10	10		2	split_5_5	rank_F	6	
+block_rank	anneal_deg2_N10	10		2	split_5_5	rank_F_on_Zq	26	F zeroed off Z(q)
+block_rank	anneal_deg2_N10	10		2	split_5_5	monomial_rank_cap	16	sum_{j<=deg F} C(L,j)
+discrepancy	anneal_deg2_N10	10		2	Z(q)	F_value_0	1	
+discrepancy	anneal_deg2_N10	10		2	Z(q)	F_value_1	405	
+discrepancy	anneal_deg2_N10	10		2	Z(q)	F_value_2	90	
+discrepancy	anneal_deg2_N10	10		2	Z(q)	bias_abs	367.6697	|Z|=496
+discrepancy	anneal_deg2_N10	10		2	Z(q)	bias_over_Z	0.741270	
+separator	anneal_deg2_N10	10	2			o_F3	gt:3	|Z|=496
+linear_partner	anneal_deg2_N10	10	2	1		exists	0	nodes=66
+witness	anneal_deg2_N10	10	2	2		nonvanishes_on_Z	1	
+gap	anneal_deg2_N10	10	2	2	Z(q)	F_image_nonzero	1,2	monochrome image lets 1+F separate at degree deg F
+gap	anneal_deg2_N10	10	2	2		status	incomplete	separator cap or bad witness
+anneal_deg2	quadratic_search	11	2	2		best_common_zeros	104	seconds=3.6 steps_cap=8000
+anneal_deg2	quadratic_search	12	2	2		best_common_zeros	28	seconds=3.2 steps_cap=4000
+lift	linear_x0_N8	8	1	5	H=3q+2F	deg_mod6	5	
+lift	linear_x0_N8	8	1	5	H=3q+4F^2	deg_mod6	8	
+lift	linear_x0_N8	8	1	5	q_boolean_lift	deg_Z	1	degree of the 0-1 function of q over Z
+lift	linear_x0_N8	8	1	5		common_zeros	1	
+lift	linear_x0_N8	8	1	5		squaring_degree_ratio	8/5	deg(3q+4F^2) versus deg(3q+2F)
+f3_line_sum	linear_x0_N8	8		5	xor	mismatches	0	checked=8192
+f3_line_sum	linear_x0_N8	8			xor	collapses_to_derivative	1	2a=0 on the boolean cube, so the 3-point sum equals Delta_a
+deriv	linear_x0_N8	8	1	5		common_zeros	1	includes origin
+deriv_pivot	linear_x0_N8	8	1	5	e0	deriv_common_zeros	0	face_size=128
+deriv_pivot	linear_x0_N8	8	1	5	e1	deriv_common_zeros	120	face_size=128
+deriv_pivot	linear_x0_N8	8	1	5	e2	deriv_common_zeros	120	face_size=128
+deriv_pivot	linear_x0_N8	8	1	5	e3	deriv_common_zeros	120	face_size=128
+deriv_pivot	linear_x0_N8	8	1	5	e4	deriv_common_zeros	120	face_size=128
+deriv_pivot	linear_x0_N8	8	1	5	e5	deriv_common_zeros	112	face_size=128
+deriv_pivot	linear_x0_N8	8	1	5	e6	deriv_common_zeros	112	face_size=128
+deriv_pivot	linear_x0_N8	8	1	5	e7	deriv_common_zeros	112	face_size=128
+deriv	linear_x0_N8	8	1	5	best_coordinate	min_deriv_common_zeros	0	
+deriv	linear_x0_N8	8	1	5	worst_coordinate	max_deriv_common_zeros	120	
+deriv_pivot	linear_x0_N8	8	1	5	e0+e1	mixed2_common_zeros	56	face_size=64
+deriv_pivot	linear_x0_N8	8	1	5	e0+e2	mixed2_common_zeros	56	face_size=64
+deriv_pivot	linear_x0_N8	8	1	5	e0+e3	mixed2_common_zeros	56	face_size=64
+deriv_pivot	linear_x0_N8	8	1	5	e0+e4	mixed2_common_zeros	56	face_size=64
+deriv_pivot	linear_x0_N8	8	1	5	e0+e5	mixed2_common_zeros	48	face_size=64
+deriv_pivot	linear_x0_N8	8	1	5	e0+e6	mixed2_common_zeros	48	face_size=64
+deriv_pivot	linear_x0_N8	8	1	5	e0+e7	mixed2_common_zeros	48	face_size=64
+deriv_pivot	linear_x0_N8	8	1	5	e1+e2	mixed2_common_zeros	56	face_size=64
+deriv_pivot	linear_x0_N8	8	1	5	e1+e3	mixed2_common_zeros	56	face_size=64
+deriv_pivot	linear_x0_N8	8	1	5	e1+e4	mixed2_common_zeros	56	face_size=64
+deriv_pivot	linear_x0_N8	8	1	5	e1+e5	mixed2_common_zeros	64	face_size=64
+deriv_pivot	linear_x0_N8	8	1	5	e1+e6	mixed2_common_zeros	64	face_size=64
+deriv_pivot	linear_x0_N8	8	1	5	e1+e7	mixed2_common_zeros	64	face_size=64
+deriv_pivot	linear_x0_N8	8	1	5	e2+e3	mixed2_common_zeros	56	face_size=64
+deriv_pivot	linear_x0_N8	8	1	5	e2+e4	mixed2_common_zeros	56	face_size=64
+deriv_pivot	linear_x0_N8	8	1	5	e2+e5	mixed2_common_zeros	64	face_size=64
+deriv_pivot	linear_x0_N8	8	1	5	e2+e6	mixed2_common_zeros	64	face_size=64
+deriv_pivot	linear_x0_N8	8	1	5	e2+e7	mixed2_common_zeros	64	face_size=64
+deriv_pivot	linear_x0_N8	8	1	5	e3+e4	mixed2_common_zeros	56	face_size=64
+deriv_pivot	linear_x0_N8	8	1	5	e3+e5	mixed2_common_zeros	64	face_size=64
+deriv_pivot	linear_x0_N8	8	1	5	e3+e6	mixed2_common_zeros	64	face_size=64
+deriv_pivot	linear_x0_N8	8	1	5	e3+e7	mixed2_common_zeros	64	face_size=64
+deriv_pivot	linear_x0_N8	8	1	5	e4+e5	mixed2_common_zeros	64	face_size=64
+deriv_pivot	linear_x0_N8	8	1	5	e4+e6	mixed2_common_zeros	64	face_size=64
+deriv_pivot	linear_x0_N8	8	1	5	e4+e7	mixed2_common_zeros	64	face_size=64
+deriv_pivot	linear_x0_N8	8	1	5	e5+e6	mixed2_common_zeros	48	face_size=64
+deriv_pivot	linear_x0_N8	8	1	5	e5+e7	mixed2_common_zeros	48	face_size=64
+deriv_pivot	linear_x0_N8	8	1	5	e6+e7	mixed2_common_zeros	48	face_size=64
+deriv	linear_x0_N8	8	1	5	best_pair	min_mixed2_common_zeros	48	
+block_rank	linear_x0_N8	8		5	split_4_4	rank_F	2	
+block_rank	linear_x0_N8	8		5	split_4_4	rank_F_on_Zq	2	F zeroed off Z(q)
+block_rank	linear_x0_N8	8		5	split_4_4	monomial_rank_cap	16	sum_{j<=deg F} C(L,j)
+discrepancy	linear_x0_N8	8		5	Z(q)	F_value_0	1	
+discrepancy	linear_x0_N8	8		5	Z(q)	F_value_1	22	
+discrepancy	linear_x0_N8	8		5	Z(q)	F_value_2	105	
+discrepancy	linear_x0_N8	8		5	Z(q)	bias_abs	95.2523	|Z|=128
+discrepancy	linear_x0_N8	8		5	Z(q)	bias_over_Z	0.744159	
+separator	linear_x0_N8	8	1			o_F3	gt:6	|Z|=128
+linear_partner	linear_x0_N8	8	1	1		exists	0	nodes=48
+witness	linear_x0_N8	8	1	5		nonvanishes_on_Z	1	
+gap	linear_x0_N8	8	1	5	Z(q)	F_image_nonzero	1,2	monochrome image lets 1+F separate at degree deg F
+gap	linear_x0_N8	8	1	5		status	incomplete	separator cap or bad witness
+separator	parity	8	1			o_F3_capped	gt:2	|Z|=128
+family	symplectic	8	2			Z_card	136	
+separator	symplectic	8	2			o_F3_capped	gt	cap=3
+linear_partner	symplectic	8	2	1		exists	0	nodes=33
+random_quad	rq0	8	2			Z_card	136	
+random_quad	rq0	8	2			o_le_2	0	o=>2
+random_quad	rq0	8	2			linear_partner	0	nodes=111
+random_quad	rq1	8	2			Z_card	136	
+random_quad	rq1	8	2			o_le_2	0	o=>2
+random_quad	rq1	8	2			linear_partner	0	nodes=66
+random_quad	rq2	8	2			Z_card	112	
+random_quad	rq2	8	2			o_le_2	0	o=>2
+random_quad	rq2	8	2			linear_partner	0	nodes=84
+random_quad	rq3	8	2			Z_card	136	
+random_quad	rq3	8	2			o_le_2	0	o=>2
+random_quad	rq3	8	2			linear_partner	0	nodes=60
+random_quad	rq4	8	2			Z_card	120	
+random_quad	rq4	8	2			o_le_2	0	o=>2
+random_quad	rq4	8	2			linear_partner	0	nodes=57
+random_quad	rq5	8	2			Z_card	136	
+random_quad	rq5	8	2			o_le_2	0	o=>2
+random_quad	rq5	8	2			linear_partner	0	nodes=60
+lift	linear_x0_N10	10	1	9	H=3q+2F	deg_mod6	9	
+lift	linear_x0_N10	10	1	9	H=3q+4F^2	deg_mod6	10	
+lift	linear_x0_N10	10	1	9	q_boolean_lift	deg_Z	1	degree of the 0-1 function of q over Z
+lift	linear_x0_N10	10	1	9		common_zeros	1	
+lift	linear_x0_N10	10	1	9		squaring_degree_ratio	10/9	deg(3q+4F^2) versus deg(3q+2F)
+f3_line_sum	linear_x0_N10	10		9	xor	mismatches	0	checked=32768
+f3_line_sum	linear_x0_N10	10			xor	collapses_to_derivative	1	2a=0 on the boolean cube, so the 3-point sum equals Delta_a
+deriv	linear_x0_N10	10	1	9		common_zeros	1	includes origin
+deriv_pivot	linear_x0_N10	10	1	9	e0	deriv_common_zeros	0	face_size=512
+deriv_pivot	linear_x0_N10	10	1	9	e1	deriv_common_zeros	510	face_size=512
+deriv_pivot	linear_x0_N10	10	1	9	e2	deriv_common_zeros	510	face_size=512
+deriv_pivot	linear_x0_N10	10	1	9	e3	deriv_common_zeros	510	face_size=512
+deriv_pivot	linear_x0_N10	10	1	9	e4	deriv_common_zeros	510	face_size=512
+deriv_pivot	linear_x0_N10	10	1	9	e5	deriv_common_zeros	510	face_size=512
+deriv_pivot	linear_x0_N10	10	1	9	e6	deriv_common_zeros	510	face_size=512
+deriv_pivot	linear_x0_N10	10	1	9	e7	deriv_common_zeros	510	face_size=512
+deriv_pivot	linear_x0_N10	10	1	9	e8	deriv_common_zeros	510	face_size=512
+deriv_pivot	linear_x0_N10	10	1	9	e9	deriv_common_zeros	256	face_size=512
+deriv	linear_x0_N10	10	1	9	best_coordinate	min_deriv_common_zeros	0	
+deriv	linear_x0_N10	10	1	9	worst_coordinate	max_deriv_common_zeros	510	
+deriv_pivot	linear_x0_N10	10	1	9	e7+e9	mixed2_common_zeros	256	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e0+e6	mixed2_common_zeros	254	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e0+e9	mixed2_common_zeros	0	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e0+e2	mixed2_common_zeros	254	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e0+e8	mixed2_common_zeros	254	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e5+e8	mixed2_common_zeros	254	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e3+e8	mixed2_common_zeros	254	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e5+e6	mixed2_common_zeros	254	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e6+e9	mixed2_common_zeros	256	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e0+e5	mixed2_common_zeros	254	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e4+e8	mixed2_common_zeros	254	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e1+e5	mixed2_common_zeros	254	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e1+e9	mixed2_common_zeros	256	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e5+e9	mixed2_common_zeros	256	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e3+e6	mixed2_common_zeros	254	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e6+e8	mixed2_common_zeros	254	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e2+e6	mixed2_common_zeros	254	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e1+e6	mixed2_common_zeros	254	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e0+e3	mixed2_common_zeros	254	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e3+e4	mixed2_common_zeros	254	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e7+e8	mixed2_common_zeros	254	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e1+e8	mixed2_common_zeros	254	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e0+e1	mixed2_common_zeros	254	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e2+e7	mixed2_common_zeros	254	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e0+e7	mixed2_common_zeros	254	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e2+e5	mixed2_common_zeros	254	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e2+e3	mixed2_common_zeros	254	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e1+e4	mixed2_common_zeros	254	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e4+e6	mixed2_common_zeros	254	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e4+e7	mixed2_common_zeros	254	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e1+e2	mixed2_common_zeros	254	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e4+e9	mixed2_common_zeros	256	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e4+e5	mixed2_common_zeros	254	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e1+e7	mixed2_common_zeros	254	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e5+e7	mixed2_common_zeros	254	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e2+e8	mixed2_common_zeros	254	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e2+e9	mixed2_common_zeros	256	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e3+e7	mixed2_common_zeros	254	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e8+e9	mixed2_common_zeros	256	face_size=256
+deriv_pivot	linear_x0_N10	10	1	9	e0+e4	mixed2_common_zeros	254	face_size=256
+deriv	linear_x0_N10	10	1	9	best_pair	min_mixed2_common_zeros	0	
+block_rank	linear_x0_N10	10		9	split_5_5	rank_F	2	
+block_rank	linear_x0_N10	10		9	split_5_5	rank_F_on_Zq	2	F zeroed off Z(q)
+block_rank	linear_x0_N10	10		9	split_5_5	monomial_rank_cap	32	sum_{j<=deg F} C(L,j)
+discrepancy	linear_x0_N10	10		9	Z(q)	F_value_0	1	
+discrepancy	linear_x0_N10	10		9	Z(q)	F_value_1	256	
+discrepancy	linear_x0_N10	10		9	Z(q)	F_value_2	255	
+discrepancy	linear_x0_N10	10		9	Z(q)	bias_abs	254.5015	|Z|=512
+discrepancy	linear_x0_N10	10		9	Z(q)	bias_over_Z	0.497073	
+separator	linear_x0_N10	10	1			o_F3	gt:6	|Z|=512
+linear_partner	linear_x0_N10	10	1	1		exists	0	nodes=48
+witness	linear_x0_N10	10	1	9		nonvanishes_on_Z	1	
+gap	linear_x0_N10	10	1	9	Z(q)	F_image_nonzero	1,2	monochrome image lets 1+F separate at degree deg F
+gap	linear_x0_N10	10	1	9		status	incomplete	separator cap or bad witness
+separator	parity	10	1			o_F3_capped	gt:2	|Z|=512
+family	symplectic	10	2			Z_card	528	
+separator	symplectic	10	2			o_F3_capped	gt	cap=3
+linear_partner	symplectic	10	2	1		exists	0	nodes=33
+random_quad	rq0	10	2			Z_card	480	
+random_quad	rq0	10	2			o_le_2	0	o=>2
+random_quad	rq0	10	2			linear_partner	0	nodes=60
+random_quad	rq1	10	2			Z_card	512	
+random_quad	rq1	10	2			o_le_2	0	o=>2
+random_quad	rq1	10	2			linear_partner	0	nodes=51
+random_quad	rq2	10	2			Z_card	512	
+random_quad	rq2	10	2			o_le_2	0	o=>2
+random_quad	rq2	10	2			linear_partner	0	nodes=54
+random_quad	rq3	10	2			Z_card	544	
+random_quad	rq3	10	2			o_le_2	0	o=>2
+random_quad	rq3	10	2			linear_partner	0	nodes=33
+random_quad	rq4	10	2			Z_card	512	
+random_quad	rq4	10	2			o_le_2	0	o=>2
+random_quad	rq4	10	2			linear_partner	0	nodes=27
+random_quad	rq5	10	2			Z_card	496	
+random_quad	rq5	10	2			o_le_2	0	o=>2
+random_quad	rq5	10	2			linear_partner	0	nodes=81
+lift	linear_x0_N12	12	1	9	H=3q+2F	deg_mod6	9	
+lift	linear_x0_N12	12	1	9	H=3q+4F^2	deg_mod6	12	
+lift	linear_x0_N12	12	1	9	q_boolean_lift	deg_Z	1	degree of the 0-1 function of q over Z
+lift	linear_x0_N12	12	1	9		common_zeros	1	
+lift	linear_x0_N12	12	1	9		squaring_degree_ratio	12/9	deg(3q+4F^2) versus deg(3q+2F)
+block_rank	linear_x0_N12	12		9	split_6_6	rank_F	2	
+block_rank	linear_x0_N12	12		9	split_6_6	rank_F_on_Zq	2	F zeroed off Z(q)
+block_rank	linear_x0_N12	12		9	split_6_6	monomial_rank_cap	64	sum_{j<=deg F} C(L,j)
+discrepancy	linear_x0_N12	12		9	Z(q)	F_value_0	1	
+discrepancy	linear_x0_N12	12		9	Z(q)	F_value_1	262	
+discrepancy	linear_x0_N12	12		9	Z(q)	F_value_2	1785	
+discrepancy	linear_x0_N12	12		9	Z(q)	bias_abs	1668.8778	|Z|=2048
+discrepancy	linear_x0_N12	12		9	Z(q)	bias_over_Z	0.814882	
+separator	linear_x0_N12	12	1			o_F3	gt:6	|Z|=2048
+linear_partner	linear_x0_N12	12	1	1		exists	0	nodes=48
+witness	linear_x0_N12	12	1	9		nonvanishes_on_Z	1	
+gap	linear_x0_N12	12	1	9	Z(q)	F_image_nonzero	1,2	monochrome image lets 1+F separate at degree deg F
+gap	linear_x0_N12	12	1	9		status	incomplete	separator cap or bad witness
+separator	parity	12	1			o_F3_capped	gt:2	|Z|=2048
+family	symplectic	12	2			Z_card	2080	
+separator	symplectic	12	2			o_F3_capped	gt	cap=2
+linear_partner	symplectic	12	2	1		exists	0	nodes=33
+random_quad	rq0	12	2			Z_card	2048	
+random_quad	rq0	12	2			o_le_2	0	o=>2
+random_quad	rq0	12	2			linear_partner	0	nodes=39
+random_quad	rq1	12	2			Z_card	2048	
+random_quad	rq1	12	2			o_le_2	0	o=>2
+random_quad	rq1	12	2			linear_partner	0	nodes=60
+random_quad	rq2	12	2			Z_card	2016	
+random_quad	rq2	12	2			o_le_2	0	o=>2
+random_quad	rq2	12	2			linear_partner	0	nodes=66
+random_quad	rq3	12	2			Z_card	2080	
+random_quad	rq3	12	2			o_le_2	0	o=>2
+random_quad	rq3	12	2			linear_partner	0	nodes=114
+random_quad	rq4	12	2			Z_card	1984	
+random_quad	rq4	12	2			o_le_2	0	o=>2
+random_quad	rq4	12	2			linear_partner	0	nodes=123
+random_quad	rq5	12	2			Z_card	2016	
+random_quad	rq5	12	2			o_le_2	0	o=>2
+random_quad	rq5	12	2			linear_partner	0	nodes=60
+bbr	symmetric	8	3	2	2^2*3^1	common_zeros	1	
+bbr	symmetric	8	3	2	2^2*3^1	represents_OR	1	
+lift	bbr_N8	8	3	2	H=3q+2F	deg_mod6	3	
+lift	bbr_N8	8	3	2	H=3q+4F^2	deg_mod6	3	
+lift	bbr_N8	8	3	2	q_boolean_lift	deg_Z	8	degree of the 0-1 function of q over Z
+lift	bbr_N8	8	3	2		common_zeros	1	
+lift	bbr_N8	8	3	2		squaring_degree_ratio	3/3	deg(3q+4F^2) versus deg(3q+2F)
+f3_line_sum	bbr_N8	8		2	xor	mismatches	0	checked=8192
+f3_line_sum	bbr_N8	8			xor	collapses_to_derivative	1	2a=0 on the boolean cube, so the 3-point sum equals Delta_a
+deriv	bbr_N8	8	3	2		common_zeros	1	includes origin
+deriv_pivot	bbr_N8	8	3	2	e0	deriv_common_zeros	7	face_size=128
+deriv_pivot	bbr_N8	8	3	2	e1	deriv_common_zeros	7	face_size=128
+deriv_pivot	bbr_N8	8	3	2	e2	deriv_common_zeros	7	face_size=128
+deriv_pivot	bbr_N8	8	3	2	e3	deriv_common_zeros	7	face_size=128
+deriv_pivot	bbr_N8	8	3	2	e4	deriv_common_zeros	7	face_size=128
+deriv_pivot	bbr_N8	8	3	2	e5	deriv_common_zeros	7	face_size=128
+deriv_pivot	bbr_N8	8	3	2	e6	deriv_common_zeros	7	face_size=128
+deriv_pivot	bbr_N8	8	3	2	e7	deriv_common_zeros	7	face_size=128
+deriv	bbr_N8	8	3	2	best_coordinate	min_deriv_common_zeros	7	
+deriv	bbr_N8	8	3	2	worst_coordinate	max_deriv_common_zeros	7	
+deriv_pivot	bbr_N8	8	3	2	e0+e1	mixed2_common_zeros	0	face_size=64
+deriv_pivot	bbr_N8	8	3	2	e0+e2	mixed2_common_zeros	0	face_size=64
+deriv_pivot	bbr_N8	8	3	2	e0+e3	mixed2_common_zeros	0	face_size=64
+deriv_pivot	bbr_N8	8	3	2	e0+e4	mixed2_common_zeros	0	face_size=64
+deriv_pivot	bbr_N8	8	3	2	e0+e5	mixed2_common_zeros	0	face_size=64
+deriv_pivot	bbr_N8	8	3	2	e0+e6	mixed2_common_zeros	0	face_size=64
+deriv_pivot	bbr_N8	8	3	2	e0+e7	mixed2_common_zeros	0	face_size=64
+deriv_pivot	bbr_N8	8	3	2	e1+e2	mixed2_common_zeros	0	face_size=64
+deriv_pivot	bbr_N8	8	3	2	e1+e3	mixed2_common_zeros	0	face_size=64
+deriv_pivot	bbr_N8	8	3	2	e1+e4	mixed2_common_zeros	0	face_size=64
+deriv_pivot	bbr_N8	8	3	2	e1+e5	mixed2_common_zeros	0	face_size=64
+deriv_pivot	bbr_N8	8	3	2	e1+e6	mixed2_common_zeros	0	face_size=64
+deriv_pivot	bbr_N8	8	3	2	e1+e7	mixed2_common_zeros	0	face_size=64
+deriv_pivot	bbr_N8	8	3	2	e2+e3	mixed2_common_zeros	0	face_size=64
+deriv_pivot	bbr_N8	8	3	2	e2+e4	mixed2_common_zeros	0	face_size=64
+deriv_pivot	bbr_N8	8	3	2	e2+e5	mixed2_common_zeros	0	face_size=64
+deriv_pivot	bbr_N8	8	3	2	e2+e6	mixed2_common_zeros	0	face_size=64
+deriv_pivot	bbr_N8	8	3	2	e2+e7	mixed2_common_zeros	0	face_size=64
+deriv_pivot	bbr_N8	8	3	2	e3+e4	mixed2_common_zeros	0	face_size=64
+deriv_pivot	bbr_N8	8	3	2	e3+e5	mixed2_common_zeros	0	face_size=64
+deriv_pivot	bbr_N8	8	3	2	e3+e6	mixed2_common_zeros	0	face_size=64
+deriv_pivot	bbr_N8	8	3	2	e3+e7	mixed2_common_zeros	0	face_size=64
+deriv_pivot	bbr_N8	8	3	2	e4+e5	mixed2_common_zeros	0	face_size=64
+deriv_pivot	bbr_N8	8	3	2	e4+e6	mixed2_common_zeros	0	face_size=64
+deriv_pivot	bbr_N8	8	3	2	e4+e7	mixed2_common_zeros	0	face_size=64
+deriv_pivot	bbr_N8	8	3	2	e5+e6	mixed2_common_zeros	0	face_size=64
+deriv_pivot	bbr_N8	8	3	2	e5+e7	mixed2_common_zeros	0	face_size=64
+deriv_pivot	bbr_N8	8	3	2	e6+e7	mixed2_common_zeros	0	face_size=64
+deriv	bbr_N8	8	3	2	best_pair	min_mixed2_common_zeros	0	
+block_rank	bbr_N8	8		2	split_4_4	rank_F	3	
+block_rank	bbr_N8	8		2	split_4_4	rank_F_on_Zq	5	F zeroed off Z(q)
+block_rank	bbr_N8	8		2	split_4_4	monomial_rank_cap	11	sum_{j<=deg F} C(L,j)
+discrepancy	bbr_N8	8		2	Z(q)	F_value_0	1	
+discrepancy	bbr_N8	8		2	Z(q)	F_value_1	71	
+discrepancy	bbr_N8	8		2	Z(q)	F_value_2	0	
+discrepancy	bbr_N8	8		2	Z(q)	bias_abs	70.5053	|Z|=72
+discrepancy	bbr_N8	8		2	Z(q)	bias_over_Z	0.979241	
+separator	bbr_N8	8	3			o_F3	2	|Z|=72
+linear_partner	bbr_N8	8	3	1		exists	1	nodes=8
+witness	bbr_N8	8	3	2		nonvanishes_on_Z	1	
+gap	bbr_N8	8	3	2	Z(q)	F_image_nonzero	1	monochrome image lets 1+F separate at degree deg F
+gap	bbr_N8	8	3	2		nu	1	certified
+gap	bbr_N8	8	3	2		ceil_o_over_2	1	
+gap	bbr_N8	8	3	2		gap	0	certified
+bbr	symmetric	9	3	2	2^2*3^1	common_zeros	1	
+bbr	symmetric	9	3	2	2^2*3^1	represents_OR	1	
+lift	bbr_N9	9	3	2	H=3q+2F	deg_mod6	3	
+lift	bbr_N9	9	3	2	H=3q+4F^2	deg_mod6	3	
+lift	bbr_N9	9	3	2	q_boolean_lift	deg_Z	9	degree of the 0-1 function of q over Z
+lift	bbr_N9	9	3	2		common_zeros	1	
+lift	bbr_N9	9	3	2		squaring_degree_ratio	3/3	deg(3q+4F^2) versus deg(3q+2F)
+f3_line_sum	bbr_N9	9		2	xor	mismatches	0	checked=16384
+f3_line_sum	bbr_N9	9			xor	collapses_to_derivative	1	2a=0 on the boolean cube, so the 3-point sum equals Delta_a
+deriv	bbr_N9	9	3	2		common_zeros	1	includes origin
+deriv_pivot	bbr_N9	9	3	2	e0	deriv_common_zeros	8	face_size=256
+deriv_pivot	bbr_N9	9	3	2	e1	deriv_common_zeros	8	face_size=256
+deriv_pivot	bbr_N9	9	3	2	e2	deriv_common_zeros	8	face_size=256
+deriv_pivot	bbr_N9	9	3	2	e3	deriv_common_zeros	8	face_size=256
+deriv_pivot	bbr_N9	9	3	2	e4	deriv_common_zeros	8	face_size=256
+deriv_pivot	bbr_N9	9	3	2	e5	deriv_common_zeros	8	face_size=256
+deriv_pivot	bbr_N9	9	3	2	e6	deriv_common_zeros	8	face_size=256
+deriv_pivot	bbr_N9	9	3	2	e7	deriv_common_zeros	8	face_size=256
+deriv_pivot	bbr_N9	9	3	2	e8	deriv_common_zeros	8	face_size=256
+deriv	bbr_N9	9	3	2	best_coordinate	min_deriv_common_zeros	8	
+deriv	bbr_N9	9	3	2	worst_coordinate	max_deriv_common_zeros	8	
+deriv_pivot	bbr_N9	9	3	2	e0+e1	mixed2_common_zeros	0	face_size=128
+deriv_pivot	bbr_N9	9	3	2	e0+e2	mixed2_common_zeros	0	face_size=128
+deriv_pivot	bbr_N9	9	3	2	e0+e3	mixed2_common_zeros	0	face_size=128
+deriv_pivot	bbr_N9	9	3	2	e0+e4	mixed2_common_zeros	0	face_size=128
+deriv_pivot	bbr_N9	9	3	2	e0+e5	mixed2_common_zeros	0	face_size=128
+deriv_pivot	bbr_N9	9	3	2	e0+e6	mixed2_common_zeros	0	face_size=128
+deriv_pivot	bbr_N9	9	3	2	e0+e7	mixed2_common_zeros	0	face_size=128
+deriv_pivot	bbr_N9	9	3	2	e0+e8	mixed2_common_zeros	0	face_size=128
+deriv_pivot	bbr_N9	9	3	2	e1+e2	mixed2_common_zeros	0	face_size=128
+deriv_pivot	bbr_N9	9	3	2	e1+e3	mixed2_common_zeros	0	face_size=128
+deriv_pivot	bbr_N9	9	3	2	e1+e4	mixed2_common_zeros	0	face_size=128
+deriv_pivot	bbr_N9	9	3	2	e1+e5	mixed2_common_zeros	0	face_size=128
+deriv_pivot	bbr_N9	9	3	2	e1+e6	mixed2_common_zeros	0	face_size=128
+deriv_pivot	bbr_N9	9	3	2	e1+e7	mixed2_common_zeros	0	face_size=128
+deriv_pivot	bbr_N9	9	3	2	e1+e8	mixed2_common_zeros	0	face_size=128
+deriv_pivot	bbr_N9	9	3	2	e2+e3	mixed2_common_zeros	0	face_size=128
+deriv_pivot	bbr_N9	9	3	2	e2+e4	mixed2_common_zeros	0	face_size=128
+deriv_pivot	bbr_N9	9	3	2	e2+e5	mixed2_common_zeros	0	face_size=128
+deriv_pivot	bbr_N9	9	3	2	e2+e6	mixed2_common_zeros	0	face_size=128
+deriv_pivot	bbr_N9	9	3	2	e2+e7	mixed2_common_zeros	0	face_size=128
+deriv_pivot	bbr_N9	9	3	2	e2+e8	mixed2_common_zeros	0	face_size=128
+deriv_pivot	bbr_N9	9	3	2	e3+e4	mixed2_common_zeros	0	face_size=128
+deriv_pivot	bbr_N9	9	3	2	e3+e5	mixed2_common_zeros	0	face_size=128
+deriv_pivot	bbr_N9	9	3	2	e3+e6	mixed2_common_zeros	0	face_size=128
+deriv_pivot	bbr_N9	9	3	2	e3+e7	mixed2_common_zeros	0	face_size=128
+deriv_pivot	bbr_N9	9	3	2	e3+e8	mixed2_common_zeros	0	face_size=128
+deriv_pivot	bbr_N9	9	3	2	e4+e5	mixed2_common_zeros	0	face_size=128
+deriv_pivot	bbr_N9	9	3	2	e4+e6	mixed2_common_zeros	0	face_size=128
+deriv_pivot	bbr_N9	9	3	2	e4+e7	mixed2_common_zeros	0	face_size=128
+deriv_pivot	bbr_N9	9	3	2	e4+e8	mixed2_common_zeros	0	face_size=128
+deriv_pivot	bbr_N9	9	3	2	e5+e6	mixed2_common_zeros	0	face_size=128
+deriv_pivot	bbr_N9	9	3	2	e5+e7	mixed2_common_zeros	0	face_size=128
+deriv_pivot	bbr_N9	9	3	2	e5+e8	mixed2_common_zeros	0	face_size=128
+deriv_pivot	bbr_N9	9	3	2	e6+e7	mixed2_common_zeros	0	face_size=128
+deriv_pivot	bbr_N9	9	3	2	e6+e8	mixed2_common_zeros	0	face_size=128
+deriv_pivot	bbr_N9	9	3	2	e7+e8	mixed2_common_zeros	0	face_size=128
+deriv	bbr_N9	9	3	2	best_pair	min_mixed2_common_zeros	0	
+block_rank	bbr_N9	9		2	split_4_5	rank_F	3	
+block_rank	bbr_N9	9		2	split_4_5	rank_F_on_Zq	5	F zeroed off Z(q)
+block_rank	bbr_N9	9		2	split_4_5	monomial_rank_cap	11	sum_{j<=deg F} C(L,j)
+discrepancy	bbr_N9	9		2	Z(q)	F_value_0	1	
+discrepancy	bbr_N9	9		2	Z(q)	F_value_1	135	
+discrepancy	bbr_N9	9		2	Z(q)	F_value_2	0	
+discrepancy	bbr_N9	9		2	Z(q)	bias_abs	134.5028	|Z|=136
+discrepancy	bbr_N9	9		2	Z(q)	bias_over_Z	0.988991	
+separator	bbr_N9	9	3			o_F3	2	|Z|=136
+linear_partner	bbr_N9	9	3	1		exists	1	nodes=9
+witness	bbr_N9	9	3	2		nonvanishes_on_Z	1	
+gap	bbr_N9	9	3	2	Z(q)	F_image_nonzero	1	monochrome image lets 1+F separate at degree deg F
+gap	bbr_N9	9	3	2		nu	1	certified
+gap	bbr_N9	9	3	2		ceil_o_over_2	1	
+gap	bbr_N9	9	3	2		gap	0	certified
+bbr	symmetric	10	3	2	2^2*3^1	common_zeros	1	
+bbr	symmetric	10	3	2	2^2*3^1	represents_OR	1	
+lift	bbr_N10	10	3	2	H=3q+2F	deg_mod6	3	
+lift	bbr_N10	10	3	2	H=3q+4F^2	deg_mod6	3	
+lift	bbr_N10	10	3	2	q_boolean_lift	deg_Z	10	degree of the 0-1 function of q over Z
+lift	bbr_N10	10	3	2		common_zeros	1	
+lift	bbr_N10	10	3	2		squaring_degree_ratio	3/3	deg(3q+4F^2) versus deg(3q+2F)
+f3_line_sum	bbr_N10	10		2	xor	mismatches	0	checked=32768
+f3_line_sum	bbr_N10	10			xor	collapses_to_derivative	1	2a=0 on the boolean cube, so the 3-point sum equals Delta_a
+deriv	bbr_N10	10	3	2		common_zeros	1	includes origin
+deriv_pivot	bbr_N10	10	3	2	e0	deriv_common_zeros	9	face_size=512
+deriv_pivot	bbr_N10	10	3	2	e1	deriv_common_zeros	9	face_size=512
+deriv_pivot	bbr_N10	10	3	2	e2	deriv_common_zeros	9	face_size=512
+deriv_pivot	bbr_N10	10	3	2	e3	deriv_common_zeros	9	face_size=512
+deriv_pivot	bbr_N10	10	3	2	e4	deriv_common_zeros	9	face_size=512
+deriv_pivot	bbr_N10	10	3	2	e5	deriv_common_zeros	9	face_size=512
+deriv_pivot	bbr_N10	10	3	2	e6	deriv_common_zeros	9	face_size=512
+deriv_pivot	bbr_N10	10	3	2	e7	deriv_common_zeros	9	face_size=512
+deriv_pivot	bbr_N10	10	3	2	e8	deriv_common_zeros	9	face_size=512
+deriv_pivot	bbr_N10	10	3	2	e9	deriv_common_zeros	9	face_size=512
+deriv	bbr_N10	10	3	2	best_coordinate	min_deriv_common_zeros	9	
+deriv	bbr_N10	10	3	2	worst_coordinate	max_deriv_common_zeros	9	
+deriv_pivot	bbr_N10	10	3	2	e7+e9	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e0+e6	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e0+e9	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e0+e2	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e0+e8	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e5+e8	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e3+e8	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e5+e6	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e6+e9	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e0+e5	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e4+e8	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e1+e5	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e1+e9	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e5+e9	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e3+e6	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e6+e8	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e2+e6	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e1+e6	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e0+e3	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e3+e4	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e7+e8	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e1+e8	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e0+e1	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e2+e7	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e0+e7	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e2+e5	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e2+e3	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e1+e4	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e4+e6	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e4+e7	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e1+e2	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e4+e9	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e4+e5	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e1+e7	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e5+e7	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e2+e8	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e2+e9	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e3+e7	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e8+e9	mixed2_common_zeros	0	face_size=256
+deriv_pivot	bbr_N10	10	3	2	e0+e4	mixed2_common_zeros	0	face_size=256
+deriv	bbr_N10	10	3	2	best_pair	min_mixed2_common_zeros	0	
+block_rank	bbr_N10	10		2	split_5_5	rank_F	3	
+block_rank	bbr_N10	10		2	split_5_5	rank_F_on_Zq	5	F zeroed off Z(q)
+block_rank	bbr_N10	10		2	split_5_5	monomial_rank_cap	16	sum_{j<=deg F} C(L,j)
+discrepancy	bbr_N10	10		2	Z(q)	F_value_0	1	
+discrepancy	bbr_N10	10		2	Z(q)	F_value_1	255	
+discrepancy	bbr_N10	10		2	Z(q)	F_value_2	0	
+discrepancy	bbr_N10	10		2	Z(q)	bias_abs	254.5015	|Z|=256
+discrepancy	bbr_N10	10		2	Z(q)	bias_over_Z	0.994146	
+separator	bbr_N10	10	3			o_F3	2	|Z|=256
+linear_partner	bbr_N10	10	3	1		exists	1	nodes=10
+witness	bbr_N10	10	3	2		nonvanishes_on_Z	1	
+gap	bbr_N10	10	3	2	Z(q)	F_image_nonzero	1	monochrome image lets 1+F separate at degree deg F
+gap	bbr_N10	10	3	2		nu	1	certified
+gap	bbr_N10	10	3	2		ceil_o_over_2	1	
+gap	bbr_N10	10	3	2		gap	0	certified
+bbr	symmetric	12	7	2	2^3*3^1	common_zeros	1	
+bbr	symmetric	12	7	2	2^3*3^1	represents_OR	1	
+lift	bbr_N12	12	7	2	H=3q+2F	deg_mod6	7	
+lift	bbr_N12	12	7	2	H=3q+4F^2	deg_mod6	7	
+lift	bbr_N12	12	7	2	q_boolean_lift	deg_Z	12	degree of the 0-1 function of q over Z
+lift	bbr_N12	12	7	2		common_zeros	1	
+lift	bbr_N12	12	7	2		squaring_degree_ratio	7/7	deg(3q+4F^2) versus deg(3q+2F)
+block_rank	bbr_N12	12		2	split_6_6	rank_F	3	
+block_rank	bbr_N12	12		2	split_6_6	rank_F_on_Zq	5	F zeroed off Z(q)
+block_rank	bbr_N12	12		2	split_6_6	monomial_rank_cap	22	sum_{j<=deg F} C(L,j)
+discrepancy	bbr_N12	12		2	Z(q)	F_value_0	1	
+discrepancy	bbr_N12	12		2	Z(q)	F_value_1	495	
+discrepancy	bbr_N12	12		2	Z(q)	F_value_2	0	
+discrepancy	bbr_N12	12		2	Z(q)	bias_abs	494.5008	|Z|=496
+discrepancy	bbr_N12	12		2	Z(q)	bias_over_Z	0.996977	
+separator	bbr_N12	12	7			o_F3	1	|Z|=496
+linear_partner	bbr_N12	12	7	1		exists	1	nodes=12
+witness	bbr_N12	12	7	2		nonvanishes_on_Z	1	
+gap	bbr_N12	12	7	2	Z(q)	F_image_nonzero	1	monochrome image lets 1+F separate at degree deg F
+gap	bbr_N12	12	7	2		nu	1	certified
+gap	bbr_N12	12	7	2		ceil_o_over_2	1	
+gap	bbr_N12	12	7	2		gap	0	certified
+bbr	symmetric	16	7	2	2^3*3^1	common_zeros	1	
+bbr	symmetric	16	7	2	2^3*3^1	represents_OR	1	
+lift	bbr_N16	16	7	2	H=3q+2F	deg_mod6	7	
+lift	bbr_N16	16	7	2	H=3q+4F^2	deg_mod6	7	
+lift	bbr_N16	16	7	2	q_boolean_lift	deg_Z	16	degree of the 0-1 function of q over Z
+lift	bbr_N16	16	7	2		common_zeros	1	
+lift	bbr_N16	16	7	2		squaring_degree_ratio	7/7	deg(3q+4F^2) versus deg(3q+2F)
+separator	bbr_N16	16	7			o_F3	2	|Z|=12872
+linear_partner	bbr_N16	16	7	1		exists	1	nodes=16
+witness	bbr_N16	16	7	2		nonvanishes_on_Z	1	
+gap	bbr_N16	16	7	2	Z(q)	F_image_nonzero	1	monochrome image lets 1+F separate at degree deg F
+gap	bbr_N16	16	7	2		nu	1	certified
+gap	bbr_N16	16	7	2		ceil_o_over_2	1	
+gap	bbr_N16	16	7	2		gap	0	certified

@@ -18,6 +18,7 @@ import Mod6WeakOR.KernelAcid
 import Mod6WeakOR.RefitObstruction
 import Mod6WeakOR.Mod3Bridge
 import Mod6WeakOR.WeightLayer
+import Mod6WeakOR.CoupledGap
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -255,3 +256,11 @@ indicator degree equals the number of points. -/
 #print axioms Mod6Statements.choose_pow3_zmod
 #print axioms Mod6Statements.choose_pow3_middle
 #print axioms Mod6Statements.fullWeight_origin_degree_eq
+
+/-! Coupled `(q, F)` lift and the degree-2 separator gap on five points. -/
+#print axioms Mod6Statements.coupledLift_eval_eq_zero_iff
+#print axioms Mod6Statements.weakORPair_iff_coupledLift
+#print axioms Mod6Statements.booleanCube_tripleSum_eq_derivative
+#print axioms Mod6Statements.tb5_weakORPair
+#print axioms Mod6Statements.tb5_no_degree_one_partner
+#print axioms Mod6Statements.tb5_square_gap

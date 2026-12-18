@@ -52,6 +52,7 @@ import Mod6WeakOR.QuarticEighth
 import Mod6WeakOR.SymQuartic
 import Mod6WeakOR.QuadTwoSided
 import Mod6WeakOR.WittIsotropic
+import Mod6WeakOR.PolarRankFour
 import Mod6WeakOR.CoupledEquiv
 import Mod6WeakOR.FlatWeightSharp
 import Mod6WeakOR.QuarticFifth

@@ -51,6 +51,7 @@ import Mod6WeakOR.PolarRankFour
 import Mod6WeakOR.CoupledEquiv
 import Mod6WeakOR.FlatWeightSharp
 import Mod6WeakOR.QuarticFifth
+import Mod6WeakOR.CubicNonFlat
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -693,3 +694,19 @@ feed `gated_weakOR`. -/
 #print axioms Mod6Statements.Design.span_rank_two_weakOR
 #print axioms Mod6Statements.Design.orTwo_polar_rank
 #print axioms Mod6Statements.Design.hot_orTwo_degree
+
+/-! Cubic flat weight does not improve by reweighting. Zero columns and one
+derivative gate of degree `gateBudget + 1` do beat `28/5`. -/
+#print axioms Mod6Statements.Design.cubic_flat_zero_column
+#print axioms Mod6Statements.Design.cubic_flat_zero_column_weakOR
+#print axioms Mod6Statements.Design.zero_column_ratio_lt
+#print axioms Mod6Statements.Design.separator_degree_of_one_gate
+#print axioms Mod6Statements.Design.quarter_of_succ_gate
+#print axioms Mod6Statements.Design.orTwo_active_quarter
+#print axioms Mod6Statements.Design.one_gate_weakOR
+#print axioms Mod6Statements.Design.gate_fraction_beats_flat
+#print axioms Mod6Statements.Design.quarter_strictly_beats_flat
+#print axioms Mod6Statements.Design.quarter_implies_flat
+#print axioms Mod6Statements.Design.flat_ray_identity
+#print axioms Mod6Statements.Design.layer_point_blocks_steeper
+#print axioms Mod6Statements.Design.cubic_reweight_saturates

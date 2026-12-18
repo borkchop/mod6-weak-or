@@ -60,4 +60,5 @@ import Mod6WeakOR.PinnedWitt
 import Mod6WeakOR.PolarRankTwoComplete
 import Mod6WeakOR.FourParity
 import Mod6WeakOR.PolarRankSix
+import Mod6WeakOR.QuarticSixthAllM
 import Mod6WeakOR.Axioms

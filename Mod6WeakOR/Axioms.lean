@@ -55,6 +55,7 @@ import Mod6WeakOR.PinnedWitt
 import Mod6WeakOR.PolarRankTwoComplete
 import Mod6WeakOR.FourParity
 import Mod6WeakOR.PolarRankSix
+import Mod6WeakOR.QuarticSixthAllM
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -617,7 +618,8 @@ linear forms, and zero columns feed `three_parity_gate`. -/
 /-! Quartic origin degree. Every quartic on at most twenty variables has
 origin degree at least `⌊M / 7⌋`. The symmetric quartic `e₁ + e₄` has
 origin degree at least `⌊M / 8⌋` for every `M`, by a block-constant character.
-For `M ≤ 609` the symmetric and two-block certificates improve this to `⌊M / 5⌋`. -/
+For `M ≤ 609` symmetric and two-block certificates give `⌊M / 5⌋`.
+Disjoint 5-bit `F₉` characters give `⌊M / 5⌋` for every `M`. -/
 #print axioms Mod6Statements.quartic_fin9_not_originLE_one
 #print axioms Mod6Statements.quartic_origin_ge_two
 #print axioms Mod6Statements.quartic_not_originLE_zero
@@ -628,6 +630,9 @@ For `M ≤ 609` the symmetric and two-block certificates improve this to `⌊M /
 #print axioms Mod6Statements.e1e4_originDegree_ge_fifth
 #print axioms Mod6Statements.e1e4_origin_ge_fifth
 #print axioms Mod6Statements.e1e4_weakOR_fifth
+#print axioms Mod6Statements.e1e4_origin_ge_fifth_all
+#print axioms Mod6Statements.e1e4_originDegree_ge_fifth_all
+#print axioms Mod6Statements.e1e4_weakOR_fifth_all
 
 
 /-! Symmetric quartic `σ₁ + σ₄`. Origin degree exactly 2 for `7 ≤ M ≤ 14`,

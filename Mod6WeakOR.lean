@@ -29,4 +29,10 @@ import Mod6WeakOR.RMMinimal
 import Mod6WeakOR.FlatHitting
 import Mod6WeakOR.OriginSeparator
 import Mod6WeakOR.ShiftPolarization
+import Mod6WeakOR.FlatProductAttack
+import Mod6WeakOR.CubicShift
+import Mod6WeakOR.SliceCombination
+import Mod6WeakOR.CubicExtremals
+import Mod6WeakOR.CubicLower
+import Mod6WeakOR.QuarticExtremals
 import Mod6WeakOR.Axioms

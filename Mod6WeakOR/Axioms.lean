@@ -24,6 +24,12 @@ import Mod6WeakOR.Wave3Symmetric
 import Mod6WeakOR.CubicConstant
 import Mod6WeakOR.EvenCubeSharp
 import Mod6WeakOR.OriginSeparator
+import Mod6WeakOR.FlatProductAttack
+import Mod6WeakOR.CubicShift
+import Mod6WeakOR.SliceCombination
+import Mod6WeakOR.CubicExtremals
+import Mod6WeakOR.CubicLower
+import Mod6WeakOR.QuarticExtremals
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -314,3 +320,59 @@ variables. -/
 #print axioms Mod6Statements.quadratic_weakOR_ground_le
 #print axioms Mod6Statements.cubic_weakOR_ground_le
 #print axioms Mod6Statements.quadratic_derivative_supports_not_all_heavy
+
+/-! Flat-product barrier. The factor `2^k` is sharp at the first doubling:
+degree 1 needs four bits for a 2-flat, degree 2 needs six, and on six bits
+the product of a dead 2-flat has reduced degree exactly 4. -/
+#print axioms Mod6Statements.sharpLin_no_two_flat
+#print axioms Mod6Statements.sharpQuad_no_two_flat
+#print axioms Mod6Statements.sharpQuad_originSep
+#print axioms Mod6Statements.cube_coeff
+#print axioms Mod6Statements.deadFlat_no_certificate
+#print axioms Mod6Statements.deadFlat_no_low_certificate
+#print axioms Mod6Statements.deadFlat_product_degree_four
+#print axioms Mod6Statements.polar_beats_flat_hitting
+
+/-! Cubic shift gates. The quarter bound is conditional on `SumFreeGate`. -/
+#print axioms Mod6Statements.Design.no_separator_of_uniform_gate
+#print axioms Mod6Statements.Design.no_separator_of_sumfree_gate
+#print axioms Mod6Statements.Design.gateBudget_strict
+#print axioms Mod6Statements.Embedding.origin_quarter_of_sumfree_gate
+#print axioms Mod6Statements.fraction_ground_le
+#print axioms Mod6Statements.weakOR_ground_le_of_origin_lower
+#print axioms Mod6Statements.symmetric_sqrt_ground
+#print axioms Mod6Statements.hamWt_fano
+#print axioms Mod6Statements.four_shift_weights_attain_full
+#print axioms Mod6Statements.edgeHits_additive_triple
+#print axioms Mod6Statements.edgeHits_fano
+#print axioms Mod6Statements.cubic_edge_hits_not_all_heavy
+
+/-! Translate combinations. The product degree `l.length * d` is sharp. -/
+#print axioms Mod6Statements.translate_product_can_collapse
+#print axioms Mod6Statements.flat_product_degree_bound_sharp
+#print axioms Mod6Statements.square_sum_misses_a_zero
+
+/-! Sharp non-symmetric minimal extremals at the degree floor.
+The floor `⌊M/(d+1)⌋` is achieved, and it is the inequality that does
+not move. The heavy-flat bound on second-derivative linear supports
+fails on both witnesses. -/
+#print axioms Mod6Statements.puncturedCubic_kernel
+#print axioms Mod6Statements.puncturedCubic_minimalZeros
+#print axioms Mod6Statements.puncturedCubic_not_symmetric
+#print axioms Mod6Statements.puncturedCubic_originSep
+#print axioms Mod6Statements.puncturedCubic_originLE_two
+#print axioms Mod6Statements.puncturedCubic_heavy_flat
+#print axioms Mod6Statements.puncturedCubic_third_derivative_nonzero
+#print axioms Mod6Statements.cubic_fin8_not_originLE_one
+#print axioms Mod6Statements.puncturedCubic_origin_degree_eq_two
+#print axioms Mod6Statements.quartic_originSep
+#print axioms Mod6Statements.quartic_originLE_two
+#print axioms Mod6Statements.quartic_not_originLE_one
+#print axioms Mod6Statements.quartic_origin_degree_eq_two
+#print axioms Mod6Statements.quartic_degree_four
+#print axioms Mod6Statements.quartic_not_symmetric
+#print axioms Mod6Statements.quartic_heavy_flat
+#print axioms Mod6Statements.quartic_third_derivative_nonzero
+#print axioms Mod6Statements.quartic_kernel
+#print axioms Mod6Statements.quartic_minimalZeros
+#print axioms Mod6Statements.quartic_coeff_zero_of_vanish

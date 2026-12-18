@@ -24,4 +24,6 @@ import Mod6WeakOR.CoupledGap
 import Mod6WeakOR.SharpLinear
 import Mod6WeakOR.Wave3Symmetric
 import Mod6WeakOR.CubicConstant
+import Mod6WeakOR.EvenCubeSharp
+import Mod6WeakOR.RMMinimal
 import Mod6WeakOR.Axioms

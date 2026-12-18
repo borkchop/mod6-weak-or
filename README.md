@@ -281,3 +281,45 @@ Neither attack improves the `Ω(log N)` lower bound to `ω(log N)`.
   `e₁ + e₂ + e₃` has `K = ⌊N / 4⌋`, so `N ≤ 4K + 3` is sharp, and a
   full-quadratic-part cubic on 7 points whose triple coefficients sum to `0`
   has two blocks.
+
+## Cloud wave3e (273f4ac)
+
+* `Mod6WeakOR/RMMinimal.lean`: the binomial identity
+  `∑_k C(t,k) C(w,k) = C(t+w, t)`.
+* `Mod6WeakOR/EvenCubeSharp.lean`: sharp even-cube degree on the Kummer
+  half-dimensions, the coordinate-subcube degree bound, and the degree-`2`
+  witness on the weight-mod-`4` support in seven variables.
+
+## Reed-Muller minimal supports
+
+For `S ⊆ {0,1}^M` containing the origin, `o_F3(S)` is the least degree of a
+multilinear polynomial over `Z/3` with value `1` at the origin and value `0`
+on every other point of `S`.  Minimum-weight codewords of `RM(d, M)` through
+the origin are kernels of `d` independent linear forms.  The `d = 1` case is
+the even-weight hyperplane.
+
+* `evenCubeOriginIndicator_degree_eq`: when `t = ⌊m / 2⌋` equals `1` or
+  `3^a - 1` and `m` is `2t` or `2t + 1`, the symmetric polynomial with
+  coefficients `C(t, k) mod 3` represents the even-cube origin indicator in
+  degree `t`.  Together with `evenCubeOriginIndicator_degree_ge`, the degree
+  is exactly `⌊m / 2⌋`.
+* `coordinateSubcube_degree_ge`: a coordinate subcube through the origin
+  inside the indicator set forces the degree to be at least the subcube
+  dimension.
+* `modFourSeven_origin_degree_le_two`: on seven coordinates, every set whose
+  cardinality is `0` or `1` modulo `4` is killed by that same degree-`2`
+  polynomial (value `1` only at the origin).  This set is the support of
+  `1 + ∑_{i<j} x_i x_j` over `F₂`.  It is a minimal codeword of `RM(2, 7)`,
+  of weight `64`, and its origin degree is at most `2 = ⌊7 / 3⌋`.
+
+An exhaustive scan of all `2^28` quadratics on seven variables
+(`scripts/m7_quadratic_scan.cpp`) finds exactly eight supports with
+`o_F3 ≤ 2`, all of weight `64`, and none with `o_F3 ≤ 1`.  Seven of them are
+the complete graph on six coordinates plus a linear term on the remaining
+coordinate; the eighth is the all-pairs polynomial above.  Every
+codimension-`2` flat on seven variables has `o_F3 ≥ 3` by the closed form
+`f + ⌊a/2⌋ + ⌊b/2⌋ + ⌊c/2⌋ + δ` checked in
+`scripts/rm_minimal_census.py`.  So at `M = 7` the minimal codewords of
+least `o_F3 / M` are not the minimum-weight flats.  For `M ≤ 6` the same
+scan finds that the minimum agrees with that flat formula, which is at least
+`⌊M / 3⌋`.

@@ -871,3 +871,9 @@ Gate strike/Every cubic has sum-free expensive directions	The eight-bit cubic in
 Gate strike/Expensive Fano avoidance	No plane passed the exhaustive compatibility tests at M=8 through 11. Lean fano_separator gives the floor bound under avoidance. Larger arities remain open.	open
 Gate strike/Count the polar supports of all seven active lines	Lean proves 5M <= 28K+17 unconditionally for cubic origin separators and 5M <= 56b+17 for the resulting weak-OR pairs.	kept
 Gate strike/General degree via seven short derivative separators	Lean plane_weakOR proves the polynomial bound conditional on excluding an active plane of short links at t=floor(M/(d+1)). No general exclusion is known.	open
+Flat weight/Hyperplanes of a d-flat	Lean proves (3H-2)M <= (2H-1)(2HK+2d-2)+H for H=2^(d-1), including the joint rounding charge. Quartic 11M <= 240b+49.	kept
+Flat weight/Subexponential gain by averaging	Each normal still uses H translates. Even free parity gates leave HK+d-1. A projected OR attains the entire weight allowance.	killed
+Fano columns/Repeated coordinate actions	Lean proves a seven-shift obstruction with m columns per derivative requires M <= 7m max(m-3,0). Each derivative may use its own partition.	kept
+Fano columns/Two equations sharing a free bit	Lean excludes all expensive planes with each derivative LR+S using a four-character gate and the cubic cover.	kept
+Fano columns/Three equations sharing one free bit	At eight bits the three-row matrix with columns 0 1 1 1 2 3 4 5 needs character degree five, exceeding budget four.	killed
+Fano columns/Three equations with two free bits	Checked 128 parity patterns. Paper deduction for polar ranks at most four leaves only multiples of four up to 32. No variable-count search.	kept

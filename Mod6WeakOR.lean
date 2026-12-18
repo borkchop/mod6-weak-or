@@ -34,4 +34,7 @@ import Mod6WeakOR.CubicGate
 import Mod6WeakOR.BadLine
 import Mod6WeakOR.FanoWeight
 import Mod6WeakOR.GateTransfer
+import Mod6WeakOR.FlatWeight
+import Mod6WeakOR.FanoColumns
+import Mod6WeakOR.FanoTwo
 import Mod6WeakOR.Axioms

@@ -29,6 +29,9 @@ import Mod6WeakOR.CubicGate
 import Mod6WeakOR.BadLine
 import Mod6WeakOR.FanoWeight
 import Mod6WeakOR.GateTransfer
+import Mod6WeakOR.FlatWeight
+import Mod6WeakOR.FanoColumns
+import Mod6WeakOR.FanoTwo
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -400,3 +403,61 @@ variables. -/
 #print axioms Mod6Statements.Design.switch_low
 #print axioms Mod6Statements.Design.transverse_period
 #print axioms Mod6Statements.Design.costly_face
+
+-- FlatWeight
+#print axioms Mod6Statements.Design.low_representation
+#print axioms Mod6Statements.Design.low_small_support
+#print axioms Mod6Statements.Design.active_d_flat
+#print axioms Mod6Statements.Design.binary_pullback
+#print axioms Mod6Statements.Design.cube_parity
+#print axioms Mod6Statements.Design.linear_times_binary
+#print axioms Mod6Statements.Design.flatChar_normal
+#print axioms Mod6Statements.Design.flatChar_add
+#print axioms Mod6Statements.Design.flatBits_sum
+#print axioms Mod6Statements.Design.flatChar_kernel
+#print axioms Mod6Statements.Design.balanced_count
+#print axioms Mod6Statements.Design.normalKer_card
+#print axioms Mod6Statements.Design.flat_charge
+#print axioms Mod6Statements.Design.flat_total_weight
+#print axioms Mod6Statements.Design.flat_rounding
+#print axioms Mod6Statements.Design.flat_gate_sum
+#print axioms Mod6Statements.Design.flat_product
+#print axioms Mod6Statements.Design.flat_forced
+#print axioms Mod6Statements.Design.hyperplane_weight
+#print axioms Mod6Statements.Design.flat_weight
+#print axioms Mod6Statements.Design.flat_origin
+#print axioms Mod6Statements.Design.weakOR_pointSep
+#print axioms Mod6Statements.Design.flat_weakOR
+#print axioms Mod6Statements.Design.quartic_flat_weight
+#print axioms Mod6Statements.Design.quartic_flat_origin
+#print axioms Mod6Statements.Design.quartic_flat_weakOR
+#print axioms Mod6Statements.Design.cubic_flat_weight
+#print axioms Mod6Statements.Design.cubic_flat_weakOR
+
+-- FanoColumns
+#print axioms Mod6Statements.Design.period_eval
+#print axioms Mod6Statements.Design.partition_eval
+#print axioms Mod6Statements.Design.free_column
+#print axioms Mod6Statements.Design.block_gates
+#print axioms Mod6Statements.Design.free_column_bound
+#print axioms Mod6Statements.Design.colBits_total
+#print axioms Mod6Statements.Design.short_column_size
+#print axioms Mod6Statements.Design.short_zero_bits
+#print axioms Mod6Statements.Design.fano_cover
+#print axioms Mod6Statements.Design.fano_cover_count
+#print axioms Mod6Statements.Design.fano_column_bound
+#print axioms Mod6Statements.Design.shiftCols_le_of_forms
+#print axioms Mod6Statements.Design.fano_forms_bound
+#print axioms Mod6Statements.Design.few_columns_separator
+#print axioms Mod6Statements.Design.few_columns_weakOR
+
+-- FanoTwo
+#print axioms Mod6Statements.Design.split_sign
+#print axioms Mod6Statements.Design.triple_low
+#print axioms Mod6Statements.Design.three_signs
+#print axioms Mod6Statements.Design.joint_count
+#print axioms Mod6Statements.Design.joint_eval
+#print axioms Mod6Statements.Design.two_form_gate
+#print axioms Mod6Statements.Design.one_product_gate
+#print axioms Mod6Statements.Design.no_one_product_plane
+#print axioms Mod6Statements.Design.one_product_separator

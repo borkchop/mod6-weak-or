@@ -286,7 +286,7 @@ lake env lean Mod6WeakOR/Axioms.lean
 ```
 
 Every theorem should report exactly
-`[propext, Classical.choice, Quot.sound]`. There are 463 such checks.
+`[propext, Classical.choice, Quot.sound]`. There are 718 such checks.
 
 The sources contain no `sorry` or `native_decide`.
 

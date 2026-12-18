@@ -47,6 +47,7 @@ import Mod6WeakOR.QuarticEighth
 import Mod6WeakOR.SymQuartic
 import Mod6WeakOR.QuadTwoSided
 import Mod6WeakOR.WittIsotropic
+import Mod6WeakOR.PolarRankFour
 import Mod6WeakOR.CoupledEquiv
 
 /-! Axiom check for the main theorems. Each should print exactly
@@ -648,3 +649,22 @@ Lucas truncation gives degree `3^{2m+1}-1` on `3^{2m+2}-1` variables. -/
 #print axioms Mod6Statements.CoupledEquiv.period_ratio
 #print axioms Mod6Statements.CoupledEquiv.sumBit_weakOR_five
 #print axioms Mod6Statements.CoupledEquiv.compose_degree_obstruction
+
+/-! Polar rank 2. `orTwo` has exact gate degree `orTwoDeg`, and that degree
+exceeds `gateBudget` exactly on the bad column class. The hot witness is
+costly at every multiple of four. Span-shape derivatives, and linear ones,
+feed `gated_weakOR`. -/
+#print axioms Mod6Statements.Design.orTwo_gate
+#print axioms Mod6Statements.Design.orTwo_degree_ge
+#print axioms Mod6Statements.Design.orTwo_within_budget
+#print axioms Mod6Statements.Design.orTwo_exceeds_budget
+#print axioms Mod6Statements.Design.orTwo_gate_iff
+#print axioms Mod6Statements.Design.orTwo_not_multiple
+#print axioms Mod6Statements.Design.linearForm_gate
+#print axioms Mod6Statements.Design.mulForm_gate
+#print axioms Mod6Statements.Design.affineMul_gate
+#print axioms Mod6Statements.Design.spanQuad_gate
+#print axioms Mod6Statements.Design.added_parity_orTwo_gate
+#print axioms Mod6Statements.Design.span_rank_two_weakOR
+#print axioms Mod6Statements.Design.orTwo_polar_rank
+#print axioms Mod6Statements.Design.hot_orTwo_degree

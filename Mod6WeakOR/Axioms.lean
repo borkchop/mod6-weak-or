@@ -45,6 +45,7 @@ import Mod6WeakOR.FanoRank
 import Mod6WeakOR.QuarticLinear
 import Mod6WeakOR.QuarticEighth
 import Mod6WeakOR.SymQuartic
+import Mod6WeakOR.QuadTwoSided
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -609,3 +610,10 @@ and the ratio `2/14` is strictly below the ten-variable extremal ratio `2/10`. -
 #print axioms Mod6Statements.symQuartic_degree_four
 #print axioms Mod6Statements.symQuartic_ratio_lt_ten
 #print axioms Mod6Statements.symQuartic_fourteen
+
+/-! Two-sided universal `e₂`. Disjoint 4-blocks give `⌊n/4⌋`, and the
+Lucas truncation gives degree `3^{2m+1}-1` on `3^{2m+2}-1` variables. -/
+#print axioms Mod6Statements.QuadTwoSided.e2_origin_ge_fourth
+#print axioms Mod6Statements.QuadTwoSided.e2_weakOR_fourth
+#print axioms Mod6Statements.QuadTwoSided.e2_lucas_upper
+#print axioms Mod6Statements.QuadTwoSided.e2_eighty_upper

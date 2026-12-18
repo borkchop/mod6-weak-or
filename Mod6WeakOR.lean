@@ -65,4 +65,6 @@ import Mod6WeakOR.PolarRankGeneral
 import Mod6WeakOR.PolarRankEight
 import Mod6WeakOR.QuarticSixthAllM
 import Mod6WeakOR.CubicNonFlat
+import Mod6WeakOR.ShiftGainScaling
+import Mod6WeakOR.CubicIntegrability
 import Mod6WeakOR.Axioms

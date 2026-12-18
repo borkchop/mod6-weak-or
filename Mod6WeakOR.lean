@@ -51,4 +51,5 @@ import Mod6WeakOR.QuarticLinear
 import Mod6WeakOR.QuarticEighth
 import Mod6WeakOR.SymQuartic
 import Mod6WeakOR.QuadTwoSided
+import Mod6WeakOR.WittIsotropic
 import Mod6WeakOR.Axioms

@@ -57,6 +57,8 @@ import Mod6WeakOR.FourParity
 import Mod6WeakOR.PolarRankSix
 import Mod6WeakOR.QuarticSixthAllM
 import Mod6WeakOR.CubicNonFlat
+import Mod6WeakOR.ShiftGainScaling
+import Mod6WeakOR.CubicIntegrability
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -774,3 +776,19 @@ derivative gate of degree `gateBudget + 1` do beat `28/5`. -/
 #print axioms Mod6Statements.Design.flat_ray_identity
 #print axioms Mod6Statements.Design.layer_point_blocks_steeper
 #print axioms Mod6Statements.Design.cubic_reweight_saturates
+/-! Class-adapted shift gain. Foldable repeated columns have degree `d`
+independent of multiplicity. Hot codimension-6 classes sit at most 5 below
+the four-parity ceiling `(N+5)/2`. -/
+#print axioms Mod6Statements.Design.support_gate
+#print axioms Mod6Statements.Design.fold_repeated_gate
+#print axioms Mod6Statements.Design.active_gate_weakOR
+#print axioms Mod6Statements.Design.fold_repeated_weakOR
+#print axioms Mod6Statements.Design.polar_rank_six_gate
+#print axioms Mod6Statements.Design.hot_fiber_gain_le
+/-! The Codex repeated-column witness is hot, so the fold does not apply,
+and its core-zero face is parity. -/
+#print axioms Mod6Statements.Design.q0_zero
+#print axioms Mod6Statements.Design.q0_witnessV
+#print axioms Mod6Statements.Design.witnessQ_origin
+#print axioms Mod6Statements.Design.witness_face_parity
+#print axioms Mod6Statements.Design.witness_not_fold

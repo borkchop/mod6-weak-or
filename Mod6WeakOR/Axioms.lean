@@ -16,6 +16,7 @@ import Mod6WeakOR.BiasedBarrier
 import Mod6WeakOR.SupportRank
 import Mod6WeakOR.KernelAcid
 import Mod6WeakOR.RefitObstruction
+import Mod6WeakOR.Mod3Bridge
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -238,3 +239,10 @@ indicator degree equals the number of points. -/
 #print axioms Mod6Statements.originIndicator_minDegree_eq
 #print axioms Mod6Statements.parity_pivot_ident_zero
 #print axioms Mod6Statements.oddParity9_exit_ratio_eq_two
+
+/-! Mod-3 bridge: symmetric Lucas jump versus the exact degree-10 obstruction. -/
+#print axioms Mod6Statements.e1e2_eval_eq_zero_iff
+#print axioms Mod6Statements.no_symmetric_obstruction_degree_le_26
+#print axioms Mod6Statements.const_zero_of_dual
+#print axioms Mod6Statements.no_obstruction_degree_le_9
+#print axioms Mod6Statements.f3Obstruction_degree_28

@@ -1,0 +1,66 @@
+test	hypothesis	N	q	metric	value	field	k	notes
+sym-obstruction	column 0 enters span of degrees 1..K over the zero weights	3	e1+e2	K_obstruction	F3=3;Q=1	F3/Q	3	k*_sym_F3=2;k*_sym_Q=0;nweights=1
+sym-obstruction	column 0 enters span of degrees 1..K over the zero weights	4	e1+e2	K_obstruction	F3=3;Q=2	F3/Q	3	k*_sym_F3=2;k*_sym_Q=1;nweights=2
+sym-obstruction	column 0 enters span of degrees 1..K over the zero weights	5	e1+e2	K_obstruction	F3=3;Q=2	F3/Q	3	k*_sym_F3=2;k*_sym_Q=1;nweights=2
+sym-obstruction	column 0 enters span of degrees 1..K over the zero weights	6	e1+e2	K_obstruction	F3=3;Q=2	F3/Q	3	k*_sym_F3=2;k*_sym_Q=1;nweights=2
+sym-obstruction	column 0 enters span of degrees 1..K over the zero weights	7	e1+e2	K_obstruction	F3=4;Q=3	F3/Q	4	k*_sym_F3=3;k*_sym_Q=2;nweights=3
+sym-obstruction	column 0 enters span of degrees 1..K over the zero weights	8	e1+e2	K_obstruction	F3=4;Q=4	F3/Q	4	k*_sym_F3=3;k*_sym_Q=3;nweights=4
+sym-obstruction	column 0 enters span of degrees 1..K over the zero weights	9	e1+e2	K_obstruction	F3=4;Q=4	F3/Q	4	k*_sym_F3=3;k*_sym_Q=3;nweights=4
+sym-obstruction	column 0 enters span of degrees 1..K over the zero weights	10	e1+e2	K_obstruction	F3=4;Q=4	F3/Q	4	k*_sym_F3=3;k*_sym_Q=3;nweights=4
+sym-obstruction	column 0 enters span of degrees 1..K over the zero weights	11	e1+e2	K_obstruction	F3=5;Q=5	F3/Q	5	k*_sym_F3=4;k*_sym_Q=4;nweights=5
+sym-obstruction	column 0 enters span of degrees 1..K over the zero weights	12	e1+e2	K_obstruction	F3=5;Q=6	F3/Q	5	k*_sym_F3=4;k*_sym_Q=5;nweights=6
+sym-obstruction	column 0 enters span of degrees 1..K over the zero weights	13	e1+e2	K_obstruction	F3=5;Q=6	F3/Q	5	k*_sym_F3=4;k*_sym_Q=5;nweights=6
+sym-obstruction	column 0 enters span of degrees 1..K over the zero weights	14	e1+e2	K_obstruction	F3=5;Q=6	F3/Q	5	k*_sym_F3=4;k*_sym_Q=5;nweights=6
+sym-obstruction	column 0 enters span of degrees 1..K over the zero weights	15	e1+e2	K_obstruction	F3=6;Q=7	F3/Q	6	k*_sym_F3=5;k*_sym_Q=6;nweights=7
+sym-obstruction	column 0 enters span of degrees 1..K over the zero weights	16	e1+e2	K_obstruction	F3=6;Q=8	F3/Q	6	k*_sym_F3=5;k*_sym_Q=7;nweights=8
+sym-obstruction	column 0 enters span of degrees 1..K over the zero weights	17	e1+e2	K_obstruction	F3=6;Q=8	F3/Q	6	k*_sym_F3=5;k*_sym_Q=7;nweights=8
+sym-obstruction	column 0 enters span of degrees 1..K over the zero weights	18	e1+e2	K_obstruction	F3=6;Q=8	F3/Q	6	k*_sym_F3=5;k*_sym_Q=7;nweights=8
+sym-obstruction	column 0 enters span of degrees 1..K over the zero weights	19	e1+e2	K_obstruction	F3=7;Q=9	F3/Q	7	k*_sym_F3=6;k*_sym_Q=8;nweights=9
+sym-obstruction	column 0 enters span of degrees 1..K over the zero weights	20	e1+e2	K_obstruction	F3=7;Q=10	F3/Q	7	k*_sym_F3=6;k*_sym_Q=9;nweights=10
+sym-obstruction	column 0 enters span of degrees 1..K over the zero weights	21	e1+e2	K_obstruction	F3=7;Q=10	F3/Q	7	k*_sym_F3=6;k*_sym_Q=9;nweights=10
+sym-obstruction	column 0 enters span of degrees 1..K over the zero weights	22	e1+e2	K_obstruction	F3=7;Q=10	F3/Q	7	k*_sym_F3=6;k*_sym_Q=9;nweights=10
+sym-obstruction	column 0 enters span of degrees 1..K over the zero weights	23	e1+e2	K_obstruction	F3=8;Q=11	F3/Q	8	k*_sym_F3=7;k*_sym_Q=10;nweights=11
+sym-obstruction	column 0 enters span of degrees 1..K over the zero weights	24	e1+e2	K_obstruction	F3=8;Q=12	F3/Q	8	k*_sym_F3=7;k*_sym_Q=11;nweights=12
+sym-obstruction	column 0 enters span of degrees 1..K over the zero weights	25	e1+e2	K_obstruction	F3=8;Q=12	F3/Q	8	k*_sym_F3=7;k*_sym_Q=11;nweights=12
+sym-obstruction	column 0 enters span of degrees 1..K over the zero weights	26	e1+e2	K_obstruction	F3=8;Q=12	F3/Q	8	k*_sym_F3=7;k*_sym_Q=11;nweights=12
+sym-obstruction	column 0 enters span of degrees 1..K over the zero weights	27	e1+e2	K_obstruction	F3=27;Q=13	F3/Q	27	k*_sym_F3=26;k*_sym_Q=12;nweights=13
+sym-obstruction	column 0 enters span of degrees 1..K over the zero weights	28	e1+e2	K_obstruction	F3=27;Q=14	F3/Q	27	k*_sym_F3=26;k*_sym_Q=13;nweights=14
+sym-obstruction	column 0 enters span of degrees 1..K over the zero weights	29	e1+e2	K_obstruction	F3=27;Q=14	F3/Q	27	k*_sym_F3=26;k*_sym_Q=13;nweights=14
+sym-obstruction	column 0 enters span of degrees 1..K over the zero weights	30	e1+e2	K_obstruction	F3=27;Q=14	F3/Q	27	k*_sym_F3=26;k*_sym_Q=13;nweights=14
+sym-obstruction	column 0 enters span of degrees 1..K over the zero weights	31	e1+e2	K_obstruction	F3=28;Q=15	F3/Q	28	k*_sym_F3=27;k*_sym_Q=14;nweights=15
+sym-obstruction	column 0 enters span of degrees 1..K over the zero weights	32	e1+e2	K_obstruction	F3=28;Q=16	F3/Q	28	k*_sym_F3=27;k*_sym_Q=15;nweights=16
+lucas-row	C(w,k) mod 3 vanishes outside base-3 digit dominance	26	weight	nonzero_k	[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]	F3	26	27=3^3 ≡ 3 (mod 4) lies in Z(e1+e2); 28=3^3+1 ≡ 0 (mod 4) also lies in Z
+lucas-row	C(w,k) mod 3 vanishes outside base-3 digit dominance	27	weight	nonzero_k	[0, 27]	F3	27	27=3^3 ≡ 3 (mod 4) lies in Z(e1+e2); 28=3^3+1 ≡ 0 (mod 4) also lies in Z
+lucas-row	C(w,k) mod 3 vanishes outside base-3 digit dominance	28	weight	nonzero_k	[0, 1, 27, 28]	F3	28	27=3^3 ≡ 3 (mod 4) lies in Z(e1+e2); 28=3^3+1 ≡ 0 (mod 4) also lies in Z
+cert-brute	F3 monomial eval on Z\{0}: certificate holds iff rank = rank_without_constant + 1	3	e1+e2	rank_rest_holds_wilson	f3=1;rest=1;holds=0;wilson=1	F3	1	wilson_minus_brute=0
+cert-brute	F3 monomial eval on Z\{0}: certificate holds iff rank = rank_without_constant + 1	4	e1+e2	rank_rest_holds_wilson	f3=5;rest=4;holds=1;wilson=5	F3	1	wilson_minus_brute=0
+cert-brute	F3 monomial eval on Z\{0}: certificate holds iff rank = rank_without_constant + 1	4	e1+e2	rank_rest_holds_wilson	f3=5;rest=5;holds=0;wilson=5	F3	2	wilson_minus_brute=0
+cert-brute	F3 monomial eval on Z\{0}: certificate holds iff rank = rank_without_constant + 1	5	e1+e2	rank_rest_holds_wilson	f3=15;rest=14;holds=1;wilson=15	F3	2	wilson_minus_brute=0
+cert-brute	F3 monomial eval on Z\{0}: certificate holds iff rank = rank_without_constant + 1	5	e1+e2	rank_rest_holds_wilson	f3=15;rest=15;holds=0;wilson=15	F3	3	wilson_minus_brute=0
+cert-brute	F3 monomial eval on Z\{0}: certificate holds iff rank = rank_without_constant + 1	6	e1+e2	rank_rest_holds_wilson	f3=21;rest=20;holds=1;wilson=21	F3	2	wilson_minus_brute=0
+cert-brute	F3 monomial eval on Z\{0}: certificate holds iff rank = rank_without_constant + 1	6	e1+e2	rank_rest_holds_wilson	f3=35;rest=35;holds=0;wilson=35	F3	3	wilson_minus_brute=0
+cert-brute	F3 monomial eval on Z\{0}: certificate holds iff rank = rank_without_constant + 1	7	e1+e2	rank_rest_holds_wilson	f3=57;rest=56;holds=1;wilson=57	F3	3	wilson_minus_brute=0
+cert-brute	F3 monomial eval on Z\{0}: certificate holds iff rank = rank_without_constant + 1	7	e1+e2	rank_rest_holds_wilson	f3=71;rest=71;holds=0;wilson=71	F3	4	wilson_minus_brute=0
+cert-brute	F3 monomial eval on Z\{0}: certificate holds iff rank = rank_without_constant + 1	8	e1+e2	rank_rest_holds_wilson	f3=86;rest=85;holds=1;wilson=86	F3	3	wilson_minus_brute=0
+cert-brute	F3 monomial eval on Z\{0}: certificate holds iff rank = rank_without_constant + 1	8	e1+e2	rank_rest_holds_wilson	f3=135;rest=135;holds=0;wilson=135	F3	4	wilson_minus_brute=0
+cert-brute	F3 monomial eval on Z\{0}: certificate holds iff rank = rank_without_constant + 1	9	e1+e2	rank_rest_holds_wilson	f3=130;rest=129;holds=1;wilson=130	F3	3	wilson_minus_brute=0
+cert-brute	F3 monomial eval on Z\{0}: certificate holds iff rank = rank_without_constant + 1	9	e1+e2	rank_rest_holds_wilson	f3=228;rest=228;holds=0;wilson=228	F3	4	wilson_minus_brute=0
+cert-brute	F3 monomial eval on Z\{0}: certificate holds iff rank = rank_without_constant + 1	10	e1+e2	rank_rest_holds_wilson	f3=176;rest=175;holds=1;wilson=176	F3	3	wilson_minus_brute=0
+cert-brute	F3 monomial eval on Z\{0}: certificate holds iff rank = rank_without_constant + 1	10	e1+e2	rank_rest_holds_wilson	f3=385;rest=385;holds=0;wilson=385	F3	4	wilson_minus_brute=0
+cert-brute	F3 monomial eval on Z\{0}: certificate holds iff rank = rank_without_constant + 1	10	e1+e2	rank_rest_holds_wilson	f3=461;rest=461;holds=0;wilson=420	F3	5	wilson_minus_brute=-41
+cert-brute	F3 monomial eval on Z\{0}: certificate holds iff rank = rank_without_constant + 1	11	e1+e2	rank_rest_holds_wilson	f3=562;rest=561;holds=1;wilson=562	F3	4	wilson_minus_brute=0
+cert-brute	F3 monomial eval on Z\{0}: certificate holds iff rank = rank_without_constant + 1	11	e1+e2	rank_rest_holds_wilson	f3=847;rest=847;holds=0;wilson=716	F3	5	wilson_minus_brute=-131
+cert-brute	F3 monomial eval on Z\{0}: certificate holds iff rank = rank_without_constant + 1	12	e1+e2	rank_rest_holds_wilson	f3=794;rest=793;holds=1;wilson=794	F3	4	wilson_minus_brute=0
+cert-brute	F3 monomial eval on Z\{0}: certificate holds iff rank = rank_without_constant + 1	12	e1+e2	rank_rest_holds_wilson	f3=1585;rest=1585;holds=0;wilson=1585	F3	5	wilson_minus_brute=0
+cert-brute	F3 monomial eval on Z\{0}: certificate holds iff rank = rank_without_constant + 1	12	e1+e2	rank_rest_holds_wilson	f3=1871;rest=1871;holds=0;wilson=1739	F3	6	wilson_minus_brute=-132
+n12-benchmark	real/Q rank vs F3 rank at degree 5	12	e1+e2	rank	Q=1586;F3=1585	Q/F3	5	drop is exactly 1, from the i=0 symmetric block (Wilson multiplicity 1, rank 5 of 6). Certificate fails over F3 at degree 5 and over Q at degree 6.
+n28-dual	symmetric dual mass orthogonal to degrees 1..K with nonzero total mass	28	e1+e2	dual_holds_through	9	F3	9	mass vector a(3,4,7,8,11,15,19,23,27)=(1,2,1,2,1,1,1,1,1); mass mod 3 = 1; orthogonality fails at degree 10 (sum=2). Proves every degree-<=9 vanishing polynomial has constant term 0.
+n28-obstruction	explicit degree-10 polynomial (1+2x0)(1+2x1)*sum_{j=0}^{8} 2^j e_j on the other 26 coordinates	28	e1+e2	obstruction_degree	10	F3	10	constant term 1; leading coefficient on {0..9} is 2^10 ≡ 1 (mod 3); vanishes on every nonempty zero weight. Together with the dual, the minimal obstruction degree is exactly 10, so k*=9. Symmetric primal obstruction is degree 27, which is not tight.
+n26-witness	symmetric F3 witness of degree 8 is c_j = 2^j	26	e1+e2	witness	[1,2,1,2,1,2,1,2,1]	F3	8	sum_j 2^j C(w,j) ≡ 0 (mod 3) for every positive zero weight w<=24; truncation at 7 fails on w=8. This is the factor lifted to N=28.
+bridge-gap	Q obstruction degree minus F3 obstruction degree	28	e1+e2	o_Q_minus_o_F3	14-10=4	Q/F3	10	Over Q the symmetric test is exact (semisimple), o_Q=KQ=14. Over F3, o=10. The mod-3 bridge loses 4 degrees and does not collapse. Rules out deg F <= 4 (need 2d >= 10), i.e. d >= 5, against log2(28)≈4.81. Not an omega(log N) improvement. Fixed-degree descent for r=2 already gives N<=8d+2 so d>=4 here; the design certificate improves that by 1.
+lowrank-explicit	bias 1/2 does not force a zero subspace of dimension (log2 N)^2	6	(x0x1+x2x3+x4x5)*(x0x2+x1x4+x3x5)	bias_zero_dim	bias=0.5;deg=4;zero_dim=3;Pr1=16/64	F2	4	exhaustive RREF enumeration of all 4-dimensional subspaces (3840 reduced bases) found none inside the zero set; basis (1,2,20) spans a 3-dimensional zero subspace. (log2 6)^2≈6.68 > 3.
+lowrank-cyclic-product	product of two cyclic cubics: bias vs exact max linear zero subspace	6	cyc3_x_cyc3	bias_zero_dim	bias=0.4375;deg=3;zero_dim=4;Pr1=18/64	F2	3	(log2 N)^2=6.682; zero_dim is strictly smaller
+lowrank-cyclic-product	product of two cyclic cubics: bias vs exact max linear zero subspace	7	cyc3_x_cyc3	bias_zero_dim	bias=0.4375;deg=3;zero_dim=4;Pr1=36/128	F2	3	(log2 N)^2=7.881; zero_dim is strictly smaller
+lowrank-cyclic-product	product of two cyclic cubics: bias vs exact max linear zero subspace	8	cyc3_x_cyc3	bias_zero_dim	bias=0.375;deg=3;zero_dim=5;Pr1=80/256	F2	3	(log2 N)^2=9.000; zero_dim is strictly smaller
+lowrank-cyclic-product	product of two cyclic cubics: bias vs exact max linear zero subspace	9	cyc3_x_cyc3	bias_zero_dim	bias=0.3281;deg=3;zero_dim=6;Pr1=172/512	F2	3	(log2 N)^2=10.048; zero_dim is strictly smaller
+lowrank-asymptotic	degree ~ log N does not force a zero subspace of dimension omega(log^2 N)		random degree-d	threshold	C((log N)^2, log N) = N^{log log N} >> N (log N)^2	F2	log N	Union bound: a random degree-d polynomial, d=log2 N, is not constant on any affine subspace of dimension (log2 N)^2. Cohen-Tal's guaranteed constant subspace for degree d is only O(d N^{1/(d-1)}), which is O(log N) when d~log N, not omega(log^2 N). Bias does not repair this: the n=6 degree-4 product has bias 1/2 and zero-subspace dimension 3.

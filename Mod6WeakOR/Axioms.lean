@@ -70,6 +70,7 @@ import Mod6WeakOR.AnalyticPadding
 import Mod6WeakOR.BinaryIndicatorRank
 import Mod6WeakOR.H3CosetCollapse
 import Mod6WeakOR.CodeWeight
+import Mod6WeakOR.CodeWeightLower
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -961,3 +962,14 @@ derivative reduction down to a quadratic. -/
 #print axioms Mod6Statements.c3_fin6_degree_one_unsat
 #print axioms Mod6Statements.CodeWeight.theoremA
 #print axioms Mod6Statements.CodeWeight.theoremA_sparse
+#print axioms Mod6Statements.CodeWeight.charComb_delta_card
+#print axioms Mod6Statements.CodeWeight.codeWeight_subspace_bound
+#print axioms Mod6Statements.CodeWeight.codeWeight_cohenTal
+#print axioms Mod6Statements.CodeWeight.pow_two_sharp
+#print axioms Mod6Statements.CodeWeight.lower_k_zero
+#print axioms Mod6Statements.CodeWeight.lower_k_le_one
+#print axioms Mod6Statements.CodeWeight.lower_k_le_two
+#print axioms Mod6Statements.CodeWeight.lower_k_le_two_explicit
+#print axioms Mod6Statements.CodeWeight.exists_triplyEven
+#print axioms Mod6Statements.CodeWeight.lower_k_le_three
+#print axioms Mod6Statements.CodeWeight.lower_k_le_three_explicit

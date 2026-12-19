@@ -1,0 +1,1113 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[bookmarks=false,hidelinks]{hyperref}
+\usepackage{microtype}
+\newcommand{\lean}[1]{\texttt{#1}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\newtheorem{definition}{Definition}
+\newtheorem{remark}{Remark}
+\newtheorem{openproblem}{Open Problem}
+
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\degp}{\operatorname{deg}}
+\newcommand{\supp}{\operatorname{supp}}
+
+\title{Subspace Translation, Group-Invariant Obstructions, and Weak OR\\ Representations Modulo 6}
+\author{Daniel M. Borkhus}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A polynomial over $\Z/6$ weakly represents $\mathrm{OR}_N$ when it takes a
+different value at the origin than at every other Boolean input. Through the
+Chinese remainder theorem this is a pair $(q,F)$, with $q$ over $\F_2$ and
+$F$ over $\F_3$, having no nonempty common zero. The least degree of such a
+representation lies between $\Omega(\log N)$ (Tardos--Barrington, 1998) and
+$O(\sqrt N)$ (Barrington--Beigel--Rudich, 1994), and closing this gap is open.
+
+This note develops two machine-checked lines of attack on the gap. The first
+is a subspace translation method: if $q$ vanishes on a linear subspace $V$,
+then translates of $F$ produce $|V|$ linearly independent functions of degree
+at most $2\deg F$, which bounds $N$ when $q$ has small degree. We give
+explicit bounds for linear, quadratic and cubic $q$, and for every fixed
+degree $r$ using the structure theorem of Cohen and Tal.
+
+The second is a group-invariant obstruction, the general $H_3$ coset-collapse
+theorem. For a finite group $G$ acting on the points, if a set $V$ meets
+every monomial $G$-orbit of degree between $1$ and $d$ in a multiple of $3$
+members, then every $G$-invariant $F$ of degree at most $d$ over $\F_3$
+vanishes at $V$. In a $G$-invariant weak OR pair this forces $q(V)=1$, and an
+odd family of such forced equations whose orbit counts cancel modulo $2$ rules
+out every $G$-invariant pair of degree at most $d$. The theorem is proved in
+Lean~4, together with an order-$3$ mechanism that produces the divisibility
+conditions, a consistency check on the symmetric five-point pair, and a
+kernel-checked exclusion of $C_3$-invariant degree-one pairs on six points.
+
+All results cited as formalized are checked in Lean~4.37.0 with Mathlib. The
+repository's axiom file checks $735$ theorems, each depending only on
+\lean{propext}, \lean{Classical.\allowbreak{}choice} and \lean{Quot.\allowbreak{}sound}, with no
+\lean{sorry} and no \lean{native\_\allowbreak{}decide}. We close by stating the
+circulant form of the remaining problem, in which the Boolean side becomes an
+idempotent of the group algebra $\F_3[\Z_2^N]$. We state the Squaring
+Theorem, an analytic result showing that Booleanity changes the relevant
+minimum $\F_3$ Fourier sparsity by at most a quadratic factor, and we state
+the resulting minimum-weight question for a ternary linear code.
+\end{abstract}
+
+\section{Introduction}
+\label{sec:intro}
+
+Let $P$ be a polynomial over $\Z/6$ in $N$ Boolean variables. We say that
+$P$ weakly represents $\mathrm{OR}_N$ if $P(x)\ne P(0)$ for every nonzero
+$x\in\{0,1\}^N$. Write $\deg_6(\mathrm{OR}_N)$ for the least degree of such a
+polynomial. Barrington, Beigel and Rudich~\cite{BBR94} constructed weak
+representations of degree $O(\sqrt N)$, and Tardos and
+Barrington~\cite{TB98} proved $\deg_6(\mathrm{OR}_N)=\Omega(\log N)$. The gap
+between these two bounds has remained open since 1998, and it is one of the
+basic open questions about polynomial representations over composite moduli.
+
+Through the Chinese remainder isomorphism $\Z/6\cong\F_2\times\F_3$, a weak
+representation modulo $6$ is a pair $(q,F)$, where $q$ is a polynomial over
+$\F_2$ and $F$ is a polynomial over $\F_3$, with no nonempty common zero on
+Boolean inputs. This note develops machine-checked results on such pairs and
+formalizes them in Lean~4 with Mathlib.
+
+\paragraph{Subspace translation.}
+If $q$ vanishes on a linear subspace $V\subseteq\F_2^N$, then the translates
+of $F$ by points of $V$ give $|V|$ linearly independent functions of degree
+at most $2\deg F$ (Lemma~\ref{lem:counting}). Combined with structural
+theorems that find large zero subspaces, this gives explicit bounds when one
+component has small degree: $N\le 6d+1$ for linear $q$, $N\le 20d+9$ for
+quadratic $q$, and
+$\lfloor\lfloor\sqrt N\rfloor/2\rfloor-1\le 2d(\lfloor\log_2 N\rfloor+2)$
+for cubic $q$. For every fixed degree $r$ of $q$, the theorem of Cohen and
+Tal gives $N=O_r((d\log N)^{r-1})$. A separate derivative reduction gives a
+square-root lower bound on the degree of $F$ for every binary component of
+fixed degree at least $2$.
+
+\paragraph{Group-invariant obstructions.}
+Section~\ref{sec:h3} proves the general $H_3$ coset-collapse theorem. For a
+finite group $G$ acting on the points, a set that meets every monomial
+$G$-orbit of degree between $1$ and $d$ in a multiple of $3$ members forces
+$q=1$ there in any $G$-invariant weak OR pair. An odd family of such sets
+whose orbit counts cancel modulo $2$ therefore rules out every $G$-invariant
+pair of degree at most $d$. The theorem comes with an order-$3$ mechanism
+that produces these divisibility conditions, a consistency check showing that
+it does not exclude the symmetric pair on five points, and a kernel-checked
+exclusion of $C_3$-invariant degree-one pairs on six points. This gives a
+verified tool for excluding symmetric families of candidates, and it tells
+searches for new low-degree constructions which symmetries cannot work.
+
+\paragraph{Formalization.}
+Every result described as formalized is checked in Lean~4.37.0 with Mathlib
+in the repository \url{https://github.com/borkchop/mod6-weak-or}. At the merge
+commit \lean{d378a0e} of pull request \#12, the axiom file
+\lean{Mod6WeakOR/\allowbreak{}Axioms.\allowbreak{}lean} checks $735$ theorems, every one depending
+only on the standard axioms \lean{propext}, \lean{Classical.\allowbreak{}choice} and
+\lean{Quot.\allowbreak{}sound}, and the sources contain no \lean{sorry} and no
+\lean{native\_\allowbreak{}decide}.
+
+\paragraph{The frontier.}
+Section~\ref{sec:frontier} rewrites the unrestricted problem in circulant
+form and states the Squaring Theorem, an analytic result: for the natural
+minimum $\F_3$ Fourier sparsity quantities, requiring the function on the
+$\F_3$ side to be Boolean changes the minimum by at most a quadratic factor.
+This reduces the target, up to quadratic factors in the sparsity, to a pure
+minimum-weight question for a ternary linear code built from the zero set of
+$q$. We state that question precisely, record the exact and heuristic
+small-$N$ computations that locate the gap between the primal minimum weight
+and its dual uncertainty bound, and describe the next attack.
+
+\section{Main technical section}
+
+\subsection{Weak OR representations as pairs}
+
+Let $N\ge 1$ and identify Boolean inputs with $\F_2^N$. A polynomial
+$P$ over $\Z/6$ weakly represents $\mathrm{OR}_N$ if $P(0)\ne P(x)$ for
+every $x\ne 0$. Subtracting the constant $P(0)$ does not change the
+degree or the weak representation property, so we normalize $P(0)=0$.
+Under the Chinese remainder isomorphism
+$\Z/6\cong \F_2\times\F_3$, such a polynomial is a pair $(q,F)$, where
+$q$ is a polynomial over $\F_2$ and $F$ is a polynomial over $\F_3$,
+both evaluated on Boolean inputs and both multilinear after reduction
+using $x_i^2=x_i$.
+
+\begin{definition}
+A \emph{weak OR pair} on $N$ variables is a pair $(q,F)$, with $q$
+over $\F_2$ and $F$ over $\F_3$, such that
+\[
+  q(0)=F(0)=0
+\]
+and there is no nonzero $x\in\F_2^N$ with $q(x)=F(x)=0$.
+\end{definition}
+
+Thus a weak OR pair is exactly a normalized weak OR representation
+modulo $6$, split into its two CRT components. The classical bounds
+are the $O(\sqrt N)$ degree construction of
+Barrington, Beigel, and Rudich~\cite{BBR94} and the
+$\Omega(\log N)$ degree lower bound of
+Tardos and Barrington~\cite{TB98}. The quadratic case modulo $6$ was
+studied by Gy\H{o}r~\cite{Gyor06}, and quadratic polynomials over
+small composite moduli were studied by Lee~\cite{Lee15}. Our aim here
+is different: we bound $N$ when one CRT component has small degree.
+
+The engine is a translation argument on a subspace where one
+component vanishes. If $V\subseteq\F_2^N$ is a linear subspace with
+$q|_V\equiv 0$, then weak OR forces $F$ to be nonzero on every nonzero
+point of $V$. Translating $F$ by points of $V$ produces all delta
+functions on $V$, while translation does not raise degree. A dimension
+count then bounds $|V|$ in terms of $\degp F$.
+
+\begin{lemma}[Counting engine]
+\label{lem:counting}
+Let $(q,F)$ be a weak OR pair on $N$ variables with $\degp F\le d$.
+If $V\subseteq\F_2^N$ is a linear subspace of dimension $k$ such that
+$q(v)=0$ for every $v\in V$, then
+\[
+  2^k \le \sum_{j=0}^{2d} \binom{N}{j}.
+\]
+\end{lemma}
+
+\begin{proof}
+For $c\in V$, define $\delta_c:V\to\F_3$ by
+\[
+  \delta_c(y)=1-F(y+c)^2.
+\]
+If $y=c$, then $y+c=0$, so $F(y+c)=0$ and $\delta_c(y)=1$. If
+$y\ne c$, then $y+c$ is a nonzero point of $V$. Since $q(y+c)=0$, the
+weak OR condition gives $F(y+c)\ne0$ in $\F_3$, hence
+$F(y+c)^2=1$ and $\delta_c(y)=0$. Thus $\delta_c$ is the indicator
+function of the singleton $\{c\}$ on $V$. In particular, the
+$2^k$ functions $\{\delta_c:c\in V\}$ are linearly independent over
+$\F_3$.
+
+It remains to bound the dimension of the span containing them. Write
+$F$ as a multilinear polynomial in the Boolean coordinates
+$x_1,\dots,x_N$ of degree at most $d$. For fixed $c$, the $i$th
+coordinate of $y+c$, viewed as an element of $\F_3$, is $y_i$ if
+$c_i=0$ and $1-y_i$ if $c_i=1$. Substituting these affine forms into
+$F$ gives a polynomial in $y$ of degree at most $d$; squaring and
+reducing by $y_i^2=y_i$ on Boolean inputs gives degree at most $2d$.
+Therefore every $\delta_c$ lies in the $\F_3$-span of the restrictions
+to $V$ of the monomials $\prod_{i\in A}x_i$ with $|A|\le2d$. That span
+has dimension at most the number of such monomials, namely
+$\sum_{j=0}^{2d}\binom{N}{j}$. Linear independence of the delta
+functions gives the claimed inequality.
+\end{proof}
+
+\begin{remark}[Lean formalization]
+\label{rem:lean}
+The following results are machine-checked in Lean~4 (v4.37.0) with
+Mathlib, in the repository
+\url{https://github.com/borkchop/mod6-weak-or}. The formalization status
+below was checked at commit \lean{d378a0e}, the merge commit of pull
+request \#12 on \lean{main}, which contains the pull request head
+\lean{9adbfdc} and the previous \lean{main} at \lean{6392d36}. Each depends only on the standard axioms
+\lean{propext}, \lean{Classical.\allowbreak{}choice} and \lean{Quot.\allowbreak{}sound}.
+\begin{itemize}
+\item Linear $q$ (\lean{qLinear\_\allowbreak{}card\_\allowbreak{}le}): a weak OR pair in which
+$q$ is linear has at most $6d+1$ variables, where $d$ bounds the
+degrees of $q$ and $F$.
+\item The counting engine (\lean{counting\_\allowbreak{}engine}): if
+$S\subseteq\{0,1\}^N$ contains the origin and $F$ over $\F_3$ of degree
+at most $d$ satisfies $F(s+t)=0$ exactly when $s=t$, for $s,t\in S$,
+then $|S|\le\sum_{j\le 2d}\binom{N}{j}$. In particular this applies to
+$S=V$ when $V$ is a linear subspace contained in the zero set of $q$
+(\lean{quadratic\_\allowbreak{}q\_\allowbreak{}subspace\_\allowbreak{}card\_\allowbreak{}le} for quadratic $q$, and
+\lean{poly\_\allowbreak{}q\_\allowbreak{}subspace\_\allowbreak{}card\_\allowbreak{}le} for $q$ of any degree), which is
+the content of Lemma~\ref{lem:counting}.
+\item Quadratic $q$
+(\lean{quadratic\_\allowbreak{}exists\_\allowbreak{}vanishing\_\allowbreak{}submodule}): every $q$ over
+$\F_2$ of degree at most $2$ vanishes on a linear subspace of
+dimension at least $\lfloor N/2\rfloor-1$, the Lean form of
+Lemma~\ref{lem:quadratic-subspace}.
+\item Quadratic weak OR bound
+(\lean{quadratic\_\allowbreak{}weakORPair\_\allowbreak{}card\_\allowbreak{}le\_\allowbreak{}linear}): a weak OR pair in
+which $q$ has degree at most $2$ and $F$ has degree at most $d$ has
+$N\le 20d+9$.
+\item General entropy step (\lean{le\_\allowbreak{}of\_\allowbreak{}pow\_\allowbreak{}two\_\allowbreak{}le\_\allowbreak{}sum\_\allowbreak{}choose}):\\
+if $2^m\le\sum_{j\le k}\binom{N}{j}$, then
+$m\le k\,(\lfloor\log_2 N\rfloor+2)$.
+\item Cubic $q$ (\lean{cubic\_\allowbreak{}zero\_\allowbreak{}subspace\_\allowbreak{}sqrt} and
+\lean{cubic\_\allowbreak{}weakORPair\_\allowbreak{}degree\_\allowbreak{}lower}): the cubic zero subspace
+bound and the cubic weak OR bound stated in
+Section~\ref{sec:cubic}.
+\end{itemize}
+The sharper constant $N\le(18.2+o(1))d$ of
+Theorem~\ref{thm:quadratic}, which uses the binary entropy function,
+is proved on paper and is not part of the formalization; the Lean
+bound $N\le 20d+9$ is weaker but holds for every $N$.
+Theorem~\ref{thm:degree-r} uses Cohen--Tal as a cited input and is
+not formalized. Since the first version of this section, the sharp
+Cohen--Tal cubic zero subspace statement
+(\lean{cohen\_\allowbreak{}tal\_\allowbreak{}cubic\_\allowbreak{}zero\_\allowbreak{}subspace}, proved through
+\lean{cohen\_\allowbreak{}tal\_\allowbreak{}sharp} in \lean{CohenTalSharp.\allowbreak{}lean}) has been
+proved in Lean, so the cubic subspace bound with the constant
+$\sqrt{2N}-2$ is now unconditional. The Haramaty--Shpilka structure
+theorem for biased cubics~\cite{HS10} is not formalized; it appears
+only as an explicit hypothesis \lean{HSBiasedCubicStatement} of the
+biased cubic bound (\lean{cubic\_\allowbreak{}weakORPair\_\allowbreak{}biased\_\allowbreak{}bound}), which
+is therefore conditional. The repository contains no \lean{sorry}.
+
+The axiom file \lean{Mod6WeakOR/\allowbreak{}Axioms.\allowbreak{}lean} lists $735$ theorems at
+commit \lean{d378a0e}, the merge of pull request \#12, compared with
+$718$ on \lean{main} at \lean{6392d36} before the merge. Running
+\lean{lake env lean}
+\lean{Mod6WeakOR/\allowbreak{}Axioms.\allowbreak{}lean} reports
+\lean{[propext, Classical.\allowbreak{}choice, Quot.\allowbreak{}sound]} for all $735$, and a
+source scan finds no \lean{sorry} and no \lean{native\_\allowbreak{}decide}.
+The $17$ additional theorems are the general $H_3$ coset-collapse
+results of Section~\ref{sec:h3}, in
+\lean{Mod6WeakOR/\allowbreak{}H3CosetCollapse.\allowbreak{}lean}.
+\end{remark}
+
+\subsection{Quadratic $q$}
+
+A quadratic polynomial over $\F_2$ has a large linear subspace inside
+its zero set. This is the Witt index phenomenon for quadratic forms,
+in the elementary form given by Dickson's normal form.
+
+\begin{lemma}
+\label{lem:quadratic-subspace}
+If $q$ over $\F_2$ has degree at most $2$ and $q(0)=0$, then there is
+a linear subspace $V\subseteq\F_2^N$ with $q|_V\equiv0$ and
+\[
+  \dim V \ge \frac N2-1.
+\]
+\end{lemma}
+
+\begin{proof}
+After an invertible linear change of coordinates, Dickson's normal
+form writes
+\[
+  q=\sum_{i=1}^{m} x_i y_i+\ell,
+\]
+where $\ell$ is a linear form in all coordinates and $2m\le N$; the
+remaining coordinates, if any, occur only in $\ell$. Set $x_i=0$ for
+every $i$. On this coordinate subspace, $q$ reduces to the restriction
+of the linear form $\ell$ to the $y_i$ coordinates and the remaining
+coordinates. Its kernel inside that coordinate subspace has dimension
+at least $(N-m)-1\ge N/2-1$. Pulling this kernel back through the
+linear change of coordinates gives $V$.
+\end{proof}
+
+Let $H(\alpha)=-\alpha\log_2\alpha-(1-\alpha)\log_2(1-\alpha)$ be the
+binary entropy function, and let $H^{-1}$ denote its inverse on
+$[0,1/2]$. Numerically,
+\[
+  H^{-1}(1/2)=0.1100278644\ldots
+\]
+
+\begin{theorem}[Quadratic component]
+\label{thm:quadratic}
+Let $(q,F)$ be a weak OR pair on $N$ variables with $\degp q=2$ and
+$\degp F=d\ge 1$. Then, as $N\to\infty$,
+\[
+  N\le (18.2+o(1))d,
+\]
+and in particular $N\le18.2d$ for all sufficiently large $N$.
+Equivalently,
+\[
+  \degp q\cdot\degp F \ge (0.110028-o(1))N.
+\]
+\end{theorem}
+
+\begin{proof}
+By Lemma~\ref{lem:quadratic-subspace}, $q$ vanishes on a subspace
+$V$ of dimension $k\ge N/2-1$. Lemma~\ref{lem:counting} gives
+\[
+  2^{N/2-1}\le 2^k\le\sum_{j=0}^{2d}\binom{N}{j}.
+  \tag{1}
+\]
+If $2d\ge N/2$, then $2d/N\ge1/2$, which is stronger than needed.
+Otherwise put $\alpha=2d/N<1/2$. The standard entropy bound for a
+partial row of Pascal's triangle gives
+\[
+  \sum_{j=0}^{2d}\binom{N}{j}
+  =\sum_{j\le\alpha N}\binom{N}{j}
+  \le 2^{H(\alpha)N}.
+\]
+Combining this with (1) yields
+\[
+  H\!\left(\frac{2d}{N}\right)\ge \frac12-\frac1N.
+\]
+Since $H$ is increasing on $[0,1/2]$,
+\[
+  \frac{2d}{N}\ge H^{-1}\!\left(\frac12-\frac1N\right)
+  =H^{-1}(1/2)-o(1)
+  =0.1100278644\ldots-o(1).
+\]
+Thus
+\[
+  N\le \frac{2}{0.1100278644\ldots-o(1)}\,d
+  =(18.1772\ldots+o(1))d,
+\]
+which implies $N\le18.2d$ for large $N$. Since $\degp q=2$, the
+product form is the same inequality rewritten as
+$2d\ge(0.110028-o(1))N$.
+\end{proof}
+
+\subsection{The cubic case}
+\label{sec:cubic}
+
+We record the cubic case separately because it is the first degree at which
+the subspace method gives a sublinear bound, so it shows where the method
+starts to weaken, and because the full argument is machine-checked. The subspace theorem itself is due to
+Cohen and Tal; what is new here is its Lean formalization in the form
+needed below and the resulting weak-OR corollary.
+
+\begin{theorem}[Cubic zero subspace]
+\label{thm:cubic-subspace}
+Let $q$ be a polynomial of degree at most $3$ over $\mathbf{F}_2$ in $N$
+variables, with $q(0)=0$. Then there is a linear subspace
+$V \subseteq \mathbf{F}_2^N$ through $0$ such that $q|_V \equiv 0$ and
+\[
+  \dim V \ge \left\lfloor \frac{\lfloor \sqrt N \rfloor}{2} \right\rfloor - 1.
+\]
+\end{theorem}
+
+\begin{corollary}[Cubic weak-OR pairs]
+\label{cor:cubic-weakor}
+Let $(q,F)$ be a weak-OR pair on $N$ points, with $q$ cubic over
+$\mathbf{F}_2$, $F$ over $\mathbf{F}_3$, and $q(0)=F(0)=0$. If
+$d = \deg F$, then
+\[
+  \left\lfloor \frac{\lfloor \sqrt N \rfloor}{2} \right\rfloor - 1
+  \le 2d\left(\lfloor \log_2 N \rfloor + 2\right),
+  \qquad\text{so}\qquad
+  \deg F = \Omega\!\left(\frac{\sqrt N}{\log N}\right).
+\]
+\end{corollary}
+
+\begin{proof}[Proof outline]
+Let $T$ be the third derivative of $q$. Since $q$ is cubic, $T$ is a
+constant trilinear form on $\mathbf{F}_2^N$: for directions $a,b,c$, the
+third finite difference of $q$ in those directions is $T(a,b,c)$,
+independent of the base point. The first step is to find a subspace
+$W \subseteq \mathbf{F}_2^N$ of dimension at least $\lfloor\sqrt N\rfloor$
+on which $T$ vanishes identically. This is the greedy step of
+Cohen and Tal (arXiv:1404.0654, Appendix B.1, Theorems 22 and 37):
+vectors are adjoined one at a time, and at each stage the conditions
+imposed by $T$ on the next vector are linear conditions whose number is
+controlled by the current dimension, so the process continues until the
+dimension reaches about $\sqrt N$.
+
+On $W$ the third derivative of $q$ is zero, so $q|_W$ is a quadratic
+polynomial, still with $q(0)=0$. A Witt-type argument for quadratic forms
+over $\mathbf{F}_2$ then gives an isotropic subspace $V \subseteq W$,
+meaning $q|_V \equiv 0$, of dimension at least $(\dim W)/2 - 1$. The loss
+of $1$ accounts for the linear part and the radical of the associated
+bilinear form. Combining the two steps gives
+$\dim V \ge \lfloor \lfloor\sqrt N\rfloor/2 \rfloor - 1$.
+
+For the corollary, restrict attention to $V$. For $s,t \in V$ we have
+$s+t \in V$, hence $q(s+t)=0$. Since $(q,F)$ is a weak-OR pair, $F$ has
+no nonzero common zero with $q$, so $F(s+t)=0$ if and only if $s=t$
+(using $F(0)=0$). Thus the translates of $1-F^2$ by points of $V$ are
+delta functions on $V$: the translate by $s$ is $1$ at $s$ and $0$ at
+every other point of $V$. Each translate has degree at most $2d$, and
+delta functions are linearly independent, so
+\[
+  2^{\dim V} \le \sum_{j \le 2d} \binom{N}{j}.
+\]
+The entropy step, also formalized in Lean, turns this into
+$\dim V \le 2d(\lfloor\log_2 N\rfloor + 2)$. Substituting the lower bound on $\dim V$
+gives the stated inequality.
+\end{proof}
+
+Both the theorem and the corollary are machine-checked in Lean 4 with
+Mathlib, with no \lean{sorry} and only the standard axioms
+(\lean{propext}, \lean{Classical.\allowbreak{}choice}, \lean{Quot.\allowbreak{}sound}). The
+formalization is in the repository
+\url{https://github.com/borkchop/mod6-weak-or}, in the files
+\lean{CohenTalCubic.\allowbreak{}lean} and \lean{CubicSkeleton.\allowbreak{}lean}. The sharper
+constant $\sqrt{2N}-2$ for the subspace dimension is also proved in Lean
+(\lean{cohen\_\allowbreak{}tal\_\allowbreak{}cubic\_\allowbreak{}zero\_\allowbreak{}subspace}); the explicit floor form
+above is the one used here.
+
+\begin{remark}[Biased cubics]
+Bias improves the subspace dimension from $\sqrt N$ scale to linear
+scale, but with leading coefficient $1/2$, not $1$. Precisely, a cubic
+$q$ with bias at least $\tau$ has a linear zero subspace through $0$ of
+dimension
+\[
+  \frac{N}{2} - O\!\left(\log^2(1/\tau)\right),
+\]
+conditional on the Haramaty--Shpilka structure theorem~\cite{HS10} for biased
+cubics: on the common kernel of the linear forms in that decomposition,
+$q$ is quadratic, and the Witt step above applies. The coefficient $1/2$
+cannot be improved for subspaces through $0$. For odd $N$, the cubic
+\[
+  q(x) = (1+x_0)\sum_i x_{2i-1}x_{2i}
+\]
+has bias at least $1/2$ and $q(0)=0$, but its largest linear zero
+subspace through $0$ has dimension exactly $(N+1)/2$. Write $N = 2m+1$ and
+$Q = \sum_{i=1}^m x_{2i-1}x_{2i}$. For the lower bound, take
+$\mathrm{span}(e_0) \oplus U$ with $U$ a totally isotropic subspace of $Q$
+of dimension $m$ inside $\{x_0 = 0\}$; on $e_0 + u$ the factor $1+x_0$
+vanishes, and on $u$ we have $Q(u)=0$. For the upper bound, if $V$ is a
+zero subspace then $V \cap \{x_0 = 0\}$ has dimension at least
+$\dim V - 1$ and is totally isotropic for the nondegenerate form $Q$ on
+$2m$ variables, so it has dimension at most $m$. The bias is
+$\tfrac12 + 2^{-m-1} \ge \tfrac12$. So a bound of the form
+$N - O(\log^2(1/\tau))$ is false in this setting; $N/2$ is the correct
+leading term.
+\end{remark}
+
+\subsection{Degree-$r$ $q$ via Cohen--Tal}
+
+For higher-degree $q$, the large zero subspace comes from the
+structural theorem of Cohen and Tal~\cite{CohenTal15}. Their
+Theorem~1 says that for a degree-$r$ polynomial over a finite field
+and any prescribed point $u_0$, there is a large subspace $U$ such
+that the polynomial is constant on $u_0+U$; in particular there is a
+universal constant $c_1>0$ such that the dimension is at least
+$c_1N^{1/(r-1)}$ for $r\ge2$. Taking $u_0=0$ and using $q(0)=0$ gives
+a linear subspace $V$ through the origin on which $q\equiv0$, with
+\[
+  \dim V\ge c_1N^{1/(r-1)}.
+\]
+
+\begin{theorem}[Degree-$r$ component]
+\label{thm:degree-r}
+Fix $r\ge2$. Let $(q,F)$ be a weak OR pair on $N$ variables with
+$\degp q\le r$ and $\degp F=d\ge1$. Then
+\[
+  N=O_r\!\left((d\log N)^{r-1}\right),
+\]
+where the implied constant depends only on $r$.
+\end{theorem}
+
+\begin{proof}
+By Cohen--Tal with $u_0=0$, $q$ vanishes on a subspace $V$ of
+dimension $k\ge c_1N^{1/(r-1)}$. Lemma~\ref{lem:counting} gives
+$2^k\le\sum_{j=0}^{2d}\binom{N}{j}$. If $2d>N$, then $N<2d$ and the
+conclusion is immediate. Otherwise each binomial coefficient in the
+sum is at most $N^{2d}$, so
+\[
+  \log_2\sum_{j=0}^{2d}\binom{N}{j}
+  \le \log_2(2d+1)+2d\log_2N
+  =O(d\log N).
+\]
+Hence
+\[
+  c_1N^{1/(r-1)}\le k=O(d\log N),
+\]
+and raising both sides to the power $r-1$ gives
+$N=O_r((d\log N)^{r-1})$.
+\end{proof}
+
+The comparison point is the greedy block bound in the
+Tardos--Barrington argument~\cite{TB98}: when one component has
+degree $r$ and the other has degree $d$, block selection gives
+$N=O(d^r)$ for fixed $r$. Theorem~\ref{thm:degree-r} lowers the
+exponent from $r$ to $r-1$, at the cost of a logarithmic factor, and
+this is an improvement only when $d$ is large compared with $\log N$. If
+$d$ is bounded, the block bound $N=O(d^r)$ keeps $N$ bounded, while
+Theorem~\ref{thm:degree-r} only gives
+$N=O_r((\log N)^{r-1})$. Comparing $d^r$ with
+$(d\log N)^{r-1}$, the bound of Theorem~\ref{thm:degree-r} is the
+smaller one when $d$ grows faster than $(\log N)^{r-1}$, up to the
+implied constants, and the block bound is smaller when $d$ is
+smaller than that.
+For $r=3$, Theorem~\ref{thm:degree-r} gives
+$N=O((d\log N)^2)$, equivalently $\degp F=\Omega(\sqrt N/\log N)$.
+Section~\ref{sec:cubic} gives a Lean-checked version of this cubic
+case with explicit floors,
+$\lfloor\lfloor\sqrt N\rfloor/2\rfloor-1\le 2d(\lfloor\log_2 N\rfloor+2)$
+(Corollary~\ref{cor:cubic-weakor}).
+For
+$r=2$ it gives only $N=O(d\log N)$, weaker than
+Theorem~\ref{thm:quadratic}, because Cohen--Tal does not see the
+linear-size zero subspace available for quadratic forms.
+
+\subsection{The mirror theorem, conditional}
+
+The argument has a formal mirror image with the roles of $q$ and $F$
+exchanged, but one input is not presently available. Cohen--Tal
+applied over $\F_3$ would give a subspace of $\F_3^N$ on which $F$ is
+constant. That is not what is needed: weak OR only controls Boolean
+inputs in $\F_2^N$, and points of $\F_3^N$ with coordinates equal to
+$2$ are not Boolean inputs. Conversely, $F$ is not a polynomial over
+$\F_2$. We therefore state the mirror result conditionally.
+
+\begin{theorem}[Mirror theorem, conditional]
+\label{thm:mirror}
+Assume the following $\F_3$-on-the-cube subspace statement: every
+$F$ over $\F_3$ of degree at most $r$, evaluated on $\F_2^N$ and with
+$F(0)=0$, vanishes on a linear subspace $V\subseteq\F_2^N$ of
+dimension at least $cN^{1/(r-1)}$ for some constant $c>0$ depending
+only on $r$. Fix $r\ge2$. Then every
+weak OR pair $(q,F)$ with $\degp F\le r$ satisfies
+\[
+  \sum_{j=0}^{\degp q}\binom{N}{j}\ge 2^{cN^{1/(r-1)}},
+\]
+and consequently
+\[
+  \degp q=\Omega\!\left(\frac{N^{1/(r-1)}}{\log N}\right)
+\]
+for fixed $r$.
+\end{theorem}
+
+\begin{proof}
+This proof is unconditional once the displayed subspace $V$ is
+assumed. For $c\in V$, define $\delta_c:V\to\F_2$ by
+$\delta_c(y)=1+q(y+c)$. If $y=c$, then $q(y+c)=q(0)=0$, so
+$\delta_c(y)=1$. If $y\ne c$, then $y+c$ is a nonzero point of $V$,
+so $F(y+c)=0$ and weak OR forces $q(y+c)=1$, hence $\delta_c(y)=0$.
+Thus the $\delta_c$ are the singleton indicators on $V$ and are
+linearly independent over $\F_2$. Translation by $c$ preserves the
+degree of $q$ by the same coordinate substitution as in
+Lemma~\ref{lem:counting}, now over $\F_2$. Therefore all $\delta_c$
+lie in the span of monomials of degree at most $\degp q$, whose
+dimension is at most $\sum_{j=0}^{\degp q}\binom{N}{j}$. The dimension
+count gives the first inequality, and the second follows by taking
+logarithms as in Theorem~\ref{thm:degree-r}.
+\end{proof}
+
+The conditional hypothesis in Theorem~\ref{thm:mirror} is the exact
+point where the mirror argument currently stops. We do not claim it
+as proved.
+
+\subsection{Symmetric case}
+
+For symmetric $q$, a large zero subspace is explicit, and the
+counting engine recovers a product bound of Gopalan type up to a
+logarithmic factor. For polynomials over $\Z/6$ in which both CRT
+components are symmetric, the periodicity argument of
+Barrington, Beigel, and Rudich~\cite{BBR94} gives a product bound of
+the form $\degp q\cdot\degp F\ge N/6$, as recorded by
+Gopalan~\cite{Gopalan06}. The following corollary assumes only that
+$q$ is symmetric, allows $F$ to be arbitrary, and is weaker by a
+logarithmic factor, but comes from the same subspace translation
+mechanism.
+
+\begin{corollary}[Symmetric $q$]
+\label{cor:symmetric}
+Let $(q,F)$ be a weak OR pair on $N$ variables, with $q$ symmetric of
+degree $a\ge1$ and $\degp F=b\ge1$. Then
+\[
+  ab=\Omega\!\left(\frac{N}{\log N}\right).
+\]
+\end{corollary}
+
+\begin{proof}
+Let $2^t$ be the least power of $2$ greater than $a$, so $2^t\le2a$.
+Partition $\lfloor N/2^t\rfloor$ disjoint blocks of coordinates, each
+of size $2^t$, and let $V$ be the subspace of vectors constant on
+each block and zero outside the blocks. Every $v\in V$ has Hamming
+weight divisible by $2^t$. Since $q$ is symmetric of degree $a<2^t$,
+$q(v)$ is a linear combination over $\F_2$ of
+$\binom{|v|}{j}$ for $1\le j\le a$. By Lucas's theorem, each such
+binomial coefficient is even when $2^t\mid |v|$ and $0<j<2^t$. Hence
+$q|_V\equiv0$. Also
+\[
+  \dim V=\left\lfloor\frac{N}{2^t}\right\rfloor\ge\frac{N}{2a}-1.
+\]
+Lemma~\ref{lem:counting} and the crude bound
+$\log_2\sum_{j=0}^{2b}\binom{N}{j}=O(b\log N)$ give
+\[
+  \frac{N}{2a}-1=O(b\log N),
+\]
+so $ab=\Omega(N/\log N)$ for large $N$.
+\end{proof}
+
+
+\subsection{Group-invariant pairs and the general $H_3$ coset-collapse theorem}
+\label{sec:h3}
+
+The subspace method of the previous sections treats $q$ and $F$ one at a
+time through the zero set of one component. A complementary source of
+structure is symmetry. Many explicit constructions, and many natural search
+ansatzes for upper bounds, are invariant under a permutation group acting on
+the coordinates. For such pairs the two characteristics interact through
+orbit counts, and an order-$3$ symmetry forces congruences modulo $3$ on the
+$\F_3$ side that translate into linear equations modulo $2$ on the $\F_2$
+side. This section states the resulting obstruction in full generality. Every
+statement in this section is formalized in
+\lean{Mod6WeakOR/\allowbreak{}H3CosetCollapse.\allowbreak{}lean}.
+
+Let $G$ be a finite group acting on a finite set $\iota$ of points, and let
+$G$ act on monomials (subsets of $\iota$) by $g\cdot S=\{g\cdot x:x\in S\}$.
+A multilinear polynomial $p$ is \emph{$G$-invariant} if its coefficients are
+constant on $G$-orbits of monomials. Write $O(S)$ for the $G$-orbit of a
+monomial $S$, and define the \emph{orbit count}
+\[
+  c_O(V)\;=\;\#\{\,S\in O : S\subseteq V\,\}
+\]
+for a monomial orbit $O$ and a set $V\subseteq\iota$. Since a $G$-invariant
+polynomial has one coefficient per orbit, its evaluation is a linear
+combination of orbit counts,
+\[
+  p(V)\;=\;\sum_{O} p_O\, c_O(V),
+\]
+where $p_O$ is the common coefficient of the monomials in $O$
+(\lean{eval\_\allowbreak{}eq\_\allowbreak{}sum\_\allowbreak{}orbitCount}). Here and below, polynomials are
+evaluated at indicator vectors, and we write $p(V)$ for the value at the
+indicator of $V$.
+
+\begin{lemma}[Orbit-divisibility vanishing]
+\label{lem:h3-vanish}
+Let $F$ over $\F_3$ be $G$-invariant of degree at most $d$, and let
+$V\subseteq\iota$ satisfy $3\mid c_O(V)$ for every monomial orbit $O$ whose
+members have size between $1$ and $d$. Then $F(V)=0$ in $\F_3$.
+\end{lemma}
+
+This is \lean{orbit\_\allowbreak{}divisibility\_\allowbreak{}vanishing}. The constant term does not
+contribute because weak OR pairs are normalized to vanish at the origin, and
+every orbit count in the range is a multiple of $3$, hence zero in $\F_3$.
+
+The divisibility hypothesis is produced by elements of order $3$.
+
+\begin{lemma}[Order-$3$ action]
+\label{lem:h3-order3}
+Let $h\in G$ satisfy $h^3=1$ and $h\cdot V=V$. Then $h$ partitions
+$\{S\in O: S\subseteq V\}$ into orbits of size $1$ or $3$, so
+\[
+  c_O(V)\;\equiv\;\#\{\,S\in O : S\subseteq V,\ h\cdot S=S\,\}\pmod 3 .
+\]
+In particular, if no monomial of $O$ contained in $V$ is fixed by $h$, then
+$3\mid c_O(V)$.
+\end{lemma}
+
+This is \lean{order\_\allowbreak{}three\_\allowbreak{}orbitCount\_\allowbreak{}modEq\_\allowbreak{}fixed}, with the consequence\\
+ \lean{order\_\allowbreak{}three\_\allowbreak{}dvd\_\allowbreak{}orbitCount\_\allowbreak{}of\_\allowbreak{}no\_\allowbreak{}fixed}. Two further facts make
+the fixed monomials controllable. First, if $h$ acts freely on $V$, then $h$
+cannot fix a set $S\subseteq V$ whose size is not divisible by $3$, so
+$3\mid c_O(V)$ holds automatically for every orbit of monomials of size not
+divisible by $3$
+(\lean{order\_\allowbreak{}three\_\allowbreak{}free\_\allowbreak{}not\_\allowbreak{}fixed\_\allowbreak{}of\_\allowbreak{}not\_\allowbreak{}dvd\_\allowbreak{}card} and
+\lean{order\_\allowbreak{}three\_\allowbreak{}dvd\_\allowbreak{}orbitCount\_\allowbreak{}of\_\allowbreak{}free\_\allowbreak{}not\_\allowbreak{}dvd\_\allowbreak{}card}). Second, if
+$V$ is a union of free $h$-orbits of size $3$, then the $h$-fixed
+three-element monomials inside $V$ are exactly those orbits
+(\lean{order\_\allowbreak{}three\_\allowbreak{}fixed\_\allowbreak{}triples\_\allowbreak{}eq\_\allowbreak{}free\_\allowbreak{}orbits}). If their number is
+$3k$, it is divisible by $3$
+(\lean{order\_\allowbreak{}three\_\allowbreak{}fixed\_\allowbreak{}triples\_\allowbreak{}card}), and if every such fixed triple
+lies in a degree-$3$ orbit $O$, then $3\mid c_O(V)$
+(\lean{order\_\allowbreak{}three\_\allowbreak{}dvd\_\allowbreak{}degree\_\allowbreak{}three\_\allowbreak{}orbitCount}). Thus unions of $3k$
+free orbits of an order-$3$ element supply the divisibility conditions up to
+degree $3$.
+
+\begin{lemma}[Forced equation]
+\label{lem:h3-forced}
+Let $(q,F)$ be a weak OR pair of degree at most $d$ with $F$
+$G$-invariant. If $V$ is nonempty and $3\mid c_O(V)$ for every monomial orbit
+of size between $1$ and $d$, then $q(V)=1$ in $\F_2$.
+\end{lemma}
+
+This is \lean{forced\_\allowbreak{}q\_\allowbreak{}equation}. By Lemma~\ref{lem:h3-vanish},
+$F(V)=0$, so the weak OR condition forces $q(V)\ne 0$, that is $q(V)=1$.
+(The Lean statement also assumes $q$ to be $G$-invariant, although this step
+does not use it; the next theorem does.)
+
+\begin{theorem}[General $H_3$ coset-collapse theorem]
+\label{thm:h3}
+Let $V_1,\dots,V_m\subseteq\iota$ be nonempty sets such that
+$3\mid c_O(V_i)$ for every $i$ and every monomial orbit $O$ of size between
+$1$ and $d$. Suppose there is a subfamily $I$ with $|I|$ odd such that
+\[
+  \sum_{i\in I} c_O(V_i)\ \equiv\ 0 \pmod 2
+\]
+for every monomial orbit $O$ of size between $1$ and $d$. Then there is no
+weak OR pair $(q,F)$ of degree at most $d$ in which both $q$ and $F$ are
+$G$-invariant.
+\end{theorem}
+
+\begin{proof}
+This is \lean{h3\_\allowbreak{}certificate\_\allowbreak{}inconsistency}. Suppose such a pair exists.
+By Lemma~\ref{lem:h3-forced}, $q(V_i)=1$ for every $i$, so
+\[
+  \sum_{i\in I} q(V_i) \;=\; |I| \;=\; 1 \quad\text{in }\F_2,
+\]
+since $|I|$ is odd. On the other hand, since $q$ is $G$-invariant,
+$q(V_i)=\sum_O q_O\,c_O(V_i)$ in $\F_2$, and summing over $i\in I$ gives
+\[
+  \sum_{i\in I} q(V_i)
+  \;=\;\sum_O q_O \sum_{i\in I} c_O(V_i)
+  \;=\;0 \quad\text{in }\F_2,
+\]
+because each inner sum is even. This is $1=0$, a contradiction.
+\end{proof}
+
+The name refers to the way the sets $V_i$ arise in applications: they are
+typically unions of cosets of an order-$3$ subgroup $H_3$ of $G$, on which
+Lemma~\ref{lem:h3-order3} forces the orbit counts to be divisible by $3$,
+so that the space of invariant candidates for $q$ collapses to the solutions
+of the forced equations. The contrapositive
+(\lean{h3\_\allowbreak{}no\_\allowbreak{}certificate\_\allowbreak{}of\_\allowbreak{}pair}) says that the existence of a
+$G$-invariant pair rules out every such odd certificate.
+
+\paragraph{Consistency with symmetric constructions.}
+An obstruction aimed at group-invariant pairs must not exclude pairs that are
+known to exist. The symmetric pair $(e_1,e_1)$ on five points, where $e_1$
+is the sum of the variables, is a weak OR pair of degree at most $2$, since a
+common zero would need weight divisible by $6$
+(\lean{bbr5\_\allowbreak{}weakORPair}), and it is invariant under $S_5$
+(\lean{bbr5q\_\allowbreak{}groupInvariant}, \lean{bbr5F\_\allowbreak{}groupInvariant}). Hence its
+forced equations are consistent (\lean{bbr5\_\allowbreak{}forced\_\allowbreak{}equations\_\allowbreak{}consistent}),
+and no odd certificate exists for it (\lean{bbr5\_\allowbreak{}h3\_\allowbreak{}nonexclusion}).
+
+\paragraph{A kernel-checked exclusion.}
+Let $C_3$ act on six points by cycling $\{0,1,2\}$ and $\{3,4,5\}$. The three
+sets $\{0,1,2\}$, $\{3,4,5\}$ and $\{0,1,2,3,4,5\}$ each meet every
+degree-$1$ monomial orbit in a multiple of $3$ members, and the three forced
+equations sum to $0=1$ in $\F_2$. The finite checks are kernel
+\lean{decide} proofs, and Theorem~\ref{thm:h3} gives
+\lean{c3\_\allowbreak{}fin6\_\allowbreak{}degree\_\allowbreak{}one\_\allowbreak{}unsat}: there is no $C_3$-invariant weak OR
+pair of degree at most $1$ on six points.
+
+\paragraph{Why this matters for the gap.}
+The best known upper bound constructions modulo $6$ are symmetric, and
+symmetry is the natural way to organize searches for new constructions of
+low degree. Theorem~\ref{thm:h3} turns the presence of an order-$3$ symmetry
+into an explicit, finitely checkable certificate that no invariant pair of a
+given degree exists. It therefore serves two purposes. On the lower-bound
+side, it is a machine-checked tool for excluding structured families of
+candidates. On the upper-bound side, it tells searches where not to look: an
+ansatz whose symmetry group contains an order-$3$ element producing an odd
+certificate cannot succeed, so searches for constructions below the symmetric
+$O(\sqrt N)$ ceiling should use groups without such collapse. The write-up
+\lean{experiments/\allowbreak{}h3\_\allowbreak{}coset\_\allowbreak{}collapse\_\allowbreak{}theorem.\allowbreak{}md} and the note
+\lean{experiments/\allowbreak{}dec19\_\allowbreak{}overnight\_\allowbreak{}verdicts.\allowbreak{}md} record computational
+instances of the same certificate pattern for larger groups, including
+$\mathrm{AGL}(1,37)$ at degree $4$ and $N=37$, where the forced equations
+reduce the $2^{64}$ invariant candidates for $q$ to $256$. Those instances
+are solver computations, not Lean theorems, and we do not rely on them for
+any statement proved here.
+
+\subsection{Limitations and the joint-subspace question}
+
+The method is strong when one component has bounded degree, but it
+does not improve the unrestricted lower bound. If both components
+have degree at most $t$, then Theorem~\ref{thm:degree-r} with $r=t$
+and $d=t$ gives only
+\[
+  N=O\!\left((t\log N)^{t-1}\right).
+\]
+Taking logarithms gives
+$\log N=O(t\log t+t\log\log N)$, hence
+$t=\Omega(\log N/\log\log N)$. This is weaker than the
+Tardos--Barrington bound $t=\Omega(\log N)$~\cite{TB98}, and far from
+the Barrington--Beigel--Rudich upper bound
+$t=O(\sqrt N)$~\cite{BBR94}. Thus the classical gap between
+$\Omega(\log N)$ and $O(\sqrt N)$ remains open.
+
+The missing input is a joint statement. Cohen--Tal controls one
+polynomial at a time and gives a zero subspace of dimension about
+$N^{1/(t-1)}$ for degree $t$. The weak OR condition couples $q$ and
+$F$, and it is natural to ask whether that coupling forces a much
+larger subspace on one side.
+
+\begin{openproblem}[Joint subspace]
+Let $(q,F)$ be a weak OR pair on $N$ variables with
+$\degp q,\degp F\le t$. Let $D(q)$ be the maximum dimension of a
+linear subspace $V\subseteq\F_2^N$ with $q|_V\equiv0$, and define
+$D(F)$ similarly for $F$ on Boolean inputs. Does the no-common-zero
+condition force
+\[
+  \max\{D(q),D(F)\}\gg N^{1/(t-1)},
+\]
+for example $N^c$ with $c>0$ independent of $t$, or any bound strong
+enough to give $t=\omega(\log N)$ through the counting engine?
+\end{openproblem}
+
+A positive answer would feed directly into
+Lemma~\ref{lem:counting} or its conditional mirror and would break
+the $\log N$ barrier for this method. A negative answer would require
+weak OR pairs, or at least pairs with no common zero in the relevant
+range, whose two components both have only Cohen--Tal-sized zero
+subspaces. At present we label the joint-subspace statement as open,
+and the mirror theorem as conditional on the $\F_3$-on-the-cube
+subspace hypothesis stated in Theorem~\ref{thm:mirror}.
+
+
+\subsection{The open frontier in circulant form}
+\label{sec:frontier}
+
+The unrestricted gap remains between $\Omega(\log N)$ and $O(\sqrt N)$. The
+results above make progress on structured regimes: when one component has
+bounded or slowly growing degree, through the subspace method, and when both
+components are invariant under a group with order-$3$ symmetry, through
+Theorem~\ref{thm:h3}. A second Lean-checked result controls every binary
+component of degree at least $2$. If $(q,F)$ is a weak OR pair in which $q$
+has degree $d\ge 2$ and $F$ has degree $k$, then
+$m\le 2^{d-2}(2k+1)$ for every $m$ with $m(m+5)/2\le N$
+(\lean{poly\_\allowbreak{}weakOR\_\allowbreak{}sqrt\_\allowbreak{}lower} in
+\lean{Mod6WeakOR/\allowbreak{}DerivativeBlockLower.\allowbreak{}lean}). For each fixed $d$ this is a
+square-root lower bound on the degree of $F$, and the factor $2^{d-2}$ shows
+where the derivative reduction stops helping as $d$ grows with $N$.
+
+For the unrestricted problem it is useful to rewrite weak OR pairs in a
+form that puts both components on the same footing. Let
+$a=1-q$ and $b=1-F^2$ on $\F_2^N$. Then $a(0)=b(0)=1$, both take values in
+$\{0,1\}$, and $\operatorname{supp}(a)\cap\operatorname{supp}(b)=\{0\}$. Let
+$M_3$ be the $\Z_2^N$-circulant matrix $M_3[u,v]=b(u\oplus v)$ over $\F_3$,
+and let $R_3(b)$ be its rank over $\F_3$, equivalently the number of nonzero
+$\F_3$ Walsh--Hadamard coefficients of $b$. Because $b$ is Boolean, its
+transform $\hat b$ is an idempotent of the group algebra $\F_3[\Z_2^N]$,
+that is $\hat b*\hat b=\hat b$.
+
+\begin{openproblem}[Polynomial--idempotent disjointness]
+\label{op:pid}
+Let $a,b:\F_2^N\to\{0,1\}$ with $a(0)=b(0)=1$ and
+$\operatorname{supp}(a)\cap\operatorname{supp}(b)=\{0\}$, and suppose $a$
+has $\F_2$-degree $O(\log N)$. Prove
+$R_3(b)\ge 2^{\omega((\log N)^2)}$, or determine the largest lower bound on
+$R_3(b)$ that holds for all such pairs.
+\end{openproblem}
+
+A sufficiently strong lower bound in this form would transfer degree
+information from the $\F_2$ side to the $\F_3$ side and bear directly on the
+$\Omega(\log N)$ barrier. One natural route bounds $R_3(b)$ from below using
+only the support of $a$, through the uncertainty inequality
+$R_3(b)\ge 2^N/\mu_3(a)$, where $\mu_3(a)$ is the least $\F_3$ Fourier
+sparsity of a function $c:\F_2^N\to\F_3$ with $c(0)\ne 0$ supported inside
+$\operatorname{supp}(a)$. Computational tests on $N=5,\dots,10$ found that
+$2^N/\mu_3(a)$ exceeds the subspace bound $2^{\dim W(a)}$, where $W(a)$ is a
+largest linear subspace inside $\operatorname{supp}(a)$, by a factor of at
+most $4/3$, and that the same holds on average over random restrictions.
+These tests are not formalized, but they indicate that bounds using only the
+support of $a$ stay close to the subspace bounds of the earlier sections.
+
+\paragraph{The Squaring Theorem.}
+The following statement is an analytic result proved on paper. It has not
+been formalized in Lean. Fix a Boolean function $a:\F_2^N\to\{0,1\}$ with
+$a(0)=1$, and write $\bar a=(1-a)+\delta_0$, so that
+$\supp(\bar a)=\supp(1-a)\cup\{0\}$. For a function $c:\F_2^N\to\F_3$, let
+$R_3(c)$ be the number of nonzero coefficients of its $\F_3$
+Walsh--Hadamard transform. Define
+\[
+  \mu_3(\bar a)\;=\;
+  \min\bigl\{\,R_3(b) : b:\F_2^N\to\F_3,\ b(0)\ne 0,\ a\cdot b=\delta_0\,\bigr\}
+\]
+and
+\[
+  \mu_3^{\mathrm{Bool}}(\bar a)\;=\;
+  \min\bigl\{\,R_3(b) : b:\F_2^N\to\{0,1\},\ b(0)=1,\ a\cdot b=\delta_0\,\bigr\}.
+\]
+The condition $a\cdot b=\delta_0$ says that $b$ vanishes wherever $a=1$,
+except possibly at the origin. The first minimum ranges over all
+$\F_3$-valued functions, and the second only over Boolean ones.
+
+\begin{theorem}[Squaring Theorem, analytic]
+\label{thm:squaring}
+For every Boolean $a:\F_2^N\to\{0,1\}$ with $a(0)=1$,
+\[
+  \mu_3(\bar a)\;\le\;\mu_3^{\mathrm{Bool}}(\bar a)\;\le\;
+  \binom{\mu_3(\bar a)}{2}+1\;\le\;\mu_3(\bar a)^2 .
+\]
+\end{theorem}
+
+\begin{proof}[Proof sketch]
+The first inequality holds because every Boolean candidate is also an
+$\F_3$-valued candidate. For the second, let $b:\F_2^N\to\F_3$ attain
+$\mu_3(\bar a)$, and set $b_2(x)=b(x)^2$ in $\F_3$. Since
+$0^2=0$ and $1^2\equiv 2^2\equiv 1\pmod 3$, the function $b_2$ is Boolean.
+Also $b_2(0)=1$ and $\supp(b_2)=\supp(b)$, so $a\cdot b_2=\delta_0$. Over
+$\F_3$, the transform of a pointwise product is a scalar multiple of the
+convolution of the transforms, so
+$\supp(\widehat{b_2})\subseteq S+S$, where $S=\supp(\hat b)$. Since
+$U+U=0$ in $\Z_2^N$, the set $S+S$ consists of $0$ together with the sums
+$U+V$ of unordered pairs of distinct elements of $S$, and hence
+$|S+S|\le\binom{|S|}{2}+1$. Therefore
+$\mu_3^{\mathrm{Bool}}(\bar a)\le R_3(b_2)\le\binom{\mu_3(\bar a)}{2}+1$.
+The last inequality is elementary.
+\end{proof}
+
+Consequently, for any target of the form $2^{\omega((\log N)^2)}$,
+\[
+  \mu_3^{\mathrm{Bool}}(\bar a)\ge 2^{\omega((\log N)^2)}
+  \qquad\Longleftrightarrow\qquad
+  \mu_3(\bar a)\ge 2^{\omega((\log N)^2)},
+\]
+because squaring a quantity $2^{L}$ gives $2^{2L}$ and changes the exponent
+by only a constant factor. In this sense the Boolean, idempotent condition
+$\hat b*\hat b=\hat b$ can improve the minimum sparsity by at most a
+quadratic factor, and the problem reduces, up to that factor, to a lower
+bound on $\mu_3(\bar a)$.
+
+The quantity $\mu_3(\bar a)$ is a minimum-weight problem for a ternary linear
+code. With $H_N$ the Walsh--Hadamard matrix over $\F_3$, the functions
+$b:\F_2^N\to\F_3$ with $a\cdot b=\delta_0$ are exactly those supported in
+$\supp(\bar a)=\supp(1-a)\cup\{0\}$, and
+\[
+  V(\bar a)\;=\;H_N\bigl(\F_3^{\supp(1-a)\cup\{0\}}\bigr)\;\le\;\F_3^{2^N}
+\]
+is the linear code spanned by the rows of $H_N$ indexed by that set. Under
+this correspondence $\mu_3(\bar a)$ is the least Hamming weight of a codeword
+of $V(\bar a)$ whose coordinates do not sum to $0$ modulo $3$.
+
+\paragraph{Gate 4.}
+A second analytic observation rules out an approach based only on the
+linear subspaces inside $\supp(b)$. Let
+$t=\lceil\log_2(N\log_2 N)\rceil+2$ and let $P$ be a uniformly random
+multilinear polynomial over $\F_3$ of degree at most $t$ with $P(0)=0$, and
+set $b=1-P^2$ in $\F_3$. Then $b$ is Boolean with $b(0)=1$ and
+$R_3(b)\le\binom{N}{\le 2t}=2^{O((\log N)^2)}$. Moreover, with probability
+$1-o(1)$, the largest linear subspace inside $\supp(b)$ has dimension less
+than $t=O(\log N)$. Indeed, on any $t$-dimensional subspace the monomials of
+degree at most $t$ span all $\F_3$-valued functions, there are fewer than
+$2^{tN}$ such subspaces, and a union bound gives
+$2^{tN}3^{-(2^t-1)}=o(1)$. So a Boolean $b$ with small $\F_3$ Fourier
+sparsity can have only logarithmic linear subspaces inside its support, and
+a bound that uses only the absence of large subspaces inside $\supp(b)$
+cannot force $R_3(b)\ge 2^{\omega((\log N)^2)}$.
+
+\paragraph{Small-$N$ computations.}
+The following values were computed for $N=5,\dots,8$. They are computational
+results, not Lean theorems. For $N=5,6$ the values are exact: the Boolean
+minimum was found by exhaustive enumeration, including all $2^{28}$ Boolean
+candidates at $N=6$. For $N=7,8$ the values of $\mu_3(\bar a)$ were computed
+by Brouwer--Zimmermann search and Stern information-set decoding, and the
+Boolean values are the best found by simulated annealing, so they are upper
+bounds on $\mu_3^{\mathrm{Bool}}(\bar a)$.
+\begin{center}
+\small
+\begin{tabular}{rllrrrrr}
+\hline
+$N$ & family & method & $2^{\dim W(a)}$ & $2^N/\mu_3(a)$ & $\mu_3(\bar a)$ & $\mu_3^{\mathrm{Bool}}(\bar a)$ & $2^{N-\dim W(\bar a)}$\\
+\hline
+5 & BBR mod $4$ & exact & 2 & 2.67 & 4 & 4 & 4\\
+5 & quadratic, typical & exact & 4 & 4 & 7 & 8 & 8\\
+6 & bent quadratic & exact & 8 & 8 & 8 & 16 & 16\\
+6 & quadratic, $4/4$ & exact & 8 & 8 & 8 & 16 & 16\\
+6 & quartic, $1/4$ & exact & 8 & 8 & 12 & 16 & 16\\
+7 & quadratic, $3$ trials & search & 8 & 8--10.67 & 16--20 & 32 & 32\\
+7 & cubic, $4$ trials & search & 8--16 & 8--16 & 16 & 16 & 16\\
+8 & bent quadratic & search & 16 & 16 & 32 & 64 & 64\\
+8 & cubic, $3/3$ & search & 16 & 16 & 32 & 32 & 32\\
+8 & quartic, $2/2$ & search & 8--16 & 8--16 & 16 & 16 & 16\\
+\hline
+\end{tabular}
+\end{center}
+
+Three features stand out. First, Booleanity does produce a real gap in some
+instances: at $N=6$, the bent quadratic and all four random quadratics have
+$\mu_3(\bar a)=8$ and $\mu_3^{\mathrm{Bool}}(\bar a)=16$. By
+Theorem~\ref{thm:squaring} such a gap is at most quadratic. For the bent
+quadratic at $N=6$, the exact $\F_3$-valued minimizer has
+$\mu_3(\bar a)=8$, and squaring it gives a Boolean function with
+$R_3=29=\binom{8}{2}+1$, which was checked independently by script.
+Second, in every one of the $48$ exact instances at $N=5,6$, the optimal
+Boolean function was a subspace indicator, attaining
+$2^{N-\dim W(\bar a)}$. Third, the larger gap is between the primal minimum
+weight $\mu_3(\bar a)$ and the dual uncertainty bound $2^N/\mu_3(a)$. At
+$N=7,8$, the sampled quadratics and the bent quadratic at $N=8$ have
+$\mu_3(\bar a)$ about twice $2^N/\mu_3(a)$. The uncertainty inequality
+$\mu_3(a)\,\mu_3(\bar a)\ge 2^N$ can be far from tight when the linear
+subspaces inside $\supp(a)$ and inside $\supp(\bar a)$ are both small, which
+is the typical situation for low-degree $a$.
+
+\paragraph{The sharpened target.}
+Combining these observations, the frontier is the following pure
+linear-code question.
+
+\begin{openproblem}[Primal minimum weight]
+\label{op:primal}
+Let $q$ over $\F_2$ have degree $O(\log N)$ and $q(0)=0$, and let
+$a=1-q$. Prove
+\[
+  \mu_3(\bar a)\;\ge\;2^{\omega((\log N)^2)},
+\]
+or determine the best lower bound that holds for all such $q$, by a direct
+argument on the ternary code
+$V(\bar a)=H_N(\F_3^{\supp(q)\cup\{0\}})$ that uses the low $\F_2$ degree of
+$q$.
+\end{openproblem}
+
+By Theorem~\ref{thm:squaring}, a solution of
+Open Problem~\ref{op:primal} is equivalent, up to quadratic factors in the
+sparsity, to the Boolean version in
+Open Problem~\ref{op:pid}. Any proof must get past three known limits. The
+dual bound $2^N/\mu_3(a)$ stays within a factor $4/3$ of $2^{\dim W(a)}$ in
+the computations above. The absence of large subspaces inside $\supp(b)$ is
+not enough, by Gate 4. And the Barrington--Beigel--Rudich construction at
+degree $\Theta(\sqrt N)$ shows that $\mu_3(\bar a)$ can be as small as
+$\binom{N}{\le O(\sqrt N)}$ when the degree is that large. The $H_3$ theorem
+of Section~\ref{sec:h3} shows how a congruence modulo $3$ on the $\F_3$ side
+can become a forced equation modulo $2$ on the $\F_2$ side for
+group-invariant pairs, and extending that kind of cross-characteristic
+information to the code $V(\bar a)$ is the direction we pursue next. The
+Lean development provides checked infrastructure for testing candidate
+lemmas as they arise.
+
+\section{Conclusion}
+\label{sec:concl}
+
+We studied weak representations of $\mathrm{OR}_N$ modulo $6$ through the
+pair $(q,F)$ of their components over $\F_2$ and $\F_3$. The subspace
+translation method gives explicit bounds when one component has small
+degree, including $N\le 6d+1$ for linear $q$, $N\le 20d+9$ for quadratic
+$q$, and a square-root bound for cubic $q$. The general $H_3$ coset-collapse
+theorem gives a checkable certificate that rules out group-invariant pairs
+when an order-$3$ symmetry forces the orbit counts to cancel. All of these
+results, together with the supporting development, are formalized: at commit
+\lean{d378a0e} the repository's axiom file checks $735/735$ theorems, each
+depending only on \lean{propext}, \lean{Classical.\allowbreak{}choice} and
+\lean{Quot.\allowbreak{}sound}, with no \lean{sorry} and no \lean{native\_\allowbreak{}decide}.
+
+On the unrestricted problem, the analytic Squaring Theorem shows that
+Booleanity on the $\F_3$ side changes the relevant minimum sparsity by at
+most a quadratic factor. Together with the computational finding that the
+dual uncertainty bound stays close to the subspace bound, this sharpens the
+frontier to a pure linear-code question: prove a strong lower bound on the
+primal minimum weight $\mu_3(\bar a)$ of the ternary code
+$V(\bar a)=H_N(\F_3^{\supp(q)\cup\{0\}})$ when $q$ has degree $O(\log N)$
+(Open Problem~\ref{op:primal}). A super-polynomial separation of the form
+$2^{\omega((\log N)^2)}$ there would bear directly on the gap between the
+$\Omega(\log N)$ bound of Tardos and Barrington and the $O(\sqrt N)$
+construction of Barrington, Beigel and Rudich. Our next step is to look for
+direct lower bounds on this primal minimum weight that use the low $\F_2$
+degree of $q$, and to formalize the Squaring Theorem in Lean.
+
+\begin{thebibliography}{9}
+
+\bibitem{BBR94}
+David A. Mix Barrington, Richard Beigel, and Steven Rudich.
+Representing Boolean functions as polynomials modulo composite
+numbers.
+\emph{Computational Complexity}, 4(4):367--382, 1994.
+
+\bibitem{TB98}
+G\'abor Tardos and David A. Mix Barrington.
+A lower bound on the mod 6 degree of the OR function.
+\emph{Computational Complexity}, 7(2):99--108, 1998.
+
+\bibitem{Gopalan06}
+Parikshit Gopalan.
+\emph{Computing with Polynomials over Composites}.
+PhD thesis, Georgia Institute of Technology, 2006.
+
+\bibitem{Gyor06}
+Gyula Gy\H{o}r.
+Representing Boolean OR function by quadratic polynomials modulo 6.
+ECCC Report TR06-158, 2006.
+
+\bibitem{Lee15}
+Holden Lee.
+Quadratic polynomials of small modulus cannot represent OR.
+arXiv:1509.08896, 2015.
+
+\bibitem{CohenTal15}
+Gil Cohen and Avishay Tal.
+Two structural results for low degree polynomials and applications.
+In \emph{Approximation, Randomization, and Combinatorial Optimization.
+Algorithms and Techniques (APPROX/RANDOM 2015)}, LIPIcs vol. 40,
+pp. 680--709, 2015. arXiv:1404.0654.
+
+\bibitem{HS10}
+Elad Haramaty and Amir Shpilka.
+On the structure of cubic and quartic polynomials.
+In \emph{Proceedings of the 42nd ACM Symposium on Theory of
+Computing (STOC 2010)}, pp. 331--340, 2010. arXiv:0908.2853.
+
+\end{thebibliography}
+
+\end{document}

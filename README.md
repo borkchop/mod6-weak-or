@@ -4,6 +4,10 @@ Lean 4 formalizations of results on mod-6 weak-OR pairs.
 
 Authors: Daniel M. Borkhus
 
+## Paper
+
+The paper is in [`paper/mod6_weak_or.pdf`](paper/mod6_weak_or.pdf), with source [`paper/mod6_weak_or.tex`](paper/mod6_weak_or.tex).
+
 ## Setting
 
 A weak-OR pair consists of a polynomial `q` over `Z/2` of degree at most `d`

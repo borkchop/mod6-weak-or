@@ -68,6 +68,7 @@ import Mod6WeakOR.ActiveSlice
 import Mod6WeakOR.DerivativeBlockLower
 import Mod6WeakOR.AnalyticPadding
 import Mod6WeakOR.BinaryIndicatorRank
+import Mod6WeakOR.H3CosetCollapse
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -938,3 +939,22 @@ derivative reduction down to a quadratic. -/
 #print axioms Mod6Statements.Design.BinaryIndicator.degree_obstruction
 #print axioms Mod6Statements.Design.BinaryIndicator.indicator_rank
 #print axioms Mod6Statements.Design.BinaryIndicator.rank_even
+
+/-! General `H₃` coset-collapse obstruction. -/
+#print axioms Mod6Statements.orbit_divisibility_vanishing
+#print axioms Mod6Statements.order_three_orbitCount_modEq_fixed
+#print axioms Mod6Statements.order_three_dvd_orbitCount_of_no_fixed
+#print axioms Mod6Statements.order_three_free_not_fixed_of_not_dvd_card
+#print axioms Mod6Statements.order_three_dvd_orbitCount_of_free_not_dvd_card
+#print axioms Mod6Statements.order_three_fixed_triples_eq_free_orbits
+#print axioms Mod6Statements.order_three_fixed_triples_card
+#print axioms Mod6Statements.order_three_dvd_degree_three_orbitCount
+#print axioms Mod6Statements.forced_q_equation
+#print axioms Mod6Statements.h3_certificate_inconsistency
+#print axioms Mod6Statements.h3_no_certificate_of_pair
+#print axioms Mod6Statements.bbr5_weakORPair
+#print axioms Mod6Statements.bbr5q_groupInvariant
+#print axioms Mod6Statements.bbr5F_groupInvariant
+#print axioms Mod6Statements.bbr5_forced_equations_consistent
+#print axioms Mod6Statements.bbr5_h3_nonexclusion
+#print axioms Mod6Statements.c3_fin6_degree_one_unsat

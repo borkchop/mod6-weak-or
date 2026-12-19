@@ -69,7 +69,7 @@ Paper-level facts (not yet in Lean):
 | 6 | 6 | 13 | 13 | SAT (UNSAT t ≤ 6, SAT t = 7) — exact |
 | 6 | 7 | 14 | 14 | SAT — exact |
 | 12 | 12 | **18** | **34** | SAT UNSAT for lengths ≤ 17 (length 18 timed out at 3000 s); construction below |
-| 18 | 18 | 19 (Fourier bound) | 265 | I_10 ⊕ S_8 (2^7 ≡ 2 mod 18) |
+| 18 | 18 | 19 (Fourier bound) | **49** | I_12 ⊕ C, C a SAT-found [37, 6] block (follow-up below); was 265 via I_10 ⊕ S_8 |
 | 24 | 24 | 25 (trivial: the identity alone tops out at 23) | 1037 | I_14 ⊕ S_10 (2^9 ≡ 8 mod 24) |
 | 36 | 36 | 37 | 538 | I_27 ⊕ S_9 (2^8 ≡ 4 mod 36) |
 
@@ -98,16 +98,50 @@ family):
 
 These codes are rare and rigid, which fits the exponential lower bound.
 
-Pending at commit time:
-* Banded ILP for M = 18, 24, 36 with dim C ≥ 6. Dim C = 4 and 5 are infeasible for all three.
-* Its Griesmer estimate is ≈ M + Griesmer(M+1, k) − k: about 52 for M = 18, 70 for M = 24,
-  and 106 for M = 36. That would far improve the simplex bounds above, if achievable.
+### Follow-up (second commit): I_a ⊕ C blocks
+
+The construction I_{M−k} ⊕ C gives dimension M. It works whenever every nonzero weight of the
+k-dimensional block C is ≡ 1, …, k−1 (mod M): the total weight is then j + w with
+j ∈ [0, M−k], which never reaches a multiple of M. The search is SAT
+(`modM_sat.py M k t0 t1 1-(k-1)`).
+
+* **M = 18: f_18(18) ≤ 49.** The block is C = [I_6 | T], a [37, 6] code with
+  T = [1,1,1,1,2,2,2,2,3,3,3,3,3,16,16,16,16,17,17,17,17,17,18,18,18,18,18,19,19,19,59].
+  * Its weights lie in [1, 5] ∪ [19, 23].
+  * I_12 ⊕ C was verified over all 2^18 codewords: weights are 1–15 and 19–35, with 0 bad
+    codewords (`construct_modM.py blocks ./wd`).
+  * Within this split, length 36 is UNSAT; shorter lengths were not checked.
+  * The length 49 beats the Griesmer band estimate of 52, because C uses small weights as well
+    as the band.
+* **M = 12, more exact facts.**
+  * With a = 7, the block C (dim 5, weights ≡ 1–4 mod 12) needs length ≥ 27. SAT ruled out
+    every shorter length and found length 27. So 34 is optimal for the I_7 ⊕ C split.
+  * In the family "S_5 minus a column set P" with weights in [13, 16], the largest P has
+    |P| = 4 (SAT).
+* **M = 24: no improvement over 1037 yet.**
+  * A 6-dimensional block with weights ≡ 1–5 (mod 24) is UNSAT at lengths 46 and 47.
+  * In the family "S_6 minus P" with weights in [25, 29], |P| = 13 and 14 are UNSAT;
+    |P| = 12 timed out.
+  * A solution with |P| ≤ 12 would give length ≤ 18 + 51 = 69.
+* **M = 36: no improvement over 538.** The k = 7 SAT runs were stopped before finishing their
+  first length.
+* **Banded ILP** (`band_ilp.py`):
+  * Dim C = 3–5 is proven infeasible for M = 18, 24, 36, and dim 3–4 for M = 12.
+  * Dim C = 6 hit the 600 s limit for every M and is unresolved. The MILP is weak here, and
+    SAT is much better.
+* Local search (`band_ls.py`) does not find these blocks, even where SAT does: they are rigid.
+* Next steps, if this line is resumed:
+  * SAT for M = 24 at block lengths 48–55.
+  * `simplex_adjust.py del 6 25 29 12 3` for M = 24.
+  * `simplex_adjust.py add 6 37 41 …` for M = 36.
 
 ### Reproduce
 ```
 python3 experiments/primal_probe/modM_sat.py 12 12 0 30          # exact lower bound search
 python3 experiments/primal_probe/construct_modM.py                # verifies the 34 and 38 codes
 python3 experiments/primal_probe/band_ilp.py 12 12 3 8            # banded ILP
+python3 experiments/primal_probe/modM_sat.py 18 6 30 60 1-5      # M=18 block (SAT at length 37)
+python3 experiments/primal_probe/construct_modM.py blocks ./wd   # verifies f_18(18) <= 49
 python3 experiments/primal_probe/cyclic_modM.py 12 12 13 45 ./wd  # gcc -O3 -o wd experiments/primal_probe/wd.c
 gcc -O3 -o orbit experiments/primal_probe/orbit_modM.c && ./orbit 12 12 48 4
 gcc -O3 -o qc experiments/primal_probe/qc_modM.c && ./qc 12 12 26

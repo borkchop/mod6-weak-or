@@ -71,6 +71,7 @@ import Mod6WeakOR.BinaryIndicatorRank
 import Mod6WeakOR.H3CosetCollapse
 import Mod6WeakOR.CodeWeight
 import Mod6WeakOR.CodeWeightLower
+import Mod6WeakOR.CutWeakOR
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -973,3 +974,15 @@ derivative reduction down to a quadratic. -/
 #print axioms Mod6Statements.CodeWeight.exists_triplyEven
 #print axioms Mod6Statements.CodeWeight.lower_k_le_three
 #print axioms Mod6Statements.CodeWeight.lower_k_le_three_explicit
+#print axioms Mod6Statements.CutWeakOR.colCode_polys
+#print axioms Mod6Statements.CutWeakOR.colCode_weakORPair
+#print axioms Mod6Statements.CutWeakOR.colCode_card_le_two_pow
+#print axioms Mod6Statements.CutWeakOR.colCode_card_le_three_pow
+#print axioms Mod6Statements.CutWeakOR.colCode_card_le_k_one
+#print axioms Mod6Statements.CutWeakOR.cut_weakORPair
+#print axioms Mod6Statements.CutWeakOR.cut_card_le_of_r_zero
+#print axioms Mod6Statements.CutWeakOR.cut_card_le_of_k_zero
+#print axioms Mod6Statements.CutWeakOR.cut_card_le_k_one
+#print axioms Mod6Statements.CutWeakOR.cut_witness_six
+#print axioms Mod6Statements.CutWeakOR.cut_exact_three
+#print axioms Mod6Statements.CutWeakOR.cut_card_le_blocks

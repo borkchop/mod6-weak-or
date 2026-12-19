@@ -1,0 +1,50 @@
+o351 351 [2, 2, 10] 14
+o81 81 [2, 6, 46] 54
+o21 21 [2, 18, 162] 182
+o27 27 [2, 14, 122] 138
+o3cubed 27 [2, 14, 130] 146
+o1053 1053 [2, 2, 6] 10
+o243 243 [2, 4, 18] 24
+o81cyc 81 [2, 8, 50] 60
+o729 729 [2, 4, 18] 24
+o243a 243 [2, 6, 34] 42
+o243b 243 [2, 6, 34] 42
+o243c 243 [2, 4, 22] 28
+o81shear 81 [2, 8, 58] 68
+o1323 1323 [2, 6, 34] 42
+o1265 1265 [2, 4, 12] 18
+o81cyc residue projection 119 families 7616 subsets, rank 44
+parallel-line binary system 2197 rows, ranks after t=3,6,9 [117, 130, 131]
+extension residue 0 rank 46 augmented 47
+extension residue 1 rank 46 augmented 46
+extension residue 2 rank 46 augmented 46
+interpolation 27 6 [2, 6, 10, 14, 18, 22, 26] ranks [1, 2, 3, 4, 5, 6, 7]
+interpolation 27 6 [1, 5, 9, 13, 17, 21, 25] ranks [1, 2, 3, 4, 5, 6, 7]
+interpolation 27 6 [0, 4, 8, 12, 16, 20, 24] ranks [1, 2, 3, 4, 5, 6, 7]
+interpolation 25 2 [0, 4, 8] ranks [1, 2, 3]
+.lake/work/odd_order28/proofs/o351.1 5515 verified RUP additions, final empty clause
+.lake/work/odd_order28/proofs/o81fast.1 261657 verified RUP additions, final empty clause
+.lake/work/odd_order28/proofs/o1053.1 3948 verified RUP additions, final empty clause
+.lake/work/odd_order28/proofs/o243.1 22888 verified RUP additions, final empty clause
+.lake/work/odd_order28/proofs/o81cyc.1 276755 verified RUP additions, final empty clause
+.lake/work/odd_order28/proofs/o729.1 35760 verified RUP additions, final empty clause
+.lake/work/odd_order28/proofs/o243a.1 123391 verified RUP additions, final empty clause
+.lake/work/odd_order28/proofs/o243b.1 152236 verified RUP additions, final empty clause
+.lake/work/odd_order28/proofs/o243c.1 36103 verified RUP additions, final empty clause
+.lake/work/odd_order28/proofs/o81shear.1 303245 verified RUP additions, final empty clause
+.lake/work/odd_order28/proofs/o1323grid.1 9343 verified RUP additions, final empty clause
+.lake/work/odd_order28/proofs/o1265.1 4511 verified RUP additions, final empty clause
+o1053 subset rows in proof 48
+evaluation ranks 10 10
+o1053 deletion-minimal 26 weights {1: 1, 2: 1, 3: 1, 4: 1, 9: 3, 12: 9, 13: 1, 14: 1, 15: 1, 16: 1, 18: 1, 25: 1, 26: 1, 27: 2, 28: 1}
+missing singleton sites after orbit expansion 27
+weights off the fixed point when it is present [0, 1, 2, 3, 12, 13, 14, 15, 24, 25, 26, 27]
+o1323grid subset rows in proof 43
+evaluation ranks 13 5
+o1323grid deletion-minimal 32 weights {1: 1, 2: 1, 3: 1, 4: 3, 6: 1, 9: 4, 10: 3, 12: 3, 13: 1, 14: 1, 15: 1, 16: 3, 18: 2, 19: 1, 21: 1, 23: 1, 24: 1, 25: 1, 27: 1, 28: 1}
+missing singleton sites after orbit expansion 21
+o351 subset rows in proof 80
+evaluation ranks 14 14
+o351 deletion-minimal 42 weights {1: 1, 2: 1, 3: 1, 4: 4, 9: 9, 12: 16, 13: 1, 14: 1, 15: 1, 16: 1, 18: 1, 25: 1, 26: 1, 27: 2, 28: 1}
+missing singleton sites after orbit expansion 27
+weights off the fixed point when it is present [0, 1, 2, 3, 12, 13, 14, 15, 24, 25, 26, 27]

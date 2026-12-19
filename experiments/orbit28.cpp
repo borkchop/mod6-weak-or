@@ -127,6 +127,9 @@ struct Search {
     vector<Mask> reps;
     int n=0;
     map<Profile,Mask> rows;
+    vector<pair<Bits,int>> implied;
+    vector<Mask> front;
+    bool rigid=false;
     int odd=0;
     short idx[28][29][29]{};
     Search(string name,const string &out) : label(name) {
@@ -373,6 +376,35 @@ struct Basis {
     }
 };
 
+// An invertible binary reparameterization. Start the basis with the q
+// evaluations whose corresponding F form is zero, so SAT sees them as
+// unit constraints. No inference or additional clause is required.
+struct BinaryBasis {
+    Bits row[100]{}, expr[100]{};
+    int dim=0;
+    pair<Bits,Bits> reduce(Bits x) const {
+        Bits y=0;
+        while(x) {
+            int i=pivot(x);
+            if(!row[i]) break;
+            x^=row[i];
+            y^=expr[i];
+        }
+        return {x,y};
+    }
+    void insert(Bits x) {
+        auto [r,y]=reduce(x);
+        if(!r) return;
+        row[pivot(r)]=r;
+        expr[pivot(r)]=y^(Bits(1)<<dim++);
+    }
+    Bits encode(Bits x) const {
+        auto [r,y]=reduce(x);
+        assert(!r);
+        return y;
+    }
+};
+
 using Tr = array<int,3>;
 struct Model {Bits q;T f;};
 static int eval3(T v,T x) {
@@ -382,6 +414,7 @@ static bool hit(Profile p,Model x) {
     return !(pop(p.q&x.q)&1) && eval3(vec3(p),x.f)==0;
 }
 struct CNF {
+    BinaryBasis qb;
     int vars=0, one=0, cutoff=0;
     vector<vector<int>> clauses;
     map<Bits,int> bin;
@@ -471,14 +504,56 @@ struct CNF {
     }
     void write(const Search &s,const Basis &b,const vector<Mask> &core,const string &base) {
         // All original seed constraints, with the core first for the branching order.
+        bool odd=s.G.size()%2==1;
+        ofstream why;
+        if(odd) {
+            why.open(base+".rows");
+            for(auto &[p,m]:s.rows) if(!(p.pos|p.neg)) qb.insert(p.q);
+            cout<<"forced binary rank="<<qb.dim<<endl;
+            for(auto [r,v]:s.implied) qb.insert(r);
+            if(s.label=="o1323grid")
+                for(auto m:s.front) qb.insert(s.profile(m).q);
+            for(auto [r,v]:s.implied) {
+                int lit=binary(qb.encode(r));
+                clauses.push_back({v?lit:-lit});
+            }
+            if(!s.implied.empty()) cout<<"after projection rank="<<qb.dim<<endl;
+        }
+        if(s.rigid) {
+            // F=0 rows force q=e1+e2+e3 off the fixed coordinate.
+            Bits expected=0;
+            for(int j=0;j<s.n;j++) if(!(s.reps[j]&(1u<<27))) {
+                expected|=Bits(1)<<j;
+                assert(qb.reduce(Bits(1)<<j).first==0);
+            }
+            for(auto &[p,m]:s.rows) if(!vec3(p)) assert(pop(p.q&expected)%2==1);
+            // See parallel_lines28.py. Interpolation on the 0 mod 4
+            // layers forces F|_{s=0} proportional to e3-e2.
+            // Only apply this to F on 27 sites. Leave the extension free.
+            int e3=-1;
+            for(int j=0;j<s.n;j++) if(!(s.reps[j]&(1u<<27)) && wt(s.reps[j])==3)
+                e3=j;
+            assert(e3>=0);
+            for(int j=0;j<s.n;j++) if(!(s.reps[j]&(1u<<27)) && j!=e3) {
+                T eq=unit(j);
+                if(wt(s.reps[j])==2) eq=plus3(eq,unit(e3));
+                if(wt(s.reps[j])==3) eq=plus3(eq,flip(unit(e3)));
+                clauses.push_back({value(b.encode(eq))[0]});
+            }
+            cout<<"interpolated F on the 27-point orbit"<<endl;
+        }
+        for(int j=0;j<s.n;j++) qb.insert(Bits(1)<<j);
+        assert(qb.dim==s.n);
         set<Profile> done;
         auto emit=[&](Profile p) {
             if(!done.insert(p).second) return;
-            int x=binary(p.q);
+            int x=binary(qb.encode(p.q));
             int y=value(b.encode(vec3(p)))[0];
             clauses.push_back({x,-y});
+            if(odd) why<<clauses.size()<<" "<<s.rows.at(p)<<"\n";
         };
         for(Mask m:core) emit(s.profile(m));
+        for(Mask m:s.front) emit(s.profile(m));
         cutoff=vars;
         for(auto &[p,m]:s.rows) emit(p);
         assert(done.size()==s.rows.size());
@@ -512,13 +587,15 @@ struct CNF {
         }
         Model x{};
         T y{};
+        Bits binaryValues=0;
         for(int j=0;j<s.n;j++) {
-            if(val[rename(bin.at(Bits(1)<<j))]) x.q|=Bits(1)<<j;
+            if(val[rename(bin.at(Bits(1)<<j))]) binaryValues|=Bits(1)<<j;
             Tr a=tern.at(unit(j));
             if(val[rename(a[1])]) y.p|=Bits(1)<<j;
             if(val[rename(a[2])]) y.n|=Bits(1)<<j;
         }
         for(int j=0;j<s.n;j++) {
+            if(pop(qb.encode(Bits(1)<<j)&binaryValues)&1) x.q|=Bits(1)<<j;
             int w=eval3(b.encode(unit(j)),y);
             if(w) (w==1?x.f.p:x.f.n)|=Bits(1)<<j;
         }
@@ -554,11 +631,12 @@ static bool run(const string &name,const string &solver,const string &out) {
     auto seconds=[&](){return chrono::duration<double>(Clock::now()-start).count();};
     Search s(name,out);
     int cap=(name=="psl" || name=="pgl")?900:300;
-    if(s.n>(name=="d27"?100:80)) {
+    if(s.n>((name=="d27" || s.G.size()%2==1)?100:80)) {
         cout<<name<<" OVER LIMIT"<<endl;
         return false;
     }
     string base=out+"/"+s.label;
+    s.rigid=name=="o243a" || name=="o243b" || name=="o81shear" || name=="o81fast";
     s.seed();
     int force=0,zero3=0;
     Bits w2=0,w3=0;
@@ -578,6 +656,58 @@ static bool run(const string &name,const string &solver,const string &out) {
     });
     cout<<"forced subsets q="<<force<<" F="<<zero3<<" e3-e2 escapes="<<escape<<endl;
     s.stats();
+    if(s.G.size()%2==1) {
+        assert(s.odd==s.n && escape);
+        for(const auto &g:s.G) {
+            bool identity=true,invol=true;
+            for(int i=0;i<28;i++) {
+                identity&=(i==g[i]);
+                invol&=(i==g[g[i]]);
+            }
+            assert(identity || !invol);
+        }
+        cout<<"odd group passed both prefilters"<<endl;
+    }
+    if(name=="o1323grid") {
+        // Seven singleton sites, then seven columns of three pairs
+        // with the same midpoint. Permuting half-differences cycles
+        // the three sites of every column. Seed ordinary subset rows.
+        Mask col[7]{};
+        int t=7;
+        for(int i=0;i<7;i++) for(int j=i+1;j<7;j++)
+            col[4*(i+j)%7]|=1u<<t++;
+        map<Profile,Mask> grid;
+        for(Mask b=0;b<128;b++) {
+            Mask high=0;
+            for(int j=0;j<7;j++) if(b>>j&1) high|=col[j];
+            for(Mask a=0;a<128;a++) if(high|a)
+                grid.emplace(s.profile(high|a),high|a);
+        }
+        for(auto [p,m]:grid) {
+            s.rows[p]=m;
+            s.front.push_back(m);
+        }
+        cout<<"midpoint seed profiles="<<grid.size()<<endl;
+    }
+    if(name=="o81cyc") {
+        // See cyclic28.py for the checked elimination deriving these
+        // equations from the full and partial unions of triples.
+        ifstream proj(base+".projection");
+        int rank,count;
+        if(!(proj>>rank>>count)) throw runtime_error("missing cyclic projection");
+        for(int i=0;i<rank;i++) {
+            uint64_t r; int v;
+            if(!(proj>>r>>v)) throw runtime_error("truncated projection");
+            s.implied.emplace_back(r,v);
+        }
+        for(int i=0;i<count;i++) {
+            Mask m;
+            if(!(proj>>m)) throw runtime_error("truncated subsets");
+            s.add(m);
+            s.front.push_back(m);
+        }
+        s.stats();
+    }
     auto core=escape?vector<Mask>{}:select_core(s);
     Basis b;
     for(auto m:core) b.insert(vec3(s.profile(m)));
@@ -585,6 +715,8 @@ static bool run(const string &name,const string &solver,const string &out) {
     ofstream cert(base+".core");
     for(auto m:core) cert<<m<<"\n";
     cert.close();
+    if(name=="o1323grid")
+        for(auto m:s.front) b.insert(vec3(s.profile(m)));
     if(name=="fano") {
         for(auto &[p,m]:s.rows) if(!p.q) b.insert(vec3(p));
         for(auto &[p,m]:s.rows) if(pop(p.q)<=1) b.insert(vec3(p));
@@ -599,7 +731,10 @@ static bool run(const string &name,const string &solver,const string &out) {
         if(solver=="-") return false;
         int remain=int(cap-seconds());
         if(remain<1) break;
-        string cmd="\""+solver+"\" --plain --check --lrat --no-binary -t "+to_string(remain)
+        // For the interpolation cases check LRAT externally. Eager internal
+        // checking of the many root-level consequences dominates parsing.
+        string check=s.rigid?"":" --check";
+        string cmd="\""+solver+"\" --plain"+check+" --lrat --no-binary -t "+to_string(remain)
             +" \""+name+".cnf\" \""+name+".lrat\" >\""+name+".sat\" 2>&1";
         int rc=system(cmd.c_str());
         if(rc<0 || !WIFEXITED(rc)) throw runtime_error("CaDiCaL did not exit normally");

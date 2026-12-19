@@ -1,0 +1,16 @@
+label	action	order	degree1	degree2	degree3	per_field	subset_orbits	forced_q0	forced_F0	seed_rows	extra_equations	result	round	cadical_seconds
+o351	GF(27) translations and squares	351	2	2	10	14	764863	540	55	3044	none	UNSAT	1	0.59
+o81fast	GF(27) translations and Frobenius	81	2	6	46	54	3315263	31	87	3158	interpolation	UNSAT	1	1.28
+o21	7 points and pairs under C7:C3	21	2	18	162	182	-	-	-	-	-	over cap	-	-
+o27	cyclic translations	27	2	14	122	138	-	-	-	-	-	over cap	-	-
+o3cubed	GF(27) translations	27	2	14	130	146	-	-	-	-	-	over cap, excluded by lines	-	-
+o1053	GF(27) translations, squares and Frobenius	1053	2	2	6	10	255871	2119	91	2388	none	UNSAT	1	0.08
+o243	C27:C9	243	2	4	18	24	1106359	258	45	2759	none	UNSAT	1	3.80
+o81cyc	C27:C3	81	2	8	50	60	3318903	21	21	10271	binary projection	UNSAT	1	133.41
+o729	translations and UT3(3)	729	2	4	18	24	373119	291	127	2530	none	UNSAT	1	4.73
+o243a	translations and shear (a,b,0)	243	2	6	34	42	1112063	85	223	2782	interpolation	UNSAT	1	0.50
+o243b	translations and shear (0,b,c)	243	2	6	34	42	1112063	115	187	2954	interpolation	UNSAT	1	0.63
+o243c	translations and shear (a,b,a)	243	2	4	22	28	1107519	209	151	2795	none	UNSAT	1	5.73
+o81shear	translations and shear (a,0,0)	81	2	8	58	68	3319807	57	199	3349	interpolation	UNSAT	1	1.97
+o1323grid	7+21 midpoint extension	1323	2	6	34	42	401567	0	4	2790	none	UNSAT	1	3.66
+o1265	23+5 affine squares times C5	1265	2	4	12	18	265311	87	6	2481	none	UNSAT	1	0.71

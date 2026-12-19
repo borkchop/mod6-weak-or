@@ -31,7 +31,9 @@ if __name__ == "__main__":
         r = band(M, N, k)
         if r is None: print(f"M={M} N={N} k={k}: band empty"); continue
         a, cols, msg = r
-        if cols is None: print(f"M={M} N={N} k={k} a={a}: infeasible ({msg})"); continue
+        if cols is None:
+            status = "infeasible" if "infeasible" in msg.lower() else "no solution found (unresolved)"
+            print(f"M={M} N={N} k={k} a={a}: {status} ({msg})"); continue
         ok = verify(M, N, k, cols) if N <= 20 else "skipped(N>20)"
         print(f"M={M} N={N} k={k} a={a}: |C|={len(cols)} total length={a+len(cols)} "
               f"verified={ok} cols={cols}", flush=True)

@@ -69,6 +69,7 @@ import Mod6WeakOR.DerivativeBlockLower
 import Mod6WeakOR.AnalyticPadding
 import Mod6WeakOR.BinaryIndicatorRank
 import Mod6WeakOR.H3CosetCollapse
+import Mod6WeakOR.CodeWeight
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -958,3 +959,5 @@ derivative reduction down to a quadratic. -/
 #print axioms Mod6Statements.bbr5_forced_equations_consistent
 #print axioms Mod6Statements.bbr5_h3_nonexclusion
 #print axioms Mod6Statements.c3_fin6_degree_one_unsat
+#print axioms Mod6Statements.CodeWeight.theoremA
+#print axioms Mod6Statements.CodeWeight.theoremA_sparse

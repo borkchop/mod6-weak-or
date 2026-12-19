@@ -1,0 +1,67 @@
+fano order=168 orbits=1 2 8 41 n=51 odd=12
+ 1=2 2=8 3=41 4=177 5=120 6=127 7=127 8=128 9=127 10=128 11=128 12=128 13=128 14=128 15=128 16=128 17=127 18=128 19=128 20=128 21=127 22=126 23=117 24=177 25=41 26=8 27=2 28=1
+fano constraints=2863 distinct-q=2818 distinct-F=2863 q-zero=4 F-zero=0 both-zero=0
+fano nonempty subset orbits=1631199
+forced subsets q=76 F=0 e3-e2 escapes=1
+fano constraints=3573 distinct-q=2854 distinct-F=3572 q-zero=76 F-zero=0 both-zero=0
+fano round=1 elapsed=1.45562
+cnf vars=324998 clauses=1396760
+fano UNSAT rounds=1 candidate scans=0 elapsed=57.9953s
+agl order=702 orbits=1 2 2 6 n=10 odd=6
+ 1=2 2=2 3=6 4=33 5=86 6=116 7=124 8=123 9=128 10=126 11=128 12=127 13=128 14=128 15=128 16=128 17=127 18=127 19=128 20=127 21=125 22=114 23=89 24=33 25=6 26=2 27=2 28=1
+agl constraints=2224 distinct-q=128 distinct-F=1068 q-zero=19 F-zero=2 both-zero=0
+agl nonempty subset orbits=383695
+forced subsets q=3235 F=155 e3-e2 escapes=1
+agl constraints=2491 distinct-q=128 distinct-F=1109 q-zero=255 F-zero=33 both-zero=0
+agl round=1 elapsed=1.25389
+cnf vars=6057 clauses=28519
+agl UNSAT rounds=1 candidate scans=0 elapsed=1.34117s
+cube order=1296 orbits=1 2 4 13 n=19 odd=6
+ 1=2 2=4 3=13 4=44 5=77 6=112 7=118 8=124 9=127 10=127 11=128 12=128 13=128 14=127 15=128 16=126 17=128 18=127 19=127 20=127 21=123 22=107 23=74 24=44 25=13 26=4 27=2 28=1
+cube constraints=2383 distinct-q=1652 distinct-F=2349 q-zero=10 F-zero=1 both-zero=0
+cube nonempty subset orbits=223235
+forced subsets q=369 F=35 e3-e2 escapes=1
+cube constraints=2738 distinct-q=1661 distinct-F=2671 q-zero=339 F-zero=27 both-zero=0
+cube round=1 elapsed=1.51928
+cnf vars=64345 clauses=279137
+cube UNSAT rounds=1 candidate scans=0 elapsed=4.4754s
+d27 order=54 orbits=1 2 14 74 n=90 odd=42
+ 1=2 2=14 3=74 4=425 5=120 6=127 7=128 8=128 9=128 10=128 11=128 12=128 13=128 14=128 15=128 16=128 17=128 18=128 19=128 20=128 21=128 22=127 23=121 24=425 25=74 26=14 27=2 28=1
+d27 constraints=3446 distinct-q=3446 distinct-F=3444 q-zero=0 F-zero=1 both-zero=0
+d27 nonempty subset orbits=4987451
+forced subsets q=0 F=15 e3-e2 escapes=1
+d27 constraints=3460 distinct-q=3460 distinct-F=3444 q-zero=0 F-zero=15 both-zero=0
+d27 round=1 elapsed=3.38272
+13 exchanged pairs: 52 parity implications
+cnf vars=529377 clauses=2266832
+d27 UNSAT rounds=1 candidate scans=0 elapsed=8.46178s
+d7s4 order=336 orbits=1 1 7 24 n=32 odd=0
+ 1=1 2=7 3=24 4=115 5=99 6=120 7=127 8=127 9=128 10=128 11=128 12=128 13=128 14=128 15=128 16=128 17=128 18=128 19=127 20=126 21=122 22=126 23=107 24=115 25=24 26=7 27=1 28=1
+d7s4 constraints=2655 distinct-q=2557 distinct-F=2649 q-zero=15 F-zero=0 both-zero=0
+d7s4 nonempty subset orbits=843448
+forced subsets q=489 F=5 e3-e2 escapes=0
+d7s4 constraints=3086 distinct-q=2559 distinct-F=3068 q-zero=441 F-zero=5 both-zero=0
+core rows=46 rank=23 sign assignments=8388608 surviving=0
+d7s4 round=1 elapsed=1.64848
+cnf vars=178227 clauses=767020
+d7s4 UNSAT rounds=1 candidate scans=0 elapsed=3.3767s
+d7c4 order=56 orbits=1 1 11 65 n=77 odd=0
+ 1=1 2=11 3=65 4=398 5=120 6=124 7=127 8=127 9=128 10=128 11=128 12=128 13=128 14=128 15=128 16=128 17=128 18=128 19=128 20=127 21=126 22=127 23=125 24=398 25=65 26=11 27=1 28=1
+d7c4 constraints=3362 distinct-q=3251 distinct-F=3362 q-zero=27 F-zero=0 both-zero=0
+d7c4 nonempty subset orbits=4804061
+forced subsets q=809 F=0 e3-e2 escapes=0
+d7c4 constraints=4144 distinct-q=3251 distinct-F=4144 q-zero=809 F-zero=0 both-zero=0
+d7c4 round=1 elapsed=2.89141
+single orbit of 14 exchanged pairs: both parity choices excluded
+cnf vars=578016 clauses=2480828
+d7c4 UNSAT rounds=1 candidate scans=0 elapsed=9.10924s
+d7odd order=252 orbits=1 2 6 26 n=34 odd=12
+ 1=2 2=6 3=26 4=118 5=103 6=122 7=127 8=128 9=128 10=128 11=128 12=128 13=128 14=128 15=128 16=128 17=128 18=128 19=128 20=128 21=125 22=124 23=113 24=118 25=26 26=6 27=2 28=1
+d7odd constraints=2656 distinct-q=2548 distinct-F=2651 q-zero=5 F-zero=0 both-zero=0
+d7odd nonempty subset orbits=1095351
+forced subsets q=209 F=8 e3-e2 escapes=1
+d7odd constraints=2855 distinct-q=2552 distinct-F=2839 q-zero=196 F-zero=8 both-zero=0
+d7odd round=1 elapsed=1.28145
+13 exchanged pairs: 52 parity implications
+cnf vars=156188 clauses=671845
+d7odd UNSAT rounds=1 candidate scans=0 elapsed=3.2319s

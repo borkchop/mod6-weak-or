@@ -1,0 +1,16 @@
+fano order 168 orbits [2, 8, 41] total 51 odd [2, 4, 6]
+agl order 702 orbits [2, 2, 6] total 10 odd [2, 2, 2]
+cube order 1296 orbits [2, 4, 13] total 19 odd [2, 2, 2]
+d27 order 54 orbits [2, 14, 74] total 90 odd [2, 14, 26]
+d7 order 14 orbits [4, 36, 260] total 300 odd [4, 18, 52]
+d7s4 order 336 orbits [1, 7, 24] total 32 odd [0, 0, 0]
+d7c4 order 56 orbits [1, 11, 65] total 77 odd [0, 0, 0]
+d7s3 order 84 orbits [2, 14, 68] total 84 odd [2, 8, 14]
+d7odd order 252 orbits [2, 6, 26] total 34 odd [2, 4, 6]
+.lake/work/odd28/fano.1 90099 verified RUP additions, final empty clause
+.lake/work/odd28/agl.1 3143 verified RUP additions, final empty clause
+.lake/work/odd28/cube.1 41605 verified RUP additions, final empty clause
+.lake/work/odd28/d27.1 22 verified RUP additions, final empty clause
+.lake/work/odd28/d7s4.1 680 verified RUP additions, final empty clause
+.lake/work/odd28/d7c4.1 810 verified RUP additions, final empty clause
+.lake/work/odd28/d7odd.1 2743 verified RUP additions, final empty clause

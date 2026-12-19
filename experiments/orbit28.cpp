@@ -4,6 +4,7 @@
 // .lake/work/orbit28/run "$(lean --print-prefix)/bin/cadical" .lake/work/orbit28
 // python3 -B experiments/check_orbit28.py .lake/work/orbit28
 // The checked-in subset proofs alone need just python3 -B experiments/check_orbit28.py
+// For the wider actions see odd28.py. Pass "-" instead of the solver to regenerate CNFs.
 #include <algorithm>
 #include <array>
 #include <cassert>
@@ -15,6 +16,7 @@
 #include <map>
 #include <stdexcept>
 #include <random>
+#include <limits>
 #include <set>
 #include <sstream>
 #include <string>
@@ -26,6 +28,14 @@
 
 using namespace std;
 using Mask = uint32_t;
+using Bits = __uint128_t;
+static int pop(Bits z){ return __builtin_popcountll(z)+__builtin_popcountll(z>>64); }
+static int pivot(Bits z){ return uint64_t(z)?__builtin_ctzll(z):64+__builtin_ctzll(z>>64); }
+static string hexvec(Bits z) {
+    string s;
+    do {s="0123456789abcdef"[z&15]+s;z>>=4;} while(z);
+    return "0x"+s;
+}
 using Perm = array<int,28>;
 using Clock = chrono::steady_clock;
 constexpr Mask full = (1u<<28)-1;
@@ -104,7 +114,7 @@ template<class F> static void monomials(Mask m, F visit) {
 }
 
 struct Profile {
-    Mask q=0, pos=0, neg=0;
+    Bits q=0, pos=0, neg=0;
     bool operator<(const Profile &v) const {
         return tie(q,pos,neg)<tie(v.q,v.pos,v.neg);
     }
@@ -117,7 +127,20 @@ struct Search {
     vector<Mask> reps;
     int n=0;
     map<Profile,Mask> rows;
-    explicit Search(bool psl) : label(psl?"psl":"pgl"), G(group(psl)) {
+    int odd=0;
+    short idx[28][29][29]{};
+    Search(string name,const string &out) : label(name) {
+        if(name=="psl" || name=="pgl") G=group(name=="psl");
+        else {
+            ifstream input(out+"/"+name+".perm");
+            for(Perm p;input>>p[0];) {
+                for(int i=1;i<28;i++) if(!(input>>p[i])) throw runtime_error("truncated action");
+                for(int i:p) assert(0<=i && i<28);
+                assert(image(p,full)==full);
+                G.push_back(p);
+            }
+            if(G.empty()) throw runtime_error("missing permutations for "+name);
+        }
         vector<Mask> mons;
         monomials(full,[&](Mask t){mons.push_back(t);});
         sort(mons.begin(),mons.end(),[](Mask a,Mask b){
@@ -126,14 +149,23 @@ struct Search {
         array<int,4> counts{1};
         for(Mask m:mons) if (!id.count(m)) {
             reps.push_back(m);
+            int before=int(id.size());
             for(auto &p:G) id[image(p,m)]=n;
+            odd+=(int(id.size())-before)%2;
             counts[wt(m)]++;
             n++;
         }
         cout<<label<<" order="<<G.size()<<" orbits=";
         for(int c:counts) cout<<c<<" ";
-        cout<<"n="<<n<<endl;
-        assert(n==(psl?18:24) && id.size()==3682);
+        cout<<"n="<<n<<" odd="<<odd<<endl;
+        assert(id.size()==3682);
+        for(auto [key,j]:id) {
+            Mask m=key;
+            int a=bit(m);m&=m-1;
+            int b=m?bit(m):28;m&=m-1;
+            int c=m?bit(m):28;
+            idx[a][b][c]=j;
+        }
     }
     Mask canonical(Mask m) const {
         Mask r=m;
@@ -141,13 +173,22 @@ struct Search {
         return r;
     }
     Profile profile(Mask m) const {
-        array<int,24> a{};
-        monomials(m,[&](Mask t){a[id.at(t)]++;});
+        assert(n<=100);
+        int a[100]{};
+        for(Mask r=m;r;r&=r-1) {
+            int i=bit(r);
+            a[idx[i][28][28]]++;
+            for(Mask t=r&(r-1);t;t&=t-1) {
+                int j=bit(t);
+                a[idx[i][j][28]]++;
+                for(Mask v=t&(t-1);v;v&=v-1) a[idx[i][j][bit(v)]]++;
+            }
+        }
         Profile p;
         for(int i=0;i<n;i++) {
-            p.q |= (a[i]&1)<<i;
-            if(a[i]%3==1) p.pos |= 1u<<i;
-            if(a[i]%3==2) p.neg |= 1u<<i;
+            p.q |= Bits(a[i]&1)<<i;
+            if(a[i]%3==1) p.pos |= Bits(1)<<i;
+            if(a[i]%3==2) p.neg |= Bits(1)<<i;
         }
         if(p.neg<p.pos) swap(p.pos,p.neg); // scale the F form by -1
         return p;
@@ -185,8 +226,8 @@ struct Search {
     }
     void stats() const {
         int a=0,b=0,c=0;
-        set<Mask> uq;
-        set<pair<Mask,Mask>> uf;
+        set<Bits> uq;
+        set<pair<Bits,Bits>> uf;
         for(auto &[p,m]:rows) {
             a+=!p.q;
             b+=!(p.pos|p.neg);
@@ -225,20 +266,25 @@ template<class F> void orbit_profiles(const Search &s,F pick) {
 }
 
 // A ternary form is packed as disjoint masks of coefficients +1 and -1.
-using T = uint64_t;
-static T pack(Mask p,Mask n) {return p | (T(n)<<32);}
-static T flip(T x) {return x>>32 | x<<32;}
+struct T {
+    Bits p=0,n=0;
+    bool operator<(T b) const {return tie(n,p)<tie(b.n,b.p);}
+    bool operator==(T b) const {return p==b.p && n==b.n;}
+    explicit operator bool() const {return p|n;}
+};
+static T pack(Bits p,Bits n) {return {p,n};}
+static T flip(T x) {return {x.n,x.p};}
 static T canon(T x) {return min(x,flip(x));}
-static Mask support(T x) {return Mask(x)|Mask(x>>32);}
+static Bits support(T x) {return x.p|x.n;}
 static T plus3(T x,T y) {
-    T a=pack(~support(x),~support(x)),b=pack(~support(y),~support(y));
-    return (x&b)|(y&a)|flip(x&y);
+    Bits a=~support(x),b=~support(y);
+    return {(x.p&b)|(y.p&a)|(x.n&y.n),(x.n&b)|(y.n&a)|(x.p&y.p)};
 }
 static T vec3(Profile v) {return pack(v.pos,v.neg);}
-static T unit(int i) {return T(1)<<i;}
+static T unit(int i) {return {Bits(1)<<i,0};}
 static T project(T v,T z,int i) {
     if(!(support(v)>>i&1)) return v;
-    return plus3(v,((v^z)&unit(i)) ? z : flip(z));
+    return plus3(v,((v.p^z.p)>>i&1) ? z : flip(z));
 }
 using Forms = vector<pair<T,Mask>>;
 
@@ -248,7 +294,7 @@ using Forms = vector<pair<T,Mask>>;
 static vector<Mask> triangles(Forms f) {
     set<Mask> used;
     while(!f.empty()) {
-        unordered_map<T,Mask> lookup;
+        map<T,Mask> lookup;
         for(auto &[v,m]:f) {
             if(!v) {
                 used.insert(m);
@@ -257,7 +303,7 @@ static vector<Mask> triangles(Forms f) {
             v=canon(v);
             lookup.emplace(v,m);
         }
-        T z=0;
+        T z{};
         for(int i=0;i<int(f.size()) && !z;i++) {
             auto [a,m]=f[i];
             for(int j=0;j<i && !z;j++) {
@@ -273,7 +319,7 @@ static vector<Mask> triangles(Forms f) {
             }
         }
         if(!z) return {};
-        int i=bit(support(z));
+        int i=pivot(support(z));
         for(auto &r:f) r.first=project(r.first,z,i);
     }
     return {};
@@ -283,7 +329,7 @@ static vector<Mask> select_core(const Search &s) {
     Forms all;
     for(auto &[p,m]:s.rows) if(!p.q) all.emplace_back(vec3(p),m);
     sort(all.begin(),all.end(),[](auto a,auto b){
-        return make_pair(wt(support(a.first)),a.second)<make_pair(wt(support(b.first)),b.second);
+        return make_pair(pop(support(a.first)),a.second)<make_pair(pop(support(b.first)),b.second);
     });
     auto core=triangles(all);
     for(int i=int(core.size())-1;i>=0;i--) {
@@ -301,12 +347,12 @@ static vector<Mask> select_core(const Search &s) {
 // Invertible F3 change of coordinates. The first independent forms from
 // the core become SAT variables, followed by a completion with unit rows.
 struct Basis {
-    T row[24]{}, expr[24]{};
+    T row[100]{}, expr[100]{};
     int dim=0;
     pair<T,T> reduce(T v) const {
-        T w=0;
-        for(int i=0;i<24;i++) if(row[i] && (support(v)&unit(i))) {
-            w=plus3(w,(v&unit(i))?expr[i]:flip(expr[i]));
+        T w{};
+        for(int i=0;i<100;i++) if(row[i] && (support(v)>>i&1)) {
+            w=plus3(w,(v.p>>i&1)?expr[i]:flip(expr[i]));
             v=project(v,row[i],i);
         }
         return {v,w};
@@ -315,32 +361,31 @@ struct Basis {
         auto [z,w]=reduce(v);
         if(!z) return;
         T a=plus3(unit(dim++),flip(w));
-        int j=bit(support(z));
-        if(!(z&unit(j))) {z=flip(z);a=flip(a);}
+        int j=pivot(support(z));
+        if(!(z.p>>j&1)) {z=flip(z);a=flip(a);}
         row[j]=z;
         expr[j]=a;
     }
     T encode(T v) const {
         auto [z,w]=reduce(v);
-        assert(z==0);
+        assert(!z);
         return w;
     }
 };
 
 using Tr = array<int,3>;
-struct Model {Mask q;T f;};
+struct Model {Bits q;T f;};
 static int eval3(T v,T x) {
-    return (wt(Mask(v&x))+wt(Mask((v&x)>>32))+48
-         -wt(Mask(v&flip(x)))-wt(Mask((v&flip(x))>>32)))%3;
+    return (pop(v.p&x.p)+pop(v.n&x.n)+102-pop(v.p&x.n)-pop(v.n&x.p))%3;
 }
 static bool hit(Profile p,Model x) {
-    return !(wt(p.q&x.q)&1) && eval3(vec3(p),x.f)==0;
+    return !(pop(p.q&x.q)&1) && eval3(vec3(p),x.f)==0;
 }
 struct CNF {
     int vars=0, one=0, cutoff=0;
     vector<vector<int>> clauses;
-    unordered_map<Mask,int> bin;
-    unordered_map<T,Tr> tern;
+    map<Bits,int> bin;
+    map<T,Tr> tern;
     Tr digit() {
         int a=++vars,b=++vars,c=++vars;
         clauses.insert(clauses.end(),{{a,b,c},{-a,-b},{-b,-c},{-a,-c}});
@@ -350,14 +395,14 @@ struct CNF {
         one=++vars;
         clauses.push_back({one});
         bin[0]=-one;
-        tern[0]={one,-one,-one};
-        for(int i=0;i<n;i++) bin[1u<<i]=++vars;
+        tern[T{}]={one,-one,-one};
+        for(int i=0;i<n;i++) bin[Bits(1)<<i]=++vars;
         for(int i=0;i<n;i++) tern[unit(i)]=digit();
     }
-    int binary(Mask v) {
+    int binary(Bits v) {
         auto it=bin.find(v);
         if(it!=bin.end()) return it->second;
-        Mask t=1u<<bit(v);
+        Bits t=v&-v;
         int a=binary(t),b=binary(t^v),c=++vars;
         clauses.insert(clauses.end(),{{a,b,-c},{a,-b,c},{-a,b,c},{-a,-b,-c}});
         bin[v]=c;
@@ -370,8 +415,8 @@ struct CNF {
         Tr out;
         if(it!=tern.end()) out=it->second;
         else {
-            T lo=t&-t;
-            Tr a=value(lo), b=value(t^lo);
+            T lo{t.p&-t.p,0};
+            Tr a=value(lo), b=value(T{t.p^lo.p,t.n});
             out=digit();
             for(int i=0;i<3;i++) for(int j=0;j<3;j++)
                 clauses.push_back({-a[i],-b[j],out[(i+j)%3]});
@@ -383,6 +428,46 @@ struct CNF {
     int rename(int lit) const {
         int i=abs(lit);
         return (lit<0?-1:1)*(i<=cutoff?vars-cutoff+i:i-cutoff);
+    }
+    // For an involution identify the ends of each transposition. With the
+    // fixed coordinates y held constant, q(z,y)=b(y)+L(y).z, L affine in y.
+    // Let A_T(y) be the unnormalized ternary character sum of 1-F(z,y)^2.
+    // It vanishes above weight 6 and is constant in y at weight 6.
+    // A_T(y)+(-1)^b(y) A_{T xor L(y)}(y) = 2 [y=0].
+    // Hence t=13 requires all L_i(0)=1 (otherwise two distances >=7
+    // are possible), then every weight-6 A_T is 2. For y!=0 any nonzero
+    // L(y) sends some weight-6 set to weight >=7, so L(y)=0.
+    // For t=14 we only use the case of one pair orbit, giving simultaneous
+    // contradictions for either parity at T of weight 7.
+    void reflection(const Search &s) {
+        for(const auto &g:s.G) {
+            vector<Mask> pairs,fixed;
+            bool invol=true;
+            for(int i=0;i<28;i++) {
+                invol&=g[g[i]]==i;
+                if(g[i]>i) pairs.push_back((1u<<i)|(1u<<g[i]));
+                if(g[i]==i) fixed.push_back(1u<<i);
+            }
+            if(!invol || pairs.size()<13) continue;
+            if(pairs.size()==14) {
+                int j=s.id.at(pairs[0]);
+                if(!all_of(pairs.begin(),pairs.end(),[&](Mask m){return s.id.at(m)==j;})) continue;
+                int v=binary(Bits(1)<<j);
+                clauses.push_back({v});
+                clauses.push_back({-v});
+                cout<<"single orbit of 14 exchanged pairs: both parity choices excluded"<<endl;
+                return;
+            }
+            assert(fixed.size()==2);
+            for(Mask p:pairs) for(int y=0;y<4;y++) {
+                Bits L=Bits(1)<<s.id.at(p);
+                for(int j=0;j<2;j++) if(y>>j&1) L^=Bits(1)<<s.id.at(p|fixed[j]);
+                int v=binary(L);
+                clauses.push_back({y==0?v:-v});
+            }
+            cout<<"13 exchanged pairs: 52 parity implications"<<endl;
+            return;
+        }
     }
     void write(const Search &s,const Basis &b,const vector<Mask> &core,const string &base) {
         // All original seed constraints, with the core first for the branching order.
@@ -405,6 +490,10 @@ struct CNF {
             clauses.push_back(earlier);
             earlier.back()=-a[0];
         }
+        // These three runs used the extra character equations. Keep the
+        // other searches purely on the subset constraints, even when a
+        // reflection would suffice independently.
+        if(s.label=="d27" || s.label=="d7c4" || s.label=="d7odd") reflection(s);
         ofstream out(base+".cnf");
         out<<"p cnf "<<vars<<" "<<clauses.size()<<"\n";
         for(const auto &c:clauses) {
@@ -422,16 +511,16 @@ struct CNF {
             int l;while(in>>l) if(l>0) val[l]=true;
         }
         Model x{};
-        T y=0;
+        T y{};
         for(int j=0;j<s.n;j++) {
-            if(val[rename(bin.at(1u<<j))]) x.q|=1u<<j;
+            if(val[rename(bin.at(Bits(1)<<j))]) x.q|=Bits(1)<<j;
             Tr a=tern.at(unit(j));
-            if(val[rename(a[1])]) y|=unit(j);
-            if(val[rename(a[2])]) y|=flip(unit(j));
+            if(val[rename(a[1])]) y.p|=Bits(1)<<j;
+            if(val[rename(a[2])]) y.n|=Bits(1)<<j;
         }
         for(int j=0;j<s.n;j++) {
             int w=eval3(b.encode(unit(j)),y);
-            if(w) x.f|=(w==1?unit(j):flip(unit(j)));
+            if(w) (w==1?x.f.p:x.f.n)|=Bits(1)<<j;
         }
         for(auto &[p,m]:s.rows) assert(!hit(p,x));
         return x;
@@ -447,6 +536,7 @@ static void check_core(const Search &s,const Basis &b,const vector<Mask> &core) 
         vs.push_back(b.encode(vec3(p)));
     }
     // All basis vectors are among the required nonzero forms.
+    if(b.dim>24) return;
     Mask all=(1u<<b.dim)-1;
     int alive=0;
     for(Mask u=0;u<=all;u++) {
@@ -459,31 +549,55 @@ static void check_core(const Search &s,const Basis &b,const vector<Mask> &core) 
 }
 
 static vector<Mask> verify(const Search &,Model);
-static bool run(bool psl,const string &solver,const string &out) {
+static bool run(const string &name,const string &solver,const string &out) {
     auto start=Clock::now();
     auto seconds=[&](){return chrono::duration<double>(Clock::now()-start).count();};
-    Search s(psl);
+    Search s(name,out);
+    int cap=(name=="psl" || name=="pgl")?900:300;
+    if(s.n>(name=="d27"?100:80)) {
+        cout<<name<<" OVER LIMIT"<<endl;
+        return false;
+    }
     string base=out+"/"+s.label;
     s.seed();
+    int force=0,zero3=0;
+    Bits w2=0,w3=0;
+    for(int i=0;i<s.n;i++) {
+        if(wt(s.reps[i])==2) w2|=Bits(1)<<i;
+        if(wt(s.reps[i])==3) w3|=Bits(1)<<i;
+    }
+    bool escape=true;
     orbit_profiles(s,[&](Mask m,Profile p){
-        if(!p.q || !(p.pos|p.neg)) s.rows.emplace(p,m);
+        if(!p.q) {
+            force++;
+            if(eval3(vec3(p),{w3,w2})==0) escape=false;
+        }
+        zero3+=!(p.pos|p.neg);
+        if(!p.q || !(p.pos|p.neg) || (name=="fano" &&
+            (pop(p.q)<=2 || pop(p.pos|p.neg)<=2))) s.rows.emplace(p,m);
     });
+    cout<<"forced subsets q="<<force<<" F="<<zero3<<" e3-e2 escapes="<<escape<<endl;
     s.stats();
-    auto core=select_core(s);
+    auto core=escape?vector<Mask>{}:select_core(s);
     Basis b;
     for(auto m:core) b.insert(vec3(s.profile(m)));
     check_core(s,b,core);
     ofstream cert(base+".core");
     for(auto m:core) cert<<m<<"\n";
     cert.close();
+    if(name=="fano") {
+        for(auto &[p,m]:s.rows) if(!p.q) b.insert(vec3(p));
+        for(auto &[p,m]:s.rows) if(pop(p.q)<=1) b.insert(vec3(p));
+    }
     for(int j=0;j<s.n;j++) b.insert(unit(j));
     assert(b.dim==s.n);
-    for(int round=1;seconds()<900;round++) {
+    for(int round=1;seconds()<cap;round++) {
         string name=base+"."+to_string(round);
         cout<<s.label<<" round="<<round<<" elapsed="<<seconds()<<endl;
         CNF cnf(s.n);
         cnf.write(s,b,core,name);
-        int remain=int(900-seconds());
+        if(solver=="-") return false;
+        int remain=int(cap-seconds());
         if(remain<1) break;
         string cmd="\""+solver+"\" --plain --check --lrat --no-binary -t "+to_string(remain)
             +" \""+name+".cnf\" \""+name+".lrat\" >\""+name+".sat\" 2>&1";
@@ -498,7 +612,7 @@ static bool run(bool psl,const string &solver,const string &out) {
         if(code==0) break;
         if(code!=10) throw runtime_error("CaDiCaL exit "+to_string(code));
         auto x=cnf.decode(s,b,name);
-        cout<<"q="<<x.q<<" F+="<<Mask(x.f)<<" F-="<<Mask(x.f>>32)<<endl;
+        cout<<"q="<<hexvec(x.q)<<" F+="<<hexvec(x.f.p)<<" F-="<<hexvec(x.f.n)<<endl;
         auto bad=verify(s,x);
         if(bad.empty()) {
             cout<<s.label<<" PASS rounds="<<round<<" elapsed="<<seconds()<<endl;
@@ -538,8 +652,8 @@ static vector<Mask> verify(const Search &s,Model model) {
     for(auto [m,j]:s.id) {
         Mask low=m&4095,hi=m>>12;
         if(low) mixed[hi].emplace_back(low,j);
-        else upper[hi]=Block{0uLL-((model.q>>j)&1),0uLL-((model.f>>j)&1),
-                              0uLL-((model.f>>(32+j))&1)};
+        else upper[hi]=Block{0uLL-uint64_t((model.q>>j)&1),0uLL-uint64_t((model.f.p>>j)&1),
+                              0uLL-uint64_t((model.f.n>>j)&1)};
     }
     for(int i=1;i<(1<<16);i<<=1) for(int m=0;m<(1<<16);m++) if(m&i)
         upper[m].add(upper[m^i]);
@@ -557,7 +671,7 @@ static vector<Mask> verify(const Search &s,Model model) {
             int q=0,f=0;
             for(auto [t,j]:terms) if((m&t)==t) {
                 q^=model.q>>j&1;
-                f+=((model.f>>j)&1)+2*((model.f>>(32+j))&1);
+                f+=((model.f.p>>j)&1)+2*((model.f.n>>j)&1);
             }
             auto &w=tile[m>>6];
             uint64_t u=uint64_t(1)<<(m&63);
@@ -606,8 +720,8 @@ static vector<Mask> verify(const Search &s,Model model) {
 int main(int argc,char **argv) {
     if(argc<3 || argc>4) return 2;
     string mode=argc==4?argv[3]:"both";
-    if(mode!="psl" && mode!="pgl" && mode!="both") return 2;
-    if(mode!="pgl" && run(true,argv[1],argv[2])) return 0;
-    if(mode!="psl") run(false,argv[1],argv[2]);
+    if(mode=="both") {
+        if(!run("psl",argv[1],argv[2])) run("pgl",argv[1],argv[2]);
+    } else run(mode,argv[1],argv[2]);
     return 0;
 }

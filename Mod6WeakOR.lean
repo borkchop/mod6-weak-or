@@ -74,4 +74,5 @@ import Mod6WeakOR.DerivativeBlockLower
 import Mod6WeakOR.AnalyticPadding
 import Mod6WeakOR.BinaryIndicatorRank
 import Mod6WeakOR.H3CosetCollapse
+import Mod6WeakOR.CodeWeight
 import Mod6WeakOR.Axioms

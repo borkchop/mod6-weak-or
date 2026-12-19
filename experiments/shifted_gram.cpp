@@ -128,6 +128,7 @@ static int puncture(const V &sign,int sign0) {
     assert(m==2626);
     return outside?rank+1:rank-(md(1-sign0*quad)==0);
 }
+#ifndef SHIFTED_GRAM_LIBRARY
 static void engineered() {
     // Walsh basis on the first five x sites, indexed by little-endian mask.
     const V terms={0,1,4,5,6,8,16,18,20,24},values={1,1,1,1,2,1,2,1,1,1};
@@ -296,3 +297,4 @@ int main() {
     for(auto &s:results) cout<<s;
     engineered();
 }
+#endif

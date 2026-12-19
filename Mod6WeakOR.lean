@@ -77,4 +77,5 @@ import Mod6WeakOR.H3CosetCollapse
 import Mod6WeakOR.CodeWeight
 import Mod6WeakOR.CodeWeightLower
 import Mod6WeakOR.CutWeakOR
+import Mod6WeakOR.WLocalCaps
 import Mod6WeakOR.Axioms

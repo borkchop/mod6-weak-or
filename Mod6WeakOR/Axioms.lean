@@ -72,6 +72,7 @@ import Mod6WeakOR.H3CosetCollapse
 import Mod6WeakOR.CodeWeight
 import Mod6WeakOR.CodeWeightLower
 import Mod6WeakOR.CutWeakOR
+import Mod6WeakOR.WLocalCaps
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -986,3 +987,13 @@ derivative reduction down to a quadratic. -/
 #print axioms Mod6Statements.CutWeakOR.cut_witness_six
 #print axioms Mod6Statements.CutWeakOR.cut_exact_three
 #print axioms Mod6Statements.CutWeakOR.cut_card_le_blocks
+#print axioms Mod6Statements.CutWeakOR.greedy_blocks
+#print axioms Mod6Statements.CutWeakOR.colWeight_blockCols
+#print axioms Mod6Statements.CutWeakOR.colCode_card_lt_B
+#print axioms Mod6Statements.CutWeakOR.colCode_card_lt_A
+#print axioms Mod6Statements.CutWeakOR.colCode_card_lt_B'
+#print axioms Mod6Statements.CutWeakOR.colCode_card_lt_A'
+#print axioms Mod6Statements.CutWeakOR.colCode_poly_cap
+#print axioms Mod6Statements.CutWeakOR.colCode_two_sqrt_cap
+#print axioms Mod6Statements.CutWeakOR.cut_sqrt_cap
+#print axioms Mod6Statements.CutWeakOR.cut_poly_cap

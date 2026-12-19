@@ -1,0 +1,18 @@
+psl order=504 orbits=1 1 3 14 n=18
+ 1=1 2=3 3=14 4=59 5=91 6=119 7=122 8=127 9=126 10=128 11=128 12=128 13=128 14=128 15=128 16=128 17=128 18=127 19=128 20=126 21=125 22=121 23=94 24=59 25=14 26=3 27=1 28=1
+psl constraints=2485 distinct-q=2222 distinct-F=2481 q-zero=11 F-zero=1 both-zero=0
+psl nonempty subset orbits=540927
+psl constraints=2939 distinct-q=2228 distinct-F=2928 q-zero=459 F-zero=7 both-zero=0
+core rows=24 rank=13 sign assignments=8192 surviving=0
+psl round=1 elapsed=2.10204
+cnf vars=81514 clauses=353114
+psl UNSAT rounds=1 candidate scans=0 elapsed=2.97794s
+pgl order=336 orbits=1 1 4 19 n=24
+ 1=1 2=4 3=19 4=84 5=107 6=121 7=124 8=128 9=128 10=128 11=128 12=128 13=128 14=128 15=127 16=128 17=128 18=128 19=128 20=128 21=127 22=121 23=109 24=84 25=19 26=4 27=1 28=1
+pgl constraints=2589 distinct-q=2491 distinct-F=2588 q-zero=19 F-zero=0 both-zero=0
+pgl nonempty subset orbits=808691
+pgl constraints=3074 distinct-q=2492 distinct-F=3071 q-zero=503 F-zero=1 both-zero=0
+core rows=6 rank=3 sign assignments=8 surviving=0
+pgl round=1 elapsed=2.29563
+cnf vars=124447 clauses=536726
+pgl UNSAT rounds=1 candidate scans=0 elapsed=3.38599s

@@ -1,5 +1,6 @@
 name = "Mod6WeakOR"
 defaultTargets = ["Mod6WeakOR"]
+allowNonModules = true
 
 [[require]]
 name = "mathlib"
@@ -8,3 +9,4 @@ rev = "v4.37.0"
 
 [[lean_lib]]
 name = "Mod6WeakOR"
+allowNonModules = true

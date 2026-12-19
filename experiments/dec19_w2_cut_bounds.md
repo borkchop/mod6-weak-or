@@ -62,7 +62,7 @@ Construction.
 - The known N = 7 witness has `B` = all 7 vertices.
 - So the CP-SAT run at M = 6, N = 8 can be restricted to `|A| ≤ 1`, and N = 9 to `A = ∅`.
 
-### Paper only (not Lean-checked): N = O(M^{3/2}) for every M
+### N = O(M^{3/2}) for every M (now Lean-checked: `WLocalCaps.lean`, `cut_sqrt_cap`; see `dec19_w_local_caps.md`)
 
 **Block lemma.** For disjoint blocks `B_1..B_m`, `C(∪_{s∈Z} B_s)` is again a column code in the block indicator `z`, with columns `T'_c = {s : |T_c ∩ B_s| odd}` and `|T'_c| ≤ |T_c| ≤ 2`. So the Lean caps apply on block cubes.
 

@@ -75,6 +75,7 @@ import Mod6WeakOR.CutWeakOR
 import Mod6WeakOR.WLocalCaps
 import Mod6WeakOR.CodeWeightOps
 import Mod6WeakOR.BlockCap
+import Mod6WeakOR.NormFormCap
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -1011,3 +1012,14 @@ derivative reduction down to a quadratic. -/
 #print axioms Mod6Statements.BlockCap.weakOR_block_card_le
 #print axioms Mod6Statements.BlockCap.weakOR_block_card_le_sharp
 #print axioms Mod6Statements.BlockCap.weakOR_block_card_le_actual
+
+/-! Olson linear norm-form cap for mod-6 weak-OR pairs. -/
+#print axioms Mod6Statements.NormFormCap.olson_zmod3
+#print axioms Mod6Statements.NormFormCap.exists_disjoint_zerosums
+#print axioms Mod6Statements.NormFormCap.no_weakORPair_of_disjoint_zerosums
+#print axioms Mod6Statements.NormFormCap.normForm_weakOR_card_le
+#print axioms Mod6Statements.NormFormCap.normForm_weakOR_card_le_explicit
+#print axioms Mod6Statements.NormFormCap.normForm_weakOR_card_le_d3
+#print axioms Mod6Statements.NormFormCap.no_normForm_weakOR_d3_N28
+#print axioms Mod6Statements.NormFormCap.twoBlock_weakORPair
+#print axioms Mod6Statements.NormFormCap.twoBlock_witness_ten

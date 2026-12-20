@@ -83,6 +83,7 @@ import Mod6WeakOR.QuadraticNormCap
 import Mod6WeakOR.LinearRankCap
 import Mod6WeakOR.Deg3LocalRigidity
 import Mod6WeakOR.SubcubeCovering
+import Mod6WeakOR.TwoBlockRecords
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -1110,4 +1111,15 @@ rank-1 bound `N ≤ 8`. -/
 #print axioms Mod6Statements.SubcubeCovering.homogeneous_support_mul_card_ge_choose
 #print axioms Mod6Statements.SubcubeCovering.homogeneous_support_succ_mul_card_ge_choose
 #print axioms Mod6Statements.SubcubeCovering.d4_N37_homogeneous_support_card_ge
+
+/-! Two-block non-symmetric weak-OR records at degrees 6, 7 and 8. -/
+#print axioms Mod6Statements.exists_weakORPair_d6_n66
+#print axioms Mod6Statements.exists_weakORPair_d7_n77
+#print axioms Mod6Statements.exists_weakORPair_d8_n84
+#print axioms Mod6Statements.TwoBlock.twoBlock6_weakORPair
+#print axioms Mod6Statements.TwoBlock.twoBlock7_weakORPair
+#print axioms Mod6Statements.TwoBlock.twoBlock8_weakORPair
+#print axioms Mod6Statements.TwoBlock.eval_blockElem
+#print axioms Mod6Statements.TwoBlock.eval_blockElem_empty
+#print axioms Mod6Statements.TwoBlock.blockElem_totalDegree_le
 

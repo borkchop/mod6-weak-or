@@ -1,0 +1,11 @@
+name	N	o	d3sq	d01	status
+e123_N8	8	2	1	2	exact
+e123_N10	10	2	1	2	exact
+e123_N12	12	3	UNKNOWN	3	d01_exact_dsq_unknown
+e123_N14	14	3	3	5..6	d01_ge_5_exhaustive
+e123_N16	16	4	UNKNOWN	UNKNOWN	not_run
+e1e2_N8	8	4	3	5	exact
+tr_x7_N8	8	4	3	4..5	d01_lower_unknown
+dickson_hyp_r4	8	4	3	5	exact
+dickson_hyp_r4_lin	8	4	3	5	exact
+dickson_ell_r4	8	4	3	4	exact

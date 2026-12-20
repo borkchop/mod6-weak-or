@@ -2228,7 +2228,7 @@ lemma card_triple_of_ne {v a b : Fin 28}
   have hv : v ∉ ({a, b} : Finset (Fin 28)) := by
     simp [ha.symm, hb.symm]
   rw [show ({v, a, b} : Finset (Fin 28)) = insert v {a, b} by
-    ext z; simp [or_assoc, or_left_comm, or_comm]]
+    ext z; simp]
   rw [card_insert_of_notMem hv, card_pair hab]
 
 /-- Edges of a triple are exactly the three pairs. -/
@@ -2542,7 +2542,7 @@ lemma residual_edge_iff_odd_triple
           intro hc
           have hcutcard := (mem_cutPairs.mp hc).2
           have hNcard : ({a, b} ∩ N).card = 2 := by
-            simpa [N, haN, hbN] using hcardN
+            simp [N, haN, hbN, card_pair hab]
           rw [hNcard] at hcutcard
           exact absurd hcutcard (by decide)
         have hG : ({a, b} : Finset (Fin 28)) ∈ G := by
@@ -2554,7 +2554,7 @@ lemma residual_edge_iff_odd_triple
         simp [haG, hbG, hG]
       · have hcut : ({a, b} : Finset (Fin 28)) ∈ cutPairs N := by
           refine mem_cutPairs.mpr ⟨card_pair hab, ?_⟩
-          simpa [N, haN, hbN] using hcardN
+          simp [N, haN, hbN]
         have hnotG : ({a, b} : Finset (Fin 28)) ∉ G := by
           intro hG
           exact (mem_filter.mp hres).2 ⟨hG, hcut⟩
@@ -2564,7 +2564,7 @@ lemma residual_edge_iff_odd_triple
         simp [haG, hbG, hnotG]
       · have hcut : ({a, b} : Finset (Fin 28)) ∈ cutPairs N := by
           refine mem_cutPairs.mpr ⟨card_pair hab, ?_⟩
-          simpa [N, haN, hbN] using hcardN
+          simp [N, haN, hbN]
         have hnotG : ({a, b} : Finset (Fin 28)) ∉ G := by
           intro hG
           exact (mem_filter.mp hres).2 ⟨hG, hcut⟩
@@ -2576,7 +2576,7 @@ lemma residual_edge_iff_odd_triple
           intro hc
           have hcutcard := (mem_cutPairs.mp hc).2
           have hNcard : ({a, b} ∩ N).card = 0 := by
-            simpa [N, haN, hbN] using hcardN
+            simp [N, haN, hbN]
           rw [hNcard] at hcutcard
           exact absurd hcutcard (by decide)
         have hG : ({a, b} : Finset (Fin 28)) ∈ G := by
@@ -2608,7 +2608,7 @@ lemma residual_edge_iff_odd_triple
           simp [haG, hbG, hG] at hpar
         have hcut : ({a, b} : Finset (Fin 28)) ∈ cutPairs N := by
           refine mem_cutPairs.mpr ⟨card_pair hab, ?_⟩
-          simpa [N, haN, hbN] using hcardN
+          simp [N, haN, hbN]
         exact mem_union.mpr (Or.inr hcut)
       · have haG : ({v, a} : Finset (Fin 28)) ∉ G :=
           fun haG => haN ((neighbor_iff_star ha).mpr haG)
@@ -2618,7 +2618,7 @@ lemma residual_edge_iff_odd_triple
           simp [haG, hbG, hG] at hpar
         have hcut : ({a, b} : Finset (Fin 28)) ∈ cutPairs N := by
           refine mem_cutPairs.mpr ⟨card_pair hab, ?_⟩
-          simpa [N, haN, hbN] using hcardN
+          simp [N, haN, hbN]
         exact mem_union.mpr (Or.inr hcut)
       · have haG : ({v, a} : Finset (Fin 28)) ∉ G :=
           fun haG => haN ((neighbor_iff_star ha).mpr haG)
@@ -2632,7 +2632,7 @@ lemma residual_edge_iff_odd_triple
       by_cases haN : a ∈ N <;> by_cases hbN : b ∈ N
       · have hcutcard := (mem_cutPairs.mp hboth.2).2
         have hNcard : ({a, b} ∩ N).card = 2 := by
-          simpa [N, haN, hbN] using hcardN
+          simp [N, haN, hbN, card_pair hab]
         rw [hNcard] at hcutcard
         exact absurd hcutcard (by decide)
       · have haG : ({v, a} : Finset (Fin 28)) ∈ G := (neighbor_iff_star ha).mp haN
@@ -2645,9 +2645,161 @@ lemma residual_edge_iff_odd_triple
         simp [haG, hbG, hboth.1] at hpar
       · have hcutcard := (mem_cutPairs.mp hboth.2).2
         have hNcard : ({a, b} ∩ N).card = 0 := by
-          simpa [N, haN, hbN] using hcardN
+          simp [N, haN, hbN]
         rw [hNcard] at hcutcard
         exact absurd hcutcard (by decide)
 
+/-- Residual edges after toggling the neighbourhood cut of `v`. -/
+def residualEdges (G : Finset (Finset (Fin 28))) (v : Fin 28) :
+    Finset (Finset (Fin 28)) :=
+  (toggleCut G (graphNeighbors G v)).filter fun e => v ∉ e
+
+lemma v_isolated_after_toggle
+    {G : Finset (Finset (Fin 28))} (v : Fin 28) (u : Fin 28) (hu : u ≠ v) :
+    ({u, v} : Finset (Fin 28)) ∉ toggleCut G (graphNeighbors G v) := by
+  intro h
+  let N := graphNeighbors G v
+  by_cases huN : u ∈ N
+  · -- star edge was present and crosses the cut, so it is removed
+    have hG : ({u, v} : Finset (Fin 28)) ∈ G := by
+      have := (neighbor_iff_star hu).mp huN
+      simpa [pair_swap u v] using this
+    have hcut : ({u, v} : Finset (Fin 28)) ∈ cutPairs N := by
+      refine mem_cutPairs.mpr ⟨card_pair hu, ?_⟩
+      have : ({u, v} ∩ N) = {u} := by
+        ext z; constructor
+        · intro hz
+          have hz' : z = u ∨ z = v := by simpa using (mem_inter.mp hz).1
+          rcases hz' with hz' | hz'
+          · simp [hz']
+          · have hvN : v ∉ N := by
+              simp [N, graphNeighbors]
+            exact (hvN (hz' ▸ (mem_inter.mp hz).2)).elim
+        · intro hz
+          have : z = u := mem_singleton.mp hz
+          subst this
+          exact mem_inter.mpr ⟨by simp, huN⟩
+      simp [this]
+    exact (mem_filter.mp h).2 ⟨hG, hcut⟩
+  · -- star edge was absent and does not cross the cut
+    have hnotG : ({u, v} : Finset (Fin 28)) ∉ G := by
+      intro hG
+      exact huN ((neighbor_iff_star hu).mpr (by simpa [pair_swap u v] using hG))
+    have hnotcut : ({u, v} : Finset (Fin 28)) ∉ cutPairs N := by
+      intro hc
+      have hcard := (mem_cutPairs.mp hc).2
+      have : ({u, v} ∩ N) = ∅ := by
+        ext z; constructor
+        · intro hz
+          have hzN : z ∈ N := (mem_inter.mp hz).2
+          have hz' : z = u ∨ z = v := by simpa using (mem_inter.mp hz).1
+          rcases hz' with hz' | hz'
+          · exact (huN (hz' ▸ hzN)).elim
+          · have hvN : v ∉ N := by simp [N, graphNeighbors]
+            exact (hvN (hz' ▸ hzN)).elim
+        · intro hz
+          exact (notMem_empty z hz).elim
+      simp [this] at hcard
+    have hu' := mem_filter.mp h
+    rcases mem_union.mp hu'.1 with hG | hc
+    · exact hnotG hG
+    · exact hnotcut hc
+
+lemma toggleCut_pair_card
+    {G : Finset (Finset (Fin 28))} {A : Finset (Fin 28)}
+    (hG : ∀ e ∈ G, e.card = 2) {e : Finset (Fin 28)}
+    (he : e ∈ toggleCut G A) : e.card = 2 :=
+  toggleCut_subset_pairs hG e he
+
+lemma residualEdges_eq_oddTriplesThrough
+    {G : Finset (Finset (Fin 28))}
+    (hG : ∀ e ∈ G, e.card = 2) (v : Fin 28) :
+    (residualEdges G v).card = (oddTriplesThrough G v).card := by
+  refine card_bij (fun e _ => insert v e) ?_ ?_ ?_
+  · intro e he
+    have he' := mem_filter.mp he
+    have hv : v ∉ e := he'.2
+    have hcard : e.card = 2 := toggleCut_pair_card hG he'.1
+    obtain ⟨a, b, hab, rfl⟩ := card_eq_two.mp hcard
+    have ha : a ≠ v := fun h => hv (by simp [h])
+    have hb : b ≠ v := fun h => hv (by simp [h])
+    have hodd := (residual_edge_iff_odd_triple (G := G) ha hb hab).mp he'.1
+    have hins : insert v ({a, b} : Finset (Fin 28)) = {v, a, b} := by
+      ext z; simp
+    refine mem_filter.mpr ⟨?_, by simp⟩
+    rwa [hins]
+  · intro e1 h1 e2 h2 heq
+    have hv1 : v ∉ e1 := (mem_filter.mp h1).2
+    have hv2 : v ∉ e2 := (mem_filter.mp h2).2
+    have : e1 = insert v e1 \ {v} := by
+      ext z; constructor
+      · intro hz; exact mem_sdiff.mpr ⟨mem_insert_of_mem hz, fun h => hv1 (by
+          have : z = v := mem_singleton.mp h
+          exact this ▸ hz)⟩
+      · intro hz
+        have := (mem_sdiff.mp hz).1
+        rcases mem_insert.mp this with rfl | hz'
+        · exact ((mem_sdiff.mp hz).2 (by simp)).elim
+        · exact hz'
+    have h2' : e2 = insert v e2 \ {v} := by
+      ext z; constructor
+      · intro hz; exact mem_sdiff.mpr ⟨mem_insert_of_mem hz, fun h => hv2 (by
+          have : z = v := mem_singleton.mp h
+          exact this ▸ hz)⟩
+      · intro hz
+        have := (mem_sdiff.mp hz).1
+        rcases mem_insert.mp this with rfl | hz'
+        · exact ((mem_sdiff.mp hz).2 (by simp)).elim
+        · exact hz'
+    rw [this, h2', heq]
+  · intro T hT
+    have hT' := mem_filter.mp hT
+    have hcard : T.card = 3 :=
+      (mem_powersetCard.mp (mem_filter.mp hT'.1).1).2
+    have hv : v ∈ T := hT'.2
+    let e := T.erase v
+    have hecard : e.card = 2 := by
+      rw [card_erase_of_mem hv, hcard]
+    obtain ⟨a, b, hab, heq⟩ := card_eq_two.mp hecard
+    have ha : a ≠ v := by
+      intro h; have : a ∈ T.erase v := by simp [e, heq]
+      exact (notMem_erase v T) (h ▸ this)
+    have hb : b ≠ v := by
+      intro h; have : b ∈ T.erase v := by simp [e, heq]
+      exact (notMem_erase v T) (h ▸ this)
+    have hres : ({a, b} : Finset (Fin 28)) ∈ toggleCut G (graphNeighbors G v) := by
+      apply (residual_edge_iff_odd_triple (G := G) ha hb hab).mpr
+      have : ({v, a, b} : Finset (Fin 28)) = T := by
+        apply eq_of_subset_of_card_le
+        · intro z hz
+          simp only [mem_insert, mem_singleton] at hz
+          rcases hz with hz | hz | hz
+          · rw [hz]; exact hv
+          · rw [hz]
+            have : a ∈ T.erase v := by simp [e, heq]
+            exact mem_of_mem_erase this
+          · rw [hz]
+            have : b ∈ T.erase v := by simp [e, heq]
+            exact mem_of_mem_erase this
+        · rw [hcard, card_triple_of_ne ha hb hab]
+      rw [this]
+      exact hT'.1
+    refine ⟨{a, b}, ?_, ?_⟩
+    · refine mem_filter.mpr ⟨hres, ?_⟩
+      simp [ha.symm, hb.symm]
+    · have : insert v ({a, b} : Finset (Fin 28)) = T := by
+        rw [← heq]
+        ext z; constructor
+        · intro hz
+          rcases mem_insert.mp hz with rfl | hz
+          · exact hv
+          · exact mem_of_mem_erase hz
+        · intro hz
+          by_cases hzv : z = v
+          · simp [hzv]
+          · exact mem_insert_of_mem (mem_erase.mpr ⟨hzv, hz⟩)
+      exact this
+
 end Deg3LocalRigidity
 end Mod6Statements
+

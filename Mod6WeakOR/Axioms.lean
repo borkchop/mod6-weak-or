@@ -87,6 +87,7 @@ import Mod6WeakOR.Deg3LocalRigidity
 import Mod6WeakOR.SubcubeCovering
 import Mod6WeakOR.TwoBlockRecords
 import Mod6WeakOR.RecursiveGlue
+import Mod6WeakOR.VanishingEnlargement
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -1149,3 +1150,7 @@ rank-1 bound `N ≤ 8`. -/
 #print axioms Mod6Statements.OriginSeparator.bpEval_shiftSeparator_origin
 #print axioms Mod6Statements.OriginSeparator.shiftSeparator_origin_eq_zero_of_vanishing
 #print axioms Mod6Statements.OriginSeparator.shiftSeparator_not_f3Sep_of_vanishing
+#print axioms Mod6Statements.shift_separator_of_nonzero
+#print axioms Mod6Statements.hard_shift_vanishes
+#print axioms Mod6Statements.disjoint_vanishing_subcube_degree_ge
+#print axioms Mod6Statements.separator_degree_ge_of_forced_cube

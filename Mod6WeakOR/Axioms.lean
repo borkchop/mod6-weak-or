@@ -86,6 +86,7 @@ import Mod6WeakOR.LinearRankCap
 import Mod6WeakOR.Deg3LocalRigidity
 import Mod6WeakOR.SubcubeCovering
 import Mod6WeakOR.TwoBlockRecords
+import Mod6WeakOR.RecursiveGlue
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -1139,3 +1140,12 @@ rank-1 bound `N ≤ 8`. -/
 #print axioms Mod6Statements.Design.PolarPlane.rank_four_origin
 #print axioms Mod6Statements.Design.PolarPlane.certificate28
 #print axioms Mod6Statements.Design.PolarPlane.rank_four_weakOR
+
+-- Recursive F3 gluing and active-shift separator vanishing
+#print axioms Mod6Statements.OriginSeparator.Annihilates.add
+#print axioms Mod6Statements.OriginSeparator.Annihilates.smul
+#print axioms Mod6Statements.OriginSeparator.Certificate.combination
+#print axioms Mod6Statements.OriginSeparator.f2_even_card_not_f3_mass
+#print axioms Mod6Statements.OriginSeparator.bpEval_shiftSeparator_origin
+#print axioms Mod6Statements.OriginSeparator.shiftSeparator_origin_eq_zero_of_vanishing
+#print axioms Mod6Statements.OriginSeparator.shiftSeparator_not_f3Sep_of_vanishing

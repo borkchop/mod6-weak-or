@@ -1,0 +1,12 @@
+16 2 100 1 sym:1,2 results/search.jsonl
+14 2 100 1 sym:1,2 results/search.jsonl
+12 2 100 1 sym:1,2 results/search.jsonl
+10 2 100 1 sym:1,2 results/search.jsonl
+12 2 100 2 rand results/search.jsonl
+14 2 100 2 rand results/search.jsonl
+16 3 100 1 sym:1,2,1 results/search.jsonl
+12 3 100 2 rand results/search.jsonl
+14 3 100 2 rand results/search.jsonl
+16 3 100 2 rand results/search.jsonl
+10 2 100 3 rand results/search.jsonl
+12 3 100 1 sym:1,2,1 results/search.jsonl

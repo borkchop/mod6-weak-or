@@ -1,0 +1,160 @@
+sym3:a=(0, 0, 1) 6 S 21 d2 2 0ms True True True True
+sym3:a=(0, 1, 1) 6 S 6 d2 1 0ms True True True None
+sym3:a=(0, 1, 2) 6 S 12 d2 1 0ms True True True None
+sym3:a=(1, 0, 1) 6 S 6 d2 1 0ms True True True None
+sym3:a=(1, 0, 2) 6 S 15 d2 3 0ms True True True True
+sym3:a=(1, 1, 1) 6 S 15 d2 2 0ms True True True True
+sym3:a=(1, 1, 2) 6 S 30 d2 4 0ms True True True True
+sym3:a=(1, 2, 1) 6 S 0 d2 0 0ms True True None None
+sym3:a=(1, 2, 2) 6 S 21 d2 3 0ms True True True True
+sym3:a=(0, 0, 1) 7 S 28 d2 2 0ms True True True True
+sym3:a=(0, 1, 1) 7 S 7 d2 1 0ms True True True None
+sym3:a=(0, 1, 2) 7 S 28 d2 1 0ms True True True None
+sym3:a=(1, 0, 1) 7 S 22 d2 1 0ms True True True None
+sym3:a=(1, 0, 2) 7 S 35 d2 4 0ms True True True True
+sym3:a=(1, 1, 1) 7 S 22 d2 2 0ms True True True True
+sym3:a=(1, 1, 2) 7 S 56 d2 4 0ms True True True True
+sym3:a=(1, 2, 1) 7 S 1 d2 1 0ms True True True None
+sym3:a=(1, 2, 2) 7 S 56 d2 4 0ms True True True True
+sym3:a=(0, 0, 1) 8 S 36 d2 2 0ms True True True True
+sym3:a=(0, 1, 1) 8 S 9 d2 2 0ms True True True True
+sym3:a=(0, 1, 2) 8 S 64 d2 1 0ms True True True None
+sym3:a=(1, 0, 1) 8 S 64 d2 1 0ms True True True None
+sym3:a=(1, 0, 2) 8 S 71 d2 5 0ms True True True True
+sym3:a=(1, 1, 1) 8 S 36 d2 2 0ms True True True True
+sym3:a=(1, 1, 2) 8 S 98 d2 4 0ms True True True True
+sym3:a=(1, 2, 1) 8 S 9 d2 2 0ms True True True True
+sym3:a=(1, 2, 2) 8 S 126 d2 4 0ms True True True True
+sym3:a=(0, 0, 1) 9 S 46 d2 2 0ms True True True True
+sym3:a=(0, 1, 1) 9 S 19 d2 3 0ms True True True True
+sym3:a=(0, 1, 2) 9 S 136 d2 1 0ms True True True None
+sym3:a=(1, 0, 1) 9 S 163 d2 1 0ms True True True None
+sym3:a=(1, 0, 2) 9 S 136 d2 6 0ms True True True True
+sym3:a=(1, 1, 1) 9 S 73 d2 3 0ms True True True True
+sym3:a=(1, 1, 2) 9 S 163 d2 4 0ms True True True True
+sym3:a=(1, 2, 1) 9 S 46 d2 3 0ms True True True True
+sym3:a=(1, 2, 2) 9 S 253 d2 5 0ms True True True True
+sym3:a=(0, 0, 1) 10 S 66 d2 2 0ms True True True True
+sym3:a=(0, 1, 1) 10 S 66 d2 4 0ms True True True True
+sym3:a=(0, 1, 2) 10 S 273 d2 2 0ms True True True True
+sym2:a=(0, 1) 6 S 42 d2 4 0ms True True True True
+sym2:a=(1, 1) 6 S 42 d2 3 0ms True True True True
+sym3:a=(1, 0, 1) 10 S 382 d2 1 0ms True True True None
+sym2:a=(1, 2) 6 S 21 d2 2 0ms True True True True
+sym2:a=(0, 1) 7 S 85 d2 5 0ms True True True True
+sym2:a=(1, 1) 7 S 84 d2 3 0ms True True True True
+sym2:a=(1, 2) 7 S 42 d2 2 0ms True True True True
+sym2:a=(0, 1) 8 S 170 d2 5 0ms True True True True
+sym2:a=(1, 1) 8 S 169 d2 4 0ms True True True True
+sym3:a=(1, 0, 2) 10 S 265 d2 7 1ms True True True True
+sym2:a=(1, 2) 8 S 84 d2 2 0ms True True True True
+sym2:a=(0, 1) 9 S 340 d2 5 1ms True True True True
+sym3:a=(1, 1, 1) 10 S 175 d2 3 0ms True True True True
+sym2:a=(1, 1) 9 S 340 d2 5 1ms True True True True
+sym2:a=(1, 2) 9 S 169 d2 3 0ms True True True True
+sym3:a=(1, 1, 2) 10 S 265 d2 4 0ms True True True True
+sym3:a=(1, 2, 1) 10 S 175 d2 4 0ms True True True True
+sym2:a=(0, 1) 10 S 681 d2 6 3ms True True True True
+sym3:a=(1, 2, 2) 10 S 472 d2 5 1ms True True True True
+sym2:a=(1, 1) 10 S 682 d2 6 4ms True True True True
+sym3:a=(0, 0, 1) 11 S 133 d2 3 0ms True True True True
+sym2:a=(1, 2) 10 S 340 d2 3 0ms True True True True
+sym3:a=(0, 1, 1) 11 S 242 d2 5 1ms True True True True
+sym3:a=(0, 1, 2) 11 S 539 d2 2 1ms True True True True
+sym3:a=(1, 0, 1) 11 S 847 d2 1 0ms True True True None
+sym2:a=(0, 1) 11 S 1364 d2 6 12ms True True True True
+sym3:a=(1, 0, 2) 11 S 550 d2 8 5ms True True True True
+sym3:a=(1, 1, 1) 11 S 441 d2 3 1ms True True True True
+sym3:a=(1, 1, 2) 11 S 441 d2 4 1ms True True True True
+sym2:a=(1, 1) 11 S 1365 d2 7 15ms True True True True
+sym3:a=(1, 2, 1) 11 S 550 d2 5 3ms True True True True
+sym2:a=(1, 2) 11 S 682 d2 3 0ms True True True True
+sym3:a=(1, 2, 2) 11 S 847 d2 5 3ms True True True True
+sym3:a=(0, 0, 1) 12 S 376 d2 3 1ms True True True True
+sym3:a=(0, 1, 1) 12 S 793 d2 6 8ms True True True True
+sym3:a=(0, 1, 2) 12 S 1090 d2 2 0ms True True True True
+sym3:a=(1, 0, 1) 12 S 1804 d2 1 0ms True True True None
+sym2:a=(0, 1) 12 S 2730 d2 6 40ms True True True True
+sym3:a=(1, 0, 2) 12 S 1210 d2 8 20ms True True True True
+sym3:a=(1, 1, 1) 12 S 1090 d2 3 2ms True True True True
+sym3:a=(1, 1, 2) 12 S 793 d2 4 3ms True True True True
+sym3:a=(1, 2, 1) 12 S 1507 d2 6 13ms True True True True
+sym2:a=(1, 1) 12 S 2730 d2 8 70ms True True True True
+sym2:a=(1, 2) 12 S 1365 d2 4 8ms True True True True
+sym3:a=(1, 2, 2) 12 S 1507 d2 5 9ms True True True True
+sym3:a=(0, 0, 1) 13 S 1170 d2 3 1ms True True True True
+sym3:a=(0, 1, 1) 13 S 2301 d2 7 47ms True True True True
+sym3:a=(0, 1, 2) 13 S 2301 d2 2 0ms True True True True
+sym3:a=(1, 0, 1) 13 S 3718 d2 1 0ms True True True None
+sym3:a=(1, 0, 2) 13 S 2718 d2 8 80ms True True True True
+sym3:a=(1, 1, 1) 13 S 2587 d2 3 7ms True True True True
+sym3:a=(1, 1, 2) 13 S 1587 d2 5 19ms True True True True
+sym2:a=(0, 1) 13 S 5461 d2 7 350ms True True True True
+sym3:a=(1, 2, 1) 13 S 3718 d2 7 76ms True True True True
+sym3:a=(1, 2, 2) 13 S 2718 d2 5 30ms True True True True
+sym3:a=(0, 0, 1) 14 S 3472 d2 3 2ms True True True True
+sym2:a=(1, 1) 13 S 5460 d2 8 450ms True True True True
+sym2:a=(1, 2) 13 S 2730 d2 4 24ms True True True True
+sym3:a=(0, 1, 1) 14 S 6020 d2 8 345ms True True True True
+sym3:a=(0, 1, 2) 14 S 5020 d2 2 1ms True True True True
+sym3:a=(1, 0, 1) 14 S 7437 d2 2 8ms True True True True
+sym3:a=(1, 0, 2) 14 S 6020 d2 8 484ms True True True True
+sym3:a=(1, 1, 1) 14 S 5889 d2 3 23ms True True True True
+sym3:a=(1, 1, 2) 14 S 3472 d2 5 65ms True True True True
+sym3:a=(1, 2, 1) 14 S 8437 d2 8 601ms True True True True
+sym3:a=(1, 2, 2) 14 S 5020 d2 5 95ms True True True True
+sym2:a=(0, 1) 14 S 10922 d2 7 1647ms True True True True
+sym3:a=(0, 0, 1) 15 S 9493 d2 3 3ms True True True True
+sym2:a=(1, 1) 14 S 10921 d2 9 2295ms True True True True
+sym2:a=(1, 2) 14 S 5460 d2 4 17ms True True True True
+sym3:a=(0, 1, 1) 15 S 14458 d2 9 3192ms True True True True
+sym3:a=(0, 1, 2) 15 S 11041 d2 2 1ms True True True True
+sym3:a=(1, 0, 1) 15 S 14458 d2 3 77ms True True True True
+sym3:a=(1, 0, 2) 15 S 12910 d2 8 3624ms True True True True
+sym3:a=(1, 1, 1) 15 S 12910 d2 3 58ms True True True True
+sym3:a=(1, 1, 2) 15 S 7945 d2 5 346ms True True True True
+sym2:a=(0, 1) 15 S 21844 d2 7 5634ms True True True True
+sym3:a=(1, 2, 1) 15 S 17875 d2 8 4606ms True True True True
+sym3:a=(1, 2, 2) 15 S 9493 d2 5 353ms True True True True
+sym3:a=(0, 0, 1) 16 S 23952 d2 3 5ms True True True True
+sym2:a=(1, 1) 15 S 21844 d2 10 15860ms True True True True
+sym2:a=(1, 2) 15 S 10921 d2 5 575ms True True True True
+sym3:a=(0, 1, 1) 16 S 32334 d2 9 21945ms True True True True
+sym3:a=(0, 1, 2) 16 S 23952 d2 2 3ms True True True True
+sym3:a=(1, 0, 1) 16 S 27369 d2 4 723ms True True True True
+sym3:a=(1, 0, 2) 16 S 26690 d2 8 28750ms True True True True
+sym3:a=(1, 1, 1) 16 S 27369 d2 4 743ms True True True True
+sym3:a=(1, 1, 2) 16 S 18308 d2 5 3637ms True True True True
+sym3:a=(1, 2, 1) 16 S 35751 d2 9 33432ms True True True True
+sym3:a=(1, 2, 2) 16 S 18308 d2 5 1786ms True True True True
+rand2 6 S 20 d2 2 0ms True True True True
+rand2 6 S 20 d2 2 0ms True True True True
+rand2 6 S 22 d2 2 0ms True True True True
+rand2 7 S 48 d2 3 0ms True True True True
+rand2 7 S 44 d2 3 0ms True True True True
+rand2 7 S 42 d2 3 0ms True True True True
+rand2 8 S 83 d2 4 0ms True True True True
+rand2 8 S 80 d2 3 0ms True True True True
+rand2 8 S 78 d2 3 0ms True True True True
+rand2 9 S 173 d2 4 0ms True True True True
+rand2 9 S 176 d2 4 0ms True True True True
+rand2 9 S 173 d2 4 0ms True True True True
+rand2 10 S 346 d2 4 1ms True True True True
+rand2 10 S 342 d2 4 1ms True True True True
+rand2 10 S 347 d2 4 1ms True True True True
+rand2 11 S 671 d2 5 3ms True True True True
+rand2 11 S 663 d2 5 3ms True True True True
+rand2 11 S 686 d2 5 3ms True True True True
+rand2 12 S 1395 d2 5 12ms True True True True
+rand2 12 S 1413 d2 5 11ms True True True True
+rand2 12 S 1406 d2 5 12ms True True True True
+rand2 13 S 2694 d2 6 58ms True True True True
+rand2 13 S 2727 d2 6 60ms True True True True
+rand2 13 S 2706 d2 6 55ms True True True True
+rand2 14 S 5425 d2 6 261ms True True True True
+rand2 14 S 5396 d2 6 233ms True True True True
+rand2 14 S 5409 d2 6 255ms True True True True
+rand2 15 S 10874 d2 7 2935ms True True True True
+rand2 15 S 11026 d2 7 2904ms True True True True
+sym2:a=(0, 1) 16 S 43689 d2 8 91538ms True True True True
+rand2 15 S 10807 d2 7 2910ms True True True True

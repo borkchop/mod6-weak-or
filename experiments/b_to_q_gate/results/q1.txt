@@ -1,0 +1,6 @@
+sym2 6 16 0 0 results/bench.jsonl
+sym3 6 16 0 0 results/bench.jsonl
+rand:2 6 16 3 1 results/bench.jsonl
+rand:3 6 16 2 2 results/bench.jsonl
+sparse:2 6 16 3 3 results/bench.jsonl
+lowrank:2 6 16 3 4 results/bench.jsonl

@@ -1,0 +1,3 @@
+search 14 2 sym:1,2 rc=0
+search 16 2 sym:1,2 rc=0
+bench sym3 rc=0

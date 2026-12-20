@@ -1,0 +1,4 @@
+block:2 6 14 1 5 results/bench.jsonl
+sparse:3 6 14 1 6 results/bench.jsonl
+lowrank:3 6 14 1 7 results/bench.jsonl
+block:3 6 14 1 8 results/bench.jsonl

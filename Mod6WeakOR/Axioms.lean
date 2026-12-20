@@ -86,6 +86,7 @@ import Mod6WeakOR.LinearRankCap
 import Mod6WeakOR.Deg3LocalRigidity
 import Mod6WeakOR.SubcubeCovering
 import Mod6WeakOR.TwoBlockRecords
+import Mod6WeakOR.ActiveShiftReduction
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -1139,3 +1140,15 @@ rank-1 bound `N ≤ 8`. -/
 #print axioms Mod6Statements.Design.PolarPlane.rank_four_origin
 #print axioms Mod6Statements.Design.PolarPlane.certificate28
 #print axioms Mod6Statements.Design.PolarPlane.rank_four_weakOR
+
+-- Exact active-shift reduction and the one-step derivative gap
+#print axioms Mod6Statements.originSep_of_f3Sep
+#print axioms Mod6Statements.originSep_support_positive
+#print axioms Mod6Statements.twoK_product_not_separator
+#print axioms Mod6Statements.active_shift_reduction
+#print axioms Mod6Statements.active_shift_originDegree_le
+#print axioms Mod6Statements.hard_shift_forces_vanishing
+#print axioms Mod6Statements.hard_shift_originDegree
+#print axioms Mod6Statements.rm_reducing_shifts
+#print axioms Mod6Statements.polarRank_ge_five_iff_ge_six
+#print axioms Mod6Statements.cheap_separator_has_rank_six

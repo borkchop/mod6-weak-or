@@ -95,4 +95,5 @@ import Mod6WeakOR.TwoBlockRecords
 import Mod6WeakOR.RecursiveGlue
 import Mod6WeakOR.VanishingEnlargement
 import Mod6WeakOR.ActiveShiftReduction
+import Mod6WeakOR.UnrestrictedDerivativeN28
 import Mod6WeakOR.Axioms

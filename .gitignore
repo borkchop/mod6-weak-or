@@ -4,3 +4,7 @@ experiments/__pycache__/
 experiments/non_direct_sum/modm
 experiments/primal_probe/wd
 experiments/non_direct_sum/__pycache__/
+experiments/unrestricted_derivative_n28/cube_dual
+experiments/unrestricted_derivative_n28/even_product_sep
+experiments/unrestricted_derivative_n28/unrestricted_degree
+experiments/unrestricted_derivative_n28/__pycache__/

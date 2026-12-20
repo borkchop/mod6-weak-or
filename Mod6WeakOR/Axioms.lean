@@ -87,6 +87,7 @@ import Mod6WeakOR.LinearRankCap
 import Mod6WeakOR.Deg3LocalRigidity
 import Mod6WeakOR.SubcubeCovering
 import Mod6WeakOR.TwoBlockRecords
+import Mod6WeakOR.UnrestrictedDerivativeN28
 import Mod6WeakOR.RecursiveGlue
 import Mod6WeakOR.VanishingEnlargement
 import Mod6WeakOR.ActiveShiftReduction
@@ -1172,3 +1173,10 @@ rank-1 bound `N ≤ 8`. -/
 #print axioms Mod6Statements.rm_reducing_shifts
 #print axioms Mod6Statements.polarRank_ge_five_iff_ge_six
 #print axioms Mod6Statements.cheap_separator_has_rank_six
+
+-- Unrestricted derivative origin degree at N=28
+#print axioms Mod6Statements.e1e2e3_weightTwo_deriv_separator_degree_ge_fourteen
+#print axioms Mod6Statements.e1e2e3_weightTwo_deriv_originDegree_ge_fourteen
+#print axioms Mod6Statements.e1e2e3_weightTwo_deriv_originDegree_gt_thirteen
+#print axioms Mod6Statements.e1e2e3_weightTwo_deriv_certificate28
+#print axioms Mod6Statements.e1e2e3_unrestricted_hardShift_nonempty_N28

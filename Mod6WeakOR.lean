@@ -97,4 +97,5 @@ import Mod6WeakOR.VanishingEnlargement
 import Mod6WeakOR.ActiveShiftReduction
 import Mod6WeakOR.UnrestrictedDerivativeN28
 import Mod6WeakOR.CoeffCorrelation
+import Mod6WeakOR.DerivativeCrossing
 import Mod6WeakOR.Axioms

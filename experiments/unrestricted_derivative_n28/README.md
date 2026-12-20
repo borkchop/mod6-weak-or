@@ -27,8 +27,8 @@ The exact active-shift reduction needs `o(Z(D_a q)) > 2K+1`. At `N = 28` the
 origin degree of `e1+e2+e3` is `7`, so a degree-`7` separator is forced to
 vanish only when the unrestricted derivative degree is at least `16`. The
 weight-`≡ 2 (mod 4)` class has unrestricted degree `14`, which meets the
-stated threshold `14` and stays one below `16`. Whether any positive weight
-has unrestricted derivative degree at least `16` is **UNKNOWN**.
+stated threshold `14` and stays two below `16`. The [subsequent exact
+gate](../exact_derivatives/README.md) reaches `16` at weights 7, 11, 17, 21.
 
 Lower bound: fourteen disjoint coordinate pairs span a zero cube of dimension
 `14` inside `Z(D_a q)`. This is Lean:
@@ -80,10 +80,10 @@ o_unrestricted(Z(D_a q)) = |a|/2 + (N-|a|)/2 = N/2.
 
 This is exact at `N = 12,14,16,18,20,24,28`.
 
-Weights not congruent to `2 (mod 4)` at `N = 20,24,28` are **UNKNOWN** as
-exact unrestricted degrees. Restriction from `N = 18` supplies lower bounds,
-and distinguished-bit searches supply upper bounds, but those figures are
-not unrestricted degrees.
+For the remaining positive weights at `N = 20,24,28`, the follow-up
+[degree table](../exact_derivatives/degrees.tsv) gives matching primal
+and dual certificates. The original recording script below retains the
+historical bounds of this experiment.
 
 At `N = 14` the hard threshold for `K = 3` is `8`. The unrestricted table
 recovers the hard weights `{3,13}` already recorded by the enlarged-vanishing

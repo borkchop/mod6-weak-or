@@ -1,0 +1,1684 @@
+import Mod6WeakOR.Deg3SymKill
+
+/-!
+# Local rigidity of the symmetric `d = 3` seed at `N = 28`
+
+The pair `(symQ28, symF28) = (e₁ + e₂ + e₃, 2 e₂ + e₃)` is the
+symmetric degree-`3` seed. A *flip* changes one coefficient of one
+polynomial on a nonconstant monomial of degree at most `3`. The
+Hamming distance in coefficient space is `flipCount`.
+
+This file formalizes the local lower bound: every weak-OR pair at
+`N = 28` differs from the seed in at least `72` coefficients. The
+argument has four stages.
+
+* Unchanged-side base cases reuse `e1e2e3_no_weakORPair_N28` and
+  `twoE2PlusE3_no_weakORPair_N28`.
+* A smallest changed `q`-monomial forces at least `25` flips.
+* If the binary delta vanishes on singletons and triples, cut-toggling
+  leaves a `25`-bit face on which `b² - 1` vanishes along a weight
+  progression. Pascal interpolation of ranks `7, …, 1` forces
+  `b² - 1 = 0`, contradicting an untouched `6`-set.
+* Greedy closed-neighborhood peeling on the outside-site graph shows
+  that the binary delta vanishes on singletons and triples through
+  cost `71`, using the two tight histograms `X` and `Y`.
+-/
+
+open Finset
+
+namespace Mod6Statements
+namespace Deg3LocalRigidity
+
+/-! ## Coefficient space and the flip count -/
+
+/-- Nonconstant monomials of degree at most `3` on `Fin 28`. -/
+def monomials28 : Finset (Finset (Fin 28)) :=
+  (univ : Finset (Fin 28)).powerset.filter fun s => 1 ≤ s.card ∧ s.card ≤ 3
+
+lemma mem_monomials28 {s : Finset (Fin 28)} :
+    s ∈ monomials28 ↔ 1 ≤ s.card ∧ s.card ≤ 3 := by
+  simp [monomials28]
+
+lemma card_pos_of_mem_monomials28 {s : Finset (Fin 28)}
+    (hs : s ∈ monomials28) : 1 ≤ s.card :=
+  (mem_monomials28.mp hs).1
+
+lemma card_le_three_of_mem_monomials28 {s : Finset (Fin 28)}
+    (hs : s ∈ monomials28) : s.card ≤ 3 :=
+  (mem_monomials28.mp hs).2
+
+lemma nonempty_of_mem_monomials28 {s : Finset (Fin 28)}
+    (hs : s ∈ monomials28) : s.Nonempty :=
+  card_pos.mp (card_pos_of_mem_monomials28 hs)
+
+/-- Supports at which `q` differs from the symmetric binary seed. -/
+def qFlips (q : Poly (ZMod 2) (Fin 28) 3) : Finset (Finset (Fin 28)) :=
+  monomials28.filter fun s => q.coeff s ≠ symQ28.coeff s
+
+/-- Supports at which `b` differs from the symmetric ternary seed. -/
+def fFlips (b : Poly (ZMod 3) (Fin 28) 3) : Finset (Finset (Fin 28)) :=
+  monomials28.filter fun s => b.coeff s ≠ symF28.coeff s
+
+/-- Hamming distance in coefficient space from `(symQ28, symF28)`. -/
+def flipCount (q : Poly (ZMod 2) (Fin 28) 3)
+    (b : Poly (ZMod 3) (Fin 28) 3) : ℕ :=
+  (qFlips q).card + (fFlips b).card
+
+lemma mem_qFlips {q : Poly (ZMod 2) (Fin 28) 3} {s : Finset (Fin 28)} :
+    s ∈ qFlips q ↔ s ∈ monomials28 ∧ q.coeff s ≠ symQ28.coeff s := by
+  simp [qFlips, mem_filter]
+
+lemma mem_fFlips {b : Poly (ZMod 3) (Fin 28) 3} {s : Finset (Fin 28)} :
+    s ∈ fFlips b ↔ s ∈ monomials28 ∧ b.coeff s ≠ symF28.coeff s := by
+  simp [fFlips, mem_filter]
+
+lemma qFlips_subset_monomials (q : Poly (ZMod 2) (Fin 28) 3) :
+    qFlips q ⊆ monomials28 :=
+  filter_subset _ _
+
+lemma fFlips_subset_monomials (b : Poly (ZMod 3) (Fin 28) 3) :
+    fFlips b ⊆ monomials28 :=
+  filter_subset _ _
+
+/-! ## Deltas from the seed -/
+
+/-- Binary delta `D = q - symQ28`. Over `ZMod 2` this is coefficientwise
+addition. -/
+def deltaQ (q : Poly (ZMod 2) (Fin 28) 3) : Poly (ZMod 2) (Fin 28) 3 where
+  coeff s := q.coeff s + symQ28.coeff s
+  coeff_eq_zero := by
+    intro s hs
+    rw [q.coeff_eq_zero s hs, symQ28.coeff_eq_zero s hs, add_zero]
+
+/-- Ternary delta `E = b - symF28`. -/
+def deltaF (b : Poly (ZMod 3) (Fin 28) 3) : Poly (ZMod 3) (Fin 28) 3 where
+  coeff s := b.coeff s - symF28.coeff s
+  coeff_eq_zero := by
+    intro s hs
+    rw [b.coeff_eq_zero s hs, symF28.coeff_eq_zero s hs, sub_zero]
+
+lemma deltaQ_coeff (q : Poly (ZMod 2) (Fin 28) 3) (s : Finset (Fin 28)) :
+    (deltaQ q).coeff s = q.coeff s + symQ28.coeff s :=
+  rfl
+
+lemma deltaF_coeff (b : Poly (ZMod 3) (Fin 28) 3) (s : Finset (Fin 28)) :
+    (deltaF b).coeff s = b.coeff s - symF28.coeff s :=
+  rfl
+
+lemma zmod2_add_self (x : ZMod 2) : x + x = 0 := by
+  fin_cases x <;> rfl
+
+lemma zmod2_eq_zero_or_one (x : ZMod 2) : x = 0 ∨ x = 1 := by
+  fin_cases x
+  · exact Or.inl rfl
+  · exact Or.inr rfl
+
+lemma zmod2_ne_zero_iff_one {x : ZMod 2} : x ≠ 0 ↔ x = 1 := by
+  rcases zmod2_eq_zero_or_one x with h | h <;> simp [h]
+
+lemma deltaQ_coeff_eq_zero_iff (q : Poly (ZMod 2) (Fin 28) 3)
+    (s : Finset (Fin 28)) :
+    (deltaQ q).coeff s = 0 ↔ q.coeff s = symQ28.coeff s := by
+  constructor
+  · intro h
+    have := congrArg (fun t => t + symQ28.coeff s) h
+    simpa [deltaQ_coeff, add_assoc, zmod2_add_self, add_zero] using this
+  · intro h
+    simp [deltaQ_coeff, h, zmod2_add_self]
+
+lemma deltaF_coeff_eq_zero_iff (b : Poly (ZMod 3) (Fin 28) 3)
+    (s : Finset (Fin 28)) :
+    (deltaF b).coeff s = 0 ↔ b.coeff s = symF28.coeff s := by
+  simp [deltaF_coeff, sub_eq_zero]
+
+lemma deltaQ_coeff_eq_one_of_flip {q : Poly (ZMod 2) (Fin 28) 3}
+    {s : Finset (Fin 28)} (hs : s ∈ qFlips q) :
+    (deltaQ q).coeff s = 1 := by
+  have hne : (deltaQ q).coeff s ≠ 0 := by
+    intro h0
+    exact (mem_qFlips.mp hs).2 ((deltaQ_coeff_eq_zero_iff q s).mp h0)
+  exact (zmod2_ne_zero_iff_one).mp hne
+
+lemma mem_qFlips_iff_delta {q : Poly (ZMod 2) (Fin 28) 3}
+    {s : Finset (Fin 28)} (hs : s ∈ monomials28) :
+    s ∈ qFlips q ↔ (deltaQ q).coeff s ≠ 0 := by
+  rw [mem_qFlips]
+  constructor
+  · intro h h0
+    exact h.2 ((deltaQ_coeff_eq_zero_iff q s).mp h0)
+  · intro h
+    exact ⟨hs, fun heq => h ((deltaQ_coeff_eq_zero_iff q s).mpr heq)⟩
+
+lemma mem_fFlips_iff_delta {b : Poly (ZMod 3) (Fin 28) 3}
+    {s : Finset (Fin 28)} (hs : s ∈ monomials28) :
+    s ∈ fFlips b ↔ (deltaF b).coeff s ≠ 0 := by
+  rw [mem_fFlips]
+  constructor
+  · intro h h0
+    exact h.2 ((deltaF_coeff_eq_zero_iff b s).mp h0)
+  · intro h
+    exact ⟨hs, fun heq => h ((deltaF_coeff_eq_zero_iff b s).mpr heq)⟩
+
+lemma eval_deltaQ (q : Poly (ZMod 2) (Fin 28) 3) (V : Finset (Fin 28)) :
+    eval q V = eval symQ28 V + eval (deltaQ q) V := by
+  unfold eval
+  simp only [deltaQ]
+  rw [← sum_add_distrib]
+  refine sum_congr rfl ?_
+  intro s _
+  have h : ∀ x y : ZMod 2, x = y + (x + y) := by
+    intro x y
+    fin_cases x <;> fin_cases y <;> rfl
+  exact h _ _
+
+lemma eval_deltaF (b : Poly (ZMod 3) (Fin 28) 3) (V : Finset (Fin 28)) :
+    eval b V = eval symF28 V + eval (deltaF b) V := by
+  unfold eval deltaF
+  have :
+      ∑ s ∈ V.powerset, b.coeff s =
+        ∑ s ∈ V.powerset, (symF28.coeff s + (b.coeff s - symF28.coeff s)) := by
+    refine sum_congr rfl ?_
+    intro s _
+    ring
+  rw [this, sum_add_distrib]
+
+/-! ## Seed evaluations depend only on weight -/
+
+/-- Seed value `Q(w) = [4 ∤ w]` in `ZMod 2`. -/
+def Qwt (w : ℕ) : ZMod 2 :=
+  if w % 4 = 0 then 0 else 1
+
+/-- Seed value `B(w) = 2 C(w,2) + C(w,3)` in `ZMod 3`. -/
+def Bwt (w : ℕ) : ZMod 3 :=
+  (2 : ZMod 3) * (w.choose 2 : ZMod 3) + (w.choose 3 : ZMod 3)
+
+lemma eval_symQ28 (V : Finset (Fin 28)) :
+    eval symQ28 V = Qwt V.card := by
+  have h := eval_e1e2e3_eq_zero_iff 28 V
+  unfold Qwt
+  by_cases h4 : V.card % 4 = 0
+  · have : eval (e1e2e3 28) V = 0 := h.mpr h4
+    simpa [symQ28, h4] using this
+  · have hne : eval (e1e2e3 28) V ≠ 0 := fun hz => h4 (h.mp hz)
+    have h01 : eval (e1e2e3 28) V = 0 ∨ eval (e1e2e3 28) V = 1 :=
+      zmod2_eq_zero_or_one _
+    rcases h01 with h0 | h1
+    · exact (hne h0).elim
+    · simpa [symQ28, h4] using h1
+
+lemma eval_symF28 (V : Finset (Fin 28)) :
+    eval symF28 V = Bwt V.card := by
+  simpa [symF28, Bwt] using eval_twoE2PlusE3 28 V
+
+lemma Qwt_eq_one_iff (w : ℕ) : Qwt w = 1 ↔ w % 4 ≠ 0 := by
+  unfold Qwt
+  split_ifs with h <;> simp [h]
+
+lemma Qwt_eq_zero_iff (w : ℕ) : Qwt w = 0 ↔ w % 4 = 0 := by
+  unfold Qwt
+  split_ifs with h <;> simp [h]
+
+/-! ## Unchanged-side base cases -/
+
+lemma qFlips_eq_empty_iff (q : Poly (ZMod 2) (Fin 28) 3) :
+    qFlips q = ∅ ↔ ∀ s ∈ monomials28, q.coeff s = symQ28.coeff s := by
+  constructor
+  · intro h s hs
+    by_contra hne
+    have : s ∈ qFlips q := mem_qFlips.mpr ⟨hs, hne⟩
+    simp [h] at this
+  · intro h
+    ext s
+    simp only [mem_qFlips, notMem_empty, iff_false, not_and]
+    intro hs
+    simp [h s hs]
+
+lemma fFlips_eq_empty_iff (b : Poly (ZMod 3) (Fin 28) 3) :
+    fFlips b = ∅ ↔ ∀ s ∈ monomials28, b.coeff s = symF28.coeff s := by
+  constructor
+  · intro h s hs
+    by_contra hne
+    have : s ∈ fFlips b := mem_fFlips.mpr ⟨hs, hne⟩
+    simp [h] at this
+  · intro h
+    ext s
+    simp only [mem_fFlips, notMem_empty, iff_false, not_and]
+    intro hs
+    simp [h s hs]
+
+lemma coeff_eq_of_agree_monomials_q {q : Poly (ZMod 2) (Fin 28) 3}
+    (h : ∀ s ∈ monomials28, q.coeff s = symQ28.coeff s)
+    (s : Finset (Fin 28)) : q.coeff s = symQ28.coeff s := by
+  by_cases hs : s ∈ monomials28
+  · exact h s hs
+  · have hcard : s.card = 0 ∨ 3 < s.card := by
+      have : ¬ (1 ≤ s.card ∧ s.card ≤ 3) := by
+        simpa [mem_monomials28] using hs
+      omega
+    rw [q.coeff_eq_zero s hcard, symQ28.coeff_eq_zero s hcard]
+
+lemma coeff_eq_of_agree_monomials_f {b : Poly (ZMod 3) (Fin 28) 3}
+    (h : ∀ s ∈ monomials28, b.coeff s = symF28.coeff s)
+    (s : Finset (Fin 28)) : b.coeff s = symF28.coeff s := by
+  by_cases hs : s ∈ monomials28
+  · exact h s hs
+  · have hcard : s.card = 0 ∨ 3 < s.card := by
+      have : ¬ (1 ≤ s.card ∧ s.card ≤ 3) := by
+        simpa [mem_monomials28] using hs
+      omega
+    rw [b.coeff_eq_zero s hcard, symF28.coeff_eq_zero s hcard]
+
+lemma eval_eq_of_coeff_eq_q {q r : Poly (ZMod 2) (Fin 28) 3}
+    (h : ∀ s, q.coeff s = r.coeff s) (V : Finset (Fin 28)) :
+    eval q V = eval r V := by
+  unfold eval
+  exact sum_congr rfl fun s _ => h s
+
+lemma eval_eq_of_coeff_eq_f {b c : Poly (ZMod 3) (Fin 28) 3}
+    (h : ∀ s, b.coeff s = c.coeff s) (V : Finset (Fin 28)) :
+    eval b V = eval c V := by
+  unfold eval
+  exact sum_congr rfl fun s _ => h s
+
+/-- If `D = 0`, then `q` evaluates as the symmetric seed. -/
+lemma eval_eq_symQ28_of_qFlips_empty {q : Poly (ZMod 2) (Fin 28) 3}
+    (h : qFlips q = ∅) (V : Finset (Fin 28)) :
+    eval q V = eval symQ28 V :=
+  eval_eq_of_coeff_eq_q
+    (coeff_eq_of_agree_monomials_q ((qFlips_eq_empty_iff q).mp h)) V
+
+/-- If `E = 0`, then `b` evaluates as the symmetric seed. -/
+lemma eval_eq_symF28_of_fFlips_empty {b : Poly (ZMod 3) (Fin 28) 3}
+    (h : fFlips b = ∅) (V : Finset (Fin 28)) :
+    eval b V = eval symF28 V :=
+  eval_eq_of_coeff_eq_f
+    (coeff_eq_of_agree_monomials_f ((fFlips_eq_empty_iff b).mp h)) V
+
+lemma weakORPair_congr_eval
+    {q q' : Poly (ZMod 2) (Fin 28) 3}
+    {b b' : Poly (ZMod 3) (Fin 28) 3}
+    (hq : ∀ V, eval q V = eval q' V)
+    (hb : ∀ V, eval b V = eval b' V)
+    (h : WeakORPair q b) : WeakORPair q' b' := by
+  intro V hV hboth
+  exact h V hV ⟨(hq V).symm ▸ hboth.1, (hb V).symm ▸ hboth.2⟩
+
+/-- **Unchanged binary side.** If `q = symQ28`, no ternary partner of
+degree at most `3` completes a weak-OR pair on `28` points. -/
+theorem no_weakORPair_of_qFlips_empty
+    (q : Poly (ZMod 2) (Fin 28) 3) (b : Poly (ZMod 3) (Fin 28) 3)
+    (hq : qFlips q = ∅) : ¬ WeakORPair q b := by
+  intro hpair
+  have hseed : WeakORPair symQ28 b :=
+    weakORPair_congr_eval (eval_eq_symQ28_of_qFlips_empty hq)
+      (fun _ => rfl) hpair
+  exact e1e2e3_no_weakORPair_N28 b hseed
+
+/-- **Unchanged ternary side.** If `b = symF28`, no binary partner of
+degree at most `3` completes a weak-OR pair on `28` points. -/
+theorem no_weakORPair_of_fFlips_empty
+    (q : Poly (ZMod 2) (Fin 28) 3) (b : Poly (ZMod 3) (Fin 28) 3)
+    (hb : fFlips b = ∅) : ¬ WeakORPair q b := by
+  intro hpair
+  have hseed : WeakORPair q symF28 :=
+    weakORPair_congr_eval (fun _ => rfl)
+      (eval_eq_symF28_of_fFlips_empty hb) hpair
+  exact twoE2PlusE3_no_weakORPair_N28 q hseed
+
+theorem no_weakORPair_of_flipCount_zero
+    (q : Poly (ZMod 2) (Fin 28) 3) (b : Poly (ZMod 3) (Fin 28) 3)
+    (h : flipCount q b = 0) : ¬ WeakORPair q b := by
+  have hq : qFlips q = ∅ := by
+    have : (qFlips q).card = 0 := by
+      unfold flipCount at h
+      omega
+    exact card_eq_zero.mp this
+  exact no_weakORPair_of_qFlips_empty q b hq
+
+/-! ## Smallest changed `q`-monomial -/
+
+lemma exists_min_card_mem {α : Type} [DecidableEq α]
+    {S : Finset α} (hS : S.Nonempty) (f : α → ℕ) :
+    ∃ x ∈ S, ∀ y ∈ S, f x ≤ f y := by
+  classical
+  obtain ⟨x, hx, hmin⟩ :=
+    exists_min_image S f hS
+  exact ⟨x, hx, hmin⟩
+
+lemma exists_smallest_qFlip {q : Poly (ZMod 2) (Fin 28) 3}
+    (h : (qFlips q).Nonempty) :
+    ∃ S ∈ qFlips q, ∀ T ∈ qFlips q, S.card ≤ T.card :=
+  exists_min_card_mem h Finset.card
+
+lemma deltaQ_vanish_of_smaller {q : Poly (ZMod 2) (Fin 28) 3}
+    {S T : Finset (Fin 28)}
+    (hmin : ∀ U ∈ qFlips q, S.card ≤ U.card)
+    (hT : T ∈ monomials28) (hlt : T.card < S.card) :
+    (deltaQ q).coeff T = 0 := by
+  by_contra hne
+  have : T ∈ qFlips q := (mem_qFlips_iff_delta hT).mpr hne
+  exact (not_le_of_gt hlt) (hmin T this)
+
+lemma eval_deltaQ_eq_coeff_of_smallest
+    {q : Poly (ZMod 2) (Fin 28) 3} {S : Finset (Fin 28)}
+    (hS : S ∈ qFlips q)
+    (hmin : ∀ T ∈ qFlips q, S.card ≤ T.card) :
+    eval (deltaQ q) S = 1 := by
+  unfold eval
+  have hSmono : S ∈ monomials28 := (mem_qFlips.mp hS).1
+  have hsplit : S.powerset = insert S (S.powerset.erase S) :=
+    (insert_erase (mem_powerset.mpr subset_rfl)).symm
+  rw [hsplit, sum_insert (notMem_erase S S.powerset)]
+  have hrest : ∑ T ∈ S.powerset.erase S, (deltaQ q).coeff T = 0 := by
+    apply sum_eq_zero
+    intro T hT
+    have hTsub : T ⊆ S := mem_powerset.mp (mem_of_mem_erase hT)
+    have hTne : T ≠ S := ne_of_mem_erase hT
+    have hlt : T.card < S.card := card_lt_card (ssubset_of_subset_of_ne hTsub hTne)
+    by_cases h0 : T.card = 0
+    · exact (deltaQ q).coeff_eq_zero T (Or.inl h0)
+    · have hmono : T ∈ monomials28 := by
+        refine mem_monomials28.mpr ⟨Nat.succ_le_of_lt (Nat.pos_of_ne_zero h0), ?_⟩
+        exact le_trans (le_of_lt hlt) (card_le_three_of_mem_monomials28 hSmono)
+      exact deltaQ_vanish_of_smaller hmin hmono hlt
+  rw [hrest, add_zero, deltaQ_coeff_eq_one_of_flip hS]
+
+lemma eval_eq_on_superset_of_flips_inside
+    {R : Type} [AddCommMonoid R]
+    (p : Poly R (Fin 28) 3) {S V : Finset (Fin 28)}
+    (hSV : S ⊆ V)
+    (hinside : ∀ T : Finset (Fin 28), T ⊆ V → ¬ T ⊆ S → p.coeff T = 0) :
+    eval p V = eval p S := by
+  unfold eval
+  have hsub : S.powerset ⊆ V.powerset := powerset_mono.mpr hSV
+  rw [← sum_subset hsub]
+  intro T hTV hTS
+  have hTV' : T ⊆ V := mem_powerset.mp hTV
+  have hTS' : ¬ T ⊆ S := by
+    simpa [mem_powerset] using hTS
+  exact hinside T hTV' hTS'
+
+lemma flips_inside_of_no_outside_q
+    {q : Poly (ZMod 2) (Fin 28) 3} {S V : Finset (Fin 28)}
+    (hout : ∀ T ∈ qFlips q, T ⊆ S) :
+    ∀ T : Finset (Fin 28), T ⊆ V → ¬ T ⊆ S → (deltaQ q).coeff T = 0 := by
+  intro T _ hTS
+  by_cases hcard : T.card = 0 ∨ 3 < T.card
+  · exact (deltaQ q).coeff_eq_zero T hcard
+  · have hmono : T ∈ monomials28 := by
+      have : 1 ≤ T.card ∧ T.card ≤ 3 := by omega
+      exact mem_monomials28.mpr this
+    by_contra hne
+    have hflip : T ∈ qFlips q := (mem_qFlips_iff_delta hmono).mpr hne
+    exact hTS (hout T hflip)
+
+lemma flips_inside_of_no_outside_f
+    {b : Poly (ZMod 3) (Fin 28) 3} {S V : Finset (Fin 28)}
+    (hout : ∀ T ∈ fFlips b, T ⊆ S) :
+    ∀ T : Finset (Fin 28), T ⊆ V → ¬ T ⊆ S → (deltaF b).coeff T = 0 := by
+  intro T _ hTS
+  by_cases hcard : T.card = 0 ∨ 3 < T.card
+  · exact (deltaF b).coeff_eq_zero T hcard
+  · have hmono : T ∈ monomials28 := by
+      have : 1 ≤ T.card ∧ T.card ≤ 3 := by omega
+      exact mem_monomials28.mpr this
+    by_contra hne
+    have hflip : T ∈ fFlips b := (mem_fFlips_iff_delta hmono).mpr hne
+    exact hTS (hout T hflip)
+
+/-! ## Witness weights for the `25`-flip cut -/
+
+/-- First weight `w ≥ s` at which the seed can cancel a smallest
+`q`-flip of size `s` and ternary evaluation `β`. The value `0` marks
+an immediate contradiction at the monomial itself (`w = s` already
+cancels, but then the monomial is a common zero only if no further
+condition is needed; those two cells are handled separately). -/
+def witnessWeight (s : ℕ) (β : ZMod 3) : ℕ :=
+  if s = 1 then
+    if β = 0 then 1 else if β = 1 then 2 else 3
+  else if s = 2 then
+    if β = 0 then 5 else if β = 1 then 2 else 3
+  else
+    if β = 0 then 5 else if β = 1 then 6 else 3
+
+lemma zmod3_eq_zero_or_one_or_two (β : ZMod 3) :
+    β = 0 ∨ β = 1 ∨ β = 2 := by
+  fin_cases β
+  · exact Or.inl rfl
+  · exact Or.inr (Or.inl rfl)
+  · exact Or.inr (Or.inr rfl)
+
+lemma witnessWeight_spec {s : ℕ} (hs1 : 1 ≤ s) (hs3 : s ≤ 3) (β : ZMod 3) :
+    s ≤ witnessWeight s β ∧
+      witnessWeight s β ≤ 6 ∧
+      Qwt (witnessWeight s β) = 1 ∧
+      Bwt (witnessWeight s β) = -β := by
+  have hs : s = 1 ∨ s = 2 ∨ s = 3 := by omega
+  rcases hs with rfl | rfl | rfl <;>
+    rcases zmod3_eq_zero_or_one_or_two β with rfl | rfl | rfl <;>
+    decide
+
+lemma witnessWeight_cost {s : ℕ} (hs1 : 1 ≤ s) (hs3 : s ≤ 3) (β : ZMod 3)
+    (hne : witnessWeight s β ≠ s) :
+    25 ≤ 1 + (if β ≠ 0 then 1 else 0) + (29 - witnessWeight s β) := by
+  have hs : s = 1 ∨ s = 2 ∨ s = 3 := by omega
+  rcases hs with rfl | rfl | rfl <;>
+    rcases zmod3_eq_zero_or_one_or_two β with rfl | rfl | rfl
+  · exact (hne (by decide)).elim
+  · decide
+  · decide
+  · decide
+  · decide
+  · decide
+  · decide
+  · decide
+  · exact (hne (by decide)).elim
+
+/-! ## Outside sites of additional flips -/
+
+lemma exists_outside_site {S T : Finset (Fin 28)} (h : ¬ T ⊆ S) :
+    ∃ x, x ∈ T ∧ x ∉ S := by
+  simpa [subset_iff] using h
+
+noncomputable def outsideSite (S T : Finset (Fin 28)) : Fin 28 :=
+  if h : ¬ T ⊆ S then Classical.choose (exists_outside_site h) else 0
+
+lemma outsideSite_mem {S T : Finset (Fin 28)} (h : ¬ T ⊆ S) :
+    outsideSite S T ∈ T ∧ outsideSite S T ∉ S := by
+  simp only [outsideSite, dite_eq_left h]
+  exact Classical.choose_spec (exists_outside_site h)
+
+/-- Additional flips: changed monomials whose support is not contained
+in `S`. -/
+def outsideQFlips (q : Poly (ZMod 2) (Fin 28) 3) (S : Finset (Fin 28)) :
+    Finset (Finset (Fin 28)) :=
+  (qFlips q).filter fun T => ¬ T ⊆ S
+
+def outsideFFlips (b : Poly (ZMod 3) (Fin 28) 3) (S : Finset (Fin 28)) :
+    Finset (Finset (Fin 28)) :=
+  (fFlips b).filter fun T => ¬ T ⊆ S
+
+def insideQFlips (q : Poly (ZMod 2) (Fin 28) 3) (S : Finset (Fin 28)) :
+    Finset (Finset (Fin 28)) :=
+  (qFlips q).filter fun T => T ⊆ S
+
+def insideFFlips (b : Poly (ZMod 3) (Fin 28) 3) (S : Finset (Fin 28)) :
+    Finset (Finset (Fin 28)) :=
+  (fFlips b).filter fun T => T ⊆ S
+
+lemma card_flips_split_q (q : Poly (ZMod 2) (Fin 28) 3) (S : Finset (Fin 28)) :
+    (qFlips q).card = (insideQFlips q S).card + (outsideQFlips q S).card := by
+  have :=
+    card_filter_add_card_filter_not (s := qFlips q) (fun T => T ⊆ S)
+  simpa [insideQFlips, outsideQFlips] using this.symm
+
+lemma card_flips_split_f (b : Poly (ZMod 3) (Fin 28) 3) (S : Finset (Fin 28)) :
+    (fFlips b).card = (insideFFlips b S).card + (outsideFFlips b S).card := by
+  have :=
+    card_filter_add_card_filter_not (s := fFlips b) (fun T => T ⊆ S)
+  simpa [insideFFlips, outsideFFlips] using this.symm
+
+lemma insideQ_pos_of_smallest {q : Poly (ZMod 2) (Fin 28) 3}
+    {S : Finset (Fin 28)} (hS : S ∈ qFlips q) :
+    1 ≤ (insideQFlips q S).card := by
+  have : S ∈ insideQFlips q S := by
+    simp [insideQFlips, hS]
+  exact card_pos.mpr ⟨S, this⟩
+
+lemma exists_inside_fFlip_of_eval_ne_zero
+    {b : Poly (ZMod 3) (Fin 28) 3} {S : Finset (Fin 28)}
+    (_hS : S ∈ monomials28) (hβ : eval (deltaF b) S ≠ 0) :
+    (insideFFlips b S).Nonempty := by
+  by_contra hempty
+  have hzero : ∀ T ∈ S.powerset, (deltaF b).coeff T = 0 := by
+    intro T hT
+    have hTS : T ⊆ S := mem_powerset.mp hT
+    by_cases h0 : T.card = 0 ∨ 3 < T.card
+    · exact (deltaF b).coeff_eq_zero T h0
+    · have hmono : T ∈ monomials28 := by
+        have : 1 ≤ T.card ∧ T.card ≤ 3 := by omega
+        exact mem_monomials28.mpr this
+      by_contra hne
+      have hflip : T ∈ fFlips b := (mem_fFlips_iff_delta hmono).mpr hne
+      have : T ∈ insideFFlips b S := by
+        simp [insideFFlips, hflip, hTS]
+      exact hempty ⟨T, this⟩
+  have : eval (deltaF b) S = 0 := by
+    unfold eval
+    exact sum_eq_zero hzero
+  exact hβ this
+
+lemma insideF_pos_of_eval_ne_zero
+    {b : Poly (ZMod 3) (Fin 28) 3} {S : Finset (Fin 28)}
+    (hS : S ∈ monomials28) (hβ : eval (deltaF b) S ≠ 0) :
+    1 ≤ (insideFFlips b S).card :=
+  card_pos.mpr (exists_inside_fFlip_of_eval_ne_zero hS hβ)
+
+/-- Sites outside `S` picked from additional flips. -/
+noncomputable def pickedSites (q : Poly (ZMod 2) (Fin 28) 3)
+    (b : Poly (ZMod 3) (Fin 28) 3) (S : Finset (Fin 28)) :
+    Finset (Fin 28) :=
+  (outsideQFlips q S).image (outsideSite S) ∪
+    (outsideFFlips b S).image (outsideSite S)
+
+lemma pickedSites_subset_compl
+    (q : Poly (ZMod 2) (Fin 28) 3) (b : Poly (ZMod 3) (Fin 28) 3)
+    (S : Finset (Fin 28)) :
+    pickedSites q b S ⊆ univ \ S := by
+  intro x hx
+  simp only [pickedSites, mem_union, mem_image] at hx
+  rcases hx with ⟨T, hT, rfl⟩ | ⟨T, hT, rfl⟩
+  · have hnot : ¬ T ⊆ S := (mem_filter.mp hT).2
+    have hx := outsideSite_mem (S := S) (T := T) hnot
+    simp [mem_sdiff, hx.2]
+  · have hnot : ¬ T ⊆ S := (mem_filter.mp hT).2
+    have hx := outsideSite_mem (S := S) (T := T) hnot
+    simp [mem_sdiff, hx.2]
+
+lemma pickedSites_card_le
+    (q : Poly (ZMod 2) (Fin 28) 3) (b : Poly (ZMod 3) (Fin 28) 3)
+    (S : Finset (Fin 28)) :
+    (pickedSites q b S).card ≤
+      (outsideQFlips q S).card + (outsideFFlips b S).card := by
+  unfold pickedSites
+  refine (card_union_le _ _).trans ?_
+  exact add_le_add card_image_le card_image_le
+
+/-- Evaluation on `V` only sees monomials contained in `V`. If every
+flip contained in `V` is contained in `S`, the deltas on `V` equal the
+deltas on `S`. -/
+lemma eval_delta_eq_of_flips_in_V_inside_S
+    {q : Poly (ZMod 2) (Fin 28) 3} {b : Poly (ZMod 3) (Fin 28) 3}
+    {S V : Finset (Fin 28)} (hSV : S ⊆ V)
+    (hq : ∀ T ∈ qFlips q, T ⊆ V → T ⊆ S)
+    (hf : ∀ T ∈ fFlips b, T ⊆ V → T ⊆ S) :
+    eval (deltaQ q) V = eval (deltaQ q) S ∧
+      eval (deltaF b) V = eval (deltaF b) S := by
+  constructor
+  · refine eval_eq_on_superset_of_flips_inside (deltaQ q) hSV ?_
+    intro T hTV hTS
+    by_cases hcard : T.card = 0 ∨ 3 < T.card
+    · exact (deltaQ q).coeff_eq_zero T hcard
+    · have hmono : T ∈ monomials28 :=
+        mem_monomials28.mpr (by omega)
+      by_contra hne
+      exact hTS (hq T ((mem_qFlips_iff_delta hmono).mpr hne) hTV)
+  · refine eval_eq_on_superset_of_flips_inside (deltaF b) hSV ?_
+    intro T hTV hTS
+    by_cases hcard : T.card = 0 ∨ 3 < T.card
+    · exact (deltaF b).coeff_eq_zero T hcard
+    · have hmono : T ∈ monomials28 :=
+        mem_monomials28.mpr (by omega)
+      by_contra hne
+      exact hTS (hf T ((mem_fFlips_iff_delta hmono).mpr hne) hTV)
+
+lemma outside_flip_meets_compl
+    {S T V : Finset (Fin 28)} (hnot : ¬ T ⊆ S) (hTV : T ⊆ V)
+    (_hSV : S ⊆ V) :
+    outsideSite S T ∈ V \ S := by
+  have hx := outsideSite_mem hnot
+  exact mem_sdiff.mpr ⟨hTV hx.1, hx.2⟩
+
+lemma flips_in_V_inside_of_avoid_picked
+    {q : Poly (ZMod 2) (Fin 28) 3} {b : Poly (ZMod 3) (Fin 28) 3}
+    {S V : Finset (Fin 28)} (hSV : S ⊆ V)
+    (havoid : Disjoint (V \ S) (pickedSites q b S)) :
+    (∀ T ∈ qFlips q, T ⊆ V → T ⊆ S) ∧
+      (∀ T ∈ fFlips b, T ⊆ V → T ⊆ S) := by
+  constructor
+  · intro T hT hTV
+    by_contra hnot
+    have hpicked : outsideSite S T ∈ pickedSites q b S := by
+      simp only [pickedSites, mem_union, mem_image]
+      exact Or.inl ⟨T, mem_filter.mpr ⟨hT, hnot⟩, rfl⟩
+    have hx : outsideSite S T ∈ V \ S :=
+      outside_flip_meets_compl hnot hTV hSV
+    exact (disjoint_left.mp havoid hx) hpicked
+  · intro T hT hTV
+    by_contra hnot
+    have hpicked : outsideSite S T ∈ pickedSites q b S := by
+      simp only [pickedSites, mem_union, mem_image]
+      exact Or.inr ⟨T, mem_filter.mpr ⟨hT, hnot⟩, rfl⟩
+    have hx : outsideSite S T ∈ V \ S :=
+      outside_flip_meets_compl hnot hTV hSV
+    exact (disjoint_left.mp havoid hx) hpicked
+
+lemma exists_extension_avoiding
+    {S P : Finset (Fin 28)} {w : ℕ}
+    (hS : S.card ≤ w) (hw : w ≤ 28)
+    (hP : P ⊆ univ \ S) (hcard : P.card ≤ 28 - w) :
+    ∃ V : Finset (Fin 28),
+      S ⊆ V ∧ V.card = w ∧ Disjoint (V \ S) P := by
+  have hfree : w - S.card ≤ ((univ \ S) \ P).card := by
+    have hScard : S.card ≤ 28 := by
+      simpa using card_le_univ S
+    have hcompl : (univ \ S).card = 28 - S.card := by
+      rw [card_sdiff_of_subset (subset_univ S), card_univ]
+      simp
+    have hdiff : ((univ \ S) \ P).card = (univ \ S).card - P.card :=
+      card_sdiff_of_subset hP
+    rw [hdiff, hcompl]
+    omega
+  obtain ⟨U, hUsub, hUcard⟩ :=
+    exists_subset_card_eq hfree
+  refine ⟨S ∪ U, subset_union_left, ?_, ?_⟩
+  · have hdisj : Disjoint S U := by
+      refine disjoint_left.mpr ?_
+      intro x hxS hxU
+      have : x ∈ (univ \ S) \ P := hUsub hxU
+      simp [mem_sdiff] at this
+      exact this.1 hxS
+    rw [card_union_of_disjoint hdisj, hUcard]
+    omega
+  · refine disjoint_left.mpr ?_
+    intro x hxV hxP
+    have hxU : x ∈ U := by
+      have : x ∈ S ∪ U := (mem_sdiff.mp hxV).1
+      have hxS : x ∉ S := (mem_sdiff.mp hxV).2
+      simpa [hxS] using this
+    have : x ∈ (univ \ S) \ P := hUsub hxU
+    exact (mem_sdiff.mp this).2 hxP
+
+/-! ## The `25`-flip lower bound -/
+
+lemma common_zero_of_witness
+    {q : Poly (ZMod 2) (Fin 28) 3} {b : Poly (ZMod 3) (Fin 28) 3}
+    {S V : Finset (Fin 28)} {w : ℕ}
+    (hS : S ∈ qFlips q)
+    (hmin : ∀ T ∈ qFlips q, S.card ≤ T.card)
+    (hSV : S ⊆ V) (hVcard : V.card = w)
+    (hQ : Qwt w = 1) (hB : Bwt w = -eval (deltaF b) S)
+    (hflip :
+      (∀ T ∈ qFlips q, T ⊆ V → T ⊆ S) ∧
+        (∀ T ∈ fFlips b, T ⊆ V → T ⊆ S)) :
+    eval q V = 0 ∧ eval b V = 0 := by
+  have hΔ :=
+    eval_delta_eq_of_flips_in_V_inside_S hSV hflip.1 hflip.2
+  have hD : eval (deltaQ q) V = 1 := by
+    rw [hΔ.1, eval_deltaQ_eq_coeff_of_smallest hS hmin]
+  have hE : eval (deltaF b) V = eval (deltaF b) S := hΔ.2
+  constructor
+  · rw [eval_deltaQ, eval_symQ28, hVcard, hQ, hD]
+    decide
+  · rw [eval_deltaF, eval_symF28, hVcard, hE, hB]
+    exact neg_add_cancel _
+
+lemma immediate_common_zero_of_witness_self
+    {q : Poly (ZMod 2) (Fin 28) 3} {b : Poly (ZMod 3) (Fin 28) 3}
+    {S : Finset (Fin 28)}
+    (hS : S ∈ qFlips q)
+    (hmin : ∀ T ∈ qFlips q, S.card ≤ T.card)
+    (hQ : Qwt S.card = 1)
+    (hB : Bwt S.card = -eval (deltaF b) S) :
+    eval q S = 0 ∧ eval b S = 0 := by
+  have hD := eval_deltaQ_eq_coeff_of_smallest hS hmin
+  constructor
+  · rw [eval_deltaQ, eval_symQ28, hQ, hD]
+    decide
+  · rw [eval_deltaF, eval_symF28, hB]
+    exact neg_add_cancel _
+
+/-- **Clean `25`-flip lower bound.** A weak-OR pair on `28` points
+differs from the symmetric seed in at least `25` coefficients. -/
+theorem flipCount_ge_25_of_weakORPair
+    {q : Poly (ZMod 2) (Fin 28) 3} {b : Poly (ZMod 3) (Fin 28) 3}
+    (hpair : WeakORPair q b) : 25 ≤ flipCount q b := by
+  by_cases hqempty : qFlips q = ∅
+  · exact (no_weakORPair_of_qFlips_empty q b hqempty hpair).elim
+  · have hqne : (qFlips q).Nonempty := ne_empty_iff_nonempty.mp hqempty
+    obtain ⟨S, hS, hmin⟩ := exists_smallest_qFlip hqne
+    have hSmono : S ∈ monomials28 := (mem_qFlips.mp hS).1
+    have hs1 : 1 ≤ S.card := card_pos_of_mem_monomials28 hSmono
+    have hs3 : S.card ≤ 3 := card_le_three_of_mem_monomials28 hSmono
+    set β := eval (deltaF b) S
+    set w := witnessWeight S.card β
+    have hw := witnessWeight_spec hs1 hs3 β
+    by_cases hwS : w = S.card
+    · have hQ : Qwt S.card = 1 := by
+        simpa [w, hwS] using hw.2.2.1
+      have hB : Bwt S.card = -β := by
+        simpa [w, hwS] using hw.2.2.2
+      have hzero :=
+        immediate_common_zero_of_witness_self hS hmin hQ hB
+      have hne : S.Nonempty := nonempty_of_mem_monomials28 hSmono
+      exact (hpair S hne hzero).elim
+    · have hcost := witnessWeight_cost hs1 hs3 β hwS
+      by_cases hbudget :
+          (outsideQFlips q S).card + (outsideFFlips b S).card ≤ 28 - w
+      · have hPcard : (pickedSites q b S).card ≤ 28 - w :=
+          (pickedSites_card_le q b S).trans hbudget
+        obtain ⟨V, hSV, hVcard, hdisj⟩ :=
+          exists_extension_avoiding (S := S) (P := pickedSites q b S)
+            hw.1 (le_trans hw.2.1 (by decide))
+            (pickedSites_subset_compl q b S) hPcard
+        have hflip :=
+          flips_in_V_inside_of_avoid_picked (q := q) (b := b) hSV hdisj
+        have hzero :=
+          common_zero_of_witness hS hmin hSV hVcard hw.2.2.1 hw.2.2.2 hflip
+        have hVne : V.Nonempty := by
+          have : 1 ≤ V.card := by
+            rw [hVcard]
+            exact le_trans hs1 hw.1
+          exact card_pos.mp this
+        exact (hpair V hVne hzero).elim
+      · have houtside :
+            29 - w ≤
+              (outsideQFlips q S).card + (outsideFFlips b S).card := by
+          omega
+        have hinsideQ : 1 ≤ (insideQFlips q S).card :=
+          insideQ_pos_of_smallest hS
+        have hsplitQ := card_flips_split_q q S
+        have hsplitF := card_flips_split_f b S
+        by_cases hβ : β = 0
+        · have : 25 ≤ flipCount q b := by
+            have hle : 1 + (29 - w) ≤ flipCount q b := by
+              unfold flipCount
+              omega
+            have hcost' :
+                25 ≤ 1 + (if β ≠ 0 then 1 else 0) + (29 - w) := hcost
+            simp [hβ] at hcost'
+            omega
+          exact this
+        · have hinsideF : 1 ≤ (insideFFlips b S).card :=
+            insideF_pos_of_eval_ne_zero hSmono hβ
+          have : 25 ≤ flipCount q b := by
+            have hle : 1 + 1 + (29 - w) ≤ flipCount q b := by
+              unfold flipCount
+              omega
+            have hcost' :
+                25 ≤ 1 + (if β ≠ 0 then 1 else 0) + (29 - w) := hcost
+            simp [hβ] at hcost'
+            omega
+          exact this
+
+theorem no_weakORPair_near_sym_24
+    (q : Poly (ZMod 2) (Fin 28) 3) (b : Poly (ZMod 3) (Fin 28) 3)
+    (h : flipCount q b ≤ 24) : ¬ WeakORPair q b := by
+  intro hpair
+  have := flipCount_ge_25_of_weakORPair hpair
+  omega
+
+/-! ## Multilinear polynomials over `ZMod 3` -/
+
+/-- Multilinear polynomial of degree at most `d` over `ZMod 3`, constant
+term allowed. -/
+structure MLPoly (ι : Type) [DecidableEq ι] (d : ℕ) where
+  coeff : Finset ι → ZMod 3
+  deg_le : ∀ s : Finset ι, d < s.card → coeff s = 0
+
+def mlEval {ι : Type} [DecidableEq ι] {d : ℕ}
+    (p : MLPoly ι d) (V : Finset ι) : ZMod 3 :=
+  ∑ s ∈ V.powerset, p.coeff s
+
+lemma mlEval_eq_zero_of_coeff_zero {ι : Type} [DecidableEq ι] {d : ℕ}
+    {p : MLPoly ι d} (h : ∀ s, p.coeff s = 0) (V : Finset ι) :
+    mlEval p V = 0 := by
+  unfold mlEval
+  exact sum_eq_zero fun s _ => h s
+
+/-! ### Determinants over `ZMod 3` -/
+
+/-- Determinant of a square matrix over `ZMod 3`, by cofactor expansion
+along the first row. The input is a list of rows. -/
+def detZ3 : ℕ → List (List (ZMod 3)) → ZMod 3
+  | 0, _ => 1
+  | n + 1, rows =>
+    match rows with
+    | [] => 0
+    | row :: rest =>
+      (List.range (n + 1)).foldl
+        (fun acc j =>
+          let minor :=
+            rest.map fun r =>
+              (List.range (n + 1)).filterMap fun k =>
+                if k = j then none else r[k]?
+          let sign : ZMod 3 := if j % 2 = 0 then 1 else -1
+          acc + sign * (row[j]?.getD 0) * detZ3 n minor)
+        0
+
+lemma zmod3_neg_one : (-1 : ZMod 3) = 2 := by decide
+
+/-! ### Pascal matrices for the two progressions -/
+
+/-- Rows of the Pascal matrix at depth `j` for original residue `ρ`.
+After `j` swap-differences there are `25 - 2j` bits and degree `6 - j`. -/
+def pascalRows (ρ j : ℕ) : List (List (ZMod 3)) :=
+  let n := 25 - 2 * j
+  let d := 6 - j
+  ((List.range (n + 1)).filter fun w => (w + j) % 4 = ρ).map fun w =>
+    (List.range (d + 1)).map fun i => (w.choose i : ZMod 3)
+
+/-- A square minor using the first `d+1` available progression weights. -/
+def pascalMinor (ρ j : ℕ) : List (List (ZMod 3)) :=
+  (pascalRows ρ j).take (7 - j)
+
+def pascalMinorDet (ρ j : ℕ) : ZMod 3 :=
+  detZ3 (7 - j) (pascalMinor ρ j)
+
+set_option maxHeartbeats 4000000 in
+lemma pascalMinorDet_ne_zero :
+    ∀ ρ ∈ ([0, 1] : List ℕ), ∀ j ∈ List.range 7,
+      pascalMinorDet ρ j ≠ 0 := by
+  decide
+
+/-! ### Symmetric coefficients -/
+
+lemma exists_finset_card {ι : Type} [Fintype ι] [DecidableEq ι]
+    {k : ℕ} (hk : k ≤ Fintype.card ι) :
+    ∃ s : Finset ι, s.card = k := by
+  obtain ⟨s, _, hs⟩ :=
+    exists_subset_card_eq (s := (univ : Finset ι)) (by simpa using hk)
+  exact ⟨s, hs⟩
+
+lemma coeff_eq_of_card_eq_of_swap
+    {ι : Type} [DecidableEq ι] {d : ℕ} (p : MLPoly ι d)
+    (hswap : ∀ i j : ι, i ≠ j → ∀ s : Finset ι, i ∉ s → j ∉ s →
+      p.coeff (insert i s) = p.coeff (insert j s))
+    {A B : Finset ι} (hcard : A.card = B.card) :
+    p.coeff A = p.coeff B := by
+  classical
+  -- Induct on the size of the difference `A \ B`.
+  suffices ∀ n, ∀ A B : Finset ι,
+      A.card = B.card → (A \ B).card = n → p.coeff A = p.coeff B by
+    exact this _ A B hcard rfl
+  intro n
+  induction n with
+  | zero =>
+    intro A B hAB hdiff
+    have hsub : A ⊆ B := by
+      intro x hx
+      by_contra hxB
+      have : x ∈ A \ B := mem_sdiff.mpr ⟨hx, hxB⟩
+      have : 0 < (A \ B).card := card_pos.mpr ⟨x, this⟩
+      omega
+    have : A = B := eq_of_subset_of_card_le hsub (le_of_eq hAB.symm)
+    simp [this]
+  | succ n ih =>
+    intro A B hAB hdiff
+    have hne : (A \ B).Nonempty := by
+      rw [← card_pos, hdiff]
+      omega
+    obtain ⟨x, hx⟩ := hne
+    have hxA : x ∈ A := (mem_sdiff.mp hx).1
+    have hxB : x ∉ B := (mem_sdiff.mp hx).2
+    have hBdiff : (B \ A).Nonempty := by
+      by_contra hempty
+      have hBA : B ⊆ A := by
+        intro y hy
+        by_contra hyA
+        exact hempty ⟨y, mem_sdiff.mpr ⟨hy, hyA⟩⟩
+      have : B = A := eq_of_subset_of_card_le hBA (le_of_eq hAB)
+      exact hxB (this ▸ hxA)
+    obtain ⟨y, hy⟩ := hBdiff
+    have hyB : y ∈ B := (mem_sdiff.mp hy).1
+    have hyA : y ∉ A := (mem_sdiff.mp hy).2
+    have hxy : x ≠ y := fun h => hxB (h ▸ hyB)
+    let A' : Finset ι := insert y (A.erase x)
+    have hy_erase : y ∉ A.erase x := fun h => hyA (mem_of_mem_erase h)
+    have hx_erase : x ∉ A.erase x := notMem_erase x A
+    have hA : A = insert x (A.erase x) := (insert_erase hxA).symm
+    have hswapA : p.coeff A = p.coeff A' := by
+      rw [hA]
+      exact hswap x y hxy (A.erase x) hx_erase hy_erase
+    have hA'card : A'.card = A.card := by
+      unfold A'
+      rw [card_insert_of_notMem hy_erase, card_erase_of_mem hxA]
+      have : 1 ≤ A.card := card_pos.mpr ⟨x, hxA⟩
+      omega
+    have hdiff' : (A' \ B).card = n := by
+      have hxA' : x ∉ A' := by
+        intro hx'
+        have : x = y ∨ x ∈ A.erase x := by
+          simpa [A'] using hx'
+        rcases this with h | h
+        · exact hxy h
+        · exact hx_erase h
+      have hyA' : y ∈ A' := mem_insert_self _ _
+      have hset : A' \ B = (A \ B).erase x := by
+        ext z
+        constructor
+        · intro hz
+          have hzA' : z ∈ A' := (mem_sdiff.mp hz).1
+          have hzB : z ∉ B := (mem_sdiff.mp hz).2
+          have hz_ne_y : z ≠ y := fun h => hzB (h ▸ hyB)
+          have hz_erase : z ∈ A.erase x := by
+            have : z = y ∨ z ∈ A.erase x := by simpa [A'] using hzA'
+            exact this.resolve_left hz_ne_y
+          have hzA : z ∈ A := mem_of_mem_erase hz_erase
+          have hz_ne_x : z ≠ x := ne_of_mem_erase hz_erase
+          exact mem_erase.mpr ⟨hz_ne_x, mem_sdiff.mpr ⟨hzA, hzB⟩⟩
+        · intro hz
+          have hz_ne_x : z ≠ x := (mem_erase.mp hz).1
+          have hzAB : z ∈ A \ B := (mem_erase.mp hz).2
+          have hzA : z ∈ A := (mem_sdiff.mp hzAB).1
+          have hzB : z ∉ B := (mem_sdiff.mp hzAB).2
+          have hz_erase : z ∈ A.erase x := mem_erase.mpr ⟨hz_ne_x, hzA⟩
+          exact mem_sdiff.mpr ⟨mem_insert_of_mem hz_erase, hzB⟩
+      rw [hset, card_erase_of_mem hx, hdiff]
+      omega
+    have := ih A' B (hA'card.trans hAB) hdiff'
+    exact hswapA.trans this
+
+/-! ### Restriction and swap differences -/
+
+/-- Sites other than `i` and `j`. -/
+abbrev Rest {n : ℕ} (i j : Fin n) := { x : Fin n // x ≠ i ∧ x ≠ j }
+
+lemma card_rest {n : ℕ} {i j : Fin n} (hij : i ≠ j) :
+    Fintype.card (Rest i j) = n - 2 := by
+  classical
+  have hpred : ∀ x : Fin n, (x ≠ i ∧ x ≠ j) ↔ x ∉ ({i, j} : Finset (Fin n)) := by
+    intro x
+    constructor
+    · intro hx hmem
+      have : x = i ∨ x = j := by
+        simpa [mem_insert, mem_singleton] using hmem
+      exact this.elim hx.1 hx.2
+    · intro hnot
+      exact ⟨fun hxi => hnot (by simp [hxi]), fun hxj => hnot (by simp [hxj])⟩
+  have : Fintype.card (Rest i j) =
+      ((univ : Finset (Fin n)).filter fun x => x ≠ i ∧ x ≠ j).card := by
+    rw [Fintype.card_subtype]
+  rw [this]
+  have hfilter :
+      ((univ : Finset (Fin n)).filter fun x => x ≠ i ∧ x ≠ j) =
+        univ \ ({i, j} : Finset (Fin n)) := by
+    ext x
+    constructor
+    · intro hx
+      have hx' := (mem_filter.mp hx).2
+      refine mem_sdiff.mpr ⟨mem_univ _, ?_⟩
+      intro hpair
+      have : x = i ∨ x = j := by
+        simpa [mem_insert, mem_singleton] using hpair
+      exact this.elim hx'.1 hx'.2
+    · intro hx
+      refine mem_filter.mpr ⟨mem_univ _, (hpred x).mpr (mem_sdiff.mp hx).2⟩
+  rw [hfilter, card_sdiff_of_subset (subset_univ _), card_univ, Fintype.card_fin,
+    card_pair hij]
+
+/-- Lift a finset of remaining sites to `Fin n`. -/
+def liftRest {n : ℕ} {i j : Fin n} (s : Finset (Rest i j)) : Finset (Fin n) :=
+  s.image Subtype.val
+
+lemma liftRest_card {n : ℕ} {i j : Fin n} (s : Finset (Rest i j)) :
+    (liftRest s).card = s.card :=
+  card_image_of_injective _ Subtype.val_injective
+
+lemma notMem_liftRest_left {n : ℕ} {i j : Fin n} (s : Finset (Rest i j)) :
+    i ∉ liftRest (i := i) (j := j) s := by
+  intro hi
+  obtain ⟨x, _, hx⟩ := mem_image.mp hi
+  exact x.property.1 hx
+
+lemma notMem_liftRest_right {n : ℕ} {i j : Fin n} (s : Finset (Rest i j)) :
+    j ∉ liftRest (i := i) (j := j) s := by
+  intro hj
+  obtain ⟨x, _, hx⟩ := mem_image.mp hj
+  exact x.property.2 hx
+
+/-- Swap-difference polynomial on the remaining sites. -/
+def swapDiffPoly {n d : ℕ} (p : MLPoly (Fin n) (d + 1))
+    (i j : Fin n) : MLPoly (Rest i j) d where
+  coeff s :=
+    p.coeff (insert i (liftRest s)) - p.coeff (insert j (liftRest s))
+  deg_le := by
+    intro s hs
+    have hi : d + 1 < (insert i (liftRest (i := i) (j := j) s)).card := by
+      rw [card_insert_of_notMem (notMem_liftRest_left s), liftRest_card]
+      omega
+    have hj : d + 1 < (insert j (liftRest (i := i) (j := j) s)).card := by
+      rw [card_insert_of_notMem (notMem_liftRest_right s), liftRest_card]
+      omega
+    rw [p.deg_le _ hi, p.deg_le _ hj, sub_zero]
+
+lemma mlEval_insert_split {n d : ℕ} (p : MLPoly (Fin n) d)
+    {i : Fin n} {U : Finset (Fin n)} (hi : i ∉ U) :
+    mlEval p (insert i U) =
+      mlEval p U + ∑ s ∈ U.powerset, p.coeff (insert i s) := by
+  unfold mlEval
+  exact sum_powerset_insert_gen (fun s => p.coeff s) hi
+
+lemma mlEval_swapDiff {n d : ℕ} (p : MLPoly (Fin n) (d + 1))
+    {i j : Fin n} (_hij : i ≠ j) (U : Finset (Rest i j)) :
+    mlEval (swapDiffPoly p i j) U =
+      mlEval p (insert i (liftRest U)) -
+        mlEval p (insert j (liftRest U)) := by
+  have hiU : i ∉ liftRest (i := i) (j := j) U := notMem_liftRest_left U
+  have hjU : j ∉ liftRest (i := i) (j := j) U := notMem_liftRest_right U
+  have hsame : mlEval p (liftRest U) = mlEval p (liftRest U) := rfl
+  rw [mlEval_insert_split p hiU, mlEval_insert_split p hjU]
+  unfold mlEval swapDiffPoly
+  -- The common sum over subsets of the lift cancels.
+  have himg :
+      ∑ s ∈ U.powerset,
+          (p.coeff (insert i (liftRest s)) - p.coeff (insert j (liftRest s))) =
+        ∑ s ∈ (liftRest (i := i) (j := j) U).powerset,
+          (p.coeff (insert i s) - p.coeff (insert j s)) := by
+    refine sum_bij (fun s _ => liftRest s) ?_ ?_ ?_ ?_
+    · intro s hs
+      refine mem_powerset.mpr ?_
+      intro x hx
+      obtain ⟨y, hy, rfl⟩ := mem_image.mp hx
+      exact mem_image.mpr ⟨y, mem_powerset.mp hs hy, rfl⟩
+    · intro s₁ _ s₂ _ h
+      apply eq_of_subset_of_card_le
+      · intro x hx
+        have hx1 : x.val ∈ s₁.image Subtype.val := mem_image_of_mem _ hx
+        have hx2 : x.val ∈ s₂.image Subtype.val := by
+          change x.val ∈ liftRest s₁ at hx1
+          change x.val ∈ liftRest s₂
+          rwa [← h]
+        obtain ⟨y, hy, hval⟩ := mem_image.mp hx2
+        rwa [← Subtype.val_injective hval]
+      · rw [← liftRest_card s₁, ← liftRest_card s₂]
+        exact le_of_eq (congrArg Finset.card h.symm)
+    · intro t ht
+      have htU : t ⊆ liftRest U := mem_powerset.mp ht
+      refine ⟨t.preimage Subtype.val (Subtype.val_injective.injOn), ?_, ?_⟩
+      · refine mem_powerset.mpr ?_
+        intro x hx
+        have : x.val ∈ t := mem_preimage.mp hx
+        have : x.val ∈ liftRest U := htU this
+        obtain ⟨y, hy, hyx⟩ := mem_image.mp this
+        have : y = x := Subtype.val_injective hyx
+        exact this ▸ hy
+      · ext x
+        constructor
+        · intro hx
+          obtain ⟨y, hy, rfl⟩ := mem_image.mp hx
+          exact mem_preimage.mp hy
+        · intro hx
+          have hxU : x ∈ liftRest U := htU hx
+          obtain ⟨y, _, hy⟩ := mem_image.mp hxU
+          refine mem_image.mpr ⟨y, ?_, hy⟩
+          exact mem_preimage.mpr (hy ▸ hx)
+    · intro s _
+      rfl
+  rw [himg]
+  have hsplit :
+      ∑ s ∈ (liftRest (i := i) (j := j) U).powerset,
+          (p.coeff (insert i s) - p.coeff (insert j s)) =
+        (∑ s ∈ (liftRest U).powerset, p.coeff (insert i s)) -
+          ∑ s ∈ (liftRest U).powerset, p.coeff (insert j s) := by
+    simp [sum_sub_distrib]
+  rw [hsplit]
+  ring
+
+/-! ### Progression vanishing is preserved by swap differences -/
+
+lemma card_insert_liftRest {n : ℕ} {i j : Fin n} {U : Finset (Rest i j)}
+    (_hij : i ≠ j) :
+    (insert i (liftRest (j := j) U)).card = U.card + 1 ∧
+      (insert j (liftRest (i := i) U)).card = U.card + 1 := by
+  constructor
+  · rw [card_insert_of_notMem (notMem_liftRest_left U), liftRest_card]
+  · rw [card_insert_of_notMem (notMem_liftRest_right U), liftRest_card]
+
+/-- If `p` vanishes on weights congruent to `ρ` mod `4`, the swap
+difference vanishes on weights congruent to `ρ - 1` mod `4`. -/
+lemma swapDiff_vanish_of_vanish {n d ρ : ℕ}
+    (p : MLPoly (Fin n) (d + 1))
+    (hvan : ∀ V : Finset (Fin n), V.card % 4 = ρ % 4 → mlEval p V = 0)
+    {i j : Fin n} (hij : i ≠ j)
+    (U : Finset (Rest i j))
+    (hU : (U.card + 1) % 4 = ρ % 4) :
+    mlEval (swapDiffPoly p i j) U = 0 := by
+  have hcards := card_insert_liftRest (U := U) hij
+  have h1 : mlEval p (insert i (liftRest U)) = 0 :=
+    hvan _ (by rw [hcards.1, hU])
+  have h2 : mlEval p (insert j (liftRest U)) = 0 :=
+    hvan _ (by rw [hcards.2, hU])
+  rw [mlEval_swapDiff p hij, h1, h2, sub_zero]
+
+/-! ### The Pascal minor has trivial kernel -/
+
+def zmod3Vals : List (ZMod 3) := [0, 1, 2]
+
+def allVecsZ3 : ℕ → List (List (ZMod 3))
+  | 0 => [[]]
+  | n + 1 => (allVecsZ3 n).flatMap fun v => zmod3Vals.map fun x => x :: v
+
+def dotZ3 (row c : List (ZMod 3)) : ZMod 3 :=
+  (row.zip c).foldl (fun acc p => acc + p.1 * p.2) 0
+
+def minorAnnihilates (ρ j : ℕ) (c : List (ZMod 3)) : Bool :=
+  (pascalMinor ρ j).all fun row => dotZ3 row c == 0
+
+def vecIsZero (c : List (ZMod 3)) : Bool :=
+  c.all fun x => x == 0
+
+set_option maxRecDepth 10000 in
+set_option maxHeartbeats 4000000 in
+lemma pascalMinor_only_zero :
+    ∀ ρ ∈ ([0, 1] : List ℕ), ∀ j ∈ List.range 7,
+      ∀ c ∈ allVecsZ3 (7 - j),
+        minorAnnihilates ρ j c = true → vecIsZero c = true := by
+  decide
+
+lemma mem_allVecsZ3 {n : ℕ} {c : List (ZMod 3)} (hc : c.length = n) :
+    c ∈ allVecsZ3 n := by
+  induction n generalizing c with
+  | zero =>
+    cases c with
+    | nil => simp [allVecsZ3]
+    | cons _ _ => cases hc
+  | succ n ih =>
+    cases c with
+    | nil => cases hc
+    | cons x xs =>
+      have hxs : xs.length = n := by
+        simpa using hc
+      have hx : x ∈ zmod3Vals := by
+        have : ∀ y : ZMod 3, y ∈ zmod3Vals := by decide
+        exact this x
+      simp only [allVecsZ3, List.mem_flatMap, List.mem_map]
+      exact ⟨xs, ih hxs, x, hx, rfl⟩
+
+lemma eq_zero_of_vecIsZero {c : List (ZMod 3)} (h : vecIsZero c = true) :
+    ∀ x ∈ c, x = 0 := by
+  intro x hx
+  have := (List.all_eq_true.mp h) x hx
+  simpa using this
+
+/-! ### Interpolation theorem -/
+
+lemma two_le_card_of_pos_degree {ι : Type} [Fintype ι]
+    {j : ℕ} (hj : j ≤ 5) (hcard : Fintype.card ι = 25 - 2 * j) :
+    2 ≤ Fintype.card ι := by
+  rw [hcard]
+  omega
+
+lemma exists_two_distinct {ι : Type} [Fintype ι] [DecidableEq ι]
+    (h : 2 ≤ Fintype.card ι) : ∃ i j : ι, i ≠ j := by
+  have : 1 < (univ : Finset ι).card := by
+    simpa using (lt_of_lt_of_le (by decide : 1 < 2) h)
+  obtain ⟨i, _, j, _, hij⟩ := one_lt_card.mp this
+  exact ⟨i, j, hij⟩
+
+lemma card_rest_fintype {ι : Type} [Fintype ι] [DecidableEq ι]
+    {i j : ι} (hij : i ≠ j) :
+    Fintype.card { x : ι // x ≠ i ∧ x ≠ j } = Fintype.card ι - 2 := by
+  classical
+  have hpred : ∀ x : ι, (x ≠ i ∧ x ≠ j) ↔ x ∉ ({i, j} : Finset ι) := by
+    intro x
+    constructor
+    · intro hx hmem
+      have : x = i ∨ x = j := by
+        simpa [mem_insert, mem_singleton] using hmem
+      exact this.elim hx.1 hx.2
+    · intro hnot
+      exact ⟨fun hxi => hnot (by simp [hxi]), fun hxj => hnot (by simp [hxj])⟩
+  have hcard :
+      Fintype.card { x : ι // x ≠ i ∧ x ≠ j } =
+        ((univ : Finset ι).filter fun x => x ≠ i ∧ x ≠ j).card := by
+    rw [Fintype.card_subtype]
+  rw [hcard]
+  have hfilter :
+      ((univ : Finset ι).filter fun x => x ≠ i ∧ x ≠ j) =
+        univ \ ({i, j} : Finset ι) := by
+    ext x
+    constructor
+    · intro hx
+      have hx' := (mem_filter.mp hx).2
+      refine mem_sdiff.mpr ⟨mem_univ _, ?_⟩
+      intro hpair
+      have : x = i ∨ x = j := by
+        simpa [mem_insert, mem_singleton] using hpair
+      exact this.elim hx'.1 hx'.2
+    · intro hx
+      exact mem_filter.mpr ⟨mem_univ _, (hpred x).mpr (mem_sdiff.mp hx).2⟩
+  rw [hfilter, card_sdiff_of_subset (subset_univ _), card_univ, card_pair hij]
+
+/-- A chosen `k`-set, used only to read a symmetric coefficient. -/
+noncomputable def someCard {ι : Type} [Fintype ι] [DecidableEq ι]
+    (k : ℕ) (hk : k ≤ Fintype.card ι) : Finset ι :=
+  Classical.choose (exists_finset_card (ι := ι) hk)
+
+lemma someCard_card {ι : Type} [Fintype ι] [DecidableEq ι]
+    (k : ℕ) (hk : k ≤ Fintype.card ι) :
+    (someCard (ι := ι) k hk).card = k :=
+  Classical.choose_spec (exists_finset_card (ι := ι) hk)
+
+/-- Symmetric coefficient of degree `k`, or `0` above the degree bound. -/
+noncomputable def symCoeff {ι : Type} [Fintype ι] [DecidableEq ι] {d : ℕ}
+    (p : MLPoly ι d) (hd : d ≤ Fintype.card ι) (k : ℕ) : ZMod 3 :=
+  if hk : k ≤ d then p.coeff (someCard (ι := ι) k (le_trans hk hd)) else 0
+
+lemma coeff_eq_symCoeff {ι : Type} [Fintype ι] [DecidableEq ι] {d : ℕ}
+    (p : MLPoly ι d)
+    (hsym : ∀ s t : Finset ι, s.card = t.card → p.coeff s = p.coeff t)
+    (hd : d ≤ Fintype.card ι) (s : Finset ι) :
+    p.coeff s = symCoeff p hd s.card := by
+  unfold symCoeff
+  by_cases hs : s.card ≤ d
+  · simp [hs]
+    exact hsym s _ (by rw [someCard_card])
+  · have hlt : d < s.card := Nat.lt_of_not_ge hs
+    simp [hs, p.deg_le s hlt]
+
+lemma mlEval_symmetric {ι : Type} [Fintype ι] [DecidableEq ι] {d : ℕ}
+    (p : MLPoly ι d)
+    (hsym : ∀ s t : Finset ι, s.card = t.card → p.coeff s = p.coeff t)
+    (hd : d ≤ Fintype.card ι) (V : Finset ι) :
+    mlEval p V =
+      ∑ k ∈ range (d + 1),
+        symCoeff p hd k * (V.card.choose k : ZMod 3) := by
+  unfold mlEval
+  rw [sum_congr rfl fun s _ => coeff_eq_symCoeff p hsym hd s]
+  rw [sum_powerset_apply_card (x := V) (f := symCoeff p hd)]
+  -- `∑ k ∈ range (|V|+1), C(|V|,k) • c_k`
+  have hnsmul :
+      ∑ k ∈ range (V.card + 1), V.card.choose k • symCoeff p hd k =
+        ∑ k ∈ range (V.card + 1),
+          symCoeff p hd k * (V.card.choose k : ZMod 3) := by
+    refine sum_congr rfl ?_
+    intro k _
+    rw [nsmul_eq_mul, mul_comm]
+  rw [hnsmul]
+  -- Align the two ranges.
+  by_cases hVd : V.card ≤ d
+  · -- Extra terms on the right have `C(|V|, k) = 0`.
+    have hsub : range (V.card + 1) ⊆ range (d + 1) := by
+      intro k hk
+      simp only [mem_range] at hk ⊢
+      omega
+    rw [← sum_subset hsub]
+    intro k hk hkV
+    have hkgt : V.card < k := by
+      simp only [mem_range, not_lt] at hk hkV
+      omega
+    simp [Nat.choose_eq_zero_of_lt hkgt]
+  · -- Extra terms on the left have coefficient `0`.
+    have hdV : d < V.card := Nat.lt_of_not_ge hVd
+    have hsub : range (d + 1) ⊆ range (V.card + 1) := by
+      intro k hk
+      simp only [mem_range] at hk ⊢
+      omega
+    rw [← sum_subset hsub]
+    intro k hk hkd
+    have hkgt : d < k := by
+      simp only [mem_range, not_lt] at hk hkd
+      omega
+    have : ¬ k ≤ d := not_le_of_gt hkgt
+    simp [symCoeff, this]
+
+/-! ### Reindexing along an equivalence -/
+
+def reindexML {ι : Type} [DecidableEq ι] {n d : ℕ}
+    (e : ι ≃ Fin n) (p : MLPoly ι d) : MLPoly (Fin n) d where
+  coeff t := p.coeff (t.map e.symm.toEmbedding)
+  deg_le := by
+    intro t ht
+    have : d < (t.map e.symm.toEmbedding).card := by
+      simpa [card_map] using ht
+    exact p.deg_le _ this
+
+lemma image_symm_image {ι : Type} [DecidableEq ι] {n : ℕ}
+    (e : ι ≃ Fin n) (t : Finset (Fin n)) :
+    (t.image e.symm).image e = t := by
+  ext y
+  constructor
+  · intro hy
+    obtain ⟨x, hx, hxy⟩ := mem_image.mp hy
+    obtain ⟨z, hz, hzx⟩ := mem_image.mp hx
+    have : z = y := by
+      calc z = e (e.symm z) := by simp
+        _ = e x := by rw [hzx]
+        _ = y := hxy
+    exact this ▸ hz
+  · intro hy
+    refine mem_image.mpr ⟨e.symm y, mem_image.mpr ⟨y, hy, rfl⟩, by simp⟩
+
+lemma image_image_symm {ι : Type} [DecidableEq ι] {n : ℕ}
+    (e : ι ≃ Fin n) (s : Finset ι) :
+    (s.image e).image e.symm = s := by
+  ext x
+  constructor
+  · intro hx
+    obtain ⟨y, hy, hyx⟩ := mem_image.mp hx
+    obtain ⟨z, hz, hzy⟩ := mem_image.mp hy
+    have : z = x := by
+      calc z = e.symm (e z) := by simp
+        _ = e.symm y := by rw [hzy]
+        _ = x := hyx
+    exact this ▸ hz
+  · intro hx
+    exact mem_image.mpr ⟨e x, mem_image.mpr ⟨x, hx, rfl⟩, by simp⟩
+
+lemma map_eq_image_emb {α β : Type} [DecidableEq α] [DecidableEq β]
+    (f : α ↪ β) (s : Finset α) :
+    s.map f = s.image f := by
+  ext x
+  constructor
+  · intro hx
+    obtain ⟨a, ha, rfl⟩ := mem_map.mp hx
+    exact mem_image.mpr ⟨a, ha, rfl⟩
+  · intro hx
+    obtain ⟨a, ha, rfl⟩ := mem_image.mp hx
+    exact mem_map.mpr ⟨a, ha, rfl⟩
+
+lemma map_eq_image_equiv {ι : Type} [DecidableEq ι] {n : ℕ}
+    (e : ι ≃ Fin n) (s : Finset ι) :
+    s.map e.toEmbedding = s.image e :=
+  map_eq_image_emb e.toEmbedding s
+
+lemma powerset_map_equiv {ι : Type} [DecidableEq ι] {n : ℕ}
+    (e : ι ≃ Fin n) (V : Finset ι) :
+    (V.map e.toEmbedding).powerset =
+      V.powerset.map ⟨fun s => s.map e.toEmbedding,
+        Finset.map_injective e.toEmbedding⟩ := by
+  ext t
+  constructor
+  · intro ht
+    have htV : t ⊆ V.image (e : ι → Fin n) := by
+      intro y hy
+      have : y ∈ V.map e.toEmbedding := (mem_powerset.mp ht) hy
+      simpa [map_eq_image_equiv] using this
+    refine mem_map.mpr ⟨t.image e.symm, ?_, ?_⟩
+    · refine mem_powerset.mpr ?_
+      intro x hx
+      have hex : e x ∈ t := by
+        have hback := image_symm_image e t
+        rw [← hback]
+        exact mem_image.mpr ⟨x, hx, rfl⟩
+      have : e x ∈ V.image (e : ι → Fin n) := htV hex
+      obtain ⟨z, hz, hzx⟩ := mem_image.mp this
+      have : z = x := e.injective hzx
+      exact this ▸ hz
+    · simp [map_eq_image_equiv, image_symm_image]
+  · intro ht
+    obtain ⟨s, hs, rfl⟩ := mem_map.mp ht
+    refine mem_powerset.mpr ?_
+    intro y hy
+    have : y ∈ s.image (e : ι → Fin n) := by
+      simpa [map_eq_image_equiv] using hy
+    obtain ⟨x, hx, rfl⟩ := mem_image.mp this
+    have : e x ∈ V.map e.toEmbedding :=
+      mem_map.mpr ⟨x, mem_powerset.mp hs hx, rfl⟩
+    exact this
+
+lemma mlEval_reindexML {ι : Type} [DecidableEq ι] {n d : ℕ}
+    (e : ι ≃ Fin n) (p : MLPoly ι d) (V : Finset ι) :
+    mlEval (reindexML e p) (V.map e.toEmbedding) = mlEval p V := by
+  unfold mlEval reindexML
+  rw [powerset_map_equiv e V, sum_map]
+  refine sum_congr rfl ?_
+  intro s _
+  have : (s.map e.toEmbedding).map e.symm.toEmbedding = s := by
+    rw [map_eq_image_equiv, map_eq_image_emb]
+    exact image_image_symm e s
+  simp [this]
+
+lemma coeff_eq_zero_of_reindex {ι : Type} [DecidableEq ι] {n d : ℕ}
+    (e : ι ≃ Fin n) (p : MLPoly ι d)
+    (h : ∀ t, (reindexML e p).coeff t = 0) :
+    ∀ s, p.coeff s = 0 := by
+  intro s
+  have := h (s.map e.toEmbedding)
+  simpa [reindexML, map_map] using this
+
+/-! ### The interpolation theorem on `Fin n` -/
+
+lemma degree_zero_interpolation {n ρ j : ℕ}
+    (hcard : n = 25 - 2 * j) (hj : j = 6)
+    (hρ : ρ = 0 ∨ ρ = 1)
+    (p : MLPoly (Fin n) 0)
+    (hvan : ∀ V : Finset (Fin n), (V.card + j) % 4 = ρ % 4 → mlEval p V = 0) :
+    ∀ s, p.coeff s = 0 := by
+  have hn : n = 13 := by omega
+  subst hn
+  subst hj
+  -- A weight whose shift lands on the progression.
+  let w : ℕ := if ρ = 0 then 2 else 3
+  have hw : w ≤ 13 := by
+    rcases hρ with rfl | rfl <;> decide
+  obtain ⟨V, hV⟩ := exists_finset_card (ι := Fin 13) (k := w) (by simpa using hw)
+  have hprog : (V.card + 6) % 4 = ρ % 4 := by
+    rw [hV]
+    rcases hρ with rfl | rfl <;> decide
+  have hzero : mlEval p V = 0 := hvan V hprog
+  have hconst : mlEval p V = p.coeff ∅ := by
+    unfold mlEval
+    have : ∀ s ∈ V.powerset, p.coeff s = if s = ∅ then p.coeff ∅ else 0 := by
+      intro s _
+      by_cases hs : s = ∅
+      · simp [hs]
+      · have : 0 < s.card := card_pos.mpr (ne_empty_iff_nonempty.mp hs)
+        simp [hs, p.deg_le s this]
+    rw [sum_congr rfl this, sum_ite_eq']
+    simp
+  have hempty : p.coeff ∅ = 0 := by
+    rw [← hconst, hzero]
+  intro s
+  by_cases hs : s = ∅
+  · simp [hs, hempty]
+  · have : 0 < s.card := card_pos.mpr (ne_empty_iff_nonempty.mp hs)
+    exact p.deg_le s this
+
+/-- The finite identity used to read a Pascal row as a dot product. -/
+lemma dotZ3_range_eq {ι : Type} [Fintype ι] [DecidableEq ι] {d : ℕ}
+    (m w : ℕ) (p : MLPoly ι d) (hd : d ≤ Fintype.card ι) :
+    dotZ3 ((List.range (m + 1)).map fun i => (w.choose i : ZMod 3))
+        ((List.range (m + 1)).map fun k => symCoeff p hd k) =
+      ∑ k ∈ range (m + 1),
+        (w.choose k : ZMod 3) * symCoeff p hd k := by
+  induction m with
+  | zero =>
+    simp [dotZ3]
+  | succ m ih =>
+    have hrow :
+        (List.range (m + 2)).map (fun i => (w.choose i : ZMod 3)) =
+          ((List.range (m + 1)).map fun i => (w.choose i : ZMod 3)) ++
+            [(w.choose (m + 1) : ZMod 3)] := by
+      simp [List.range_succ]
+    have hcol :
+        (List.range (m + 2)).map (fun k => symCoeff p hd k) =
+          ((List.range (m + 1)).map fun k => symCoeff p hd k) ++
+            [symCoeff p hd (m + 1)] := by
+      simp [List.range_succ]
+    rw [hrow, hcol]
+    unfold dotZ3
+    rw [List.zip_append]
+    · rw [List.foldl_append]
+      -- The fold over the prefix is the previous dot product.
+      have hpref :
+          List.foldl (fun acc p => acc + p.1 * p.2) 0
+              (((List.range (m + 1)).map fun i => (w.choose i : ZMod 3)).zip
+                ((List.range (m + 1)).map fun k => symCoeff p hd k)) =
+            dotZ3 ((List.range (m + 1)).map fun i => (w.choose i : ZMod 3))
+              ((List.range (m + 1)).map fun k => symCoeff p hd k) :=
+        rfl
+      rw [hpref, ih, sum_range_succ]
+      simp [sum_range_succ]
+    · simp
+
+lemma interpolation_fin :
+    ∀ d, d ≤ 6 →
+      ∀ ρ, ρ = 0 ∨ ρ = 1 →
+        ∀ p : MLPoly (Fin (2 * d + 13)) d,
+          (∀ V : Finset (Fin (2 * d + 13)),
+              (V.card + (6 - d)) % 4 = ρ % 4 → mlEval p V = 0) →
+          ∀ s, p.coeff s = 0 := by
+  intro d
+  induction d with
+  | zero =>
+    intro _ ρ hρ p hvan
+    exact degree_zero_interpolation (n := 13) (ρ := ρ) (j := 6)
+      (by decide) rfl hρ p (by
+        intro V hV
+        exact hvan V (by simpa using hV))
+  | succ d ih =>
+    intro hd ρ hρ p hvan
+    have hd6 : d ≤ 6 := Nat.le_of_succ_le hd
+    have hcard2 : 2 ≤ 2 * (d + 1) + 13 := by omega
+    obtain ⟨i, j, hij⟩ := exists_two_distinct (ι := Fin (2 * (d + 1) + 13))
+      (by simp)
+    -- Every swap difference vanishes, by the inductive hypothesis.
+    have hswap : ∀ a b : Fin (2 * (d + 1) + 13), a ≠ b →
+        ∀ s : Finset (Fin (2 * (d + 1) + 13)), a ∉ s → b ∉ s →
+          p.coeff (insert a s) = p.coeff (insert b s) := by
+      intro a b hab s ha hb
+      -- Transport the swap difference to `Fin (2*d+13)`.
+      have hrest : Fintype.card (Rest a b) = 2 * d + 13 := by
+        rw [card_rest hab]
+        omega
+      let e : Rest a b ≃ Fin (2 * d + 13) :=
+        Fintype.equivFinOfCardEq hrest
+      let q : MLPoly (Rest a b) d := swapDiffPoly (n := 2 * (d + 1) + 13) p a b
+      have hqvan :
+          ∀ U : Finset (Rest a b),
+            (U.card + (6 - d)) % 4 = ρ % 4 → mlEval q U = 0 := by
+        intro U hU
+        have hshift : (U.card + 1 + (6 - (d + 1))) % 4 = ρ % 4 := by
+          have : 6 - d = (6 - (d + 1)) + 1 := by omega
+          -- `(U.card + 1) + (5 - d) = U.card + (6 - d)`
+          have hj : 6 - (d + 1) = 5 - d := by omega
+          have : U.card + 1 + (6 - (d + 1)) = U.card + (6 - d) := by omega
+          rw [this, hU]
+        have hcards := card_insert_liftRest (U := U) hab
+        have h1 :
+            mlEval p (insert a (liftRest U)) = 0 := by
+          apply hvan
+          rw [hcards.1]
+          have : U.card + 1 + (6 - (d + 1)) = U.card + (6 - d) := by omega
+          rwa [this]
+        have h2 :
+            mlEval p (insert b (liftRest U)) = 0 := by
+          apply hvan
+          rw [hcards.2]
+          have : U.card + 1 + (6 - (d + 1)) = U.card + (6 - d) := by omega
+          rwa [this]
+        rw [mlEval_swapDiff p hab, h1, h2, sub_zero]
+      let qFin : MLPoly (Fin (2 * d + 13)) d := reindexML e q
+      have hqFin_van :
+          ∀ V : Finset (Fin (2 * d + 13)),
+            (V.card + (6 - d)) % 4 = ρ % 4 → mlEval qFin V = 0 := by
+        intro V hV
+        let U : Finset (Rest a b) := V.map e.symm.toEmbedding
+        have hUcard : U.card = V.card := card_map _
+        have : mlEval qFin V = mlEval q U := by
+          have := mlEval_reindexML e q U
+          -- `U.map e = V`
+          have hmap : U.map e.toEmbedding = V := by
+            ext x
+            simp [U, map_map]
+          rw [← hmap]
+          exact this
+        rw [this]
+        exact hqvan U (by rw [hUcard]; exact hV)
+      have hq0 : ∀ t, qFin.coeff t = 0 :=
+        ih hd6 ρ hρ qFin hqFin_van
+      have hqcoeff : ∀ t, q.coeff t = 0 :=
+        coeff_eq_zero_of_reindex e q hq0
+      -- Recover the swap equality on the lifted set `s`.
+      have hsrest : ∃ t : Finset (Rest a b), liftRest t = s := by
+        refine ⟨s.preimage Subtype.val (Subtype.val_injective.injOn), ?_⟩
+        ext x
+        constructor
+        · intro hx
+          obtain ⟨y, hy, rfl⟩ := mem_image.mp hx
+          exact mem_preimage.mp hy
+        · intro hx
+          have hx' : x ≠ a ∧ x ≠ b := ⟨fun h => ha (h ▸ hx), fun h => hb (h ▸ hx)⟩
+          refine mem_image.mpr ⟨⟨x, hx'⟩, ?_, rfl⟩
+          exact mem_preimage.mpr hx
+      obtain ⟨t, ht⟩ := hsrest
+      have := hqcoeff t
+      simp only [q, swapDiffPoly] at this
+      rw [ht] at this
+      exact sub_eq_zero.mp this
+    have hsym : ∀ s t : Finset (Fin (2 * (d + 1) + 13)),
+        s.card = t.card → p.coeff s = p.coeff t :=
+      fun s t hst => coeff_eq_of_card_eq_of_swap p hswap hst
+    -- Symmetric coefficients are killed by the Pascal minor.
+    have hdcard : d + 1 ≤ Fintype.card (Fin (2 * (d + 1) + 13)) := by
+      simp [Fintype.card_fin]
+      omega
+    let cList : List (ZMod 3) :=
+      (List.range (d + 2)).map fun k => symCoeff p hdcard k
+    have hcLen : cList.length = 7 - (6 - (d + 1)) := by
+      simp [cList]
+      omega
+    have hdepth : 6 - (d + 1) ≤ 6 := by omega
+    have hρmem : ρ ∈ ([0, 1] : List ℕ) := by
+      rcases hρ with rfl | rfl <;> simp
+    have hminor :
+        minorAnnihilates ρ (6 - (d + 1)) cList = true := by
+      -- Each minor row is the evaluation on a progression weight.
+      unfold minorAnnihilates
+      rw [List.all_eq_true]
+      intro row hrow
+      -- Identify the weight that produced this row.
+      have hrows : row ∈ pascalMinor ρ (6 - (d + 1)) := hrow
+      -- Use the definition of `pascalMinor` / `pascalRows`.
+      simp only [pascalMinor, pascalRows] at hrows
+      obtain ⟨w, hw, hrow_eq0⟩ := List.mem_map.mp (List.mem_of_mem_take hrows)
+      have hwmem := List.mem_filter.mp hw
+      have hwrange : w ≤ 2 * (d + 1) + 13 := by
+        have := List.mem_range.mp hwmem.1
+        omega
+      obtain ⟨V, hV⟩ :=
+        exists_finset_card (ι := Fin (2 * (d + 1) + 13)) (k := w)
+          (by simpa [Fintype.card_fin] using hwrange)
+      have hprog : (V.card + (6 - (d + 1))) % 4 = ρ % 4 := by
+        rw [hV]
+        have hwρ : (w + (6 - (d + 1))) % 4 = ρ := by
+          simpa using hwmem.2
+        have hρ4 : ρ % 4 = ρ := by
+          rcases hρ with rfl | rfl <;> decide
+        rw [hwρ, hρ4]
+      have heval : mlEval p V = 0 := hvan V hprog
+      have hsymEval := mlEval_symmetric p hsym hdcard V
+      rw [hsymEval, hV] at heval
+      -- The dot product equals the symmetric evaluation.
+      have hdot :
+          dotZ3
+              ((List.range (d + 2)).map fun i => (w.choose i : ZMod 3))
+              cList = 0 := by
+        -- Expand both sides.
+        have hsum :
+            ∑ k ∈ range (d + 2),
+                symCoeff p hdcard k * (w.choose k : ZMod 3) = 0 := heval
+        -- Convert the list fold to the finset sum.
+        have hfold :
+            dotZ3
+                ((List.range (d + 2)).map fun i => (w.choose i : ZMod 3))
+                cList =
+              ∑ k ∈ range (d + 2),
+                (w.choose k : ZMod 3) * symCoeff p hdcard k := by
+          simpa [cList] using dotZ3_range_eq (d + 1) w p hdcard
+        rw [hfold]
+        convert hsum using 1
+        refine sum_congr rfl ?_
+        intro k _
+        ring
+      have hcols : 6 - (6 - (d + 1)) + 1 = d + 2 := by omega
+      rw [← hrow_eq0, hcols]
+      simp [hdot]
+    have hmemc : cList ∈ allVecsZ3 (7 - (6 - (d + 1))) :=
+      mem_allVecsZ3 hcLen
+    have hzeroList : vecIsZero cList = true :=
+      pascalMinor_only_zero ρ hρmem (6 - (d + 1))
+        (List.mem_range.mpr (by omega)) cList hmemc hminor
+    have hc0 : ∀ k, k ≤ d + 1 → symCoeff p hdcard k = 0 := by
+      intro k hk
+      have : symCoeff p hdcard k ∈ cList := by
+        simp only [cList, List.mem_map, List.mem_range]
+        exact ⟨k, by omega, rfl⟩
+      exact eq_zero_of_vecIsZero hzeroList _ this
+    intro s
+    have hs : s.card ≤ d + 1 ∨ d + 1 < s.card := le_or_gt s.card (d + 1)
+    rcases hs with hs | hs
+    · have := coeff_eq_symCoeff p hsym hdcard s
+      rw [this]
+      exact hc0 s.card hs
+    · exact p.deg_le s hs
+
+end Deg3LocalRigidity
+end Mod6Statements
+
+
+
+
+

@@ -54,6 +54,7 @@ import Mod6WeakOR.QuarticFifth
 import Mod6WeakOR.PinnedWitt
 import Mod6WeakOR.PolarRankTwoComplete
 import Mod6WeakOR.PolarPlane
+import Mod6WeakOR.E123N28
 import Mod6WeakOR.GluedCover
 import Mod6WeakOR.FourParity
 import Mod6WeakOR.PolarRankSix
@@ -1139,3 +1140,7 @@ rank-1 bound `N ≤ 8`. -/
 #print axioms Mod6Statements.Design.PolarPlane.rank_four_origin
 #print axioms Mod6Statements.Design.PolarPlane.certificate28
 #print axioms Mod6Statements.Design.PolarPlane.rank_four_weakOR
+#print axioms Mod6Statements.e1e2e3_separator_degree_ge_seven
+#print axioms Mod6Statements.e1e2e3_originDegree_ge_seven
+#print axioms Mod6Statements.e1e2e3_originDegree_gt_six
+#print axioms Mod6Statements.e1e2e3_certificate28

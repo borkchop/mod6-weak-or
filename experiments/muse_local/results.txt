@@ -1,0 +1,59 @@
+controls: 33 full histograms, 3 symbolic expansions, 3 negative checks passed
+M=12 N=13 s=51 r=38 width=2 rank=13 bad=0 dual_terms=47
+brute matched 8192 messages, SAT=UNSAT
+M=24 N=25 s=225 r=200 width=2 rank=25 bad=0 dual_terms=221
+brute matched 33554432 messages, SAT=UNSAT
+probe M=12 N=13 r=12 circulant bad=1256 A12=1256
+probe M=12 N=13 r=12 quasi bad=1278 A12=1278
+probe M=12 N=13 r=12 blocks bad=1326 A12=1326
+probe M=12 N=13 r=12 bridges bad=1279 A12=1279
+probe M=12 N=13 r=12 anneal cuts=102 bad=931 A12=931
+probe M=24 N=25 r=16 circulant bad=2297099 A24=2297099
+probe M=24 N=25 r=16 quasi bad=2293643 A24=2293643
+probe M=24 N=25 r=16 blocks bad=2287726 A24=2287726
+probe M=24 N=25 r=16 bridges bad=2349463 A24=2349463
+probe M=24 N=25 r=16 anneal cuts=57 bad=2423305 A24=2423305
+M=24 N=37 w=4 mult=(3, 1, 1, 0) s=8547 r=8510 rank=37 bad=0 SAT=UNSAT
+probe M=24 N=37 r=20 circulant bad=7098465227 A24=7098292186
+probe M=24 N=37 r=20 quasi bad=7195332830 A24=7195332806
+probe M=24 N=37 r=20 blocks bad=7076001323 A24=7075817371
+probe M=24 N=37 r=20 bridges bad=6940763706 A24=6940744170
+probe M=24 N=37 r=20 anneal cuts=57 bad=7155744373 A24=7155725834
+M=24 N=49 w=4 mult=(3, 1, 1, 0) s=19747 r=19698 rank=49 bad=0 SAT=UNSAT
+probe M=24 N=49 r=22 circulant bad=1994733696561 A24=1306491899118
+probe M=24 N=49 r=22 quasi bad=1884286662547 A24=1259236844074
+probe M=24 N=49 r=22 blocks bad=2017469376888 A24=1317905759490
+probe M=24 N=49 r=22 bridges bad=2026674794922 A24=1453198603490
+probe M=24 N=49 r=22 anneal cuts=13 bad=2572449787443 A24=1817642015050
+M=24 N=65 w=4 no symmetric solution in 331776 tuples
+probe M=24 N=65 r=28 circulant bad=2918551744275161369 A24=128363920171117
+probe M=24 N=65 r=28 quasi bad=2897497064291375754 A24=61174466862588
+probe M=24 N=65 r=28 blocks bad=2921051242307109669 A24=135163471147584
+probe M=24 N=65 r=28 bridges bad=2936598958856305733 A24=170413434012692
+probe M=24 N=65 r=28 anneal cuts=74 bad=2740699513074852650 A24=310164969822588
+M=12 N=27 w=3 mult=(0, 1, 1) s=3276 r=3249 rank=27 bad=0 SAT=UNSAT
+M=12 N=28 w=3 no symmetric solution in 1728 tuples
+M=24 N=55 w=3 mult=(0, 1, 1) s=27720 r=27665 rank=55 bad=0 SAT=UNSAT
+M=24 N=56 w=3 no symmetric solution in 13824 tuples
+M=24 N=63 w=4 mult=(4, 1, 1, 1) s=637581 r=637518 rank=63 bad=0 SAT=UNSAT
+M=24 N=64 w=4 no symmetric solution in 331776 tuples
+M=24 N=71 width-five actual degrees 7 and 8
+M=24 N=71 w=5 mult=(3, 1, 1, 1, 1) s=14051397 r=14051326 rank=71 bad=0 SAT=UNSAT
+M=24 N=72 w=5 no symmetric solution in 7962624 tuples
+M=48 N=127 w=4 mult=(4, 1, 1, 1) s=10676509 r=10676382 rank=127 bad=0 SAT=UNSAT
+M=48 N=128 w=4 no symmetric solution in 5308416 tuples
+M=24 N=65 width-five actual degrees 7 and 8
+M=24 N=65 w=5 mult=(1, 1, 1, 1, 1) s=8982753 r=8982688 rank=65 bad=0 SAT=UNSAT
+M=48 N=65 w=4 mult=(38, 0, 1, 0) s=46150 r=46085 rank=65 bad=0 SAT=UNSAT
+N=64 two-block excluded all 32 splits
+N=65 two-block excluded all 32 splits
+paired cap at length 51: {6: 22792, 18: 96664, 30: 108112, 42: 41584} < 131072
+five-equation discrepancy tails passed
+binary and ternary slice interpolation passed
+N=64 s=637584 closest symmetric defect A192=1
+N=64 forced ternary agreement for repairs on 29 bits, layers 8..12
+N=65 s=766805 closest symmetric defect A125376=65
+N=65 forced ternary agreement for repairs on 15 bits, layers 0..4
+N=65 r=25 order-five quasi-cyclic A24=182722252824980
+N=65 r=65 full double circulant prefix=16 weight=24
+N=64 three-block excluded 341 splits, joined and zero-cell passes: 185732480 36938976

@@ -1,0 +1,905 @@
+[
+  {
+    "name": "elliptic_r4",
+    "true_o": 4,
+    "depth0_kind": "coord_cube",
+    "depth0_strength": 3,
+    "n_active": 136,
+    "slices": [
+      {
+        "a": 192,
+        "wt": 2,
+        "o_Da": 7,
+        "slice_kind": "linear_flat",
+        "slice_strength": 8,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 160,
+        "wt": 2,
+        "o_Da": 7,
+        "slice_kind": "linear_flat",
+        "slice_strength": 8,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 144,
+        "wt": 2,
+        "o_Da": 7,
+        "slice_kind": "linear_flat",
+        "slice_strength": 8,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 136,
+        "wt": 2,
+        "o_Da": 7,
+        "slice_kind": "linear_flat",
+        "slice_strength": 8,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 132,
+        "wt": 2,
+        "o_Da": 7,
+        "slice_kind": "linear_flat",
+        "slice_strength": 8,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 130,
+        "wt": 2,
+        "o_Da": 7,
+        "slice_kind": "linear_flat",
+        "slice_strength": 8,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 129,
+        "wt": 2,
+        "o_Da": 7,
+        "slice_kind": "linear_flat",
+        "slice_strength": 8,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 96,
+        "wt": 2,
+        "o_Da": 7,
+        "slice_kind": "linear_flat",
+        "slice_strength": 8,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      }
+    ],
+    "best_k": 2,
+    "claimed_o_lower": 3,
+    "best_support": 8,
+    "best_how": "flat0",
+    "matches_true": false,
+    "overclaims": false,
+    "false_kill_bbr": false
+  },
+  {
+    "name": "dickson_r4",
+    "true_o": 4,
+    "depth0_kind": "coord_cube",
+    "depth0_strength": 4,
+    "n_active": 120,
+    "slices": [
+      {
+        "a": 192,
+        "wt": 2,
+        "o_Da": 7,
+        "slice_kind": "linear_flat",
+        "slice_strength": 8,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 48,
+        "wt": 2,
+        "o_Da": 7,
+        "slice_kind": "linear_flat",
+        "slice_strength": 8,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 12,
+        "wt": 2,
+        "o_Da": 7,
+        "slice_kind": "linear_flat",
+        "slice_strength": 8,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 3,
+        "wt": 2,
+        "o_Da": 7,
+        "slice_kind": "linear_flat",
+        "slice_strength": 8,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 210,
+        "wt": 4,
+        "o_Da": 6,
+        "slice_kind": "linear_flat",
+        "slice_strength": 8,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 141,
+        "wt": 4,
+        "o_Da": 6,
+        "slice_kind": "linear_flat",
+        "slice_strength": 8,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 58,
+        "wt": 4,
+        "o_Da": 6,
+        "slice_kind": "linear_flat",
+        "slice_strength": 8,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 196,
+        "wt": 3,
+        "o_Da": 6,
+        "slice_kind": "linear_flat",
+        "slice_strength": 2,
+        "folded": true,
+        "folded_supp": 6,
+        "folded_origin": 1
+      }
+    ],
+    "best_k": 3,
+    "claimed_o_lower": 4,
+    "best_support": 16,
+    "best_how": "flat0",
+    "matches_true": true,
+    "overclaims": false,
+    "false_kill_bbr": false
+  },
+  {
+    "name": "e123_N8",
+    "true_o": 2,
+    "depth0_kind": "linear_flat",
+    "depth0_strength": 5,
+    "n_active": 184,
+    "slices": [
+      {
+        "a": 128,
+        "wt": 1,
+        "o_Da": 5,
+        "slice_kind": "linear_flat",
+        "slice_strength": 6,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 64,
+        "wt": 1,
+        "o_Da": 5,
+        "slice_kind": "linear_flat",
+        "slice_strength": 6,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 32,
+        "wt": 1,
+        "o_Da": 5,
+        "slice_kind": "linear_flat",
+        "slice_strength": 6,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 16,
+        "wt": 1,
+        "o_Da": 5,
+        "slice_kind": "linear_flat",
+        "slice_strength": 6,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 8,
+        "wt": 1,
+        "o_Da": 5,
+        "slice_kind": "linear_flat",
+        "slice_strength": 6,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 4,
+        "wt": 1,
+        "o_Da": 5,
+        "slice_kind": "linear_flat",
+        "slice_strength": 6,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 2,
+        "wt": 1,
+        "o_Da": 5,
+        "slice_kind": "linear_flat",
+        "slice_strength": 6,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 1,
+        "wt": 1,
+        "o_Da": 5,
+        "slice_kind": "linear_flat",
+        "slice_strength": 6,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      }
+    ],
+    "best_k": 0,
+    "claimed_o_lower": 1,
+    "best_support": 2,
+    "best_how": "flat0",
+    "matches_true": false,
+    "overclaims": false,
+    "false_kill_bbr": false,
+    "bbr_linear_partner_gate": true
+  },
+  {
+    "name": "e123_N10",
+    "true_o": 2,
+    "depth0_kind": "linear_flat",
+    "depth0_strength": 1,
+    "n_active": 768,
+    "slices": [
+      {
+        "a": 757,
+        "wt": 7,
+        "o_Da": 5,
+        "slice_kind": "linear_flat",
+        "slice_strength": 1,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 884,
+        "wt": 6,
+        "o_Da": 5,
+        "slice_kind": "linear_flat",
+        "slice_strength": 9,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 489,
+        "wt": 6,
+        "o_Da": 5,
+        "slice_kind": "linear_flat",
+        "slice_strength": 9,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 902,
+        "wt": 5,
+        "o_Da": 5,
+        "slice_kind": "linear_flat",
+        "slice_strength": 3,
+        "folded": true,
+        "folded_supp": 11,
+        "folded_origin": 1
+      },
+      {
+        "a": 566,
+        "wt": 5,
+        "o_Da": 5,
+        "slice_kind": "linear_flat",
+        "slice_strength": 1,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 213,
+        "wt": 5,
+        "o_Da": 5,
+        "slice_kind": "linear_flat",
+        "slice_strength": 1,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 280,
+        "wt": 3,
+        "o_Da": 5,
+        "slice_kind": "linear_flat",
+        "slice_strength": 1,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 48,
+        "wt": 2,
+        "o_Da": 5,
+        "slice_kind": "linear_flat",
+        "slice_strength": 9,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      }
+    ],
+    "best_k": 0,
+    "claimed_o_lower": 1,
+    "best_support": 2,
+    "best_how": "flat0",
+    "matches_true": false,
+    "overclaims": false,
+    "false_kill_bbr": false,
+    "bbr_linear_partner_gate": true
+  },
+  {
+    "name": "e123_N12",
+    "true_o": 3,
+    "depth0_kind": "linear_flat",
+    "depth0_strength": 6,
+    "n_active": 3104,
+    "slices": [
+      {
+        "a": 3762,
+        "wt": 7,
+        "o_Da": 6,
+        "slice_kind": "linear_flat",
+        "slice_strength": 7,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 2111,
+        "wt": 7,
+        "o_Da": 6,
+        "slice_kind": "linear_flat",
+        "slice_strength": 7,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 3665,
+        "wt": 6,
+        "o_Da": 6,
+        "slice_kind": "linear_flat",
+        "slice_strength": 11,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 2165,
+        "wt": 6,
+        "o_Da": 6,
+        "slice_kind": "linear_flat",
+        "slice_strength": 11,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 591,
+        "wt": 6,
+        "o_Da": 6,
+        "slice_kind": "linear_flat",
+        "slice_strength": 11,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 2162,
+        "wt": 5,
+        "o_Da": 6,
+        "slice_kind": "linear_flat",
+        "slice_strength": 7,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      }
+    ],
+    "best_k": 0,
+    "claimed_o_lower": 1,
+    "best_support": 2,
+    "best_how": "flat0",
+    "matches_true": false,
+    "overclaims": false,
+    "false_kill_bbr": false
+  },
+  {
+    "name": "bbr_mod8_N8",
+    "true_o": 1,
+    "depth0_kind": "linear_flat",
+    "depth0_strength": 2,
+    "n_active": 254,
+    "slices": [
+      {
+        "a": 245,
+        "wt": 6,
+        "o_Da": 2,
+        "slice_kind": "linear_flat",
+        "slice_strength": 3,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 230,
+        "wt": 5,
+        "o_Da": 2,
+        "slice_kind": "linear_flat",
+        "slice_strength": 3,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 118,
+        "wt": 5,
+        "o_Da": 2,
+        "slice_kind": "linear_flat",
+        "slice_strength": 3,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 197,
+        "wt": 4,
+        "o_Da": 2,
+        "slice_kind": "linear_flat",
+        "slice_strength": 3,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 99,
+        "wt": 4,
+        "o_Da": 2,
+        "slice_kind": "linear_flat",
+        "slice_strength": 3,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 193,
+        "wt": 3,
+        "o_Da": 2,
+        "slice_kind": "linear_flat",
+        "slice_strength": 3,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 56,
+        "wt": 3,
+        "o_Da": 2,
+        "slice_kind": "linear_flat",
+        "slice_strength": 3,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 66,
+        "wt": 2,
+        "o_Da": 2,
+        "slice_kind": "linear_flat",
+        "slice_strength": 3,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      }
+    ],
+    "best_k": 0,
+    "claimed_o_lower": 1,
+    "best_support": 2,
+    "best_how": "flat0",
+    "matches_true": true,
+    "overclaims": false,
+    "false_kill_bbr": false
+  },
+  {
+    "name": "bbr_mod8_N12",
+    "true_o": 1,
+    "depth0_kind": "linear_flat",
+    "depth0_strength": 1,
+    "n_active": 3600,
+    "slices": [
+      {
+        "a": 2449,
+        "wt": 5,
+        "o_Da": 4,
+        "slice_kind": "linear_flat",
+        "slice_strength": 2,
+        "folded": true,
+        "folded_supp": 3,
+        "folded_origin": 2
+      },
+      {
+        "a": 484,
+        "wt": 5,
+        "o_Da": 4,
+        "slice_kind": "linear_flat",
+        "slice_strength": 2,
+        "folded": true,
+        "folded_supp": 3,
+        "folded_origin": 2
+      },
+      {
+        "a": 10,
+        "wt": 2,
+        "o_Da": 4,
+        "slice_kind": "linear_flat",
+        "slice_strength": 1,
+        "folded": true,
+        "folded_supp": 0,
+        "folded_origin": 0
+      },
+      {
+        "a": 9,
+        "wt": 2,
+        "o_Da": 4,
+        "slice_kind": "linear_flat",
+        "slice_strength": 1,
+        "folded": true,
+        "folded_supp": 0,
+        "folded_origin": 0
+      },
+      {
+        "a": 6,
+        "wt": 2,
+        "o_Da": 4,
+        "slice_kind": "linear_flat",
+        "slice_strength": 1,
+        "folded": true,
+        "folded_supp": 0,
+        "folded_origin": 0
+      },
+      {
+        "a": 5,
+        "wt": 2,
+        "o_Da": 4,
+        "slice_kind": "linear_flat",
+        "slice_strength": 1,
+        "folded": true,
+        "folded_supp": 0,
+        "folded_origin": 0
+      }
+    ],
+    "best_k": 0,
+    "claimed_o_lower": 1,
+    "best_support": 2,
+    "best_how": "flat0",
+    "matches_true": true,
+    "overclaims": false,
+    "false_kill_bbr": false
+  },
+  {
+    "name": "rand_cubic_N8_s0",
+    "true_o": 4,
+    "depth0_kind": "linear_flat",
+    "depth0_strength": 1,
+    "n_active": 120,
+    "slices": [
+      {
+        "a": 234,
+        "wt": 5,
+        "o_Da": 5,
+        "slice_kind": "linear_flat",
+        "slice_strength": 1,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 204,
+        "wt": 4,
+        "o_Da": 5,
+        "slice_kind": "linear_flat",
+        "slice_strength": 2,
+        "folded": true,
+        "folded_supp": 7,
+        "folded_origin": 1
+      },
+      {
+        "a": 35,
+        "wt": 3,
+        "o_Da": 5,
+        "slice_kind": "linear_flat",
+        "slice_strength": 1,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 129,
+        "wt": 2,
+        "o_Da": 5,
+        "slice_kind": "linear_flat",
+        "slice_strength": 1,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 72,
+        "wt": 2,
+        "o_Da": 5,
+        "slice_kind": "linear_flat",
+        "slice_strength": 1,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 40,
+        "wt": 2,
+        "o_Da": 5,
+        "slice_kind": "linear_flat",
+        "slice_strength": 6,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 36,
+        "wt": 2,
+        "o_Da": 5,
+        "slice_kind": "linear_flat",
+        "slice_strength": 1,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 24,
+        "wt": 2,
+        "o_Da": 5,
+        "slice_kind": "linear_flat",
+        "slice_strength": 1,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      }
+    ],
+    "best_k": 0,
+    "claimed_o_lower": 1,
+    "best_support": 2,
+    "best_how": "flat0",
+    "matches_true": false,
+    "overclaims": false,
+    "false_kill_bbr": false
+  },
+  {
+    "name": "rand_cubic_N12_s0",
+    "true_o": 6,
+    "depth0_kind": "linear_flat",
+    "depth0_strength": 1,
+    "n_active": 2072,
+    "slices": [
+      {
+        "a": 3209,
+        "wt": 5,
+        "o_Da": 7,
+        "slice_kind": "linear_flat",
+        "slice_strength": 1,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 24,
+        "wt": 2,
+        "o_Da": 7,
+        "slice_kind": "linear_flat",
+        "slice_strength": 1,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 1024,
+        "wt": 1,
+        "o_Da": 7,
+        "slice_kind": "linear_flat",
+        "slice_strength": 1,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 512,
+        "wt": 1,
+        "o_Da": 7,
+        "slice_kind": "linear_flat",
+        "slice_strength": 1,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 128,
+        "wt": 1,
+        "o_Da": 7,
+        "slice_kind": "linear_flat",
+        "slice_strength": 1,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      },
+      {
+        "a": 16,
+        "wt": 1,
+        "o_Da": 7,
+        "slice_kind": "linear_flat",
+        "slice_strength": 1,
+        "folded": true,
+        "folded_supp": 2,
+        "folded_origin": 1
+      }
+    ],
+    "best_k": 0,
+    "claimed_o_lower": 1,
+    "best_support": 2,
+    "best_how": "flat0",
+    "matches_true": false,
+    "overclaims": false,
+    "false_kill_bbr": false
+  },
+  {
+    "name": "even_N8",
+    "true_o": 4,
+    "depth0_kind": "linear_flat",
+    "depth0_strength": 8,
+    "n_active": 128,
+    "slices": [
+      {
+        "a": 127,
+        "wt": 7,
+        "o_Da": 8,
+        "slice_kind": "coord_cube",
+        "slice_strength": 8,
+        "folded": true,
+        "folded_supp": 0,
+        "folded_origin": 0
+      },
+      {
+        "a": 211,
+        "wt": 5,
+        "o_Da": 8,
+        "slice_kind": "coord_cube",
+        "slice_strength": 8,
+        "folded": true,
+        "folded_supp": 0,
+        "folded_origin": 0
+      },
+      {
+        "a": 157,
+        "wt": 5,
+        "o_Da": 8,
+        "slice_kind": "coord_cube",
+        "slice_strength": 8,
+        "folded": true,
+        "folded_supp": 0,
+        "folded_origin": 0
+      },
+      {
+        "a": 91,
+        "wt": 5,
+        "o_Da": 8,
+        "slice_kind": "coord_cube",
+        "slice_strength": 8,
+        "folded": true,
+        "folded_supp": 0,
+        "folded_origin": 0
+      },
+      {
+        "a": 168,
+        "wt": 3,
+        "o_Da": 8,
+        "slice_kind": "coord_cube",
+        "slice_strength": 8,
+        "folded": true,
+        "folded_supp": 0,
+        "folded_origin": 0
+      },
+      {
+        "a": 100,
+        "wt": 3,
+        "o_Da": 8,
+        "slice_kind": "coord_cube",
+        "slice_strength": 8,
+        "folded": true,
+        "folded_supp": 0,
+        "folded_origin": 0
+      },
+      {
+        "a": 49,
+        "wt": 3,
+        "o_Da": 8,
+        "slice_kind": "coord_cube",
+        "slice_strength": 8,
+        "folded": true,
+        "folded_supp": 0,
+        "folded_origin": 0
+      },
+      {
+        "a": 44,
+        "wt": 3,
+        "o_Da": 8,
+        "slice_kind": "coord_cube",
+        "slice_strength": 8,
+        "folded": true,
+        "folded_supp": 0,
+        "folded_origin": 0
+      }
+    ],
+    "best_k": 0,
+    "claimed_o_lower": 1,
+    "best_support": 2,
+    "best_how": "flat0",
+    "matches_true": false,
+    "overclaims": false,
+    "false_kill_bbr": false,
+    "bbr_linear_partner_gate": true
+  }
+]

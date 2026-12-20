@@ -1,0 +1,47 @@
+[
+  {
+    "r": 2,
+    "N": 4,
+    "o": 2,
+    "cube": 1,
+    "support": 6,
+    "certified_k": 1,
+    "beats_cube": true
+  },
+  {
+    "r": 3,
+    "N": 6,
+    "o": 3,
+    "cube": 2,
+    "support": 12,
+    "certified_k": 2,
+    "beats_cube": true
+  },
+  {
+    "r": 4,
+    "N": 8,
+    "o": 4,
+    "cube": 3,
+    "support": 24,
+    "certified_k": 3,
+    "beats_cube": true
+  },
+  {
+    "r": 5,
+    "N": 10,
+    "o": 5,
+    "cube": 4,
+    "support": 48,
+    "certified_k": 4,
+    "beats_cube": true
+  },
+  {
+    "r": 6,
+    "N": 12,
+    "o": 6,
+    "cube": 5,
+    "support": 96,
+    "certified_k": 5,
+    "beats_cube": true
+  }
+]

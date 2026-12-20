@@ -1,0 +1,1904 @@
+{
+  "audit": {
+    "name": "e123_N8",
+    "a": 1,
+    "q_a": 1,
+    "Z_Da": 144,
+    "Z_Da_outside_Zq": 72,
+    "S_a": 72,
+    "intersection_translate": 0,
+    "S_a_subset_Zq": true,
+    "origin_in_S_a": true,
+    "identity_intersection_equals_Sa": false
+  },
+  "instances": [
+    {
+      "name": "elliptic_r4",
+      "N": 8,
+      "true_o": 4,
+      "best_a": 1,
+      "best_Sa_size": 56,
+      "slice_o": 4,
+      "glue_k": 3,
+      "claimed_lower": 4,
+      "overclaim": false,
+      "e123_N14_gate": true,
+      "secs": 0.066,
+      "slices": [
+        {
+          "a": 1,
+          "q_a": 0,
+          "size": 56,
+          "o_Sa": 4,
+          "subset": true,
+          "dual_support": 24,
+          "tamper": true
+        },
+        {
+          "a": 2,
+          "q_a": 0,
+          "size": 56,
+          "o_Sa": 4,
+          "subset": true,
+          "dual_support": 24,
+          "tamper": true
+        },
+        {
+          "a": 4,
+          "q_a": 0,
+          "size": 56,
+          "o_Sa": 4,
+          "subset": true,
+          "dual_support": 24,
+          "tamper": true
+        },
+        {
+          "a": 8,
+          "q_a": 0,
+          "size": 56,
+          "o_Sa": 4,
+          "subset": true,
+          "dual_support": 24,
+          "tamper": true
+        },
+        {
+          "a": 16,
+          "q_a": 0,
+          "size": 56,
+          "o_Sa": 4,
+          "subset": true,
+          "dual_support": 24,
+          "tamper": true
+        },
+        {
+          "a": 32,
+          "q_a": 0,
+          "size": 56,
+          "o_Sa": 4,
+          "subset": true,
+          "dual_support": 24,
+          "tamper": true
+        },
+        {
+          "a": 64,
+          "q_a": 1,
+          "size": 64,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 8,
+          "tamper": true
+        },
+        {
+          "a": 128,
+          "q_a": 1,
+          "size": 64,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 8,
+          "tamper": true
+        },
+        {
+          "a": 3,
+          "q_a": 1,
+          "size": 64,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 8,
+          "tamper": true
+        },
+        {
+          "a": 5,
+          "q_a": 0,
+          "size": 56,
+          "o_Sa": 4,
+          "subset": true,
+          "dual_support": 24,
+          "tamper": true
+        },
+        {
+          "a": 68,
+          "q_a": 1,
+          "size": 64,
+          "o_Sa": 4,
+          "subset": true,
+          "dual_support": 32,
+          "tamper": true
+        },
+        {
+          "a": 42,
+          "q_a": 0,
+          "size": 56,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 8,
+          "tamper": true
+        },
+        {
+          "a": 138,
+          "q_a": 1,
+          "size": 64,
+          "o_Sa": 4,
+          "subset": true,
+          "dual_support": 32,
+          "tamper": true
+        },
+        {
+          "a": 46,
+          "q_a": 1,
+          "size": 64,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 8,
+          "tamper": true
+        },
+        {
+          "a": 116,
+          "q_a": 0,
+          "size": 56,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 12,
+          "tamper": true
+        },
+        {
+          "a": 201,
+          "q_a": 1,
+          "size": 64,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 8,
+          "tamper": true
+        },
+        {
+          "a": 109,
+          "q_a": 0,
+          "size": 56,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 8,
+          "tamper": true
+        },
+        {
+          "a": 205,
+          "q_a": 0,
+          "size": 56,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 16,
+          "tamper": true
+        },
+        {
+          "a": 159,
+          "q_a": 1,
+          "size": 64,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 8,
+          "tamper": true
+        }
+      ]
+    },
+    {
+      "name": "dickson_r4",
+      "N": 8,
+      "true_o": 4,
+      "best_a": 1,
+      "best_Sa_size": 72,
+      "slice_o": 4,
+      "glue_k": 3,
+      "claimed_lower": 4,
+      "overclaim": false,
+      "e123_N14_gate": true,
+      "secs": 0.064,
+      "slices": [
+        {
+          "a": 1,
+          "q_a": 0,
+          "size": 72,
+          "o_Sa": 4,
+          "subset": true,
+          "dual_support": 16,
+          "tamper": true
+        },
+        {
+          "a": 2,
+          "q_a": 0,
+          "size": 72,
+          "o_Sa": 4,
+          "subset": true,
+          "dual_support": 16,
+          "tamper": true
+        },
+        {
+          "a": 4,
+          "q_a": 0,
+          "size": 72,
+          "o_Sa": 4,
+          "subset": true,
+          "dual_support": 16,
+          "tamper": true
+        },
+        {
+          "a": 8,
+          "q_a": 0,
+          "size": 72,
+          "o_Sa": 4,
+          "subset": true,
+          "dual_support": 16,
+          "tamper": true
+        },
+        {
+          "a": 16,
+          "q_a": 0,
+          "size": 72,
+          "o_Sa": 4,
+          "subset": true,
+          "dual_support": 16,
+          "tamper": true
+        },
+        {
+          "a": 32,
+          "q_a": 0,
+          "size": 72,
+          "o_Sa": 4,
+          "subset": true,
+          "dual_support": 16,
+          "tamper": true
+        },
+        {
+          "a": 64,
+          "q_a": 0,
+          "size": 72,
+          "o_Sa": 4,
+          "subset": true,
+          "dual_support": 16,
+          "tamper": true
+        },
+        {
+          "a": 128,
+          "q_a": 0,
+          "size": 72,
+          "o_Sa": 4,
+          "subset": true,
+          "dual_support": 16,
+          "tamper": true
+        },
+        {
+          "a": 3,
+          "q_a": 1,
+          "size": 64,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 8,
+          "tamper": true
+        },
+        {
+          "a": 5,
+          "q_a": 0,
+          "size": 72,
+          "o_Sa": 4,
+          "subset": true,
+          "dual_support": 16,
+          "tamper": true
+        },
+        {
+          "a": 68,
+          "q_a": 0,
+          "size": 72,
+          "o_Sa": 4,
+          "subset": true,
+          "dual_support": 16,
+          "tamper": true
+        },
+        {
+          "a": 42,
+          "q_a": 0,
+          "size": 72,
+          "o_Sa": 4,
+          "subset": true,
+          "dual_support": 16,
+          "tamper": true
+        },
+        {
+          "a": 138,
+          "q_a": 0,
+          "size": 72,
+          "o_Sa": 4,
+          "subset": true,
+          "dual_support": 16,
+          "tamper": true
+        },
+        {
+          "a": 46,
+          "q_a": 1,
+          "size": 64,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 8,
+          "tamper": true
+        },
+        {
+          "a": 116,
+          "q_a": 1,
+          "size": 64,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 8,
+          "tamper": true
+        },
+        {
+          "a": 201,
+          "q_a": 1,
+          "size": 64,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 8,
+          "tamper": true
+        },
+        {
+          "a": 109,
+          "q_a": 1,
+          "size": 64,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 8,
+          "tamper": true
+        },
+        {
+          "a": 205,
+          "q_a": 0,
+          "size": 72,
+          "o_Sa": 4,
+          "subset": true,
+          "dual_support": 16,
+          "tamper": true
+        },
+        {
+          "a": 159,
+          "q_a": 0,
+          "size": 72,
+          "o_Sa": 4,
+          "subset": true,
+          "dual_support": 16,
+          "tamper": true
+        }
+      ]
+    },
+    {
+      "name": "e123_N8",
+      "N": 8,
+      "true_o": 2,
+      "best_a": 1,
+      "best_Sa_size": 72,
+      "slice_o": 2,
+      "glue_k": 1,
+      "claimed_lower": 2,
+      "overclaim": false,
+      "e123_N14_gate": true,
+      "secs": 0.058,
+      "slices": [
+        {
+          "a": 1,
+          "q_a": 1,
+          "size": 72,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 2,
+          "q_a": 1,
+          "size": 72,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 4,
+          "q_a": 1,
+          "size": 72,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 8,
+          "q_a": 1,
+          "size": 72,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 16,
+          "q_a": 1,
+          "size": 72,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 32,
+          "q_a": 1,
+          "size": 72,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 64,
+          "q_a": 1,
+          "size": 72,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 128,
+          "q_a": 1,
+          "size": 72,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 3,
+          "q_a": 1,
+          "size": 32,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 8,
+          "tamper": true
+        },
+        {
+          "a": 5,
+          "q_a": 1,
+          "size": 32,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 8,
+          "tamper": true
+        },
+        {
+          "a": 68,
+          "q_a": 1,
+          "size": 32,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 8,
+          "tamper": true
+        },
+        {
+          "a": 42,
+          "q_a": 1,
+          "size": 72,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 138,
+          "q_a": 1,
+          "size": 72,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 46,
+          "q_a": 0,
+          "size": 40,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 7,
+          "tamper": true
+        },
+        {
+          "a": 116,
+          "q_a": 0,
+          "size": 40,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 4,
+          "tamper": true
+        },
+        {
+          "a": 201,
+          "q_a": 0,
+          "size": 40,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 7,
+          "tamper": true
+        },
+        {
+          "a": 109,
+          "q_a": 1,
+          "size": 72,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 205,
+          "q_a": 1,
+          "size": 72,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 159,
+          "q_a": 1,
+          "size": 32,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 8,
+          "tamper": true
+        }
+      ]
+    },
+    {
+      "name": "e123_N10",
+      "N": 10,
+      "true_o": 2,
+      "best_a": 1,
+      "best_Sa_size": 256,
+      "slice_o": 2,
+      "glue_k": 1,
+      "claimed_lower": 2,
+      "overclaim": false,
+      "e123_N14_gate": true,
+      "secs": 0.077,
+      "slices": [
+        {
+          "a": 1,
+          "q_a": 1,
+          "size": 256,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 2,
+          "q_a": 1,
+          "size": 256,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 4,
+          "q_a": 1,
+          "size": 256,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 8,
+          "q_a": 1,
+          "size": 256,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 16,
+          "q_a": 1,
+          "size": 256,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 32,
+          "q_a": 1,
+          "size": 256,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 64,
+          "q_a": 1,
+          "size": 256,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 128,
+          "q_a": 1,
+          "size": 256,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 256,
+          "q_a": 1,
+          "size": 256,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 512,
+          "q_a": 1,
+          "size": 256,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 164,
+          "q_a": 1,
+          "size": 256,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 106,
+          "q_a": 0,
+          "size": 128,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 7,
+          "tamper": true
+        },
+        {
+          "a": 533,
+          "q_a": 0,
+          "size": 128,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 8,
+          "tamper": true
+        },
+        {
+          "a": 155,
+          "q_a": 1,
+          "size": 256,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 496,
+          "q_a": 1,
+          "size": 256,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 866,
+          "q_a": 1,
+          "size": 256,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 489,
+          "q_a": 1,
+          "size": 128,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 8,
+          "tamper": true
+        },
+        {
+          "a": 915,
+          "q_a": 1,
+          "size": 128,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 7,
+          "tamper": true
+        },
+        {
+          "a": 855,
+          "q_a": 1,
+          "size": 256,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        }
+      ]
+    },
+    {
+      "name": "e123_N12",
+      "N": 12,
+      "true_o": 3,
+      "best_a": 1,
+      "best_Sa_size": 992,
+      "slice_o": 3,
+      "glue_k": 2,
+      "claimed_lower": 3,
+      "overclaim": false,
+      "e123_N14_gate": true,
+      "secs": 0.222,
+      "slices": [
+        {
+          "a": 1,
+          "q_a": 1,
+          "size": 992,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 65,
+          "tamper": true
+        },
+        {
+          "a": 2,
+          "q_a": 1,
+          "size": 992,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 65,
+          "tamper": true
+        },
+        {
+          "a": 4,
+          "q_a": 1,
+          "size": 992,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 65,
+          "tamper": true
+        },
+        {
+          "a": 8,
+          "q_a": 1,
+          "size": 992,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 65,
+          "tamper": true
+        },
+        {
+          "a": 16,
+          "q_a": 1,
+          "size": 992,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 65,
+          "tamper": true
+        },
+        {
+          "a": 32,
+          "q_a": 1,
+          "size": 992,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 65,
+          "tamper": true
+        },
+        {
+          "a": 64,
+          "q_a": 1,
+          "size": 992,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 65,
+          "tamper": true
+        },
+        {
+          "a": 128,
+          "q_a": 1,
+          "size": 992,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 65,
+          "tamper": true
+        },
+        {
+          "a": 1038,
+          "q_a": 0,
+          "size": 480,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 48,
+          "tamper": true
+        },
+        {
+          "a": 872,
+          "q_a": 1,
+          "size": 992,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 65,
+          "tamper": true
+        },
+        {
+          "a": 3364,
+          "q_a": 1,
+          "size": 992,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 65,
+          "tamper": true
+        },
+        {
+          "a": 1992,
+          "q_a": 1,
+          "size": 512,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 62,
+          "tamper": true
+        },
+        {
+          "a": 699,
+          "q_a": 1,
+          "size": 992,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 65,
+          "tamper": true
+        },
+        {
+          "a": 3190,
+          "q_a": 1,
+          "size": 992,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 65,
+          "tamper": true
+        },
+        {
+          "a": 3045,
+          "q_a": 0,
+          "size": 480,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 49,
+          "tamper": true
+        }
+      ]
+    },
+    {
+      "name": "e123_N14",
+      "N": 14,
+      "true_o": 3,
+      "best_a": 1,
+      "best_Sa_size": 4096,
+      "slice_o": 3,
+      "glue_k": 2,
+      "claimed_lower": 3,
+      "overclaim": false,
+      "e123_N14_gate": true,
+      "secs": 2.872,
+      "slices": [
+        {
+          "a": 1,
+          "q_a": 1,
+          "size": 4096,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 65,
+          "tamper": true
+        },
+        {
+          "a": 2,
+          "q_a": 1,
+          "size": 4096,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 65,
+          "tamper": true
+        },
+        {
+          "a": 4,
+          "q_a": 1,
+          "size": 4096,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 65,
+          "tamper": true
+        },
+        {
+          "a": 8,
+          "q_a": 1,
+          "size": 4096,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 65,
+          "tamper": true
+        },
+        {
+          "a": 16,
+          "q_a": 1,
+          "size": 4096,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 65,
+          "tamper": true
+        },
+        {
+          "a": 32,
+          "q_a": 1,
+          "size": 4096,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 65,
+          "tamper": true
+        },
+        {
+          "a": 64,
+          "q_a": 1,
+          "size": 4096,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 65,
+          "tamper": true
+        },
+        {
+          "a": 128,
+          "q_a": 1,
+          "size": 4096,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 65,
+          "tamper": true
+        },
+        {
+          "a": 2465,
+          "q_a": 1,
+          "size": 4096,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 65,
+          "tamper": true
+        },
+        {
+          "a": 2680,
+          "q_a": 1,
+          "size": 2048,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 53,
+          "tamper": true
+        },
+        {
+          "a": 12931,
+          "q_a": 1,
+          "size": 2048,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 48,
+          "tamper": true
+        },
+        {
+          "a": 8080,
+          "q_a": 1,
+          "size": 4096,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 65,
+          "tamper": true
+        },
+        {
+          "a": 3443,
+          "q_a": 0,
+          "size": 2048,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 46,
+          "tamper": true
+        },
+        {
+          "a": 13676,
+          "q_a": 0,
+          "size": 2048,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 53,
+          "tamper": true
+        },
+        {
+          "a": 13886,
+          "q_a": 1,
+          "size": 4096,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 65,
+          "tamper": true
+        }
+      ]
+    },
+    {
+      "name": "rand_cubic_N8",
+      "N": 8,
+      "true_o": 4,
+      "best_a": 1,
+      "best_Sa_size": 72,
+      "slice_o": 4,
+      "glue_k": 3,
+      "claimed_lower": 4,
+      "overclaim": false,
+      "e123_N14_gate": true,
+      "secs": 0.059,
+      "slices": [
+        {
+          "a": 1,
+          "q_a": 0,
+          "size": 72,
+          "o_Sa": 4,
+          "subset": true,
+          "dual_support": 36,
+          "tamper": true
+        },
+        {
+          "a": 2,
+          "q_a": 0,
+          "size": 72,
+          "o_Sa": 4,
+          "subset": true,
+          "dual_support": 34,
+          "tamper": true
+        },
+        {
+          "a": 4,
+          "q_a": 1,
+          "size": 64,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 24,
+          "tamper": true
+        },
+        {
+          "a": 8,
+          "q_a": 0,
+          "size": 72,
+          "o_Sa": 4,
+          "subset": true,
+          "dual_support": 44,
+          "tamper": true
+        },
+        {
+          "a": 16,
+          "q_a": 1,
+          "size": 64,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 12,
+          "tamper": true
+        },
+        {
+          "a": 32,
+          "q_a": 0,
+          "size": 72,
+          "o_Sa": 4,
+          "subset": true,
+          "dual_support": 36,
+          "tamper": true
+        },
+        {
+          "a": 64,
+          "q_a": 1,
+          "size": 64,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 27,
+          "tamper": true
+        },
+        {
+          "a": 128,
+          "q_a": 1,
+          "size": 64,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 8,
+          "tamper": true
+        },
+        {
+          "a": 3,
+          "q_a": 1,
+          "size": 72,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 20,
+          "tamper": true
+        },
+        {
+          "a": 5,
+          "q_a": 0,
+          "size": 72,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 8,
+          "tamper": true
+        },
+        {
+          "a": 68,
+          "q_a": 0,
+          "size": 80,
+          "o_Sa": 4,
+          "subset": true,
+          "dual_support": 32,
+          "tamper": true
+        },
+        {
+          "a": 42,
+          "q_a": 1,
+          "size": 80,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 20,
+          "tamper": true
+        },
+        {
+          "a": 138,
+          "q_a": 0,
+          "size": 72,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 19,
+          "tamper": true
+        },
+        {
+          "a": 46,
+          "q_a": 0,
+          "size": 80,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 12,
+          "tamper": true
+        },
+        {
+          "a": 116,
+          "q_a": 0,
+          "size": 64,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 8,
+          "tamper": true
+        },
+        {
+          "a": 201,
+          "q_a": 0,
+          "size": 72,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 21,
+          "tamper": true
+        },
+        {
+          "a": 109,
+          "q_a": 0,
+          "size": 72,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 8,
+          "tamper": true
+        },
+        {
+          "a": 205,
+          "q_a": 1,
+          "size": 56,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 24,
+          "tamper": true
+        },
+        {
+          "a": 159,
+          "q_a": 1,
+          "size": 64,
+          "o_Sa": 3,
+          "subset": true,
+          "dual_support": 8,
+          "tamper": true
+        }
+      ]
+    },
+    {
+      "name": "rand_cubic_N12",
+      "N": 12,
+      "true_o": 6,
+      "best_a": 1,
+      "best_Sa_size": 1032,
+      "slice_o": 5,
+      "glue_k": 4,
+      "claimed_lower": 5,
+      "overclaim": false,
+      "e123_N14_gate": true,
+      "secs": 0.572,
+      "slices": [
+        {
+          "a": 1,
+          "q_a": 0,
+          "size": 1032,
+          "o_Sa": 5,
+          "subset": true,
+          "dual_support": 226,
+          "tamper": true
+        },
+        {
+          "a": 2,
+          "q_a": 0,
+          "size": 1000,
+          "o_Sa": 5,
+          "subset": true,
+          "dual_support": 234,
+          "tamper": true
+        },
+        {
+          "a": 4,
+          "q_a": 1,
+          "size": 1024,
+          "o_Sa": 5,
+          "subset": true,
+          "dual_support": 510,
+          "tamper": true
+        },
+        {
+          "a": 8,
+          "q_a": 0,
+          "size": 1000,
+          "o_Sa": 5,
+          "subset": true,
+          "dual_support": 220,
+          "tamper": true
+        },
+        {
+          "a": 16,
+          "q_a": 1,
+          "size": 992,
+          "o_Sa": 5,
+          "subset": true,
+          "dual_support": 494,
+          "tamper": true
+        },
+        {
+          "a": 32,
+          "q_a": 0,
+          "size": 1000,
+          "o_Sa": 5,
+          "subset": true,
+          "dual_support": 228,
+          "tamper": true
+        },
+        {
+          "a": 64,
+          "q_a": 1,
+          "size": 992,
+          "o_Sa": 5,
+          "subset": true,
+          "dual_support": 522,
+          "tamper": true
+        },
+        {
+          "a": 128,
+          "q_a": 1,
+          "size": 1024,
+          "o_Sa": 5,
+          "subset": true,
+          "dual_support": 503,
+          "tamper": true
+        },
+        {
+          "a": 1038,
+          "q_a": 1,
+          "size": 1024,
+          "o_Sa": 5,
+          "subset": true,
+          "dual_support": 512,
+          "tamper": true
+        },
+        {
+          "a": 872,
+          "q_a": 1,
+          "size": 1024,
+          "o_Sa": 5,
+          "subset": true,
+          "dual_support": 510,
+          "tamper": true
+        },
+        {
+          "a": 3364,
+          "q_a": 0,
+          "size": 1000,
+          "o_Sa": 5,
+          "subset": true,
+          "dual_support": 519,
+          "tamper": true
+        },
+        {
+          "a": 1992,
+          "q_a": 1,
+          "size": 1056,
+          "o_Sa": 5,
+          "subset": true,
+          "dual_support": 500,
+          "tamper": true
+        },
+        {
+          "a": 699,
+          "q_a": 0,
+          "size": 1000,
+          "o_Sa": 5,
+          "subset": true,
+          "dual_support": 530,
+          "tamper": true
+        },
+        {
+          "a": 3190,
+          "q_a": 1,
+          "size": 1024,
+          "o_Sa": 5,
+          "subset": true,
+          "dual_support": 500,
+          "tamper": true
+        },
+        {
+          "a": 3045,
+          "q_a": 1,
+          "size": 1056,
+          "o_Sa": 5,
+          "subset": true,
+          "dual_support": 483,
+          "tamper": true
+        }
+      ]
+    },
+    {
+      "name": "bbr_mod4_N11",
+      "N": 11,
+      "true_o": 2,
+      "best_a": 1,
+      "best_Sa_size": 496,
+      "slice_o": 2,
+      "glue_k": 1,
+      "claimed_lower": 2,
+      "overclaim": false,
+      "e123_N14_gate": true,
+      "secs": 0.089,
+      "slices": [
+        {
+          "a": 1,
+          "q_a": 1,
+          "size": 496,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 2,
+          "q_a": 1,
+          "size": 496,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 4,
+          "q_a": 1,
+          "size": 496,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 8,
+          "q_a": 1,
+          "size": 496,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 16,
+          "q_a": 1,
+          "size": 496,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 32,
+          "q_a": 1,
+          "size": 496,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 64,
+          "q_a": 1,
+          "size": 496,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 128,
+          "q_a": 1,
+          "size": 496,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 92,
+          "q_a": 0,
+          "size": 240,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 7,
+          "tamper": true
+        },
+        {
+          "a": 1320,
+          "q_a": 0,
+          "size": 240,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 9,
+          "tamper": true
+        },
+        {
+          "a": 794,
+          "q_a": 1,
+          "size": 496,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 1936,
+          "q_a": 1,
+          "size": 496,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 1238,
+          "q_a": 1,
+          "size": 256,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 7,
+          "tamper": true
+        },
+        {
+          "a": 695,
+          "q_a": 1,
+          "size": 496,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        },
+        {
+          "a": 1941,
+          "q_a": 1,
+          "size": 496,
+          "o_Sa": 2,
+          "subset": true,
+          "dual_support": 10,
+          "tamper": true
+        }
+      ]
+    },
+    {
+      "name": "bbr_mod8_N8",
+      "N": 8,
+      "true_o": 1,
+      "best_a": 1,
+      "best_Sa_size": 2,
+      "slice_o": 1,
+      "glue_k": 0,
+      "claimed_lower": 1,
+      "overclaim": false,
+      "e123_N14_gate": true,
+      "secs": 0.053,
+      "slices": [
+        {
+          "a": 1,
+          "q_a": 1,
+          "size": 2,
+          "o_Sa": 1,
+          "subset": true,
+          "dual_support": 2,
+          "tamper": true
+        },
+        {
+          "a": 2,
+          "q_a": 1,
+          "size": 2,
+          "o_Sa": 1,
+          "subset": true,
+          "dual_support": 2,
+          "tamper": true
+        },
+        {
+          "a": 4,
+          "q_a": 1,
+          "size": 2,
+          "o_Sa": 1,
+          "subset": true,
+          "dual_support": 2,
+          "tamper": true
+        },
+        {
+          "a": 8,
+          "q_a": 1,
+          "size": 2,
+          "o_Sa": 1,
+          "subset": true,
+          "dual_support": 2,
+          "tamper": true
+        },
+        {
+          "a": 16,
+          "q_a": 1,
+          "size": 2,
+          "o_Sa": 1,
+          "subset": true,
+          "dual_support": 2,
+          "tamper": true
+        },
+        {
+          "a": 32,
+          "q_a": 1,
+          "size": 2,
+          "o_Sa": 1,
+          "subset": true,
+          "dual_support": 2,
+          "tamper": true
+        },
+        {
+          "a": 64,
+          "q_a": 1,
+          "size": 2,
+          "o_Sa": 1,
+          "subset": true,
+          "dual_support": 2,
+          "tamper": true
+        },
+        {
+          "a": 128,
+          "q_a": 1,
+          "size": 2,
+          "o_Sa": 1,
+          "subset": true,
+          "dual_support": 2,
+          "tamper": true
+        },
+        {
+          "a": 3,
+          "q_a": 1,
+          "size": 2,
+          "o_Sa": 1,
+          "subset": true,
+          "dual_support": 2,
+          "tamper": true
+        },
+        {
+          "a": 5,
+          "q_a": 1,
+          "size": 2,
+          "o_Sa": 1,
+          "subset": true,
+          "dual_support": 2,
+          "tamper": true
+        },
+        {
+          "a": 68,
+          "q_a": 1,
+          "size": 2,
+          "o_Sa": 1,
+          "subset": true,
+          "dual_support": 2,
+          "tamper": true
+        },
+        {
+          "a": 42,
+          "q_a": 1,
+          "size": 2,
+          "o_Sa": 1,
+          "subset": true,
+          "dual_support": 2,
+          "tamper": true
+        },
+        {
+          "a": 138,
+          "q_a": 1,
+          "size": 2,
+          "o_Sa": 1,
+          "subset": true,
+          "dual_support": 2,
+          "tamper": true
+        },
+        {
+          "a": 46,
+          "q_a": 1,
+          "size": 2,
+          "o_Sa": 1,
+          "subset": true,
+          "dual_support": 2,
+          "tamper": true
+        },
+        {
+          "a": 116,
+          "q_a": 1,
+          "size": 2,
+          "o_Sa": 1,
+          "subset": true,
+          "dual_support": 2,
+          "tamper": true
+        },
+        {
+          "a": 201,
+          "q_a": 1,
+          "size": 2,
+          "o_Sa": 1,
+          "subset": true,
+          "dual_support": 2,
+          "tamper": true
+        },
+        {
+          "a": 109,
+          "q_a": 1,
+          "size": 2,
+          "o_Sa": 1,
+          "subset": true,
+          "dual_support": 2,
+          "tamper": true
+        },
+        {
+          "a": 205,
+          "q_a": 1,
+          "size": 2,
+          "o_Sa": 1,
+          "subset": true,
+          "dual_support": 2,
+          "tamper": true
+        },
+        {
+          "a": 159,
+          "q_a": 1,
+          "size": 2,
+          "o_Sa": 1,
+          "subset": true,
+          "dual_support": 2,
+          "tamper": true
+        }
+      ]
+    },
+    {
+      "name": "bbr_mod8_N12",
+      "N": 12,
+      "true_o": 1,
+      "best_a": 1,
+      "best_Sa_size": 496,
+      "slice_o": 1,
+      "glue_k": 0,
+      "claimed_lower": 1,
+      "overclaim": false,
+      "e123_N14_gate": true,
+      "secs": 0.189,
+      "slices": [
+        {
+          "a": 1,
+          "q_a": 1,
+          "size": 496,
+          "o_Sa": 1,
+          "subset": true,
+          "dual_support": 2,
+          "tamper": true
+        },
+        {
+          "a": 2,
+          "q_a": 1,
+          "size": 496,
+          "o_Sa": 1,
+          "subset": true,
+          "dual_support": 2,
+          "tamper": true
+        },
+        {
+          "a": 4,
+          "q_a": 1,
+          "size": 496,
+          "o_Sa": 1,
+          "subset": true,
+          "dual_support": 2,
+          "tamper": true
+        },
+        {
+          "a": 8,
+          "q_a": 1,
+          "size": 496,
+          "o_Sa": 1,
+          "subset": true,
+          "dual_support": 2,
+          "tamper": true
+        },
+        {
+          "a": 16,
+          "q_a": 1,
+          "size": 496,
+          "o_Sa": 1,
+          "subset": true,
+          "dual_support": 2,
+          "tamper": true
+        },
+        {
+          "a": 32,
+          "q_a": 1,
+          "size": 496,
+          "o_Sa": 1,
+          "subset": true,
+          "dual_support": 2,
+          "tamper": true
+        },
+        {
+          "a": 64,
+          "q_a": 1,
+          "size": 496,
+          "o_Sa": 1,
+          "subset": true,
+          "dual_support": 2,
+          "tamper": true
+        },
+        {
+          "a": 128,
+          "q_a": 1,
+          "size": 496,
+          "o_Sa": 1,
+          "subset": true,
+          "dual_support": 2,
+          "tamper": true
+        },
+        {
+          "a": 1038,
+          "q_a": 1,
+          "size": 328,
+          "o_Sa": 1,
+          "subset": true,
+          "dual_support": 2,
+          "tamper": true
+        },
+        {
+          "a": 872,
+          "q_a": 1,
+          "size": 496,
+          "o_Sa": 1,
+          "subset": true,
+          "dual_support": 2,
+          "tamper": true
+        },
+        {
+          "a": 3364,
+          "q_a": 1,
+          "size": 496,
+          "o_Sa": 1,
+          "subset": true,
+          "dual_support": 2,
+          "tamper": true
+        },
+        {
+          "a": 1992,
+          "q_a": 1,
+          "size": 376,
+          "o_Sa": 1,
+          "subset": true,
+          "dual_support": 2,
+          "tamper": true
+        },
+        {
+          "a": 699,
+          "q_a": 1,
+          "size": 496,
+          "o_Sa": 1,
+          "subset": true,
+          "dual_support": 2,
+          "tamper": true
+        },
+        {
+          "a": 3190,
+          "q_a": 1,
+          "size": 496,
+          "o_Sa": 1,
+          "subset": true,
+          "dual_support": 2,
+          "tamper": true
+        },
+        {
+          "a": 3045,
+          "q_a": 0,
+          "size": 72,
+          "o_Sa": 1,
+          "subset": true,
+          "dual_support": 2,
+          "tamper": true
+        }
+      ]
+    }
+  ],
+  "bbr_gates": [
+    {
+      "d": 2,
+      "N": 11,
+      "K": 4,
+      "separator_of_degree_K": true,
+      "separator_degree": null,
+      "slice_lower": 2,
+      "false_kill": false,
+      "secs": 0.015
+    },
+    {
+      "d": 3,
+      "N": 23,
+      "K": 6,
+      "separator_of_degree_K": true,
+      "separator_degree": 5,
+      "slice_lower": 0,
+      "false_kill": false,
+      "secs": 97.92
+    }
+  ]
+}

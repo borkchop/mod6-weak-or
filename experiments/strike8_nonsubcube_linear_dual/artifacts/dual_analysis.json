@@ -1,0 +1,571 @@
+[
+  {
+    "name": "elliptic_r4",
+    "support": 24,
+    "weight_hist": {
+      "0": 1,
+      "1": 4,
+      "2": 5,
+      "3": 4,
+      "4": 5,
+      "5": 4,
+      "6": 1
+    },
+    "affine_rank": 6,
+    "span_coords": 6,
+    "support_is_full_coord_cube": false,
+    "layer_only": false,
+    "mu_f3_degree": 7,
+    "face_mass": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "min_support_floor": 16
+  },
+  {
+    "name": "elliptic_r3",
+    "support": 12,
+    "weight_hist": {
+      "0": 1,
+      "1": 3,
+      "2": 2,
+      "3": 2,
+      "4": 3,
+      "5": 1
+    },
+    "affine_rank": 5,
+    "span_coords": 5,
+    "support_is_full_coord_cube": false,
+    "layer_only": false,
+    "mu_f3_degree": 5,
+    "face_mass": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "min_support_floor": 8
+  },
+  {
+    "name": "elliptic_r5",
+    "support": 48,
+    "weight_hist": {
+      "0": 1,
+      "1": 5,
+      "2": 9,
+      "3": 9,
+      "4": 9,
+      "5": 9,
+      "6": 5,
+      "7": 1
+    },
+    "affine_rank": 7,
+    "span_coords": 7,
+    "support_is_full_coord_cube": false,
+    "layer_only": false,
+    "mu_f3_degree": 9,
+    "face_mass": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "min_support_floor": 32
+  },
+  {
+    "name": "dickson_r4",
+    "support": 16,
+    "weight_hist": {
+      "0": 1,
+      "1": 4,
+      "2": 6,
+      "3": 4,
+      "4": 1
+    },
+    "affine_rank": 4,
+    "span_coords": 4,
+    "support_is_full_coord_cube": true,
+    "layer_only": false,
+    "mu_f3_degree": 8,
+    "face_mass": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "min_support_floor": 16
+  },
+  {
+    "name": "dickson_r5",
+    "support": 32,
+    "weight_hist": {
+      "0": 1,
+      "1": 5,
+      "2": 10,
+      "3": 10,
+      "4": 5,
+      "5": 1
+    },
+    "affine_rank": 5,
+    "span_coords": 5,
+    "support_is_full_coord_cube": true,
+    "layer_only": false,
+    "mu_f3_degree": 10,
+    "face_mass": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "min_support_floor": 32
+  },
+  {
+    "name": "e123_N8",
+    "support": 10,
+    "weight_hist": {
+      "0": 1,
+      "4": 8,
+      "8": 1
+    },
+    "affine_rank": 7,
+    "span_coords": 8,
+    "support_is_full_coord_cube": false,
+    "layer_only": false,
+    "mu_f3_degree": 6,
+    "face_mass": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "min_support_floor": 4
+  },
+  {
+    "name": "e123_N10",
+    "support": 10,
+    "weight_hist": {
+      "0": 1,
+      "4": 8,
+      "8": 1
+    },
+    "affine_rank": 7,
+    "span_coords": 8,
+    "support_is_full_coord_cube": false,
+    "layer_only": false,
+    "mu_f3_degree": 8,
+    "face_mass": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "min_support_floor": 4
+  },
+  {
+    "name": "e123_N12",
+    "support": 65,
+    "weight_hist": {
+      "0": 1,
+      "4": 51,
+      "8": 12,
+      "12": 1
+    },
+    "affine_rank": 11,
+    "span_coords": 12,
+    "support_is_full_coord_cube": false,
+    "layer_only": false,
+    "mu_f3_degree": 9,
+    "face_mass": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "min_support_floor": 8
+  },
+  {
+    "name": "e123_N14",
+    "support": 65,
+    "weight_hist": {
+      "0": 1,
+      "4": 51,
+      "8": 12,
+      "12": 1
+    },
+    "affine_rank": 11,
+    "span_coords": 12,
+    "support_is_full_coord_cube": false,
+    "layer_only": false,
+    "mu_f3_degree": 11,
+    "face_mass": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "min_support_floor": 8
+  },
+  {
+    "name": "e1234_N10",
+    "support": 86,
+    "weight_hist": {
+      "0": 1,
+      "5": 56,
+      "6": 28,
+      "8": 1
+    },
+    "affine_rank": 8,
+    "span_coords": 8,
+    "support_is_full_coord_cube": false,
+    "layer_only": false,
+    "mu_f3_degree": 10,
+    "face_mass": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "min_support_floor": 16
+  },
+  {
+    "name": "e1234_N12",
+    "support": 86,
+    "weight_hist": {
+      "0": 1,
+      "5": 56,
+      "6": 28,
+      "8": 1
+    },
+    "affine_rank": 8,
+    "span_coords": 8,
+    "support_is_full_coord_cube": false,
+    "layer_only": false,
+    "mu_f3_degree": 12,
+    "face_mass": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "min_support_floor": 16
+  },
+  {
+    "name": "e1234_N14",
+    "support": 623,
+    "weight_hist": {
+      "0": 1,
+      "5": 450,
+      "6": 132,
+      "7": 28,
+      "8": 11,
+      "13": 1
+    },
+    "affine_rank": 13,
+    "span_coords": 13,
+    "support_is_full_coord_cube": false,
+    "layer_only": false,
+    "mu_f3_degree": 14,
+    "face_mass": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "min_support_floor": 32
+  },
+  {
+    "name": "e1234_N16",
+    "support": 623,
+    "weight_hist": {
+      "0": 1,
+      "5": 450,
+      "6": 132,
+      "7": 28,
+      "8": 11,
+      "13": 1
+    },
+    "affine_rank": 13,
+    "span_coords": 13,
+    "support_is_full_coord_cube": false,
+    "layer_only": false,
+    "mu_f3_degree": 16,
+    "face_mass": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "min_support_floor": 32
+  },
+  {
+    "name": "bbr_mod8_N8",
+    "support": 2,
+    "weight_hist": {
+      "0": 1,
+      "8": 1
+    },
+    "affine_rank": 1,
+    "span_coords": 8,
+    "support_is_full_coord_cube": false,
+    "layer_only": false,
+    "mu_f3_degree": 7,
+    "face_mass": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "min_support_floor": 2
+  },
+  {
+    "name": "bbr_mod8_N12",
+    "support": 2,
+    "weight_hist": {
+      "0": 1,
+      "8": 1
+    },
+    "affine_rank": 1,
+    "span_coords": 8,
+    "support_is_full_coord_cube": false,
+    "layer_only": false,
+    "mu_f3_degree": 11,
+    "face_mass": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    "min_support_floor": 2
+  },
+  {
+    "name": "rand_cubic_N8_s0",
+    "support": 48,
+    "weight_hist": {
+      "0": 1,
+      "1": 2,
+      "2": 7,
+      "3": 15,
+      "4": 14,
+      "5": 7,
+      "6": 2
+    },
+    "affine_rank": 7,
+    "span_coords": 7,
+    "support_is_full_coord_cube": false,
+    "layer_only": false,
+    "mu_f3_degree": 7,
+    "face_mass": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "min_support_floor": 16
+  },
+  {
+    "name": "rand_cubic_N12_s0",
+    "support": 949,
+    "weight_hist": {
+      "0": 1,
+      "1": 3,
+      "2": 17,
+      "3": 68,
+      "4": 153,
+      "5": 192,
+      "6": 246,
+      "7": 166,
+      "8": 69,
+      "9": 30,
+      "10": 4
+    },
+    "affine_rank": 12,
+    "span_coords": 12,
+    "support_is_full_coord_cube": false,
+    "layer_only": false,
+    "mu_f3_degree": 12,
+    "face_mass": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "min_support_floor": 64
+  },
+  {
+    "name": "e123_plus_x0x1x2_N12",
+    "support": 26,
+    "weight_hist": {
+      "0": 1,
+      "3": 1,
+      "4": 21,
+      "8": 3
+    },
+    "affine_rank": 9,
+    "span_coords": 9,
+    "support_is_full_coord_cube": false,
+    "layer_only": false,
+    "mu_f3_degree": 12,
+    "face_mass": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "min_support_floor": 8
+  },
+  {
+    "name": "cyclic_cubic_N12",
+    "support": 256,
+    "weight_hist": {
+      "0": 1,
+      "1": 8,
+      "2": 28,
+      "3": 56,
+      "4": 70,
+      "5": 56,
+      "6": 28,
+      "7": 8,
+      "8": 1
+    },
+    "affine_rank": 8,
+    "span_coords": 8,
+    "support_is_full_coord_cube": true,
+    "layer_only": false,
+    "mu_f3_degree": 12,
+    "face_mass": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "min_support_floor": 256
+  }
+]

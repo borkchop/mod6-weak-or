@@ -1,0 +1,12 @@
+{
+  "name": "e123_N8",
+  "a": 1,
+  "q_a": 1,
+  "Z_Da": 144,
+  "Z_Da_outside_Zq": 72,
+  "S_a": 72,
+  "intersection_translate": 0,
+  "S_a_subset_Zq": true,
+  "origin_in_S_a": true,
+  "identity_intersection_equals_Sa": false
+}

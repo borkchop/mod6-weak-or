@@ -1,0 +1,9 @@
+{
+  "note": "Exact derivative duals folded back onto Z(q). Folding often cancels the origin mass in F3. Surviving folds certified only cutoff 0.",
+  "rows": [
+    {"name": "e123_N8", "true_o": 2, "best_folded_k": -1, "claimed": 0, "fold_origin_cancelled": true},
+    {"name": "rand_cubic_N8", "true_o": 4, "best_folded_k": 0, "claimed": 1, "overclaim": false},
+    {"name": "elliptic_r4", "true_o": 4, "best_folded_k": 0, "claimed": 1, "overclaim": false}
+  ],
+  "bbr_overclaim": false
+}

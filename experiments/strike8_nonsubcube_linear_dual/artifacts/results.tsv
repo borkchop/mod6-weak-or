@@ -1,0 +1,25 @@
+name	N	deg	zeros	o	cube	gap	dual_support
+elliptic_r3	6	2	28	3	2	1	12
+elliptic_r4	8	2	120	4	3	1	24
+elliptic_r5	10	2	496	5	4	1	48
+dickson_r4	8	2	136	4	4	0	16
+dickson_r5	10	2	528	5	5	0	32
+e123_N8	8	3	72	2	0	2	10
+e123_N10	10	3	256	2	0	2	10
+e123_N12	12	3	992	3	0	3	65
+e123_N14	14	3	4096	3	0	3	65
+e1234_N10	10	4	628	4	0	4	86
+e1234_N12	12	4	3004	4	0	4	86
+e1234_N14	14	4	11456	5	0	5	623
+e1234_N16	16	4	37384	5	0	5	623
+bbr_mod8_N8	8	7	2	1	0	1	2
+bbr_mod8_N12	12	7	496	1	0	1	2
+rand_cubic_N8_s0	8	3	136	4	2	2	48
+rand_cubic_N12_s0	12	3	2024	6	2	4	949
+e123_plus_x0x1x2_N12	12	3	1232	3	0	3	26
+cyclic_cubic_N12	12	3	2520	8	8	0	256
+elliptic_r2_twoface	4	2	10	2	1	1	6
+elliptic_r6_twoface	12	2	2080	6	5	1	96
+e123_N16	16	3	16512	4		
+e123_N18	18	3			>3
+e123_N20	20	3			>=5

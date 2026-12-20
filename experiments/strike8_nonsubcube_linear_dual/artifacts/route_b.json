@@ -1,0 +1,914 @@
+[
+  {
+    "indicator_f3_degree": 8,
+    "best_k": 0,
+    "matches_o_minus_1": false,
+    "trials": [
+      {
+        "g": "g=1",
+        "mu0": 1,
+        "max_k": 0,
+        "supp": 120
+      },
+      {
+        "g": "g=1+x0",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 120
+      },
+      {
+        "g": "g=2^wt",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 120
+      },
+      {
+        "g": "g=even",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 56
+      },
+      {
+        "g": "rand_deg2_0",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 95
+      },
+      {
+        "g": "rand_deg2_1",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 87
+      },
+      {
+        "g": "rand_deg2_2",
+        "mu0": 1,
+        "max_k": 0,
+        "supp": 90
+      },
+      {
+        "g": "rand_deg2_3",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 93
+      }
+    ],
+    "name": "elliptic_r4",
+    "o": 4
+  },
+  {
+    "indicator_f3_degree": 6,
+    "best_k": 0,
+    "matches_o_minus_1": false,
+    "trials": [
+      {
+        "g": "g=1",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 28
+      },
+      {
+        "g": "g=1+x0",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 28
+      },
+      {
+        "g": "g=2^wt",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 28
+      },
+      {
+        "g": "g=even",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 16
+      },
+      {
+        "g": "rand_deg2_0",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 22
+      },
+      {
+        "g": "rand_deg2_1",
+        "mu0": 1,
+        "max_k": 0,
+        "supp": 18
+      },
+      {
+        "g": "rand_deg2_2",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 19
+      },
+      {
+        "g": "rand_deg2_3",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 21
+      }
+    ],
+    "name": "elliptic_r3",
+    "o": 3
+  },
+  {
+    "indicator_f3_degree": 10,
+    "best_k": -1,
+    "matches_o_minus_1": false,
+    "trials": [
+      {
+        "g": "g=1",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 496
+      },
+      {
+        "g": "g=1+x0",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 496
+      },
+      {
+        "g": "g=2^wt",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 496
+      },
+      {
+        "g": "g=even",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 256
+      },
+      {
+        "g": "rand_deg2_0",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 363
+      },
+      {
+        "g": "rand_deg2_1",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 362
+      },
+      {
+        "g": "rand_deg2_2",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 383
+      },
+      {
+        "g": "rand_deg2_3",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 365
+      }
+    ],
+    "name": "elliptic_r5",
+    "o": 5
+  },
+  {
+    "indicator_f3_degree": 8,
+    "best_k": 1,
+    "matches_o_minus_1": false,
+    "trials": [
+      {
+        "g": "g=1",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 136
+      },
+      {
+        "g": "g=1+x0",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 136
+      },
+      {
+        "g": "g=2^wt",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 136
+      },
+      {
+        "g": "g=even",
+        "mu0": 1,
+        "max_k": 1,
+        "supp": 72
+      },
+      {
+        "g": "rand_deg2_0",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 101
+      },
+      {
+        "g": "rand_deg2_1",
+        "mu0": 1,
+        "max_k": 0,
+        "supp": 100
+      },
+      {
+        "g": "rand_deg2_2",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 99
+      },
+      {
+        "g": "rand_deg2_3",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 102
+      }
+    ],
+    "name": "dickson_r4",
+    "o": 4
+  },
+  {
+    "indicator_f3_degree": 10,
+    "best_k": 0,
+    "matches_o_minus_1": false,
+    "trials": [
+      {
+        "g": "g=1",
+        "mu0": 1,
+        "max_k": 0,
+        "supp": 528
+      },
+      {
+        "g": "g=1+x0",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 528
+      },
+      {
+        "g": "g=2^wt",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 528
+      },
+      {
+        "g": "g=even",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 256
+      },
+      {
+        "g": "rand_deg2_0",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 391
+      },
+      {
+        "g": "rand_deg2_1",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 378
+      },
+      {
+        "g": "rand_deg2_2",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 396
+      },
+      {
+        "g": "rand_deg2_3",
+        "mu0": 1,
+        "max_k": 0,
+        "supp": 408
+      }
+    ],
+    "name": "dickson_r5",
+    "o": 5
+  },
+  {
+    "indicator_f3_degree": 6,
+    "best_k": 1,
+    "matches_o_minus_1": true,
+    "trials": [
+      {
+        "g": "g=1",
+        "mu0": 1,
+        "max_k": 1,
+        "supp": 72
+      },
+      {
+        "g": "g=1+x0",
+        "mu0": 1,
+        "max_k": 0,
+        "supp": 72
+      },
+      {
+        "g": "g=2^wt",
+        "mu0": 1,
+        "max_k": 1,
+        "supp": 72
+      },
+      {
+        "g": "g=even",
+        "mu0": 1,
+        "max_k": 1,
+        "supp": 72
+      },
+      {
+        "g": "rand_deg2_0",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 53
+      },
+      {
+        "g": "rand_deg2_1",
+        "mu0": 1,
+        "max_k": 0,
+        "supp": 53
+      },
+      {
+        "g": "rand_deg2_2",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 50
+      },
+      {
+        "g": "rand_deg2_3",
+        "mu0": 1,
+        "max_k": 0,
+        "supp": 61
+      }
+    ],
+    "name": "e123_N8",
+    "o": 2
+  },
+  {
+    "indicator_f3_degree": 10,
+    "best_k": 0,
+    "matches_o_minus_1": false,
+    "trials": [
+      {
+        "g": "g=1",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 256
+      },
+      {
+        "g": "g=1+x0",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 256
+      },
+      {
+        "g": "g=2^wt",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 256
+      },
+      {
+        "g": "g=even",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 256
+      },
+      {
+        "g": "rand_deg2_0",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 187
+      },
+      {
+        "g": "rand_deg2_1",
+        "mu0": 1,
+        "max_k": 0,
+        "supp": 192
+      },
+      {
+        "g": "rand_deg2_2",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 203
+      },
+      {
+        "g": "rand_deg2_3",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 193
+      }
+    ],
+    "name": "e123_N10",
+    "o": 2
+  },
+  {
+    "indicator_f3_degree": 12,
+    "best_k": 0,
+    "matches_o_minus_1": false,
+    "trials": [
+      {
+        "g": "g=1",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 992
+      },
+      {
+        "g": "g=1+x0",
+        "mu0": 1,
+        "max_k": 0,
+        "supp": 992
+      },
+      {
+        "g": "g=2^wt",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 992
+      },
+      {
+        "g": "g=even",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 992
+      },
+      {
+        "g": "rand_deg2_0",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 741
+      },
+      {
+        "g": "rand_deg2_1",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 757
+      },
+      {
+        "g": "rand_deg2_2",
+        "mu0": 1,
+        "max_k": 0,
+        "supp": 747
+      },
+      {
+        "g": "rand_deg2_3",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 739
+      }
+    ],
+    "name": "e123_N12",
+    "o": 3
+  },
+  {
+    "indicator_f3_degree": 10,
+    "best_k": 0,
+    "matches_o_minus_1": false,
+    "trials": [
+      {
+        "g": "g=1",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 628
+      },
+      {
+        "g": "g=1+x0",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 628
+      },
+      {
+        "g": "g=2^wt",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 628
+      },
+      {
+        "g": "g=even",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 256
+      },
+      {
+        "g": "rand_deg2_0",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 451
+      },
+      {
+        "g": "rand_deg2_1",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 443
+      },
+      {
+        "g": "rand_deg2_2",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 453
+      },
+      {
+        "g": "rand_deg2_3",
+        "mu0": 1,
+        "max_k": 0,
+        "supp": 444
+      }
+    ],
+    "name": "e1234_N10",
+    "o": 4
+  },
+  {
+    "indicator_f3_degree": 12,
+    "best_k": 0,
+    "matches_o_minus_1": false,
+    "trials": [
+      {
+        "g": "g=1",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 3004
+      },
+      {
+        "g": "g=1+x0",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 3004
+      },
+      {
+        "g": "g=2^wt",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 3004
+      },
+      {
+        "g": "g=even",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 1420
+      },
+      {
+        "g": "rand_deg2_0",
+        "mu0": 1,
+        "max_k": 0,
+        "supp": 2205
+      },
+      {
+        "g": "rand_deg2_1",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 2233
+      },
+      {
+        "g": "rand_deg2_2",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 2192
+      },
+      {
+        "g": "rand_deg2_3",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 2218
+      }
+    ],
+    "name": "e1234_N12",
+    "o": 4
+  },
+  {
+    "indicator_f3_degree": 8,
+    "best_k": 0,
+    "matches_o_minus_1": true,
+    "trials": [
+      {
+        "g": "g=1",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 2
+      },
+      {
+        "g": "g=1+x0",
+        "mu0": 1,
+        "max_k": 0,
+        "supp": 2
+      },
+      {
+        "g": "g=2^wt",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 2
+      },
+      {
+        "g": "g=even",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 2
+      },
+      {
+        "g": "rand_deg2_0",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 1
+      },
+      {
+        "g": "rand_deg2_1",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 1
+      },
+      {
+        "g": "rand_deg2_2",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 1
+      },
+      {
+        "g": "rand_deg2_3",
+        "mu0": 1,
+        "max_k": 0,
+        "supp": 2
+      }
+    ],
+    "name": "bbr_mod8_N8",
+    "o": 1
+  },
+  {
+    "indicator_f3_degree": 12,
+    "best_k": 0,
+    "matches_o_minus_1": true,
+    "trials": [
+      {
+        "g": "g=1",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 496
+      },
+      {
+        "g": "g=1+x0",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 496
+      },
+      {
+        "g": "g=2^wt",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 496
+      },
+      {
+        "g": "g=even",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 496
+      },
+      {
+        "g": "rand_deg2_0",
+        "mu0": 1,
+        "max_k": 0,
+        "supp": 346
+      },
+      {
+        "g": "rand_deg2_1",
+        "mu0": 1,
+        "max_k": 0,
+        "supp": 354
+      },
+      {
+        "g": "rand_deg2_2",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 355
+      },
+      {
+        "g": "rand_deg2_3",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 332
+      }
+    ],
+    "name": "bbr_mod8_N12",
+    "o": 1
+  },
+  {
+    "indicator_f3_degree": 8,
+    "best_k": 0,
+    "matches_o_minus_1": false,
+    "trials": [
+      {
+        "g": "g=1",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 136
+      },
+      {
+        "g": "g=1+x0",
+        "mu0": 1,
+        "max_k": 0,
+        "supp": 136
+      },
+      {
+        "g": "g=2^wt",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 136
+      },
+      {
+        "g": "g=even",
+        "mu0": 1,
+        "max_k": 0,
+        "supp": 72
+      },
+      {
+        "g": "rand_deg2_0",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 104
+      },
+      {
+        "g": "rand_deg2_1",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 105
+      },
+      {
+        "g": "rand_deg2_2",
+        "mu0": 1,
+        "max_k": 0,
+        "supp": 97
+      },
+      {
+        "g": "rand_deg2_3",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 102
+      }
+    ],
+    "name": "rand_cubic_N8_s0",
+    "o": 4
+  },
+  {
+    "indicator_f3_degree": 11,
+    "best_k": 0,
+    "matches_o_minus_1": false,
+    "trials": [
+      {
+        "g": "g=1",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 2024
+      },
+      {
+        "g": "g=1+x0",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 2024
+      },
+      {
+        "g": "g=2^wt",
+        "mu0": 1,
+        "max_k": 0,
+        "supp": 2024
+      },
+      {
+        "g": "g=even",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 1024
+      },
+      {
+        "g": "rand_deg2_0",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 1511
+      },
+      {
+        "g": "rand_deg2_1",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 1528
+      },
+      {
+        "g": "rand_deg2_2",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 1512
+      },
+      {
+        "g": "rand_deg2_3",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 1527
+      }
+    ],
+    "name": "rand_cubic_N12_s0",
+    "o": 6
+  },
+  {
+    "indicator_f3_degree": 11,
+    "best_k": 0,
+    "matches_o_minus_1": false,
+    "trials": [
+      {
+        "g": "g=1",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 1232
+      },
+      {
+        "g": "g=1+x0",
+        "mu0": 1,
+        "max_k": 0,
+        "supp": 1232
+      },
+      {
+        "g": "g=2^wt",
+        "mu0": 1,
+        "max_k": 0,
+        "supp": 1232
+      },
+      {
+        "g": "g=even",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 976
+      },
+      {
+        "g": "rand_deg2_0",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 888
+      },
+      {
+        "g": "rand_deg2_1",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 911
+      },
+      {
+        "g": "rand_deg2_2",
+        "mu0": 1,
+        "max_k": 0,
+        "supp": 894
+      },
+      {
+        "g": "rand_deg2_3",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 903
+      }
+    ],
+    "name": "e123_plus_x0x1x2_N12",
+    "o": 3
+  },
+  {
+    "indicator_f3_degree": 12,
+    "best_k": 0,
+    "matches_o_minus_1": false,
+    "trials": [
+      {
+        "g": "g=1",
+        "mu0": 1,
+        "max_k": 0,
+        "supp": 2520
+      },
+      {
+        "g": "g=1+x0",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 2520
+      },
+      {
+        "g": "g=2^wt",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 2520
+      },
+      {
+        "g": "g=even",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 1304
+      },
+      {
+        "g": "rand_deg2_0",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 1915
+      },
+      {
+        "g": "rand_deg2_1",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 1918
+      },
+      {
+        "g": "rand_deg2_2",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 1896
+      },
+      {
+        "g": "rand_deg2_3",
+        "mu0": 1,
+        "max_k": -1,
+        "supp": 1938
+      }
+    ],
+    "name": "cyclic_cubic_N12",
+    "o": 8
+  }
+]

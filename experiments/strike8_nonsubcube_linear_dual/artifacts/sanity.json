@@ -1,0 +1,66 @@
+[
+  {
+    "name": "e123_N8",
+    "o": 2,
+    "d": 3,
+    "linear_partner": true,
+    "bbr_gate_ok": true,
+    "o_le_2d": true
+  },
+  {
+    "name": "e123_N10",
+    "o": 2,
+    "d": 3,
+    "linear_partner": true,
+    "bbr_gate_ok": true,
+    "o_le_2d": true
+  },
+  {
+    "name": "e123_N16",
+    "o": 4,
+    "d": 3,
+    "linear_partner": false,
+    "bbr_gate_ok": true,
+    "o_le_2d": true
+  },
+  {
+    "name": "bbr_mod8_N8",
+    "o": 1,
+    "d": 7,
+    "linear_partner": true,
+    "bbr_gate_ok": true,
+    "o_le_2d": true
+  },
+  {
+    "name": "bbr_mod8_N16",
+    "o": 2,
+    "d": 7,
+    "linear_partner": true,
+    "bbr_gate_ok": true,
+    "o_le_2d": true
+  },
+  {
+    "name": "rand_cubic_N8",
+    "o": 4,
+    "d": 3,
+    "linear_partner": false,
+    "bbr_gate_ok": true,
+    "o_le_2d": true
+  },
+  {
+    "name": "elliptic_r4",
+    "o": 4,
+    "d": 2,
+    "linear_partner": false,
+    "bbr_gate_ok": true,
+    "o_le_2d": true
+  },
+  {
+    "name": "even_N8",
+    "o": 4,
+    "d": 1,
+    "linear_partner": false,
+    "bbr_gate_ok": true,
+    "o_le_2d": false
+  }
+]

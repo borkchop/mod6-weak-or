@@ -94,6 +94,7 @@ import Mod6WeakOR.VanishingEnlargement
 import Mod6WeakOR.ActiveShiftReduction
 import Mod6WeakOR.DerivativeCrossing
 import Mod6WeakOR.EnlargedSeparatorN28
+import Mod6WeakOR.TraceCubicGate
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -1212,3 +1213,15 @@ rank-1 bound `N ≤ 8`. -/
 #print axioms Mod6Statements.EnlargedSeparatorN28.pert_exact
 #print axioms Mod6Statements.EnlargedSeparatorN28.union_exact
 #print axioms Mod6Statements.EnlargedSeparatorN28.no_pointed_dual
+
+-- Trace cubics and the unrestricted hard-shift threshold
+#print axioms Mod6Statements.originDegree_le_arity
+#print axioms Mod6Statements.derivative_separator_of_threshold_gt
+#print axioms Mod6Statements.not_hard_shift_of_arity_lt
+#print axioms Mod6Statements.trace7m8_cubic_term
+#print axioms Mod6Statements.trace3m8_no_cubic
+#print axioms Mod6Statements.trace7m8_separator_degree_ge_four
+#print axioms Mod6Statements.trace7m8_originDegree_ge_four
+#print axioms Mod6Statements.trace7m8_originDegree_gt_three
+#print axioms Mod6Statements.trace7m8_certificate
+#print axioms Mod6Statements.trace3m8_origin_ge_two

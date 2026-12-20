@@ -1,0 +1,99 @@
+{
+  "4": {
+    "N_sym": 36,
+    "v12_w1": {
+      "beat": null,
+      "beat_sym": false,
+      "checked": 1364,
+      "tried_N": [
+        36,
+        37,
+        38
+      ]
+    },
+    "w12": {
+      "beat": null,
+      "beat_sym": false,
+      "checked": 932,
+      "tried_N": [
+        36,
+        37,
+        38
+      ]
+    }
+  },
+  "5": {
+    "N_sym": 53,
+    "v12_w1": {
+      "beat": null,
+      "beat_sym": false,
+      "checked": 1343,
+      "tried_N": [
+        53,
+        54,
+        55
+      ]
+    },
+    "w12": {
+      "beat": null,
+      "beat_sym": false,
+      "checked": 1340,
+      "tried_N": [
+        53,
+        54,
+        55
+      ]
+    }
+  },
+  "6": {
+    "N_sym": 62,
+    "v12_w1": {
+      "beat": null,
+      "beat_sym": false,
+      "checked": 1559,
+      "tried_N": [
+        62,
+        63,
+        64
+      ]
+    },
+    "w12": {
+      "beat": null,
+      "beat_sym": false,
+      "checked": 1556,
+      "tried_N": [
+        62,
+        63,
+        64
+      ]
+    }
+  },
+  "7": {
+    "N_sym": 71,
+    "v12_w1": {
+      "beat": null,
+      "beat_sym": false,
+      "checked": 1775,
+      "tried_N": [
+        71,
+        72,
+        73
+      ]
+    },
+    "w12": {
+      "beat": null,
+      "beat_sym": false,
+      "checked": 1772,
+      "tried_N": [
+        71,
+        72,
+        73
+      ]
+    }
+  },
+  "both12_d4_N37": {
+    "checked": 44360,
+    "cut": true,
+    "hits": 0
+  }
+}

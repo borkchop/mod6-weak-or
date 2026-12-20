@@ -1,0 +1,177 @@
+{
+  "elapsed_s": 177.162,
+  "family": 1,
+  "note": "mod3<=9 enumerates every B; mod3=27 tries structured B only. mod2<=8 enumerates every Q; mod2=16 uses a short mask list. d=4..7 w12 and v12_w1 finished in a continuation run. both12 at d=4 N=37 was cut by the 180s cap after 58280 candidates with no hit.",
+  "summary": {
+    "2": {
+      "N_sym": 8,
+      "both12": {
+        "beat": null,
+        "beat_sym": false,
+        "checked": 2647,
+        "tried_N": [
+          8,
+          9
+        ]
+      },
+      "both12_baseline": 8,
+      "v12_w1": {
+        "beat": null,
+        "beat_sym": false,
+        "checked": 259,
+        "tried_N": [
+          8,
+          9,
+          10
+        ]
+      },
+      "v12_w1_baseline": 8,
+      "w12": {
+        "beat": null,
+        "beat_sym": false,
+        "checked": 256,
+        "tried_N": [
+          8,
+          9,
+          10
+        ]
+      },
+      "w12_baseline": 8
+    },
+    "3": {
+      "N_sym": 27,
+      "both12": {
+        "beat": null,
+        "beat_sym": false,
+        "checked": 40088,
+        "tried_N": [
+          27,
+          28
+        ]
+      },
+      "both12_baseline": 27,
+      "v12_w1": {
+        "beat": null,
+        "beat_sym": false,
+        "checked": 716,
+        "tried_N": [
+          27,
+          28,
+          29
+        ]
+      },
+      "v12_w1_baseline": 27,
+      "w12": {
+        "beat": null,
+        "beat_sym": false,
+        "checked": 713,
+        "tried_N": [
+          27,
+          28,
+          29
+        ]
+      },
+      "w12_baseline": 27
+    },
+    "4": {
+      "N_sym": 36,
+      "v12_w1": {
+        "beat": null,
+        "beat_sym": false,
+        "checked": 1364,
+        "tried_N": [
+          36,
+          37,
+          38
+        ]
+      },
+      "w12": {
+        "beat": null,
+        "beat_sym": false,
+        "checked": 932,
+        "tried_N": [
+          36,
+          37,
+          38
+        ]
+      }
+    },
+    "5": {
+      "N_sym": 53,
+      "v12_w1": {
+        "beat": null,
+        "beat_sym": false,
+        "checked": 1343,
+        "tried_N": [
+          53,
+          54,
+          55
+        ]
+      },
+      "w12": {
+        "beat": null,
+        "beat_sym": false,
+        "checked": 1340,
+        "tried_N": [
+          53,
+          54,
+          55
+        ]
+      }
+    },
+    "6": {
+      "N_sym": 62,
+      "v12_w1": {
+        "beat": null,
+        "beat_sym": false,
+        "checked": 1559,
+        "tried_N": [
+          62,
+          63,
+          64
+        ]
+      },
+      "w12": {
+        "beat": null,
+        "beat_sym": false,
+        "checked": 1556,
+        "tried_N": [
+          62,
+          63,
+          64
+        ]
+      }
+    },
+    "7": {
+      "N_sym": 71,
+      "v12_w1": {
+        "beat": null,
+        "beat_sym": false,
+        "checked": 1775,
+        "tried_N": [
+          71,
+          72,
+          73
+        ]
+      },
+      "w12": {
+        "beat": null,
+        "beat_sym": false,
+        "checked": 1772,
+        "tried_N": [
+          71,
+          72,
+          73
+        ]
+      }
+    }
+  },
+  "timed_out": false,
+  "partial": {
+    "both12_d4_N37": {
+      "checked": 44360,
+      "cut": true,
+      "hits": 0
+    }
+  }
+}

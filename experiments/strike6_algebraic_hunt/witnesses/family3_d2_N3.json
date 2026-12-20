@@ -1,0 +1,17 @@
+{
+  "N": 3,
+  "b_anf": {
+    "1": 1,
+    "2": 1,
+    "4": 1
+  },
+  "b_name": "wt_mod3",
+  "d": 2,
+  "family": "finite_field",
+  "kind": "anf",
+  "q_anf": {
+    "1": 1
+  },
+  "q_name": "Tr_x^1",
+  "verify_mode": "full"
+}

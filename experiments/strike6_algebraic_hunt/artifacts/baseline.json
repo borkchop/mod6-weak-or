@@ -1,0 +1,165 @@
+{
+  "elapsed_s": 2.634,
+  "rows": [
+    {
+      "N_crt": 1,
+      "N_sym": 5,
+      "N_sym_cached": 5,
+      "b_elem": [
+        1
+      ],
+      "d": 1,
+      "match_cache": true,
+      "q_elem": [
+        1
+      ]
+    },
+    {
+      "N_crt": 5,
+      "N_sym": 8,
+      "N_sym_cached": 8,
+      "b_elem": [
+        1,
+        0
+      ],
+      "d": 2,
+      "match_cache": true,
+      "q_elem": [
+        0,
+        1
+      ]
+    },
+    {
+      "N_crt": 11,
+      "N_sym": 27,
+      "N_sym_cached": 27,
+      "b_elem": [
+        0,
+        1,
+        2
+      ],
+      "d": 3,
+      "match_cache": true,
+      "q_elem": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "N_crt": 11,
+      "N_sym": 36,
+      "N_sym_cached": 36,
+      "b_elem": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "d": 4,
+      "match_cache": true,
+      "q_elem": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "N_crt": 11,
+      "N_sym": 53,
+      "N_sym_cached": 53,
+      "b_elem": [
+        1,
+        0,
+        1,
+        2,
+        1
+      ],
+      "d": 5,
+      "match_cache": true,
+      "q_elem": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "N_crt": 11,
+      "N_sym": 62,
+      "N_sym_cached": 62,
+      "b_elem": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      "d": 6,
+      "match_cache": true,
+      "q_elem": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "N_crt": 23,
+      "N_sym": 71,
+      "N_sym_cached": 71,
+      "b_elem": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "d": 7,
+      "match_cache": true,
+      "q_elem": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "N_crt": 71,
+      "N_sym": 80,
+      "N_sym_cached": 80,
+      "b_elem": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "d": 8,
+      "match_cache": true,
+      "q_elem": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  ]
+}

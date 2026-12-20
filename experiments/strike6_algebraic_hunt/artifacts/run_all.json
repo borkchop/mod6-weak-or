@@ -1,0 +1,138 @@
+{
+  "wall_s": 383.584,
+  "steps": [
+    {
+      "cmd": [
+        "python3",
+        "-B",
+        "/agent/repos/mod6-weak-or/experiments/strike6_algebraic_hunt/verify.py",
+        "--self-test"
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.164
+    },
+    {
+      "cmd": [
+        "python3",
+        "-B",
+        "/agent/repos/mod6-weak-or/experiments/strike6_algebraic_hunt/baseline.py",
+        "--alarm",
+        "180"
+      ],
+      "returncode": 0,
+      "elapsed_s": 2.935
+    },
+    {
+      "cmd": [
+        "python3",
+        "-B",
+        "/agent/repos/mod6-weak-or/experiments/strike6_algebraic_hunt/family1_weighted.py",
+        "--alarm",
+        "180"
+      ],
+      "returncode": 0,
+      "elapsed_s": 178.077
+    },
+    {
+      "cmd": [
+        "python3",
+        "-B",
+        "/agent/repos/mod6-weak-or/experiments/strike6_algebraic_hunt/family2_forms.py",
+        "--alarm",
+        "180"
+      ],
+      "returncode": 0,
+      "elapsed_s": 185.66
+    },
+    {
+      "cmd": [
+        "python3",
+        "-B",
+        "/agent/repos/mod6-weak-or/experiments/strike6_algebraic_hunt/family3_fields.py",
+        "--alarm",
+        "180"
+      ],
+      "timeout": true,
+      "elapsed_s": 365.665
+    },
+    {
+      "cmd": [
+        "python3",
+        "-B",
+        "/agent/repos/mod6-weak-or/experiments/strike6_algebraic_hunt/family4_composition.py",
+        "--alarm",
+        "180"
+      ],
+      "returncode": 0,
+      "elapsed_s": 382.327
+    }
+  ],
+  "verify": [
+    {
+      "witness": "family1_both12_d2_N8.json",
+      "returncode": 0,
+      "stdout": "PASS /agent/repos/mod6-weak-or/experiments/strike6_algebraic_hunt/witnesses/family1_both12_d2_N8.json {'deg_q': 2, 'deg_b': 2, 'checked': 255, 'mode': 'full'}\nTAMPER REJECTED /agent/repos/mod6-weak-or/experiments/strike6_algebraic_hunt/witnesses/family1_both12_d2_N8.tampered.json",
+      "stderr": ""
+    },
+    {
+      "witness": "family1_v12_w1_d2_N8.json",
+      "returncode": 0,
+      "stdout": "PASS /agent/repos/mod6-weak-or/experiments/strike6_algebraic_hunt/witnesses/family1_v12_w1_d2_N8.json {'deg_q': 2, 'deg_b': 2, 'checked': 255, 'mode': 'full'}\nTAMPER REJECTED /agent/repos/mod6-weak-or/experiments/strike6_algebraic_hunt/witnesses/family1_v12_w1_d2_N8.tampered.json",
+      "stderr": ""
+    },
+    {
+      "witness": "family1_v12_w1_d3_N11.json",
+      "returncode": 0,
+      "stdout": "PASS /agent/repos/mod6-weak-or/experiments/strike6_algebraic_hunt/witnesses/family1_v12_w1_d3_N11.json {'deg_q': 3, 'deg_b': 2, 'checked': 2047, 'mode': 'full'}\nTAMPER REJECTED /agent/repos/mod6-weak-or/experiments/strike6_algebraic_hunt/witnesses/family1_v12_w1_d3_N11.tampered.json",
+      "stderr": ""
+    },
+    {
+      "witness": "family1_w12_d2_N8.json",
+      "returncode": 0,
+      "stdout": "PASS /agent/repos/mod6-weak-or/experiments/strike6_algebraic_hunt/witnesses/family1_w12_d2_N8.json {'deg_q': 2, 'deg_b': 2, 'checked': 255, 'mode': 'full'}\nTAMPER REJECTED /agent/repos/mod6-weak-or/experiments/strike6_algebraic_hunt/witnesses/family1_w12_d2_N8.tampered.json",
+      "stderr": ""
+    },
+    {
+      "witness": "family1_w12_d3_N11.json",
+      "returncode": 0,
+      "stdout": "PASS /agent/repos/mod6-weak-or/experiments/strike6_algebraic_hunt/witnesses/family1_w12_d3_N11.json {'deg_q': 3, 'deg_b': 2, 'checked': 2047, 'mode': 'full'}\nTAMPER REJECTED /agent/repos/mod6-weak-or/experiments/strike6_algebraic_hunt/witnesses/family1_w12_d3_N11.tampered.json",
+      "stderr": ""
+    },
+    {
+      "witness": "family2_d2_N8.json",
+      "returncode": 0,
+      "stdout": "PASS /agent/repos/mod6-weak-or/experiments/strike6_algebraic_hunt/witnesses/family2_d2_N8.json {'deg_q': 2, 'deg_b': 1, 'checked': 255, 'mode': 'full'}\nTAMPER REJECTED /agent/repos/mod6-weak-or/experiments/strike6_algebraic_hunt/witnesses/family2_d2_N8.tampered.json",
+      "stderr": ""
+    },
+    {
+      "witness": "family2_d3_N8.json",
+      "returncode": 0,
+      "stdout": "PASS /agent/repos/mod6-weak-or/experiments/strike6_algebraic_hunt/witnesses/family2_d3_N8.json {'deg_q': 2, 'deg_b': 1, 'checked': 255, 'mode': 'full'}\nTAMPER REJECTED /agent/repos/mod6-weak-or/experiments/strike6_algebraic_hunt/witnesses/family2_d3_N8.tampered.json",
+      "stderr": ""
+    },
+    {
+      "witness": "family2_d4_N8.json",
+      "returncode": 0,
+      "stdout": "PASS /agent/repos/mod6-weak-or/experiments/strike6_algebraic_hunt/witnesses/family2_d4_N8.json {'deg_q': 2, 'deg_b': 1, 'checked': 255, 'mode': 'full'}\nTAMPER REJECTED /agent/repos/mod6-weak-or/experiments/strike6_algebraic_hunt/witnesses/family2_d4_N8.tampered.json",
+      "stderr": ""
+    },
+    {
+      "witness": "family2_d5_N8.json",
+      "returncode": 0,
+      "stdout": "PASS /agent/repos/mod6-weak-or/experiments/strike6_algebraic_hunt/witnesses/family2_d5_N8.json {'deg_q': 2, 'deg_b': 1, 'checked': 255, 'mode': 'full'}\nTAMPER REJECTED /agent/repos/mod6-weak-or/experiments/strike6_algebraic_hunt/witnesses/family2_d5_N8.tampered.json",
+      "stderr": ""
+    },
+    {
+      "witness": "family2_d6_N8.json",
+      "returncode": 0,
+      "stdout": "PASS /agent/repos/mod6-weak-or/experiments/strike6_algebraic_hunt/witnesses/family2_d6_N8.json {'deg_q': 2, 'deg_b': 1, 'checked': 255, 'mode': 'full'}\nTAMPER REJECTED /agent/repos/mod6-weak-or/experiments/strike6_algebraic_hunt/witnesses/family2_d6_N8.tampered.json",
+      "stderr": ""
+    },
+    {
+      "witness": "family2_d7_N8.json",
+      "returncode": 0,
+      "stdout": "PASS /agent/repos/mod6-weak-or/experiments/strike6_algebraic_hunt/witnesses/family2_d7_N8.json {'deg_q': 2, 'deg_b': 1, 'checked': 255, 'mode': 'full'}\nTAMPER REJECTED /agent/repos/mod6-weak-or/experiments/strike6_algebraic_hunt/witnesses/family2_d7_N8.tampered.json",
+      "stderr": ""
+    }
+  ]
+}

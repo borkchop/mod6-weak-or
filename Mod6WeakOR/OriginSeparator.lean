@@ -589,4 +589,187 @@ theorem quadratic_derivative_supports_not_all_heavy {M : ℕ}
     omega
   omega
 
+/-! ## Origin separators and their dual certificates
+
+The cube is written in bits. A monomial indexed by T is the indicator
+of T being a subset of the support. In particular the empty monomial
+is the constant one. The two field degrees need not agree.
+-/
+namespace OriginSeparator
+
+variable {N a b k : ℕ}
+abbrev Cube (N : ℕ) := Fin N → ZMod 2
+
+/-- The separator is the actual degree-bounded polynomial, with its value
+specified on the entire cube as well as on the binary zero set. -/
+theorem of_weakOR {q : Poly (ZMod 2) (Fin N) a} {F : Poly (ZMod 3) (Fin N) b}
+    (h : WeakORPair q F) :
+    ∃ P : BoolPoly N (2 * b), OriginSep P q ∧
+      ∀ x, bpEval P x = 1 - eval F (bSupp x) ^ 2 :=
+  ⟨separatorOf F, originSep_of_weakOR q F h, fun x => sum_oneSubSqCoeff F (bSupp x)⟩
+
+section Moments
+variable {R : Type} [CommRing R]
+
+/-- Vanishing of squarefree moments, including the mass. -/
+def Annihilates (μ : Cube N → R) (k : ℕ) : Prop :=
+  ∀ T : Finset (Fin N), T.card ≤ k →
+    ∑ x, (if T ⊆ bSupp x then μ x else 0) = 0
+
+/-- Switch the order of summation between inputs and monomials. -/
+lemma sum_eval (μ : Cube N → R) (c : Finset (Fin N) → R)
+    (hc : ∀ T, k < T.card → c T = 0)
+    (hm : ∀ T : Finset (Fin N), T.card ≤ k → c T ≠ 0 →
+      ∑ x, (if T ⊆ bSupp x then μ x else 0) = 0) :
+    ∑ x, μ x * (∑ T ∈ (bSupp x).powerset, c T) = 0 := by
+  have expand (x : Cube N) :
+      μ x * (∑ T ∈ (bSupp x).powerset, c T) =
+        ∑ T : Finset (Fin N), (if T ⊆ bSupp x then μ x else 0) * c T := by
+    rw [Finset.mul_sum]
+    have h : (bSupp x).powerset = univ.filter (fun T => T ⊆ bSupp x) := by
+      ext T
+      simp
+    rw [h, sum_filter]
+    simp only [ite_mul, zero_mul]
+  simp_rw [expand]
+  rw [sum_comm]
+  apply sum_eq_zero
+  intro T _
+  rw [← sum_mul]
+  by_cases hz : c T = 0
+  · exact mul_eq_zero_of_right _ hz
+  exact mul_eq_zero_of_left (hm T (le_of_not_gt (fun h => hz (hc T h))) hz) _
+
+end Moments
+
+/-- A weighted relation in the restricted ternary evaluation matrix. -/
+structure Certificate (q : Poly (ZMod 2) (Fin N) a) (k : ℕ) (μ : Cube N → ZMod 3) : Prop where
+  origin : μ 0 ≠ 0
+  support : ∀ x, μ x ≠ 0 → eval q (bSupp x) = 0
+  moments : Annihilates μ k
+
+theorem Certificate.excludes {q : Poly (ZMod 2) (Fin N) a} {μ : Cube N → ZMod 3}
+    (h : Certificate q k μ) {j : ℕ} (hj : j ≤ k) (P : BoolPoly N j) :
+    ¬ OriginSep P q := by
+  intro hs
+  have hsum : ∑ x, μ x * bpEval P x = 0 :=
+    sum_eval μ P.coeff P.deg_le (fun T hT _ => h.moments T (hT.trans hj))
+  rw [sum_eq_single_of_mem 0 (mem_univ _), hs.1, mul_one] at hsum
+  · exact h.origin hsum
+  intro x _ hx
+  by_cases hz : μ x = 0
+  · simp [hz]
+  exact mul_eq_zero_of_right _ (hs.2 x hx (h.support x hz))
+
+theorem Certificate.no_partner {q : Poly (ZMod 2) (Fin N) a} {μ : Cube N → ZMod 3}
+    (h : Certificate q (2 * b) μ) (F : Poly (ZMod 3) (Fin N) b) : ¬ WeakORPair q F :=
+  fun hp => h.excludes le_rfl (separatorOf F) (originSep_of_weakOR q F hp)
+
+/-- The converse is linear separation over F₃. Projecting onto the zero
+set first keeps the weights on the full cube and forces their support. -/
+theorem no_separator_iff (q : Poly (ZMod 2) (Fin N) a) (k : ℕ) :
+    (¬ ∃ P : BoolPoly N k, OriginSep P q) ↔ ∃ μ, Certificate q k μ := by
+  classical
+  constructor
+  · intro hn
+    let mask (x : Cube N) : ZMod 3 := if eval q (bSupp x) = 0 then 1 else 0
+    have h0 : mask 0 = 1 := by simp [mask, bSupp_zero, eval_empty]
+    let E : (Finset (Fin N) → ZMod 3) →ₗ[ZMod 3] (Cube N → ZMod 3) :=
+      { toFun := fun c x =>
+          mask x * ∑ T ∈ (bSupp x).powerset, if T.card ≤ k then c T else 0
+        map_add' := by
+          intro c d
+          funext x
+          simp [ite_add_ite, ← sum_add_distrib, ← mul_add]
+        map_smul' := by
+          intro r c
+          funext x
+          simp [Finset.mul_sum, mul_ite, mul_left_comm] }
+    let e : Cube N → Cube N → ZMod 3 := fun x => Pi.single x 1
+    have hnot : e 0 ∉ LinearMap.range E := by
+      rintro ⟨c, he⟩
+      let P : BoolPoly N k :=
+        ⟨fun T => if T.card ≤ k then c T else 0, fun T h => by simp [not_le.mpr h]⟩
+      have hval (x : Cube N) : mask x * bpEval P x = e 0 x := congrFun he x
+      apply hn
+      refine ⟨P, ?_, ?_⟩
+      · simpa [h0, e] using hval 0
+      · intro x hx hq
+        simpa [mask, hq, e, Pi.single_eq_of_ne hx] using hval x
+    obtain ⟨L, hL, hker⟩ := Submodule.exists_le_ker_of_notMem hnot
+    refine ⟨fun x => mask x * L (e x), ?_, ?_, ?_⟩
+    · simpa [h0] using hL
+    · intro x hx
+      by_contra he
+      simp [mask, he] at hx
+    · intro T hT
+      let c : Finset (Fin N) → ZMod 3 := Pi.single T 1
+      have he : E c = ∑ x : Cube N, (if T ⊆ bSupp x then mask x else 0) • e x := by
+        funext y
+        have hc (U : Finset (Fin N)) : (if U.card ≤ k then c U else 0) =
+            if U = T then 1 else 0 := by
+          by_cases hu : U = T
+          · subst U
+            simp [hT, c]
+          simp [c, hu]
+        simp only [E, LinearMap.coe_mk, AddHom.coe_mk, hc, Finset.sum_apply,
+          Pi.smul_apply, smul_eq_mul, e, Pi.single_apply, mul_ite, mul_one, mul_zero]
+        simp
+      have hzero : L (E c) = 0 := LinearMap.mem_ker.mp (hker (LinearMap.mem_range_self E c))
+      rw [he, map_sum] at hzero
+      simpa only [map_smul, smul_eq_mul, ite_mul, zero_mul] using hzero
+  · rintro ⟨μ, h⟩ ⟨P, hp⟩
+    exact h.excludes le_rfl P hp
+
+/-- Binary dual with the origin included. -/
+theorem no_binary_partner {F : Poly (ZMod 3) (Fin N) b} {μ : Cube N → ZMod 2}
+    (h0 : μ 0 ≠ 0) (hs : ∀ x, μ x ≠ 0 → eval F (bSupp x) = 0)
+    (hm : Annihilates μ a) (q : Poly (ZMod 2) (Fin N) a) : ¬ WeakORPair q F := by
+  intro hp
+  have hz : ∑ x, μ x * eval q (bSupp x) = 0 :=
+    sum_eval μ q.coeff (k := a) (fun T h => q.coeff_eq_zero T (Or.inr h))
+      (fun T h _ => hm T h)
+  have mass : ∑ x, μ x = 0 := by simpa using hm ∅ (by simp)
+  have hsum : ∑ x, (μ x - μ x * eval q (bSupp x)) = 0 := by
+    rw [sum_sub_distrib, mass, hz, sub_zero]
+  rw [sum_eq_single_of_mem 0 (mem_univ _), bSupp_zero, eval_empty, mul_zero, sub_zero] at hsum
+  · exact h0 hsum
+  intro x _ hx
+  by_cases h : μ x = 0
+  · simp [h]
+  have hne : (bSupp x).Nonempty := by
+    obtain ⟨i, hi⟩ := Function.ne_iff.mp hx
+    exact ⟨i, mem_bSupp.mpr hi⟩
+  have hq : eval q (bSupp x) ≠ 0 := fun e => hp _ hne ⟨e, hs x h⟩
+  have hone := (by decide : ∀ v : ZMod 2, v ≠ 0 → v = 1) _ hq
+  simp [hone]
+
+/-- Equivalent punctured form for checking a list of nonzero ternary roots.
+Only the nonconstant monomials are required to have even incidence. -/
+theorem no_binary_partner_of_odd {F : Poly (ZMod 3) (Fin N) b}
+    (S : Finset (Cube N)) (h0 : 0 ∉ S) (ho : Odd S.card)
+    (hs : ∀ x ∈ S, eval F (bSupp x) = 0)
+    (he : ∀ T : Finset (Fin N), T.Nonempty → T.card ≤ a →
+      Even (S.filter fun x => T ⊆ bSupp x).card)
+    (q : Poly (ZMod 2) (Fin N) a) : ¬ WeakORPair q F := by
+  apply no_binary_partner (μ := fun x => if x ∈ insert 0 S then 1 else 0)
+  · simp
+  · intro x hx
+    by_cases h : x = 0
+    · simp [h, bSupp_zero, eval_empty]
+    exact hs x (by simpa [h] using hx)
+  · intro T hT
+    have hi : Even ((insert 0 S).filter fun x => T ⊆ bSupp x).card := by
+      rcases T.eq_empty_or_nonempty with rfl | ht
+      · simpa [card_insert_of_notMem h0] using (Nat.even_add_one.mpr (Nat.not_even_iff_odd.mpr ho))
+      · simpa [filter_insert, bSupp_zero, ht.ne_empty] using he T ht hT
+    have hh := Even.natCast_zmod_two hi
+    have heq : ((insert 0 S).filter fun x => T ⊆ bSupp x) =
+        univ.filter (fun x => T ⊆ bSupp x ∧ x ∈ insert 0 S) := by
+      ext x
+      simp only [mem_filter, mem_univ, true_and, and_comm]
+    rw [heq] at hh
+    simpa only [← ite_and, Finset.sum_boole] using hh
+
+end OriginSeparator
 end Mod6Statements

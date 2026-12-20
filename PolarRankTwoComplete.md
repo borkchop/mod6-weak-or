@@ -10,6 +10,7 @@ a rank hypothesis.
 |---|---|---|
 | Rank at most 2 | $N\le 8k+3$ | `polar_rank_two_weakOR` |
 | Rank at most 4 and $4\nmid N$ | $N\le 8k+3$ | `polar_rank_four_off_four` |
+| Rank at most 4 and $N≥26$ | $N≤8k+3$ | [`PolarPlane.rank_four_weakOR`](GluedOrigin.md) |
 | Rank at most 4 | $N\le 8k+4$ | `polar_rank_four_weakOR` |
 
 These statements have no condition on the linear terms. They do not

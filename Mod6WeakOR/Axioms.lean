@@ -53,6 +53,8 @@ import Mod6WeakOR.FlatWeightSharp
 import Mod6WeakOR.QuarticFifth
 import Mod6WeakOR.PinnedWitt
 import Mod6WeakOR.PolarRankTwoComplete
+import Mod6WeakOR.PolarPlane
+import Mod6WeakOR.GluedCover
 import Mod6WeakOR.FourParity
 import Mod6WeakOR.PolarRankSix
 import Mod6WeakOR.MultiParity
@@ -1123,3 +1125,17 @@ rank-1 bound `N ≤ 8`. -/
 #print axioms Mod6Statements.TwoBlock.eval_blockElem_empty
 #print axioms Mod6Statements.TwoBlock.blockElem_totalDegree_le
 
+-- Origin separators and positive cubic directions
+#print axioms Mod6Statements.OriginSeparator.of_weakOR
+#print axioms Mod6Statements.OriginSeparator.Certificate.excludes
+#print axioms Mod6Statements.OriginSeparator.Certificate.no_partner
+#print axioms Mod6Statements.OriginSeparator.no_separator_iff
+#print axioms Mod6Statements.OriginSeparator.no_binary_partner
+#print axioms Mod6Statements.OriginSeparator.no_binary_partner_of_odd
+#print axioms Mod6Statements.CoupledEquiv.lt_originDegree_iff_certificate
+#print axioms Mod6Statements.OriginSeparator.Certificate.cover_bound
+#print axioms Mod6Statements.Design.PolarPlane.plane_bound
+#print axioms Mod6Statements.Design.PolarPlane.high_direction
+#print axioms Mod6Statements.Design.PolarPlane.rank_four_origin
+#print axioms Mod6Statements.Design.PolarPlane.certificate28
+#print axioms Mod6Statements.Design.PolarPlane.rank_four_weakOR

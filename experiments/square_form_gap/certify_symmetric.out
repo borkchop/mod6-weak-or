@@ -1,0 +1,3 @@
+bbr_mod2_N8 deg<=2: UNSAT nodes=121192392 5.0
+e1+e2_N8 deg<=2: UNSAT nodes=70505265 3.4
+e2_N8 deg<=2: SAT nodes=16 0.0

@@ -1,0 +1,19 @@
+name	N	degF2	o(Z)	d3sq	2d3sq-o	status	deg(b)	unsat_log	secs
+e123_N6	6	3	1	1	1	EXACT	1	-	0.0
+e123_N8	8	3	2	1	0	EXACT	1	-	0.2
+e123_N10	10	3	2	1	0	EXACT	1	-	0.2
+Exception in thread Thread-5:
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/threading.py", line 1044, in _bootstrap_inner
+    self.run()
+    ~~~~~~~~^^
+  File "/usr/local/lib/python3.13/threading.py", line 1345, in run
+    self.function(*self.args, **self.kwargs)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/pysat/solvers.py", line 1225, in interrupt
+    self.solver.interrupt()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/site-packages/pysat/solvers.py", line 2430, in interrupt
+    raise NotImplementedError('Limited solve is currently unsupported by CaDiCaL.')
+NotImplementedError: Limited solve is currently unsupported by CaDiCaL.
+e123_N12	12	3	3	2	1	EXACT	2	-	87.1

@@ -1,0 +1,5 @@
+name	N	degF2	o(Z)	d3sq	2d3sq-o	status	deg(b)	unsat_log	secs
+rand_quad_N6_s0	6	2	3	2	1	EXACT	2	-	0.4
+rand_quad_N6_s1	6	2	4	2	0	EXACT	2	-	0.6
+rand_quad_N8_s0	8	2	4	3	2	unsat-below	3	UNSAT@2(cadical,glucose)	7.9
+rand_quad_N8_s1	8	2	4	3	2	unsat-below	3	UNSAT@2(cadical,glucose)	3.2

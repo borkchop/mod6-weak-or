@@ -56,6 +56,14 @@ The [proofs and exact tests](GluedOrigin.md) also give a family where
 glued zero flats beat every single zero subspace, and a counting limit
 on the number of flats needed in the worst case.
 
+`active_shift_reduction` records the exact derivative step: a degree-`K`
+origin separator produces a separator of `Z(Q_a)` of degree at most
+`2K+1` only when `P(a) ≠ 0`. The degree-`2K` product fails at the shift
+itself. On the symmetric cubic at 27 variables the rank-26 derivatives
+have origin degree 9 while the rank-two derivatives have origin degree 13,
+so high polar rank does not force a large separator degree. See
+[the one-step gap](ActiveShiftGap.md).
+
 ### Proved — cubic bounds from seven lines
 
 For every binary cubic, `Design.cubic_fano_origin` gives $5N\le28K+17$
@@ -224,6 +232,20 @@ Every binary quartic on `M ≤ 20` variables has origin degree at least
 quartic `e₁ + e₄` has origin degree at least `⌊M / 8⌋` for every `M`
 (`e1e4_origin_ge_eighth`), and a weak-OR pair with `e₁ + e₄` satisfies
 `M ≤ 16b + 7` (`e1e4_weakOR_eighth`).
+
+### Proved — unrestricted hard shifts at `N = 28`
+
+For `q = e₁+e₂+e₃` and the weight-`2` shift, the unrestricted origin degree
+of the derivative is at least `14`
+(`e1e2e3_weightTwo_deriv_originDegree_ge_fourteen`). The hard-shift set
+`S = {a : q(a)=1 and o(Z(D_a q)) ≥ 14}` is therefore nonempty
+(`e1e2e3_unrestricted_hardShift_nonempty_N28`). The bound is the unrestricted
+degree: it does not average over `S_A × S_B`. Exact checks, including the
+`14`-cube dual, are in
+[`experiments/unrestricted_derivative_n28/`](experiments/unrestricted_derivative_n28/README.md).
+A degree-`7` separator is forced to vanish only when the unrestricted
+derivative degree exceeds `2·7+1 = 15`. The weight-`2` value `14` meets the
+threshold `14` and stays below that stronger cut.
 
 ### Checked — coefficient-correlation combiner
 

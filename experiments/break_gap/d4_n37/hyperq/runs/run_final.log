@@ -1,0 +1,11 @@
+[N=13 cyc U] ANNEAL-END N=13 D=4 witnesses=0 global_best=244.000 restarts=106 median_restart_best=588.000 evals=47220 seed-consistent(CEGAR)=0 exact-scans=0 time=60.0s
+[N=14 cyc U] ANNEAL-END N=14 D=4 witnesses=0 global_best=2.000 restarts=85 median_restart_best=743.000 evals=40960 seed-consistent(CEGAR)=0 exact-scans=0 time=60.0s
+[N=15 cyc U] ANNEAL-END N=15 D=4 witnesses=0 global_best=51.000 restarts=62 median_restart_best=804.000 evals=31457 seed-consistent(CEGAR)=0 exact-scans=0 time=60.0s
+[N=17 cycm15 U] ANNEAL-END N=17 D=4 witnesses=0 global_best=17.000 restarts=49 median_restart_best=969.000 evals=22850 seed-consistent(CEGAR)=0 exact-scans=0 time=60.0s
+[N=18 cyc U] ANNEAL-END N=18 D=4 witnesses=0 global_best=259.000 restarts=44 median_restart_best=992.000 evals=21387 seed-consistent(CEGAR)=0 exact-scans=0 time=60.0s
+[N=20 cyc U] ANNEAL-END N=20 D=4 witnesses=0 global_best=990.000 restarts=32 median_restart_best=1017.000 evals=15429 seed-consistent(CEGAR)=0 exact-scans=0 time=60.0s
+[N=21 cyc U] ANNEAL-END N=21 D=4 witnesses=0 global_best=838.000 restarts=32 median_restart_best=1010.000 evals=13573 seed-consistent(CEGAR)=0 exact-scans=0 time=60.0s
+[37 cyc_deg8_U] ANNEAL-END N=37 D=4 witnesses=0 global_best=769.000 restarts=46 median_restart_best=829.000 evals=15259 seed-consistent(CEGAR)=0 exact-scans=0 time=600.0s
+[37 cycm35_deg8_U] ANNEAL-END N=37 D=4 witnesses=0 global_best=719.000 restarts=37 median_restart_best=764.000 evals=14637 seed-consistent(CEGAR)=0 exact-scans=0 time=600.0s
+[37 free_lossy_U] ANNEAL-END N=37 D=4 witnesses=0 global_best=817.000 restarts=43 median_restart_best=852.000 evals=49046 seed-consistent(CEGAR)=0 exact-scans=0 time=600.0s
+ALL-DONE

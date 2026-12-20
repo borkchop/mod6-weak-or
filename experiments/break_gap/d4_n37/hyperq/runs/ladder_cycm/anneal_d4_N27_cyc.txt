@@ -1,0 +1,16 @@
+hyperq anneal N=27 D=4 group=cyc |G|=27 monomials=20853 q-columns=773 lowreps(<=4)=773 cap=60s [init 0.00s]
+  bmode=inv(G-orbit sums; q reduction exact) avgdeg=8.0 n3=2 n2=2 n1=0 M=3000 threads=4
+[13.1s] t0 restart done: best 892.000 (cur drops 892 rank 773 rows 3000 mincert 17 avgcert 377.8 dens 0.359 |b|=189 deg4avg=12.00 core=1) global best 892.000 evals 1362
+[15.7s] t2 restart done: best 898.000 (cur drops 898 rank 773 rows 3000 mincert 339 avgcert 387.3 dens 0.361 |b|=297 deg4avg=8.00 core=1) global best 892.000 evals 1630
+[16.9s] t1 restart done: best 893.000 (cur drops 893 rank 773 rows 3000 mincert 15 avgcert 384.7 dens 0.376 |b|=297 deg4avg=12.00 core=1) global best 892.000 evals 1751
+[18.0s] t3 restart done: best 928.000 (cur drops 928 rank 773 rows 3000 mincert 341 avgcert 386.4 dens 0.353 |b|=198 deg4avg=8.00 core=1) global best 892.000 evals 1866
+[32.4s] t2 restart done: best 892.000 (cur drops 892 rank 773 rows 3000 mincert 9 avgcert 374.3 dens 0.351 |b|=162 deg4avg=8.00 core=1) global best 892.000 evals 3404
+[38.8s] t1 restart done: best 898.000 (cur drops 898 rank 773 rows 3000 mincert 19 avgcert 384.8 dens 0.355 |b|=189 deg4avg=8.00 core=1) global best 892.000 evals 4077
+[42.1s] t0 restart done: best 889.000 (cur drops 889 rank 773 rows 3000 mincert 343 avgcert 387.9 dens 0.363 |b|=297 deg4avg=12.00 core=1) global best 889.000 evals 4421
+[43.4s] t3 restart done: best 903.000 (cur drops 903 rank 773 rows 3000 mincert 17 avgcert 379.8 dens 0.363 |b|=162 deg4avg=8.00 core=1) global best 889.000 evals 4567
+[51.8s] t2 restart done: best 896.000 (cur drops 896 rank 773 rows 3000 mincert 19 avgcert 382.1 dens 0.364 |b|=216 deg4avg=12.00 core=1) global best 889.000 evals 5438
+[60.0s] t1 restart done: best 896.000 (cur drops 896 rank 773 rows 3000 mincert 15 avgcert 379.7 dens 0.358 |b|=243 deg4avg=8.00 core=1) global best 889.000 evals 6277
+[60.0s] t2 restart done: best 897.000 (cur drops 897 rank 773 rows 3000 mincert 11 avgcert 386.2 dens 0.356 |b|=243 deg4avg=8.00 core=1) global best 889.000 evals 6277
+[60.0s] t0 restart done: best 893.000 (cur drops 893 rank 773 rows 3000 mincert 9 avgcert 385.9 dens 0.370 |b|=243 deg4avg=12.00 core=1) global best 889.000 evals 6277
+[60.0s] t3 restart done: best 856.000 (cur drops 856 rank 773 rows 3000 mincert 347 avgcert 387.3 dens 0.356 |b|=270 deg4avg=8.00 core=1) global best 856.000 evals 6277
+ANNEAL-END N=27 D=4 witnesses=0 global_best=856.000 restarts=13 median_restart_best=896.000 evals=6277 seed-consistent(CEGAR)=0 exact-scans=0 time=60.0s

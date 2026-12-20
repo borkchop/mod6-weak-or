@@ -1,0 +1,40 @@
+hyperq anneal N=37 D=4 group=cycm35 |G|=35 monomials=74518 q-columns=2132 lowreps(<=4)=2132 cap=600s [init 0.15s]
+  bmode=inv(G-orbit sums; q reduction exact) avgdeg=8.0 n3=2 n2=2 n1=0 M=4000 threads=4
+[30.4s] t2 restart done: best 768.000 (cur U 0 drops 775 rank 2132 rows 4000 mincert 1009 avgcert 1066.9 dens 0.356 |b|=315 deg4avg=11.35 core=1) global best 768.000 evals 709
+[44.8s] t1 restart done: best 780.000 (cur U 0 drops 780 rank 2132 rows 4000 mincert 985 avgcert 1067.2 dens 0.341 |b|=315 deg4avg=11.35 core=2) global best 768.000 evals 1095
+[49.5s] t3 restart done: best 752.000 (cur U 0 drops 756 rank 2132 rows 4000 mincert 997 avgcert 1067.9 dens 0.354 |b|=280 deg4avg=11.35 core=2) global best 752.000 evals 1230
+[59.0s] t0 restart done: best 764.000 (cur U 0 drops 764 rank 2132 rows 4000 mincert 1003 avgcert 1067.7 dens 0.345 |b|=280 deg4avg=11.35 core=1) global best 752.000 evals 1448
+[122.4s] t2 restart done: best 756.000 (cur U 0 drops 756 rank 2132 rows 4000 mincert 991 avgcert 1065.3 dens 0.354 |b|=773 deg4avg=11.35 core=1) global best 752.000 evals 2866
+[137.6s] t3 restart done: best 725.000 (cur U 0 drops 725 rank 2132 rows 4000 mincert 1001 avgcert 1068.0 dens 0.350 |b|=350 deg4avg=11.35 core=1) global best 725.000 evals 3234
+[168.1s] t0 restart done: best 756.000 (cur U 0 drops 756 rank 2132 rows 4000 mincert 1009 avgcert 1069.0 dens 0.346 |b|=420 deg4avg=11.35 core=1) global best 725.000 evals 3910
+[168.1s] t2 restart done: best 771.000 (cur U 0 drops 774 rank 2132 rows 4000 mincert 999 avgcert 1067.1 dens 0.353 |b|=596 deg4avg=11.35 core=1) global best 725.000 evals 3937
+[172.0s] t1 restart done: best 749.000 (cur U 0 drops 749 rank 2132 rows 4000 mincert 991 avgcert 1066.0 dens 0.355 |b|=316 deg4avg=11.35 core=1) global best 725.000 evals 4036
+[208.0s] t0 restart done: best 719.000 (cur U 0 drops 719 rank 2132 rows 4000 mincert 993 avgcert 1066.4 dens 0.346 |b|=350 deg4avg=11.35 core=1) global best 719.000 evals 4812
+[236.1s] t2 restart done: best 764.000 (cur U 0 drops 764 rank 2132 rows 4000 mincert 987 avgcert 1067.4 dens 0.351 |b|=456 deg4avg=11.35 core=1) global best 719.000 evals 5435
+[273.5s] t3 restart done: best 737.000 (cur U 0 drops 737 rank 2132 rows 4000 mincert 993 avgcert 1066.9 dens 0.342 |b|=351 deg4avg=11.35 core=1) global best 719.000 evals 6276
+[288.4s] t1 restart done: best 756.000 (cur U 0 drops 756 rank 2132 rows 4000 mincert 993 avgcert 1067.3 dens 0.345 |b|=422 deg4avg=11.35 core=1) global best 719.000 evals 6602
+[303.9s] t2 restart done: best 764.000 (cur U 0 drops 764 rank 2132 rows 4000 mincert 987 avgcert 1067.9 dens 0.352 |b|=420 deg4avg=11.35 core=1) global best 719.000 evals 7039
+[311.5s] t0 restart done: best 763.000 (cur U 0 drops 763 rank 2132 rows 4000 mincert 997 avgcert 1067.0 dens 0.350 |b|=315 deg4avg=11.35 core=1) global best 719.000 evals 7229
+[335.2s] t1 restart done: best 783.000 (cur U 0 drops 783 rank 2132 rows 4000 mincert 999 avgcert 1066.8 dens 0.346 |b|=560 deg4avg=11.35 core=1) global best 719.000 evals 7835
+[343.5s] t3 restart done: best 753.000 (cur U 0 drops 753 rank 2132 rows 4000 mincert 993 avgcert 1068.5 dens 0.358 |b|=421 deg4avg=11.35 core=1) global best 719.000 evals 8105
+[378.5s] t2 restart done: best 728.000 (cur U 0 drops 728 rank 2132 rows 4000 mincert 987 avgcert 1065.8 dens 0.346 |b|=282 deg4avg=11.35 core=1) global best 719.000 evals 8903
+[386.6s] t0 restart done: best 738.000 (cur U 0 drops 738 rank 2132 rows 4000 mincert 1003 avgcert 1065.9 dens 0.347 |b|=701 deg4avg=11.35 core=1) global best 719.000 evals 9106
+[390.1s] t3 restart done: best 769.000 (cur U 0 drops 769 rank 2132 rows 4000 mincert 993 avgcert 1067.5 dens 0.359 |b|=385 deg4avg=11.35 core=1) global best 719.000 evals 9231
+[431.8s] t2 restart done: best 770.000 (cur U 0 drops 770 rank 2132 rows 4000 mincert 993 avgcert 1068.3 dens 0.363 |b|=456 deg4avg=11.35 core=1) global best 719.000 evals 10218
+[437.4s] t1 restart done: best 740.000 (cur U 0 drops 740 rank 2132 rows 4000 mincert 1001 avgcert 1067.3 dens 0.356 |b|=631 deg4avg=11.35 core=1) global best 719.000 evals 10382
+[446.1s] t0 restart done: best 774.000 (cur U 0 drops 774 rank 2132 rows 4000 mincert 1001 avgcert 1068.1 dens 0.364 |b|=632 deg4avg=11.35 core=1) global best 719.000 evals 10612
+[455.7s] t3 restart done: best 757.000 (cur U 0 drops 757 rank 2132 rows 4000 mincert 997 avgcert 1066.7 dens 0.354 |b|=420 deg4avg=11.35 core=1) global best 719.000 evals 10872
+[466.0s] t2 restart done: best 777.000 (cur U 0 drops 777 rank 2132 rows 4000 mincert 997 avgcert 1067.0 dens 0.335 |b|=421 deg4avg=11.35 core=1) global best 719.000 evals 11137
+[489.9s] t3 restart done: best 820.000 (cur U 0 drops 820 rank 2132 rows 4000 mincert 993 avgcert 1066.9 dens 0.332 |b|=421 deg4avg=11.35 core=1) global best 719.000 evals 11805
+[491.0s] t0 restart done: best 763.000 (cur U 0 drops 763 rank 2132 rows 4000 mincert 975 avgcert 1067.7 dens 0.357 |b|=386 deg4avg=11.35 core=1) global best 719.000 evals 11871
+[524.5s] t3 restart done: best 758.000 (cur U 0 drops 772 rank 2132 rows 4000 mincert 1003 avgcert 1066.5 dens 0.348 |b|=386 deg4avg=11.35 core=1) global best 719.000 evals 12645
+[545.2s] t2 restart done: best 750.000 (cur U 0 drops 750 rank 2132 rows 4000 mincert 1003 avgcert 1067.6 dens 0.356 |b|=842 deg4avg=11.35 core=1) global best 719.000 evals 13157
+[551.5s] t0 restart done: best 777.000 (cur U 0 drops 777 rank 2132 rows 4000 mincert 993 avgcert 1065.0 dens 0.349 |b|=386 deg4avg=11.35 core=1) global best 719.000 evals 13368
+[568.9s] t1 restart done: best 754.000 (cur U 0 drops 756 rank 2132 rows 4000 mincert 999 avgcert 1066.4 dens 0.350 |b|=490 deg4avg=11.35 core=1) global best 719.000 evals 13796
+[586.6s] t3 restart done: best 774.000 (cur U 0 drops 774 rank 2132 rows 4000 mincert 1011 avgcert 1065.3 dens 0.347 |b|=491 deg4avg=11.35 core=1) global best 719.000 evals 14226
+[587.3s] t0 restart done: best 815.000 (cur U 0 drops 815 rank 2132 rows 4000 mincert 1003 avgcert 1067.9 dens 0.331 |b|=351 deg4avg=11.35 core=1) global best 719.000 evals 14321
+[600.0s] t2 restart done: best 789.000 (cur U 0 drops 789 rank 2132 rows 4000 mincert 1011 avgcert 1068.2 dens 0.346 |b|=735 deg4avg=11.35 core=1) global best 719.000 evals 14634
+[600.0s] t0 restart done: best 773.000 (cur U 0 drops 773 rank 2132 rows 4000 mincert 1003 avgcert 1067.1 dens 0.361 |b|=527 deg4avg=11.35 core=1) global best 719.000 evals 14637
+[600.0s] t1 restart done: best 764.000 (cur U 0 drops 764 rank 2132 rows 4000 mincert 979 avgcert 1066.7 dens 0.352 |b|=280 deg4avg=11.35 core=1) global best 719.000 evals 14637
+[600.0s] t3 restart done: best 801.000 (cur U 0 drops 801 rank 2132 rows 4000 mincert 999 avgcert 1067.5 dens 0.345 |b|=701 deg4avg=11.35 core=1) global best 719.000 evals 14637
+ANNEAL-END N=37 D=4 witnesses=0 global_best=719.000 restarts=37 median_restart_best=764.000 evals=14637 seed-consistent(CEGAR)=0 exact-scans=0 time=600.0s

@@ -1,0 +1,9 @@
+hyperq bench N=37 D=4 group=none |G|=1 monomials=74518 q-columns=74518 lowreps(<=4)=74518 cap=120s [init 0.02s]
+  rows 256 rank 256 drops 0 elapsed 0.01s (row-build 0.00s)
+  rows 512 rank 512 drops 0 elapsed 0.02s (row-build 0.00s)
+  rows 1024 rank 1024 drops 0 elapsed 0.10s (row-build 0.01s)
+  rows 2048 rank 2048 drops 0 elapsed 0.38s (row-build 0.02s)
+  rows 4096 rank 4096 drops 0 elapsed 1.48s (row-build 0.04s)
+  rows 8192 rank 8192 drops 0 elapsed 5.89s (row-build 0.09s)
+  rows 16384 rank 16384 drops 0 elapsed 26.07s (row-build 0.21s)
+BENCH cols=74518 words/row=1165 rows=30319 rank=30319 drops=0 time=120.0s rows/s=252.7

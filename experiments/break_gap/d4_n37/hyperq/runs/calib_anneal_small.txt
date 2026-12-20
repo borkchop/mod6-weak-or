@@ -1,0 +1,20 @@
+== N=10 group=none bmode=free
+[0.2s] t3 WITNESS (exact) |b|=33 deg4avg=8.40 core=1 -> runs/anneal_cal/witness_N10_D4_t3.txt
+ANNEAL-END N=10 D=4 witnesses=1 global_best=0.000 restarts=4 median_restart_best=209.000 evals=138 time=0.2s
+== N=10 group=cyc bmode=inv
+[0.0s] t3 WITNESS (exact) |b|=45 deg4avg=10.80 core=1 -> runs/anneal_cal/witness_N10_D4_t3.txt
+[0.0s] t0 WITNESS (exact) |b|=54 deg4avg=10.80 core=1 -> runs/anneal_cal/witness_N10_D4_t0.txt
+ANNEAL-END N=10 D=4 witnesses=2 global_best=0.000 restarts=4 median_restart_best=0.000 evals=10 time=0.0s
+== N=12 group=none bmode=free
+ANNEAL-END N=12 D=4 witnesses=0 global_best=0.500 restarts=27 median_restart_best=450.000 evals=17502 time=60.0s
+== N=12 group=cyc bmode=inv
+[14.7s] t2 WITNESS (exact) |b|=99 deg4avg=11.00 core=1 -> runs/anneal_cal/witness_N12_D4_t2.txt
+ANNEAL-END N=12 D=4 witnesses=1 global_best=0.000 restarts=25 median_restart_best=307.000 evals=12548 time=14.7s
+== N=14 group=none bmode=free
+ANNEAL-END N=14 D=4 witnesses=0 global_best=276.000 restarts=19 median_restart_best=517.000 evals=10846 time=60.0s
+== N=14 group=cyc bmode=inv
+ANNEAL-END N=14 D=4 witnesses=0 global_best=0.500 restarts=63 median_restart_best=703.000 evals=37303 time=60.0s
+== N=16 group=none bmode=free
+ANNEAL-END N=16 D=4 witnesses=0 global_best=32.000 restarts=14 median_restart_best=159.000 evals=7525 time=60.0s
+== N=16 group=cyc bmode=inv
+ANNEAL-END N=16 D=4 witnesses=0 global_best=0.500 restarts=44 median_restart_best=866.000 evals=26494 time=60.0s

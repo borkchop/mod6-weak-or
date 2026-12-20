@@ -1,0 +1,16 @@
+hyperq bench N=37 D=4 group=cyc |G|=37 monomials=74518 q-columns=2014 lowreps(<=4)=2014 cap=60s [init 0.01s]
+  rows 256 rank 256 drops 0 elapsed 0.00s (row-build 0.00s)
+  rows 512 rank 512 drops 0 elapsed 0.00s (row-build 0.00s)
+  rows 1024 rank 1024 drops 0 elapsed 0.01s (row-build 0.01s)
+  rows 2048 rank 2014 drops 18 elapsed 0.03s (row-build 0.01s)
+  rows 4096 rank 2014 drops 1028 elapsed 0.06s (row-build 0.02s)
+  rows 8192 rank 2014 drops 3069 elapsed 0.14s (row-build 0.04s)
+  rows 16384 rank 2014 drops 7125 elapsed 0.29s (row-build 0.09s)
+  rows 32768 rank 2014 drops 15327 elapsed 0.59s (row-build 0.18s)
+  rows 65536 rank 2014 drops 31738 elapsed 1.20s (row-build 0.35s)
+  rows 131072 rank 2014 drops 64478 elapsed 2.40s (row-build 0.70s)
+  rows 262144 rank 2014 drops 129816 elapsed 4.82s (row-build 1.41s)
+  rows 524288 rank 2014 drops 261109 elapsed 9.65s (row-build 2.82s)
+  rows 1048576 rank 2014 drops 522736 elapsed 19.30s (row-build 5.64s)
+  rows 2097152 rank 2014 drops 1046157 elapsed 38.58s (row-build 11.27s)
+BENCH cols=2014 words/row=32 rows=3261405 rank=2014 drops=1628034 time=60.0s rows/s=54368.1

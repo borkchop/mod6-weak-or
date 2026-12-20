@@ -248,3 +248,20 @@ See [`d4_n37/K0_AND_QFIXED.md`](d4_n37/K0_AND_QFIXED.md).
   even on a solvable calibration.
 * **Linear F₃ certificate.** It provably does not exist, because `Σ_{j≤8} (−1)^j e_j = [9 | |x|]`
   vanishes on all 17 layers.
+
+## Follow-up: sparse quartic hypergraph b + exact F₂ q-feasibility annealing
+
+See [`d4_n37/hyperq/HYPERQ.md`](d4_n37/hyperq/HYPERQ.md).
+
+* **Engine.** For fixed b, q-feasibility is an exact F₂ system. It is reduced without loss to
+  monomial orbits of an odd-order group (C₃₇: 2,014 columns). A bit-sliced subcube Möbius
+  scanner checks all 2³⁶ points in 8 s.
+* **Calibration.** The engine recovers and exactly verifies the symmetric d = 3, N = 27 pair and
+  every d = 4, N = 20..36 pair. The annealer, starting from random sparse b, reaches verified
+  non-symmetric witnesses only up to N = 16.
+* **N = 37.** Ten 600 s runs. Not broken: no b was even seed-consistent. At the best b, about
+  39% of dependent active rows are still inconsistent; random b gives 50%, and a valid pair
+  needs 0%.
+* **(d+1)-set lemma, exact for every q.** Every 5-set of variables must contain a monomial
+  support of b. Typical sparse b at N = 37 violate it on about 80% of 5-sets. Once it is
+  enforced, the smallest dual certificates found are about 920–1,000 orbit rows.

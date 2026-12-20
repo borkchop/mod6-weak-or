@@ -1,0 +1,5 @@
+OR4, D=2: 114 solutions among 3^10 = 59049 polynomials
+  witness coeffs over monomials [1, 2, 4, 8, 3, 5, 9, 6, 10, 12]: [1, 1, 1, 1, 0, 0, 2, 2, 0, 0]; verify_sq deg = 2 (tamper rejected)
+OR3, D=2: 42 solutions (expected > 0); e.g. coeffs over [1, 2, 4, 3, 5, 6]: [np.int64(1), np.int64(1), np.int64(1), np.int64(0), np.int64(0), np.int64(2)]
+OR5, D=2: 0 solutions (expected 0)
+OR4, D=3: 10922 solutions (expected > 0)

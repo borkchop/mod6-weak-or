@@ -1,0 +1,17 @@
+## d_3^sq(parity_N) at D = 1, 2 (o(parity_N) = N/2)
+parity_2: D=1 SAT; D=2 DFS SAT, SAT True; tamper -
+parity_3: D=1 SAT; D=2 DFS SAT, SAT True; tamper -
+parity_4: D=1 SAT; D=2 DFS SAT, SAT True; tamper -
+parity_5: D=1 SAT; D=2 DFS SAT, SAT True; tamper -
+parity_6: D=1 UNSAT; D=2 DFS SAT, SAT True; tamper -
+parity_7: D=1 UNSAT; D=2 DFS SAT, SAT True; tamper -
+parity_8: D=1 UNSAT; D=2 DFS UNSAT, SAT False; tamper drop 1^N -> SAT
+## block pullbacks (q o phi == target, checked on the full truth table)
+parity_8 o phi == OR_4: True; tampered target accepted: False
+e123_16 o phi == parity_8: True; tampered target accepted: False
+e1+e2_16 o phi == parity_8: True; tampered target accepted: False
+e123_12 o phi == parity_6: True; tampered target accepted: False
+bbr_mod8_20 o phi == parity_5: True; tampered target accepted: False
+bbr_mod8_24 o phi == parity_6: True; tampered target accepted: False
+## upper bound for e123_16: b = C(|x|,3) mod 3 (symmetric, degree 3)
+deg b = 3, nonzero on Z\0, tamper rejected

@@ -1,0 +1,4 @@
+parity_6 minus antipode, D=2: SAT; b(1^N) = 0
+parity_8 minus antipode, D=2: SAT; b(1^N) = 0
+Dickson4_N8: D=2 DFS UNSAT; D=3 SAT (verified)
+parity_12, D=3: UNDETERMINED (script alarm(178) fired during CNF build + glucose solve)

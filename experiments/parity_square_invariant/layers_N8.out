@@ -1,0 +1,15 @@
+(2,) SAT nodes=15 0.0
+(4,) SAT nodes=1441 0.0
+(6,) SAT nodes=130 0.0
+(8,) SAT nodes=9 0.0
+(2, 4) SAT nodes=11961 0.0
+(2, 6) SAT nodes=35 0.0
+(2, 8) SAT nodes=15 0.0
+(4, 6) SAT nodes=49365015 5.0
+(4, 8) SAT nodes=1441 0.0
+(6, 8) SAT nodes=373 0.0
+(2, 4, 6) SAT nodes=14354325 0.6
+(2, 4, 8) SAT nodes=11961 0.0
+(2, 6, 8) SAT nodes=2195 0.0
+(4, 6, 8) SAT nodes=49365015 5.0
+(2, 4, 6, 8) UNSAT nodes=121192392 5.0

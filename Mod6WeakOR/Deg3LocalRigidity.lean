@@ -2217,9 +2217,437 @@ lemma exists_vertex_few_odd_triples (G : Finset (Finset (Fin 28))) :
   rw [hleft, hright, hsum] at hlt
   omega
 
+lemma pair_swap (x y : Fin 28) :
+    ({x, y} : Finset (Fin 28)) = {y, x} := by
+  ext z
+  simp [or_comm]
+
+lemma card_triple_of_ne {v a b : Fin 28}
+    (ha : a ≠ v) (hb : b ≠ v) (hab : a ≠ b) :
+    ({v, a, b} : Finset (Fin 28)).card = 3 := by
+  have hv : v ∉ ({a, b} : Finset (Fin 28)) := by
+    simp [ha.symm, hb.symm]
+  rw [show ({v, a, b} : Finset (Fin 28)) = insert v {a, b} by
+    ext z; simp [or_assoc, or_left_comm, or_comm]]
+  rw [card_insert_of_notMem hv, card_pair hab]
+
+/-- Edges of a triple are exactly the three pairs. -/
+lemma powersetCard_two_triple {v a b : Fin 28}
+    (ha : a ≠ v) (hb : b ≠ v) (hab : a ≠ b) :
+    ({v, a, b} : Finset (Fin 28)).powersetCard 2 =
+      {({v, a} : Finset (Fin 28)), {v, b}, {a, b}} := by
+  ext e
+  constructor
+  · intro he
+    have hecard : e.card = 2 := (mem_powersetCard.mp he).2
+    have hesub : e ⊆ ({v, a, b} : Finset (Fin 28)) :=
+      (mem_powersetCard.mp he).1
+    obtain ⟨x, y, hxy, rfl⟩ := card_eq_two.mp hecard
+    have hx : x = v ∨ x = a ∨ x = b := by
+      simpa using hesub (show x ∈ ({x, y} : Finset (Fin 28)) by simp)
+    have hy : y = v ∨ y = a ∨ y = b := by
+      simpa using hesub (show y ∈ ({x, y} : Finset (Fin 28)) by simp)
+    rcases hx with rfl | rfl | rfl <;> rcases hy with rfl | rfl | rfl
+    · exact (hxy rfl).elim
+    · simp
+    · simp
+    · simp [pair_swap]
+    · exact (hxy rfl).elim
+    · simp
+    · simp [pair_swap]
+    · simp [pair_swap]
+    · exact (hxy rfl).elim
+  · intro he
+    simp only [mem_insert, mem_singleton] at he
+    rcases he with rfl | rfl | rfl
+    · refine mem_powersetCard.mpr ⟨?_, card_pair ha.symm⟩
+      intro z hz
+      simp only [mem_insert, mem_singleton] at hz
+      rcases hz with rfl | rfl <;> simp
+    · refine mem_powersetCard.mpr ⟨?_, card_pair hb.symm⟩
+      intro z hz
+      simp only [mem_insert, mem_singleton] at hz
+      rcases hz with rfl | rfl <;> simp
+    · refine mem_powersetCard.mpr ⟨?_, card_pair hab⟩
+      intro z hz
+      simp only [mem_insert, mem_singleton] at hz
+      rcases hz with rfl | rfl <;> simp
+
+lemma edgesIn_triple_card {G : Finset (Finset (Fin 28))} {v a b : Fin 28}
+    (ha : a ≠ v) (hb : b ≠ v) (hab : a ≠ b) :
+    (edgesIn G ({v, a, b} : Finset (Fin 28))).card =
+      (if ({v, a} : Finset (Fin 28)) ∈ G then 1 else 0) +
+      (if ({v, b} : Finset (Fin 28)) ∈ G then 1 else 0) +
+      (if ({a, b} : Finset (Fin 28)) ∈ G then 1 else 0) := by
+  have hdist1 : ({v, a} : Finset (Fin 28)) ≠ {v, b} := by
+    intro h
+    have : a ∈ ({v, b} : Finset (Fin 28)) := by
+      have : a ∈ ({v, a} : Finset (Fin 28)) := by simp
+      rwa [h] at this
+    rcases mem_insert.mp this with h' | h'
+    · exact ha h'
+    · exact hab (mem_singleton.mp h')
+  have hdist2 : ({v, a} : Finset (Fin 28)) ≠ {a, b} := by
+    intro h
+    have : v ∈ ({a, b} : Finset (Fin 28)) := by
+      have : v ∈ ({v, a} : Finset (Fin 28)) := by simp
+      rwa [h] at this
+    simp [ha.symm, hb.symm] at this
+  have hdist3 : ({v, b} : Finset (Fin 28)) ≠ {a, b} := by
+    intro h
+    have : v ∈ ({a, b} : Finset (Fin 28)) := by
+      have : v ∈ ({v, b} : Finset (Fin 28)) := by simp
+      rwa [h] at this
+    simp [ha.symm, hb.symm] at this
+  unfold edgesIn
+  rw [powersetCard_two_triple ha hb hab]
+  -- Cardinality of a filtered three-element set.
+  have hcard3 :
+      ∀ P : Finset (Fin 28) → Prop, ∀ [DecidablePred P],
+        ((({({v, a} : Finset (Fin 28)), ({v, b} : Finset (Fin 28)),
+            ({a, b} : Finset (Fin 28))} : Finset (Finset (Fin 28)))).filter P).card =
+          (if P ({v, a} : Finset (Fin 28)) then 1 else 0) +
+          (if P ({v, b} : Finset (Fin 28)) then 1 else 0) +
+          (if P ({a, b} : Finset (Fin 28)) then 1 else 0) := by
+    intro P _
+    have hva_not : ({v, a} : Finset (Fin 28)) ∉
+        ({({v, b} : Finset (Fin 28)), {a, b}} : Finset (Finset (Fin 28))) := by
+      simp [hdist1, hdist2]
+    have hvb_not : ({v, b} : Finset (Fin 28)) ∉
+        ({({a, b} : Finset (Fin 28))} : Finset (Finset (Fin 28))) := by
+      simp [hdist3]
+    have hcard_all :
+        (({({v, a} : Finset (Fin 28)), ({v, b} : Finset (Fin 28)),
+            ({a, b} : Finset (Fin 28))} : Finset (Finset (Fin 28)))).card = 3 := by
+      rw [card_insert_of_notMem hva_not, card_insert_of_notMem hvb_not,
+        card_singleton]
+    let S : Finset (Finset (Fin 28)) :=
+      {({v, a} : Finset (Fin 28)), {v, b}, {a, b}}
+    have hmemS : ∀ e, e ∈ S ↔
+        e = ({v, a} : Finset (Fin 28)) ∨ e = {v, b} ∨ e = {a, b} := by
+      intro e; simp [S]
+    by_cases h1 : P ({v, a} : Finset (Fin 28)) <;>
+      by_cases h2 : P ({v, b} : Finset (Fin 28)) <;>
+        by_cases h3 : P ({a, b} : Finset (Fin 28))
+    · have hfilter : S.filter P = S := by
+        ext e; constructor
+        · intro he; exact (mem_filter.mp he).1
+        · intro he
+          refine mem_filter.mpr ⟨he, ?_⟩
+          rcases (hmemS e).mp he with rfl | rfl | rfl
+          · exact h1
+          · exact h2
+          · exact h3
+      change (S.filter P).card = _
+      rw [hfilter, hcard_all]
+      simp [h1, h2, h3]
+    · have hfilter : S.filter P = {({v, a} : Finset (Fin 28)), {v, b}} := by
+        ext e; constructor
+        · intro he
+          have := mem_filter.mp he
+          rcases (hmemS e).mp this.1 with rfl | rfl | rfl
+          · simp
+          · simp
+          · exact (h3 this.2).elim
+        · intro he
+          simp only [mem_insert, mem_singleton] at he
+          rcases he with rfl | rfl
+          · exact mem_filter.mpr ⟨(hmemS _).mpr (Or.inl rfl), h1⟩
+          · exact mem_filter.mpr ⟨(hmemS _).mpr (Or.inr (Or.inl rfl)), h2⟩
+      change (S.filter P).card = _
+      rw [hfilter]
+      have : ({v, a} : Finset (Fin 28)) ∉ ({({v, b} : Finset (Fin 28))} : Finset _) := by
+        simp [hdist1]
+      rw [card_insert_of_notMem this, card_singleton]
+      simp [h1, h2, h3]
+    · -- h1, ¬h2, h3
+      have hfilter : S.filter P = {({v, a} : Finset (Fin 28)), {a, b}} := by
+        ext e; constructor
+        · intro he
+          have := mem_filter.mp he
+          rcases (hmemS e).mp this.1 with rfl | rfl | rfl
+          · simp
+          · exact (h2 this.2).elim
+          · simp
+        · intro he
+          simp only [mem_insert, mem_singleton] at he
+          rcases he with rfl | rfl
+          · exact mem_filter.mpr ⟨(hmemS _).mpr (Or.inl rfl), h1⟩
+          · exact mem_filter.mpr ⟨(hmemS _).mpr (Or.inr (Or.inr rfl)), h3⟩
+      change (S.filter P).card = _
+      rw [hfilter]
+      have : ({v, a} : Finset (Fin 28)) ∉ ({({a, b} : Finset (Fin 28))} : Finset _) := by
+        simp [hdist2]
+      rw [card_insert_of_notMem this, card_singleton]
+      simp [h1, h2, h3]
+    · -- h1, ¬h2, ¬h3
+      have hfilter : S.filter P = {({v, a} : Finset (Fin 28))} := by
+        ext e; constructor
+        · intro he
+          have := mem_filter.mp he
+          rcases (hmemS e).mp this.1 with rfl | rfl | rfl
+          · simp
+          · exact (h2 this.2).elim
+          · exact (h3 this.2).elim
+        · intro he
+          have : e = ({v, a} : Finset (Fin 28)) := mem_singleton.mp he
+          subst this
+          exact mem_filter.mpr ⟨(hmemS _).mpr (Or.inl rfl), h1⟩
+      change (S.filter P).card = _
+      rw [hfilter, card_singleton]
+      simp [h1, h2, h3]
+    · -- ¬h1, h2, h3
+      have hfilter : S.filter P = {({v, b} : Finset (Fin 28)), {a, b}} := by
+        ext e; constructor
+        · intro he
+          have := mem_filter.mp he
+          rcases (hmemS e).mp this.1 with rfl | rfl | rfl
+          · exact (h1 this.2).elim
+          · simp
+          · simp
+        · intro he
+          simp only [mem_insert, mem_singleton] at he
+          rcases he with rfl | rfl
+          · exact mem_filter.mpr ⟨(hmemS _).mpr (Or.inr (Or.inl rfl)), h2⟩
+          · exact mem_filter.mpr ⟨(hmemS _).mpr (Or.inr (Or.inr rfl)), h3⟩
+      change (S.filter P).card = _
+      rw [hfilter, card_insert_of_notMem hvb_not, card_singleton]
+      simp [h1, h2, h3]
+    · -- ¬h1, h2, ¬h3
+      have hfilter : S.filter P = {({v, b} : Finset (Fin 28))} := by
+        ext e; constructor
+        · intro he
+          have := mem_filter.mp he
+          rcases (hmemS e).mp this.1 with rfl | rfl | rfl
+          · exact (h1 this.2).elim
+          · simp
+          · exact (h3 this.2).elim
+        · intro he
+          have : e = ({v, b} : Finset (Fin 28)) := mem_singleton.mp he
+          subst this
+          exact mem_filter.mpr ⟨(hmemS _).mpr (Or.inr (Or.inl rfl)), h2⟩
+      change (S.filter P).card = _
+      rw [hfilter, card_singleton]
+      simp [h1, h2, h3]
+    · -- ¬h1, ¬h2, h3
+      have hfilter : S.filter P = {({a, b} : Finset (Fin 28))} := by
+        ext e; constructor
+        · intro he
+          have := mem_filter.mp he
+          rcases (hmemS e).mp this.1 with rfl | rfl | rfl
+          · exact (h1 this.2).elim
+          · exact (h2 this.2).elim
+          · simp
+        · intro he
+          have : e = ({a, b} : Finset (Fin 28)) := mem_singleton.mp he
+          subst this
+          exact mem_filter.mpr ⟨(hmemS _).mpr (Or.inr (Or.inr rfl)), h3⟩
+      change (S.filter P).card = _
+      rw [hfilter, card_singleton]
+      simp [h1, h2, h3]
+    · -- none
+      have hfilter : S.filter P = ∅ := by
+        ext e; constructor
+        · intro he
+          have := mem_filter.mp he
+          rcases (hmemS e).mp this.1 with rfl | rfl | rfl
+          · exact (h1 this.2).elim
+          · exact (h2 this.2).elim
+          · exact (h3 this.2).elim
+        · intro he
+          exact (notMem_empty e he).elim
+      change (S.filter P).card = _
+      rw [hfilter]
+      simp [h1, h2, h3]
+  exact hcard3 (fun e => e ∈ G)
+
+lemma neighbor_iff_star {G : Finset (Finset (Fin 28))} {v u : Fin 28}
+    (hu : u ≠ v) :
+    u ∈ graphNeighbors G v ↔ ({v, u} : Finset (Fin 28)) ∈ G := by
+  simp [graphNeighbors, hu, pair_swap u v]
+
+/-- Intersection of `{a,b}` with the neighbourhood of `v`. -/
+lemma inter_pair_neighbors {G : Finset (Finset (Fin 28))} {v a b : Fin 28}
+    (hab : a ≠ b) :
+    ({a, b} ∩ graphNeighbors G v).card =
+      (if a ∈ graphNeighbors G v then 1 else 0) +
+      (if b ∈ graphNeighbors G v then 1 else 0) := by
+  by_cases ha : a ∈ graphNeighbors G v <;>
+    by_cases hb : b ∈ graphNeighbors G v
+  · have : ({a, b} ∩ graphNeighbors G v) = {a, b} := by
+      ext z; constructor
+      · intro hz; exact (mem_inter.mp hz).1
+      · intro hz
+        refine mem_inter.mpr ⟨hz, ?_⟩
+        rcases mem_insert.mp hz with rfl | hz
+        · exact ha
+        · rw [mem_singleton.mp hz]
+          exact hb
+    simp [this, card_pair hab, ha, hb]
+  · have : ({a, b} ∩ graphNeighbors G v) = {a} := by
+      ext z; constructor
+      · intro hz
+        have hzN : z ∈ graphNeighbors G v := (mem_inter.mp hz).2
+        have : z = a ∨ z = b := by simpa using (mem_inter.mp hz).1
+        rcases this with rfl | rfl
+        · simp
+        · exact (hb hzN).elim
+      · intro hz
+        have : z = a := mem_singleton.mp hz
+        subst this
+        exact mem_inter.mpr ⟨by simp, ha⟩
+    simp [this, ha, hb]
+  · have : ({a, b} ∩ graphNeighbors G v) = {b} := by
+      ext z; constructor
+      · intro hz
+        have hzN : z ∈ graphNeighbors G v := (mem_inter.mp hz).2
+        have : z = a ∨ z = b := by simpa using (mem_inter.mp hz).1
+        rcases this with rfl | rfl
+        · exact (ha hzN).elim
+        · simp
+      · intro hz
+        have : z = b := mem_singleton.mp hz
+        subst this
+        exact mem_inter.mpr ⟨by simp, hb⟩
+    simp [this, ha, hb]
+  · have : ({a, b} ∩ graphNeighbors G v) = ∅ := by
+      ext z; constructor
+      · intro hz
+        have hzN : z ∈ graphNeighbors G v := (mem_inter.mp hz).2
+        have : z = a ∨ z = b := by simpa using (mem_inter.mp hz).1
+        rcases this with rfl | rfl
+        · exact (ha hzN).elim
+        · exact (hb hzN).elim
+      · intro hz
+        exact (notMem_empty z hz).elim
+    simp [this, ha, hb]
+
+/-- After toggling the neighbourhood cut of `v`, an edge disjoint from `v`
+remains precisely when the triple through `v` is odd. -/
+lemma residual_edge_iff_odd_triple
+    {G : Finset (Finset (Fin 28))} {v a b : Fin 28}
+    (ha : a ≠ v) (hb : b ≠ v) (hab : a ≠ b) :
+    ({a, b} : Finset (Fin 28)) ∈ toggleCut G (graphNeighbors G v) ↔
+      ({v, a, b} : Finset (Fin 28)) ∈ oddTriples G := by
+  let N := graphNeighbors G v
+  have hcardN := inter_pair_neighbors (G := G) (v := v) (a := a) (b := b) hab
+  have hcount := edgesIn_triple_card (G := G) ha hb hab
+  have htriple := card_triple_of_ne ha hb hab
+  constructor
+  · intro hres
+    have hodd : (edgesIn G ({v, a, b} : Finset (Fin 28))).card % 2 = 1 := by
+      rw [hcount]
+      by_cases haN : a ∈ N <;> by_cases hbN : b ∈ N
+      · have hnotcut : ({a, b} : Finset (Fin 28)) ∉ cutPairs N := by
+          intro hc
+          have hcutcard := (mem_cutPairs.mp hc).2
+          have hNcard : ({a, b} ∩ N).card = 2 := by
+            simpa [N, haN, hbN] using hcardN
+          rw [hNcard] at hcutcard
+          exact absurd hcutcard (by decide)
+        have hG : ({a, b} : Finset (Fin 28)) ∈ G := by
+          rcases mem_union.mp (mem_filter.mp hres).1 with hG | hc
+          · exact hG
+          · exact (hnotcut hc).elim
+        have haG : ({v, a} : Finset (Fin 28)) ∈ G := (neighbor_iff_star ha).mp haN
+        have hbG : ({v, b} : Finset (Fin 28)) ∈ G := (neighbor_iff_star hb).mp hbN
+        simp [haG, hbG, hG]
+      · have hcut : ({a, b} : Finset (Fin 28)) ∈ cutPairs N := by
+          refine mem_cutPairs.mpr ⟨card_pair hab, ?_⟩
+          simpa [N, haN, hbN] using hcardN
+        have hnotG : ({a, b} : Finset (Fin 28)) ∉ G := by
+          intro hG
+          exact (mem_filter.mp hres).2 ⟨hG, hcut⟩
+        have haG : ({v, a} : Finset (Fin 28)) ∈ G := (neighbor_iff_star ha).mp haN
+        have hbG : ({v, b} : Finset (Fin 28)) ∉ G :=
+          fun hbG => hbN ((neighbor_iff_star hb).mpr hbG)
+        simp [haG, hbG, hnotG]
+      · have hcut : ({a, b} : Finset (Fin 28)) ∈ cutPairs N := by
+          refine mem_cutPairs.mpr ⟨card_pair hab, ?_⟩
+          simpa [N, haN, hbN] using hcardN
+        have hnotG : ({a, b} : Finset (Fin 28)) ∉ G := by
+          intro hG
+          exact (mem_filter.mp hres).2 ⟨hG, hcut⟩
+        have haG : ({v, a} : Finset (Fin 28)) ∉ G :=
+          fun haG => haN ((neighbor_iff_star ha).mpr haG)
+        have hbG : ({v, b} : Finset (Fin 28)) ∈ G := (neighbor_iff_star hb).mp hbN
+        simp [haG, hbG, hnotG]
+      · have hnotcut : ({a, b} : Finset (Fin 28)) ∉ cutPairs N := by
+          intro hc
+          have hcutcard := (mem_cutPairs.mp hc).2
+          have hNcard : ({a, b} ∩ N).card = 0 := by
+            simpa [N, haN, hbN] using hcardN
+          rw [hNcard] at hcutcard
+          exact absurd hcutcard (by decide)
+        have hG : ({a, b} : Finset (Fin 28)) ∈ G := by
+          rcases mem_union.mp (mem_filter.mp hres).1 with hG | hc
+          · exact hG
+          · exact (hnotcut hc).elim
+        have haG : ({v, a} : Finset (Fin 28)) ∉ G :=
+          fun haG => haN ((neighbor_iff_star ha).mpr haG)
+        have hbG : ({v, b} : Finset (Fin 28)) ∉ G :=
+          fun hbG => hbN ((neighbor_iff_star hb).mpr hbG)
+        simp [haG, hbG, hG]
+    exact mem_filter.mpr ⟨mem_powersetCard.mpr ⟨subset_univ _, htriple⟩, hodd⟩
+  · intro hodd
+    have hpar := (mem_filter.mp hodd).2
+    rw [hcount] at hpar
+    refine mem_filter.mpr ⟨?_, ?_⟩
+    · by_cases haN : a ∈ N <;> by_cases hbN : b ∈ N
+      · have haG : ({v, a} : Finset (Fin 28)) ∈ G := (neighbor_iff_star ha).mp haN
+        have hbG : ({v, b} : Finset (Fin 28)) ∈ G := (neighbor_iff_star hb).mp hbN
+        have hG : ({a, b} : Finset (Fin 28)) ∈ G := by
+          by_contra hnot
+          simp [haG, hbG, hnot] at hpar
+        exact mem_union.mpr (Or.inl hG)
+      · have haG : ({v, a} : Finset (Fin 28)) ∈ G := (neighbor_iff_star ha).mp haN
+        have hbG : ({v, b} : Finset (Fin 28)) ∉ G :=
+          fun hbG => hbN ((neighbor_iff_star hb).mpr hbG)
+        have hnotG : ({a, b} : Finset (Fin 28)) ∉ G := by
+          by_contra hG
+          simp [haG, hbG, hG] at hpar
+        have hcut : ({a, b} : Finset (Fin 28)) ∈ cutPairs N := by
+          refine mem_cutPairs.mpr ⟨card_pair hab, ?_⟩
+          simpa [N, haN, hbN] using hcardN
+        exact mem_union.mpr (Or.inr hcut)
+      · have haG : ({v, a} : Finset (Fin 28)) ∉ G :=
+          fun haG => haN ((neighbor_iff_star ha).mpr haG)
+        have hbG : ({v, b} : Finset (Fin 28)) ∈ G := (neighbor_iff_star hb).mp hbN
+        have hnotG : ({a, b} : Finset (Fin 28)) ∉ G := by
+          by_contra hG
+          simp [haG, hbG, hG] at hpar
+        have hcut : ({a, b} : Finset (Fin 28)) ∈ cutPairs N := by
+          refine mem_cutPairs.mpr ⟨card_pair hab, ?_⟩
+          simpa [N, haN, hbN] using hcardN
+        exact mem_union.mpr (Or.inr hcut)
+      · have haG : ({v, a} : Finset (Fin 28)) ∉ G :=
+          fun haG => haN ((neighbor_iff_star ha).mpr haG)
+        have hbG : ({v, b} : Finset (Fin 28)) ∉ G :=
+          fun hbG => hbN ((neighbor_iff_star hb).mpr hbG)
+        have hG : ({a, b} : Finset (Fin 28)) ∈ G := by
+          by_contra hnot
+          simp [haG, hbG, hnot] at hpar
+        exact mem_union.mpr (Or.inl hG)
+    · intro hboth
+      by_cases haN : a ∈ N <;> by_cases hbN : b ∈ N
+      · have hcutcard := (mem_cutPairs.mp hboth.2).2
+        have hNcard : ({a, b} ∩ N).card = 2 := by
+          simpa [N, haN, hbN] using hcardN
+        rw [hNcard] at hcutcard
+        exact absurd hcutcard (by decide)
+      · have haG : ({v, a} : Finset (Fin 28)) ∈ G := (neighbor_iff_star ha).mp haN
+        have hbG : ({v, b} : Finset (Fin 28)) ∉ G :=
+          fun hbG => hbN ((neighbor_iff_star hb).mpr hbG)
+        simp [haG, hbG, hboth.1] at hpar
+      · have haG : ({v, a} : Finset (Fin 28)) ∉ G :=
+          fun haG => haN ((neighbor_iff_star ha).mpr haG)
+        have hbG : ({v, b} : Finset (Fin 28)) ∈ G := (neighbor_iff_star hb).mp hbN
+        simp [haG, hbG, hboth.1] at hpar
+      · have hcutcard := (mem_cutPairs.mp hboth.2).2
+        have hNcard : ({a, b} ∩ N).card = 0 := by
+          simpa [N, haN, hbN] using hcardN
+        rw [hNcard] at hcutcard
+        exact absurd hcutcard (by decide)
+
 end Deg3LocalRigidity
 end Mod6Statements
-
-
-
-

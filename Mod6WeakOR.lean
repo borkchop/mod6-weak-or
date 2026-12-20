@@ -78,4 +78,5 @@ import Mod6WeakOR.CodeWeight
 import Mod6WeakOR.CodeWeightLower
 import Mod6WeakOR.CutWeakOR
 import Mod6WeakOR.WLocalCaps
+import Mod6WeakOR.CodeWeightOps
 import Mod6WeakOR.Axioms

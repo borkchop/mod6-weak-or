@@ -74,6 +74,7 @@ import Mod6WeakOR.CodeWeightLower
 import Mod6WeakOR.CutWeakOR
 import Mod6WeakOR.WLocalCaps
 import Mod6WeakOR.CodeWeightOps
+import Mod6WeakOR.BlockCap
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -1001,3 +1002,12 @@ derivative reduction down to a quadratic. -/
 #print axioms Mod6Statements.CodeWeight.codeWeight_dupCols
 #print axioms Mod6Statements.CodeWeight.dupCols_avoids_double
 #print axioms Mod6Statements.CodeWeight.dupCols_avoids_succ_two_pow
+
+/-! BlockCap: interchangeable-block caps for origin separators and weak-OR pairs. -/
+#print axioms Mod6Statements.BlockCap.no_affine_originSep_two_mul
+#print axioms Mod6Statements.BlockCap.block_card_le
+#print axioms Mod6Statements.BlockCap.block_card_le_sharp
+#print axioms Mod6Statements.BlockCap.block_card_le_actual
+#print axioms Mod6Statements.BlockCap.weakOR_block_card_le
+#print axioms Mod6Statements.BlockCap.weakOR_block_card_le_sharp
+#print axioms Mod6Statements.BlockCap.weakOR_block_card_le_actual

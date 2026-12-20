@@ -87,8 +87,13 @@ import Mod6WeakOR.LinearRankCap
 import Mod6WeakOR.Deg3LocalRigidity
 import Mod6WeakOR.SubcubeCovering
 import Mod6WeakOR.TwoBlockRecords
+import Mod6WeakOR.UnrestrictedDerivativeN28
+import Mod6WeakOR.CoeffCorrelation
 import Mod6WeakOR.RecursiveGlue
 import Mod6WeakOR.VanishingEnlargement
+import Mod6WeakOR.ActiveShiftReduction
+import Mod6WeakOR.DerivativeCrossing
+import Mod6WeakOR.EnlargedSeparatorN28
 import Mod6WeakOR.TraceCubicGate
 
 /-! Axiom check for the main theorems. Each should print exactly
@@ -1160,6 +1165,54 @@ rank-1 bound `N ≤ 8`. -/
 #print axioms Mod6Statements.hard_shift_vanishes
 #print axioms Mod6Statements.disjoint_vanishing_subcube_degree_ge
 #print axioms Mod6Statements.separator_degree_ge_of_forced_cube
+
+-- Exact active-shift reduction and the one-step derivative gap
+#print axioms Mod6Statements.originSep_of_f3Sep
+#print axioms Mod6Statements.originSep_support_positive
+#print axioms Mod6Statements.twoK_product_not_separator
+#print axioms Mod6Statements.active_shift_reduction
+#print axioms Mod6Statements.active_shift_originDegree_le
+#print axioms Mod6Statements.hard_shift_forces_vanishing
+#print axioms Mod6Statements.hard_shift_originDegree
+#print axioms Mod6Statements.rm_reducing_shifts
+#print axioms Mod6Statements.polarRank_ge_five_iff_ge_six
+#print axioms Mod6Statements.cheap_separator_has_rank_six
+
+-- Unrestricted derivative origin degree at N=28
+#print axioms Mod6Statements.e1e2e3_weightTwo_deriv_separator_degree_ge_fourteen
+#print axioms Mod6Statements.e1e2e3_weightTwo_deriv_originDegree_ge_fourteen
+#print axioms Mod6Statements.e1e2e3_weightTwo_deriv_originDegree_gt_thirteen
+#print axioms Mod6Statements.e1e2e3_weightTwo_deriv_certificate28
+#print axioms Mod6Statements.e1e2e3_unrestricted_hardShift_nonempty_N28
+
+-- Coefficient-correlation combiner
+#print axioms Mod6Statements.corrComb_vanishes_on_q
+#print axioms Mod6Statements.corrComb_f3Sep_of_q
+#print axioms Mod6Statements.shiftSeparator_vanishes_on_deriv
+#print axioms Mod6Statements.corrComb_vanishes_on_common_deriv
+#print axioms Mod6Statements.corrComb_f3Sep_of_common_deriv
+#print axioms Mod6Statements.corrComb_vanishes_on_deriv_inter
+#print axioms Mod6Statements.corrComb_degree_drop_separator
+#print axioms Mod6Statements.corrComb_degree_drop_separator_q
+#print axioms Mod6Statements.bpFlip_coeff_of_mem
+#print axioms Mod6Statements.separator_mod3_identity
+
+-- Exact derivative crossing at N = 28
+#print axioms Mod6Statements.DerivativeCrossing.base_degree
+#print axioms Mod6Statements.DerivativeCrossing.multiplier
+#print axioms Mod6Statements.DerivativeCrossing.separator_ge_sixteen
+#print axioms Mod6Statements.DerivativeCrossing.positive_and_hard
+#print axioms Mod6Statements.DerivativeCrossing.forced_vanishing
+#print axioms Mod6Statements.DerivativeCrossing.perturbed_hard
+
+-- Common separator for the enlarged zero sets at N = 28
+#print axioms Mod6Statements.EnlargedSeparatorN28.union_iff
+#print axioms Mod6Statements.EnlargedSeparatorN28.shared_separator
+#print axioms Mod6Statements.EnlargedSeparatorN28.shared_intrinsic
+#print axioms Mod6Statements.EnlargedSeparatorN28.sym_exact
+#print axioms Mod6Statements.EnlargedSeparatorN28.pert_exact
+#print axioms Mod6Statements.EnlargedSeparatorN28.union_exact
+#print axioms Mod6Statements.EnlargedSeparatorN28.no_pointed_dual
 
 -- Trace cubics and the unrestricted hard-shift threshold
 #print axioms Mod6Statements.originDegree_le_arity

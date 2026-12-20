@@ -56,6 +56,14 @@ The [proofs and exact tests](GluedOrigin.md) also give a family where
 glued zero flats beat every single zero subspace, and a counting limit
 on the number of flats needed in the worst case.
 
+`active_shift_reduction` records the exact derivative step: a degree-`K`
+origin separator produces a separator of `Z(Q_a)` of degree at most
+`2K+1` only when `P(a) ≠ 0`. The degree-`2K` product fails at the shift
+itself. On the symmetric cubic at 27 variables the rank-26 derivatives
+have origin degree 9 while the rank-two derivatives have origin degree 13,
+so high polar rank does not force a large separator degree. See
+[the one-step gap](ActiveShiftGap.md).
+
 ### Proved — cubic bounds from seven lines
 
 For every binary cubic, `Design.cubic_fano_origin` gives $5N\le28K+17$
@@ -224,6 +232,56 @@ Every binary quartic on `M ≤ 20` variables has origin degree at least
 quartic `e₁ + e₄` has origin degree at least `⌊M / 8⌋` for every `M`
 (`e1e4_origin_ge_eighth`), and a weak-OR pair with `e₁ + e₄` satisfies
 `M ≤ 16b + 7` (`e1e4_weakOR_eighth`).
+
+### Proved — unrestricted hard shifts at `N = 28`
+
+For `q = e₁+e₂+e₃` and the weight-`2` shift, the unrestricted origin degree
+of the derivative is at least `14`
+(`e1e2e3_weightTwo_deriv_originDegree_ge_fourteen`). The hard-shift set
+`S = {a : q(a)=1 and o(Z(D_a q)) ≥ 14}` is therefore nonempty
+(`e1e2e3_unrestricted_hardShift_nonempty_N28`). The bound is the unrestricted
+degree: it does not average over `S_A × S_B`. Exact checks, including the
+`14`-cube dual, are in
+[`experiments/unrestricted_derivative_n28/`](experiments/unrestricted_derivative_n28/README.md).
+A degree-`7` separator is forced to vanish only when the unrestricted
+derivative degree exceeds `2·7+1 = 15`. The weight-`2` value `14` meets the
+threshold `14` and stays below that stronger cut.
+
+### Proved — crossing the degree-15 derivative threshold
+
+At N = 28, `DerivativeCrossing.base_degree` proves K = 7 for e₁+e₂+e₃.
+Every shift of weight 7, 11, 17 or 21 has derivative origin degree at least
+16 and forces every degree-7 origin separator to vanish there.
+Matching numerical certificates give exactly 16 on these 45,316,440
+shifts and at most 15 on every other positive shift.
+For the rank-two perturbation obtained by adding x₀ times total parity,
+`DerivativeCrossing.perturbed_hard` gives degree at least N−1 for a shift
+of x₀ and one other bit. Both families exclude **every** degree-8
+derivative separator at positive shifts at N = 28. See the [exact tables
+and nonlinear gate](experiments/exact_derivatives/README.md) for scaling,
+the separate high-K example, and independent replay.
+
+### Proved — adjoining the crossing shifts still gives degree 7
+
+At N = 28, a single polynomial separates the union of both enlarged sets
+Z(q) ∪ S₁₆(q) for the symmetric cubic and its rank-two perturbation.
+It is `(1 − x₀)(1 − (2e₂ + e₃)²)` over F₃. Each enlarged set and their
+union have unrestricted origin degree exactly 7. Consequently every
+measure supported on the union with zero moments through degree 7 has
+zero origin mass. See [the proof](Mod6WeakOR/EnlargedSeparatorN28.lean)
+and [exact orbit checks](experiments/enlarged_n28/README.md).
+
+### Checked — coefficient-correlation combiner
+
+The combination `G_c = Σ_a c_a P(x) P(x+a) (1-x_{i(a)})` is an origin
+separator of `Z(q)` whenever it is nonzero at the origin, because every
+term contains the factor `P(x)`. It separates a derivative only on a
+common-derivative class, or on the intersection of the participating
+derivative zero sets. On `e₁+e₂+e₃` at `N = 12..16` those classes have
+size at most `2`, and the class combination stays at degree `2K+1`.
+Unrestricted cancellation reaches degree `K+1` on the recovered rows and
+does not separate the participating derivatives. See
+[experiments/coeff_correlation/README.md](experiments/coeff_correlation/README.md).
 
 ### Checked — recursive glued-flat measures
 

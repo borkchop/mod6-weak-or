@@ -16,6 +16,8 @@ The live reduction used here is `o(Z(q)) - 2 <= B_3(q) <= o(Z(q))`. This directo
 
 This is not an exhaustive classification of all degree-3 polynomials. `N=16` family enumeration, `N=18` CEGAR, and `N=20` were stopped.
 
+A later focused pass tried to beat `e1+e2+e3` directly: every one-monomial flip at `N=12` and `N=14`, random double and triple flips, dual-guided CEGAR from `e123`, a cyclic cubic, an unused-coordinate copy of `e123`, and a few degree-4 targets. None beat the cubic floor. `e1+e2+e3+e4` ties `B_3=3` at `N=16`. The log is `artifacts/focused_followup.log`.
+
 Measured `B_3(e1+e2+e3)` is not `floor(N/4)-2` except at `N=12`:
 
 | `N` | `o(Z(e1+e2+e3))` | `B_3` | certified |

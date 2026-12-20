@@ -863,6 +863,21 @@ int main(int argc, char **argv) {
         printf("%d %.4f\n", (int)R.solvable, R.seconds);
         return R.timeout ? 3 : 0;
     }
+    if (cmd == "dual") {
+        int n = atoi(argv[2]);
+        int K = atoi(argv[3]);
+        init_n(n);
+        string bits; cin >> bits;
+        if ((int)bits.size() != L) { fprintf(stderr, "bad q length\n"); return 1; }
+        vector<uint8_t> q; q_from_bits(bits, q);
+        if (solve_level(q, K, false).solvable) { fprintf(stderr, "level solvable\n"); return 1; }
+        vector<uint8_t> w; string err;
+        if (!extract_dual(q, K, w, err)) { fprintf(stderr, "%s\n", err.c_str()); return 2; }
+        int cnt = 0; for (uint8_t v : w) cnt += v != 0;
+        printf("DUAL %d %d\n", N, cnt);
+        for (int i = 0; i < L; ++i) if (w[i]) printf("%d %d\n", i, (int)w[i]);
+        return 0;
+    }
     if (cmd == "b3") {
         int n = atoi(argv[2]);
         init_n(n);

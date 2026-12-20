@@ -1,0 +1,32 @@
+Focused follow-up after the live B3 table. No candidate beat e1+e2+e3.
+
+e123 B3: N=8 -> 0, N=10 -> 0, N=12 -> 1, N=14 -> 3, N=16 -> 3.
+
+One-monomial neighborhood of e123:
+- N=12: all 298 degree-at-most-3 flips stayed at B3=1.
+- N=14: no degree-at-most-3 flip reached B3<=2.
+
+Random multi-flips of e123, kill tests only:
+- N=12 target B3<=0: 400 double flips, 200 triple flips, 0 hits.
+- N=14 target B3<=2: 80 double flips, 40 triple flips, 0 hits.
+- N=16 target B3<=2: 40 double flips, 20 triple flips, 0 hits.
+
+Dual-guided CEGAR started at e123:
+- N=12: 40 dual breaks, no hit.
+- N=14: 25 dual breaks, no hit.
+- N=16: 12 dual breaks, no hit.
+
+Structured non-symmetric:
+- cyclic consecutive cubic B3 = 6, 7, 8 at N=12, 14, 16.
+- e123 on N-1 bits with one unused coordinate ties the floor: B3 = 1, 3, 3.
+
+Degree-4 / nearby targets, exact B3 when it was at most the printed cap:
+- N=12 e1+e2+e3+e4: B3=3
+- N=12 e4: B3=6
+- N=12 e3+e4: B3=4
+- N=12 e2+e4: B3>6
+- N=16 e1+e2+e3+e4: B3=3, a tie with cubic e123, not a beat
+- N=16 e4, e2+e4, e3+e4: B3>5
+- weight mod 8 has B3=0 at N=12 and N=16, but ANF degree 7
+
+The extracted e123 duals in this directory are valid multi-layer witnesses. They are not the single-layer duals reported by the local solver.

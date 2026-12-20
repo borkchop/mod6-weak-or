@@ -174,6 +174,19 @@ theorem originDegree_le_two_mul {M a b : ℕ}
     originDegree q ≤ 2 * b :=
   originDegree_le_of_originSep q (separatorOf F) (originSep_of_weakOR q F hpair)
 
+/-- A strict lower bound on the least origin degree is equivalent to a
+pointed ternary dual certificate on the full Boolean cube. -/
+theorem lt_originDegree_iff_certificate {M a : ℕ} (q : Poly (ZMod 2) (Fin M) a) (k : ℕ) :
+    k < originDegree q ↔ ∃ μ, OriginSeparator.Certificate q k μ := by
+  constructor
+  · intro h
+    apply (OriginSeparator.no_separator_iff q k).mp
+    rintro ⟨P, hp⟩
+    exact (not_le.mpr h) (originDegree_le_of_originSep q P hp)
+  · rintro ⟨μ, h⟩
+    obtain ⟨P, hp⟩ := originDegree_spec q
+    exact lt_of_not_ge (fun hle => h.excludes hle P hp)
+
 /-- A universal bound `M ≤ f * b + c` on weak-OR pairs of binary degree `d`
 is equivalent, up to replacing `b` by `2b`, to the origin-degree bound
 `M ≤ f * o(Z(q)) + c`. -/

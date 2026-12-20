@@ -45,6 +45,17 @@ All theorems below are in the namespace `Mod6Statements`.
   weak-OR pair on `n` points has `n <= 2b`; if `F` has degree `0`, it has
   `n <= a`.
 
+### Proved — origin certificates and cubic derivatives
+
+`OriginSeparator.of_weakOR` gives the polynomial $1-F^2$ in degree
+at most $2b$. `CoupledEquiv.lt_originDegree_iff_certificate` identifies
+strict lower bounds on the origin degree with ternary moment certificates.
+`Design.PolarPlane.certificate28` excludes a degree-three partner on 28
+variables when every positive cubic derivative has polar rank at most four.
+The [proofs and exact tests](GluedOrigin.md) also give a family where
+glued zero flats beat every single zero subspace, and a counting limit
+on the number of flats needed in the worst case.
+
 ### Proved — cubic bounds from seven lines
 
 For every binary cubic, `Design.cubic_fano_origin` gives $5N\le28K+17$
@@ -167,9 +178,10 @@ linear forms, once the derivative has two zero columns, or one zero column
 and `4` does not divide `N`. `Design.flat_parity_gate` uses one zero column
 at every arity when the column types lie in a coordinate `2`-flat.
 `Design.gated_weakOR` then gives `N ≤ 8b + 3` with no factor `2^d`, whenever
-every positive derivative admits such a gate. Extracting those three forms
-from a polar form is not yet a theorem at any rank, so `12, 16, 20, 24, 28, 32`
-stay open at polar rank `4`. See [FlatWeight.md](FlatWeight.md).
+every positive derivative admits such a gate. See [FlatWeight.md](FlatWeight.md) for the gate construction.
+[Pinning one unit](PolarRankTwoComplete.md) handles rank two and
+[pinning two units](GluedOrigin.md) handles positive rank at most four
+for `N ≥ 26`, including `28` and `32`.
 
 ### Proved — disjoint monomials, no translate product
 

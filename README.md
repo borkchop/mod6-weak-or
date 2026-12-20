@@ -56,6 +56,14 @@ The [proofs and exact tests](GluedOrigin.md) also give a family where
 glued zero flats beat every single zero subspace, and a counting limit
 on the number of flats needed in the worst case.
 
+`active_shift_reduction` records the exact derivative step: a degree-`K`
+origin separator produces a separator of `Z(Q_a)` of degree at most
+`2K+1` only when `P(a) ≠ 0`. The degree-`2K` product fails at the shift
+itself. On the symmetric cubic at 27 variables the rank-26 derivatives
+have origin degree 9 while the rank-two derivatives have origin degree 13,
+so high polar rank does not force a large separator degree. See
+[the one-step gap](ActiveShiftGap.md).
+
 ### Proved — cubic bounds from seven lines
 
 For every binary cubic, `Design.cubic_fano_origin` gives $5N\le28K+17$

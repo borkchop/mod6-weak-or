@@ -1,2 +1,3 @@
   127 Q-mon, 297 B-mon, image space 123950
     round 50: 800 tuples, 22s
+{"name": "a6_66_g6_g6skew", "d": 7, "r": 7, "specs": ["digit:66", "g:6:12:122", "g:6:122:12"], "N": 78, "seed": 0, "result": "UNKNOWN", "rounds": 88, "tuples": 1408, "seconds": 174.0, "label": "gadget-restricted (fixed gadgets); SAT is unconditional"}

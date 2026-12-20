@@ -11,7 +11,7 @@ for line in open(f'{D}/summary.tsv'):
             res = json.loads(l)
     rcv = rc.split('=')[1]
     if res:
-        status = f"{res['result']} (gadget-restricted, CMS, no proof)" if res['result'] == 'UNSAT' else res['result']
+        status = {'UNSAT': 'UNSAT (gadget-restricted, CMS, no proof)', 'UNKNOWN': 'UNKNOWN (170 s internal limit)'}.get(res['result'], res['result'])
         extra = f"{res['rounds']} rounds, {res['tuples']} tuples"
     elif rcv in ('124', '137'):
         status, extra = 'UNKNOWN (180 s cap)', ''

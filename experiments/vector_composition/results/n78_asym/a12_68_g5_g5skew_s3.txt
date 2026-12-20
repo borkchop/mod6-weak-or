@@ -1,0 +1,3 @@
+  127 Q-mon, 297 B-mon, image space 52026
+    round 50: 800 tuples, 10s
+*** ASSERTION FAILURE in delete_gausswatch() [/project/src/gaussian.cpp:705]: at != numeric_limits<uint32_t>::max()

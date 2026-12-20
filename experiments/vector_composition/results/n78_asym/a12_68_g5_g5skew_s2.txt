@@ -1,0 +1,3 @@
+  127 Q-mon, 297 B-mon, image space 48438
+    round 50: 800 tuples, 9s
+{"name": "a12_68_g5_g5skew_s2", "d": 7, "r": 7, "specs": ["digit:68", "g:5:12:122", "g:5:122:12"], "N": 78, "seed": 2, "result": "UNSAT", "rounds": 82, "tuples": 1312, "seconds": 120.9, "label": "gadget-restricted (fixed gadgets); SAT is unconditional"}

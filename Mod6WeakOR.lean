@@ -83,4 +83,5 @@ import Mod6WeakOR.BlockCap
 import Mod6WeakOR.NormFormCap
 import Mod6WeakOR.Deg3SymKill
 import Mod6WeakOR.GluedFlatObstruction
+import Mod6WeakOR.QuadraticNormCap
 import Mod6WeakOR.Axioms

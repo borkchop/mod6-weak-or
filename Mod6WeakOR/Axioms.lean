@@ -77,6 +77,7 @@ import Mod6WeakOR.CodeWeightOps
 import Mod6WeakOR.BlockCap
 import Mod6WeakOR.NormFormCap
 import Mod6WeakOR.Deg3SymKill
+import Mod6WeakOR.GluedFlatObstruction
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -1034,3 +1035,17 @@ derivative reduction down to a quadratic. -/
 #print axioms Mod6Statements.e1e2e3_no_weakORPair_N28
 #print axioms Mod6Statements.symF28_no_weakORPair
 #print axioms Mod6Statements.symQ28_no_weakORPair
+
+/-! Glued-flat and `Δ`-chain weak-OR obstruction. -/
+#print axioms Mod6Statements.sum_eval_affineFlat_eq_zero
+#print axioms Mod6Statements.sum_eval_affineFlat_image_eq_zero
+#print axioms Mod6Statements.no_weakORPair_of_dualCodeword
+#print axioms Mod6Statements.no_weakORPair_of_flatDeltaChain
+#print axioms Mod6Statements.no_weakORPair_of_gluedFlats
+#print axioms Mod6Statements.no_weakORPair_of_lineGluedFlats
+#print axioms Mod6Statements.no_weakORPair_of_pointGluedFlats
+#print axioms Mod6Statements.lineGlued_card
+#print axioms Mod6Statements.pointGlued_card
+#print axioms Mod6Statements.no_weakORPair_of_lineGluedFlats_a2
+#print axioms Mod6Statements.no_weakORPair_of_pointGluedFlats_a2
+

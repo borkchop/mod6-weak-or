@@ -1,0 +1,8 @@
+N=10 degb=2 start=sym:1,2 d2=2 common_zeros=0 dual_ok=True |u|=3
+N=12 degb=2 start=rand d2=5 common_zeros=0 dual_ok=True |u|=385
+N=11 degb=2 start=sym:1,2 d2=3 common_zeros=0 dual_ok=True |u|=25
+N=12 degb=2 start=sym:1,2 d2=3 common_zeros=0 dual_ok=True |u|=31
+N=12 degb=2 start=json:10 d2=3 common_zeros=0 dual_ok=True |u|=31
+N=11 degb=2 start=json:10 d2=3 common_zeros=0 dual_ok=True |u|=21
+N=12 degb=3 start=rand d2=5 common_zeros=0 dual_ok=True |u|=407
+N=13 degb=2 start=json:10 d2=3 common_zeros=0 dual_ok=True |u|=31

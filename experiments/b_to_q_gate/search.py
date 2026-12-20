@@ -23,6 +23,14 @@ def dfast(S, cap):
 
 if start == 'rand':
     b = fam.rand_poly(N, deg, rng)
+elif start.startswith('json:'):  # embed the verified b of an earlier row (N0 < N); new variables coupled e1 - e2 style
+    N0 = int(start.split(':')[1])
+    src = [json.loads(l) for l in open('results/search.jsonl')]
+    b = {int(m): c for m, c in min((r for r in src if r['N'] == N0 and r['degb'] == deg and r.get('b')), key=lambda r: r['best_d2'])['b']}
+    for i in range(N0, N):
+        b[1 << i] = 1
+        for j in range(i):
+            b[(1 << i) | (1 << j)] = 2
 else:
     a = tuple(int(x) for x in start.split(':')[1].split(','))
     b = fam.symmetric(N, a)
@@ -54,6 +62,6 @@ for x in upts:
     w = bin(int(x)).count('1'); wh[w] = wh.get(w, 0) + 1
 row = dict(N=N, degb=deg, start=start, seed=seed, iters=it, seconds=round(time.time() - t0, 1), best_d2=d,
            best_S=int(S.sum()), primal_ok=p[0], dual_ok=du[0], u_size=len(upts), u_weights=dict(sorted(wh.items())),
-           b_terms=len(bestb), b=sorted(bestb.items()) if len(bestb) <= 60 else None)
+           b_terms=len(bestb), b=sorted(bestb.items()))
 open(path, 'a').write(json.dumps(row) + '\n')
 print(json.dumps(row)[:400])

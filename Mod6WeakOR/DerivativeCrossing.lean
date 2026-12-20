@@ -249,7 +249,7 @@ def perturbed (i : Fin N) : Poly (ZMod 2) (Fin N) 3 where
     · rw [card_pair h] at hs
       omega
 
-private lemma perturbed_eval (i : Fin N) (x : Fin N → ZMod 2) :
+lemma perturbed_eval (i : Fin N) (x : Fin N → ZMod 2) :
     polyEval (perturbed i) x =
       (if (bSupp x).card % 4 = 0 then 0 else 1) +
       (if i ∈ bSupp x then ((bSupp x).card : ZMod 2) else 0) := by

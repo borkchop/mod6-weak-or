@@ -1,0 +1,19 @@
+name	N	K_sym_primal	K_sym_dual	status	primal_ok	Q_deg	dual_ok	tamperP	tamperW	g(t)	f(u)	time
+e123_N8	8	0	0	EXACT	(K=0: degree-1 separator impossible)	0.0s
+e123_N10	10	0	0	EXACT	(K=0: degree-1 separator impossible)	0.0s
+e123_N12	12	3	1	[1,3]	0.0s
+e123_N13	13	3	2	[2,3]	0.0s
+e123_N14	14	3	3	EXACT	True	5	True	True	True	{3: 0, 6: 1, 9: 1}	{5: 1, 6: 2, 9: 1, 12: 2}	0.0s
+e123_N15	15	3	1	[1,3]	0.0s
+e123_N16	16	3	2	[2,3]	0.0s
+e123_N18	18	3	0	[0,3]	0.0s
+e123_N20	20	3	0	[0,3]	0.0s
+e123_N21	21	3	1	[1,3]	0.1s
+e123_N22	22	3	2	[2,3]	0.2s
+e123_N23	23	3	3	EXACT	0.3s
+e123_N24	24	6	4	[4,6]	0.7s
+bbr_mod8_N12	12	0	0	EXACT	(K=0: degree-1 separator impossible)	0.0s
+bbr_mod8_N16	16	0	0	EXACT	(K=0: degree-1 separator impossible)	0.0s
+bbr_mod8_N20	20	0	0	EXACT	(K=0: degree-1 separator impossible)	0.0s
+bbr_mod8_N23	23	0	0	EXACT	(K=0: degree-1 separator impossible)	0.4s
+bbr_mod8_N24	24	3	1	[1,3]	0.8s

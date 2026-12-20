@@ -1675,10 +1675,260 @@ lemma interpolation_fin :
       exact hc0 s.card hs
     · exact p.deg_le s hs
 
+/-- Interpolation on the `25`-bit faces that arise after cut-toggling. -/
+theorem interpolation_fin25 (ρ : ℕ) (hρ : ρ = 0 ∨ ρ = 1)
+    (p : MLPoly (Fin 25) 6)
+    (hvan : ∀ V : Finset (Fin 25), V.card % 4 = ρ % 4 → mlEval p V = 0) :
+    ∀ s, p.coeff s = 0 :=
+  interpolation_fin 6 (by decide) ρ hρ p (by
+    intro V hV
+    exact hvan V (by simpa using hV))
+
+/-! ## Binary graph of changed pairs -/
+
+/-- Changed `q`-pairs: the edges of the binary graph `G`. -/
+def changedPairs (q : Poly (ZMod 2) (Fin 28) 3) : Finset (Finset (Fin 28)) :=
+  (qFlips q).filter fun s => s.card = 2
+
+lemma mem_changedPairs {q : Poly (ZMod 2) (Fin 28) 3} {s : Finset (Fin 28)} :
+    s ∈ changedPairs q ↔ s ∈ qFlips q ∧ s.card = 2 := by
+  simp [changedPairs, mem_filter]
+
+/-- Number of changed pairs contained in `V`. -/
+def pairCount (q : Poly (ZMod 2) (Fin 28) 3) (V : Finset (Fin 28)) : ℕ :=
+  ((V.powersetCard 2).filter fun s => s ∈ changedPairs q).card
+
+/-- `D` vanishes on every singleton and every triple. -/
+def deltaVanishesOnSmall (q : Poly (ZMod 2) (Fin 28) 3) : Prop :=
+  (∀ i : Fin 28, eval (deltaQ q) {i} = 0) ∧
+    ∀ T : Finset (Fin 28), T.card = 3 → eval (deltaQ q) T = 0
+
+lemma deltaQ_singleton_coeff {q : Poly (ZMod 2) (Fin 28) 3} (i : Fin 28) :
+    eval (deltaQ q) {i} = (deltaQ q).coeff {i} := by
+  unfold eval
+  have : ({i} : Finset (Fin 28)).powerset = {∅, {i}} := by
+    ext s
+    simp [subset_singleton_iff]
+  rw [this]
+  simp [(deltaQ q).coeff_eq_zero ∅ (Or.inl rfl)]
+
+lemma deltaQ_triple_coeff_eq_pair_sum
+    {q : Poly (ZMod 2) (Fin 28) 3}
+    (hsmall : deltaVanishesOnSmall q)
+    {T : Finset (Fin 28)} (hT : T.card = 3) :
+    (deltaQ q).coeff T =
+      ∑ s ∈ T.powersetCard 2, (deltaQ q).coeff s := by
+  have heval : eval (deltaQ q) T = 0 := hsmall.2 T hT
+  have hsplit := eval_cubic_by_card (deltaQ q) T
+  -- `eval_cubic_by_card` is stated for `ZMod 2` polynomials of degree 3.
+  have hsing : ∑ s ∈ T.powersetCard 1, (deltaQ q).coeff s = 0 := by
+    apply sum_eq_zero
+    intro s hs
+    have hcard : s.card = 1 := (mem_powersetCard.mp hs).2
+    obtain ⟨i, rfl⟩ := card_eq_one.mp hcard
+    have := hsmall.1 i
+    rwa [deltaQ_singleton_coeff] at this
+  have hpair_triple :
+      ∑ s ∈ T.powersetCard 2, (deltaQ q).coeff s +
+        ∑ s ∈ T.powersetCard 3, (deltaQ q).coeff s = 0 := by
+    have := hsplit
+    -- eval = sing + pairs + triples
+    rw [heval] at this
+    -- this : 0 = sing + pairs + triples
+    rw [hsing, zero_add] at this
+    exact this.symm
+  have htrip : T.powersetCard 3 = {T} := by
+    ext s
+    constructor
+    · intro hs
+      have hsub : s ⊆ T := (mem_powersetCard.mp hs).1
+      have hcard : s.card = 3 := (mem_powersetCard.mp hs).2
+      have : s = T := eq_of_subset_of_card_le hsub (by omega)
+      simp [this]
+    · intro hs
+      have : s = T := mem_singleton.mp hs
+      subst this
+      exact mem_powersetCard.mpr ⟨subset_rfl, hT⟩
+  rw [htrip] at hpair_triple
+  simp at hpair_triple
+  -- pairs + triple = 0, so triple = pairs over `ZMod 2`.
+  have hneg : ∀ x y : ZMod 2, x + y = 0 → y = x := by decide
+  exact hneg _ _ hpair_triple
+
+lemma pair_coeff_eq_ite_changed
+    {q : Poly (ZMod 2) (Fin 28) 3} {s : Finset (Fin 28)}
+    (hs : s.card = 2) :
+    (deltaQ q).coeff s = if s ∈ changedPairs q then 1 else 0 := by
+  by_cases h : s ∈ changedPairs q
+  · have hflip : s ∈ qFlips q := (mem_changedPairs.mp h).1
+    simp [h, deltaQ_coeff_eq_one_of_flip hflip]
+  · have hmono : s ∈ monomials28 :=
+      mem_monomials28.mpr ⟨by omega, by omega⟩
+    have hnot : s ∉ qFlips q := fun hf => h (mem_changedPairs.mpr ⟨hf, hs⟩)
+    have : (deltaQ q).coeff s = 0 := by
+      by_contra hne
+      exact hnot ((mem_qFlips_iff_delta hmono).mpr hne)
+    simp [h, this]
+
+/-- On an even set, vanishing of `D` on singletons and triples forces
+`D` to equal the parity of changed pairs. -/
+lemma eval_deltaQ_even_eq_pair_parity
+    {q : Poly (ZMod 2) (Fin 28) 3}
+    (hsmall : deltaVanishesOnSmall q)
+    {V : Finset (Fin 28)} (hV : V.card % 2 = 0) :
+    eval (deltaQ q) V = (pairCount q V : ZMod 2) := by
+  by_cases hsmallV : V.card < 2
+  · have hpairs : V.powersetCard 2 = ∅ := by
+      apply eq_empty_of_forall_notMem
+      intro s hs
+      have : s.card ≤ V.card := card_le_card (mem_powersetCard.mp hs).1
+      have : s.card = 2 := (mem_powersetCard.mp hs).2
+      omega
+    have htrip : V.powersetCard 3 = ∅ := by
+      apply eq_empty_of_forall_notMem
+      intro s hs
+      have : s.card ≤ V.card := card_le_card (mem_powersetCard.mp hs).1
+      have : s.card = 3 := (mem_powersetCard.mp hs).2
+      omega
+    have hsing : ∑ s ∈ V.powersetCard 1, (deltaQ q).coeff s = 0 := by
+      apply sum_eq_zero
+      intro s hs
+      obtain ⟨i, rfl⟩ := card_eq_one.mp (mem_powersetCard.mp hs).2
+      have := hsmall.1 i
+      rwa [deltaQ_singleton_coeff] at this
+    rw [eval_cubic_by_card, hsing, hpairs, htrip]
+    simp [pairCount, hpairs]
+  · have hge : 2 ≤ V.card := Nat.le_of_not_gt hsmallV
+    have hsplit := eval_cubic_by_card (deltaQ q) V
+    have hsing : ∑ s ∈ V.powersetCard 1, (deltaQ q).coeff s = 0 := by
+      apply sum_eq_zero
+      intro s hs
+      obtain ⟨i, rfl⟩ := card_eq_one.mp (mem_powersetCard.mp hs).2
+      have := hsmall.1 i
+      rwa [deltaQ_singleton_coeff] at this
+    have htrip :
+        ∑ T ∈ V.powersetCard 3, (deltaQ q).coeff T =
+          ∑ T ∈ V.powersetCard 3,
+            ∑ s ∈ T.powersetCard 2, (deltaQ q).coeff s := by
+      refine sum_congr rfl ?_
+      intro T hT
+      exact deltaQ_triple_coeff_eq_pair_sum hsmall (mem_powersetCard.mp hT).2
+    have hswap :
+        ∑ T ∈ V.powersetCard 3,
+            ∑ s ∈ T.powersetCard 2, (deltaQ q).coeff s =
+          ∑ s ∈ V.powersetCard 2,
+            ∑ T ∈ V.powersetCard 3,
+              if s ⊆ T then (deltaQ q).coeff s else 0 := by
+      have h1 :
+          ∑ T ∈ V.powersetCard 3,
+              ∑ s ∈ T.powersetCard 2, (deltaQ q).coeff s =
+            ∑ T ∈ V.powersetCard 3,
+              ∑ s ∈ V.powersetCard 2,
+                if s ⊆ T then (deltaQ q).coeff s else 0 := by
+        refine sum_congr rfl ?_
+        intro T hT
+        have hTsub : T ⊆ V := (mem_powersetCard.mp hT).1
+        have hsub :
+            T.powersetCard 2 = (V.powersetCard 2).filter fun s => s ⊆ T := by
+          ext s
+          constructor
+          · intro hs
+            refine mem_filter.mpr ⟨mem_powersetCard.mpr ⟨?_, (mem_powersetCard.mp hs).2⟩,
+              (mem_powersetCard.mp hs).1⟩
+            exact (mem_powersetCard.mp hs).1.trans hTsub
+          · intro hs
+            exact mem_powersetCard.mpr ⟨(mem_filter.mp hs).2,
+              (mem_powersetCard.mp (mem_filter.mp hs).1).2⟩
+        rw [hsub, sum_filter]
+      rw [h1, sum_comm]
+    have hcount :
+        ∑ s ∈ V.powersetCard 2,
+            ∑ T ∈ V.powersetCard 3,
+              (if s ⊆ T then (deltaQ q).coeff s else 0) =
+          ∑ s ∈ V.powersetCard 2,
+            ((V.card - 2 : ℕ) : ZMod 2) * (deltaQ q).coeff s := by
+      refine sum_congr rfl ?_
+      intro s hs
+      have hscard : s.card = 2 := (mem_powersetCard.mp hs).2
+      have hssub : s ⊆ V := (mem_powersetCard.mp hs).1
+      have hfilter :
+          ∑ T ∈ V.powersetCard 3, (if s ⊆ T then (deltaQ q).coeff s else 0) =
+            (((V.powersetCard 3).filter fun T => s ⊆ T).card : ZMod 2) *
+              (deltaQ q).coeff s := by
+        rw [← sum_filter, sum_const, nsmul_eq_mul]
+      rw [hfilter]
+      have hcard_triples' :
+          ((V.powersetCard 3).filter fun T => s ⊆ T).card = V.card - 2 := by
+        let f : { x // x ∈ V \ s } → Finset (Fin 28) := fun x => insert x.1 s
+        have hinj : Function.Injective f := by
+          intro x y hxy
+          apply Subtype.ext
+          have hx : x.1 ∉ s := (mem_sdiff.mp x.2).2
+          have : x.1 ∈ insert y.1 s := by
+            have : x.1 ∈ insert x.1 s := mem_insert_self _ _
+            change insert x.1 s = insert y.1 s at hxy
+            rwa [hxy] at this
+          rcases mem_insert.mp this with h | h
+          · exact h
+          · exact (hx h).elim
+        have himage :
+            (V.powersetCard 3).filter (fun T => s ⊆ T) =
+              ((V \ s).attach).image f := by
+          ext T
+          constructor
+          · intro hT
+            have hmem := mem_filter.mp hT
+            have hTcard : T.card = 3 := (mem_powersetCard.mp hmem.1).2
+            have hTsub : T ⊆ V := (mem_powersetCard.mp hmem.1).1
+            have hsT : s ⊆ T := hmem.2
+            have hdiff : (T \ s).card = 1 := by
+              rw [card_sdiff_of_subset hsT, hTcard, hscard]
+            obtain ⟨x, hx⟩ := card_eq_one.mp hdiff
+            have hxmem : x ∈ T \ s := by simp [hx]
+            have hxVs : x ∈ V \ s :=
+              mem_sdiff.mpr ⟨hTsub (mem_sdiff.mp hxmem).1, (mem_sdiff.mp hxmem).2⟩
+            refine mem_image.mpr ⟨⟨x, hxVs⟩, mem_attach _ _, ?_⟩
+            apply eq_of_subset_of_card_le
+            · intro y hy
+              rcases mem_insert.mp hy with rfl | hys
+              · exact (mem_sdiff.mp hxmem).1
+              · exact hsT hys
+            · rw [card_insert_of_notMem (mem_sdiff.mp hxmem).2, hscard, hTcard]
+          · intro hT
+            obtain ⟨x, _, rfl⟩ := mem_image.mp hT
+            have hxs : x.1 ∉ s := (mem_sdiff.mp x.2).2
+            have hxV : x.1 ∈ V := (mem_sdiff.mp x.2).1
+            refine mem_filter.mpr ⟨mem_powersetCard.mpr ⟨?_, ?_⟩, subset_insert _ _⟩
+            · intro y hy
+              rcases mem_insert.mp hy with rfl | hys
+              · exact hxV
+              · exact hssub hys
+            · rw [card_insert_of_notMem hxs, hscard]
+        rw [himage, card_image_of_injective _ hinj, card_attach,
+          card_sdiff_of_subset hssub, hscard]
+      rw [hcard_triples']
+    rw [hsplit, hsing, zero_add, htrip, hswap, hcount]
+    have heven : ((V.card - 2 : ℕ) : ZMod 2) = 0 := by
+      have : (V.card - 2) % 2 = 0 := by omega
+      rw [natCast_mod_two, this]
+      rfl
+    have hzero :
+        ∑ s ∈ V.powersetCard 2,
+            ((V.card - 2 : ℕ) : ZMod 2) * (deltaQ q).coeff s = 0 := by
+      simp [heven]
+    have hpairs :
+        ∑ s ∈ V.powersetCard 2, (deltaQ q).coeff s =
+          (pairCount q V : ZMod 2) := by
+      have hrew :
+          ∑ s ∈ V.powersetCard 2, (deltaQ q).coeff s =
+            ∑ s ∈ V.powersetCard 2,
+              (if s ∈ changedPairs q then (1 : ZMod 2) else 0) := by
+        refine sum_congr rfl ?_
+        intro s hs
+        exact pair_coeff_eq_ite_changed (mem_powersetCard.mp hs).2
+      rw [hrew, ← sum_filter, sum_const, nsmul_eq_mul, mul_one]
+      rfl
+    rw [hzero, add_zero, hpairs]
+
 end Deg3LocalRigidity
 end Mod6Statements
-
-
-
-
-

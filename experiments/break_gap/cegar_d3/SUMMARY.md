@@ -1,4 +1,27 @@
-# Gated joint flip search at degree three
+# Degree-three joint search at N = 28
+
+## Interchangeable cores
+
+**Every N = 28 solution must have at most 13 interchangeable sites
+in any one class.** The full 14+14 split is UNSAT by exhaustive
+modulo-6 enumeration in 19.42 s. A larger interchangeable core contains
+an interchangeable 14-set, so this also excludes every larger core.
+At 13+15 both exact solvers timed out after 180 s. This split remains
+open. No N = 28 witness was found.
+
+The 19+7 validation gate at N = 26 passed in 9.09 s. Independent C++
+verification found zero violations on all 67,108,863 nonzero inputs.
+For 19+9 both full SAT runs agreed with the independent scan. Sorting
+singleton profiles reduced the SAT time from 12.82 to 1.37 s. Ordered
+SAT completed through 17+11. The separate scan decided the next three
+splits. These are finite computational checks outside Lean.
+
+Interchangeability includes mixed terms. Keeping only the core-only
+coefficients fixed gives a broader family whose 21+7 probes timed out.
+See [the complete runs](RUNS_21_7.md) and [the exact model and replay
+instructions](CORE.md).
+
+## Original flip search
 
 **No N = 28 witness found. Any solution needs at least 72 coefficient
 changes from (e₁ + e₂ + e₃, 2e₂ + e₃).** This excludes a neighborhood
@@ -15,7 +38,7 @@ free within each profile. At N = 26 the result duplicates the first
 input in the seed's weight. No coefficient ties were imposed at N = 28.
 Twins are allowed throughout.
 
-## Latest result for each budget
+### Latest result for each budget
 
 Q2 denotes (e₂, e₁), Q3 denotes (e₁ + e₂ + e₃, 2e₂ + e₃).
 One flip changes one field's coefficient. Rows count active points
@@ -44,7 +67,7 @@ N = 28 runs had 30 seconds each.
 | 3 | 28 | Q3 | 256 | TIMEOUT | 23 | 396 | 30.0108 |
 | 3 | 28 | Q3 | 601 | TIMEOUT | 36 | 604 | 30.0104 |
 
-## Method and replay
+### Method and replay
 
 The MiniCard master uses one binary flip and two mutually exclusive
 signed ternary flips per support, under one joint budget. There are

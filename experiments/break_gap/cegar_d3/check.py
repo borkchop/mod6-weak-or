@@ -54,14 +54,14 @@ def verify(n, d, pair):
     return expected
 
 
-def save(n, d, pair, k):
+def save(n, d, pair, k, name=None):
     # Called only after verification. Explicit coefficients in increasing
     # degree, then lexicographic order of the variable tuples.
     record = {"N": n, "d": d, "k": k, "flips": inspect(n, d, pair),
               "order": "nonempty supports by size then lexicographic tuples (0-based)",
               "q": "".join(str(pair[m][0]) for m in supports(n, d)),
               "b": "".join(str(pair[m][1]) for m in supports(n, d))}
-    (HERE / f"WITNESS_N{n}.json").write_text(json.dumps(record, indent=2) + "\n")
+    (HERE / (name or f"WITNESS_N{n}.json")).write_text(json.dumps(record, indent=2) + "\n")
 
 
 def read(path):

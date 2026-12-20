@@ -1,0 +1,3 @@
+NEWBEST N=12 B3=1 family=e123 zeros=992 deg=3
+CEGAR N=12 flips=140 bestB3=1 family=e123
+FINAL N=12 B3=1 family=e123 zeros=992 deg=3 timeout=1

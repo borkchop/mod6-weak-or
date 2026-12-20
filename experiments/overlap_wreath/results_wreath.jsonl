@@ -1,0 +1,19 @@
+{"family": "wreath", "blocks": 7, "size": 4, "N": 28, "d": 3, "basis_per_side": 6, "types": 329, "status": "UNSAT", "seconds": 0.01}
+{"family": "wreath", "blocks": 4, "size": 7, "N": 28, "d": 3, "basis_per_side": 6, "types": 329, "status": "UNSAT", "seconds": 0.01}
+{"family": "wreath", "blocks": 14, "size": 2, "N": 28, "d": 3, "basis_per_side": 5, "types": 119, "status": "UNSAT", "seconds": 0.0}
+{"family": "wreath", "blocks": 2, "size": 14, "N": 28, "d": 3, "basis_per_side": 5, "types": 119, "status": "UNSAT", "seconds": 0.0}
+{"family": "wreath", "blocks": 5, "size": 6, "N": 30, "d": 3, "basis_per_side": 6, "types": 461, "status": "UNSAT", "seconds": 0.01}
+{"family": "wreath", "blocks": 6, "size": 5, "N": 30, "d": 3, "basis_per_side": 6, "types": 461, "status": "UNSAT", "seconds": 0.01}
+{"family": "wreath", "blocks": 10, "size": 3, "N": 30, "d": 3, "basis_per_side": 6, "types": 285, "status": "UNSAT", "seconds": 0.0}
+{"family": "wreath", "blocks": 3, "size": 10, "N": 30, "d": 3, "basis_per_side": 6, "types": 285, "status": "UNSAT", "seconds": 0.0}
+{"family": "wreath", "blocks": 15, "size": 2, "N": 30, "d": 3, "basis_per_side": 5, "types": 135, "status": "UNSAT", "seconds": 0.0}
+{"family": "wreath", "blocks": 2, "size": 15, "N": 30, "d": 3, "basis_per_side": 5, "types": 135, "status": "UNSAT", "seconds": 0.0}
+{"family": "wreath", "blocks": 1, "size": 8, "N": 8, "d": 2, "basis_per_side": 2, "types": 8, "status": "SAT", "seconds": 0.0, "witness": "witnesses/wreath_d2_1x8.json"}
+{"family": "wreath", "blocks": 1, "size": 9, "N": 9, "d": 2, "basis_per_side": 2, "types": 9, "status": "UNSAT", "seconds": 0.0}
+{"family": "wreath", "blocks": 2, "size": 4, "N": 8, "d": 2, "basis_per_side": 3, "types": 14, "status": "SAT", "seconds": 0.0, "witness": "witnesses/wreath_d2_2x4.json"}
+{"family": "wreath", "blocks": 2, "size": 5, "N": 10, "d": 2, "basis_per_side": 3, "types": 20, "status": "SAT", "seconds": 0.0, "witness": "witnesses/wreath_d2_2x5.json"}
+{"family": "wreath", "blocks": 6, "size": 2, "N": 12, "d": 2, "basis_per_side": 3, "types": 27, "status": "UNSAT", "seconds": 0, "note": "forced common zero: see wreath_forced_zero.py"}
+{"family": "wreath", "blocks": 3, "size": 4, "N": 12, "d": 2, "basis_per_side": 3, "types": 34, "status": "UNSAT", "seconds": 0, "note": "forced common zero: see wreath_forced_zero.py"}
+{"family": "wreath", "blocks": 4, "size": 3, "N": 12, "d": 2, "basis_per_side": 3, "types": 34, "status": "UNSAT", "seconds": 0, "note": "forced common zero: see wreath_forced_zero.py"}
+{"family": "wreath", "blocks": 10, "size": 8, "N": 80, "d": 7, "basis_per_side": 44, "types": 43757, "status": "UNSAT", "seconds": 0, "note": "forced common zero: see wreath_forced_zero.py"}
+{"family": "wreath", "blocks": 8, "size": 10, "N": 80, "d": 7, "basis_per_side": 44, "types": 43757, "status": "UNSAT", "seconds": 0, "note": "forced common zero: see wreath_forced_zero.py"}

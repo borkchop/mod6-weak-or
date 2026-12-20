@@ -1,0 +1,12 @@
+{"group": "Z_N", "d": 2, "N": 8, "orbits_per_side": 5, "status": "SAT", "cegar_iterations": 1, "input_orbits_used": 35, "seconds": 0.0}
+{"group": "D_N", "d": 2, "N": 8, "orbits_per_side": 5, "status": "SAT", "cegar_iterations": 1, "input_orbits_used": 29, "seconds": 0.0}
+{"group": "Z_N", "d": 2, "N": 9, "orbits_per_side": 5, "status": "UNSAT", "cegar_iterations": 1, "input_orbits_used": 59, "seconds": 0.0}
+{"group": "D_N", "d": 2, "N": 9, "orbits_per_side": 5, "status": "UNSAT", "cegar_iterations": 1, "input_orbits_used": 45, "seconds": 0.0}
+{"group": "Z_N", "d": 2, "N": 10, "orbits_per_side": 6, "status": "SAT", "cegar_iterations": 1, "input_orbits_used": 107, "seconds": 0.0}
+{"group": "D_N", "d": 2, "N": 10, "orbits_per_side": 6, "status": "SAT", "cegar_iterations": 1, "input_orbits_used": 77, "seconds": 0.0}
+{"group": "Z_N", "d": 2, "N": 11, "orbits_per_side": 6, "status": "UNSAT", "cegar_iterations": 1, "input_orbits_used": 187, "seconds": 0.0}
+{"group": "D_N", "d": 2, "N": 11, "orbits_per_side": 6, "status": "UNSAT", "cegar_iterations": 1, "input_orbits_used": 125, "seconds": 0.0}
+{"group": "Z_N", "d": 2, "N": 12, "orbits_per_side": 7, "status": "UNSAT", "cegar_iterations": 1, "input_orbits_used": 350, "seconds": 0.0}
+{"group": "D_N", "d": 2, "N": 12, "orbits_per_side": 7, "status": "UNSAT", "cegar_iterations": 1, "input_orbits_used": 222, "seconds": 0.1}
+{"group": "Z_N", "d": 3, "N": 28, "status": "UNKNOWN", "note": "stopped: CEGAR run hit 2400 s limit without a verdict"}
+{"group": "D_N", "d": 3, "N": 28, "status": "UNKNOWN", "note": "stopped by request a few minutes into the run"}

@@ -1,0 +1,1 @@
+EXTEND found=0 N=11 trials=115872 best_score=1000000 time=90.000s

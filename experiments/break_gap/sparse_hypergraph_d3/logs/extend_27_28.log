@@ -1,0 +1,4 @@
+EXTEND found=0 N=27 trials=121 best_score=48000000 time=181.687s
+EXTEND27:1
+N=27 d=3 M=3303 checked=134217727 |Z(b)\{0}|=42751948 violations=42751948
+FAIL first_violation_mask=2 q=0 b=0

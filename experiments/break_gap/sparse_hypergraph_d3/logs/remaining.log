@@ -1,0 +1,366 @@
+=== remaining N=28 families 2026-12-20T07:37:49Z ===
+N28 fam=pure seed=1
+  init score=1387011488 incons=1387 dual=15 feas=0 exact=0
+  exact[init] feas=0 rank=3682 incons=66 dual=93 zeros=90536338 viol=0 cegar=1 t=3.639s
+  it=64 best incons=1325 dual=15 rank=3614 zeros=5000 T=2.421 t=4.86
+  it=71 best incons=1324 dual=15 rank=3615 zeros=5000 T=2.413 t=4.98
+  it=73 best incons=1322 dual=15 rank=3617 zeros=5000 T=2.410 t=5.03
+  it=76 best incons=1322 dual=15 rank=3618 zeros=5000 T=2.407 t=5.09
+  it=77 best incons=1320 dual=15 rank=3620 zeros=5000 T=2.406 t=5.11
+  it=82 best incons=1316 dual=15 rank=3624 zeros=5000 T=2.400 t=5.20
+  it=90 best incons=1311 dual=15 rank=3624 zeros=5000 T=2.390 t=5.34
+  it=96 best incons=1253 dual=15 rank=3632 zeros=5000 T=2.383 t=5.45
+  it=99 best incons=1252 dual=15 rank=3633 zeros=5000 T=2.379 t=5.51
+  it=100 best incons=1232 dual=15 rank=3609 zeros=5000 T=2.378 t=5.53
+  it=101 best incons=1049 dual=15 rank=3623 zeros=5000 T=2.377 t=5.55
+  it=102 best incons=1048 dual=15 rank=3624 zeros=5000 T=2.376 t=5.56
+  it=103 best incons=1037 dual=15 rank=3624 zeros=5000 T=2.374 t=5.58
+  it=108 best incons=900 dual=15 rank=3621 zeros=5000 T=2.369 t=5.68
+  it=109 best incons=755 dual=15 rank=3621 zeros=5000 T=2.367 t=5.69
+  it=113 best incons=703 dual=15 rank=3611 zeros=5000 T=2.363 t=5.77
+  it=116 best incons=702 dual=15 rank=3612 zeros=5000 T=2.359 t=5.82
+  it=117 best incons=113 dual=47 rank=3655 zeros=5000 T=2.358 t=5.84
+  it=122 best incons=104 dual=47 rank=3654 zeros=5000 T=2.352 t=5.93
+  it=124 best incons=100 dual=51 rank=3648 zeros=5000 T=2.350 t=5.97
+  it=129 best incons=100 dual=51 rank=3649 zeros=5000 T=2.344 t=6.07
+  it=149 best incons=63 dual=51 rank=3650 zeros=5000 T=2.320 t=6.46
+  it=150 best incons=56 dual=51 rank=3650 zeros=5000 T=2.319 t=6.48
+  it=153 best incons=52 dual=59 rank=3647 zeros=5000 T=2.316 t=6.54
+  it=155 best incons=50 dual=59 rank=3646 zeros=5000 T=2.314 t=6.58
+  exact[sample0] feas=0 rank=3682 incons=61 dual=1787 zeros=89465133 viol=0 cegar=1 t=3.720s
+  exact[sample0] feas=0 rank=3682 incons=61 dual=1779 zeros=89473834 viol=0 cegar=1 t=3.479s
+  exact[sample0] feas=0 rank=3682 incons=69 dual=1769 zeros=89473044 viol=0 cegar=1 t=3.891s
+  exact[sample0] feas=0 rank=3682 incons=62 dual=1765 zeros=89489247 viol=0 cegar=1 t=3.615s
+  exact[sample0] feas=0 rank=3682 incons=64 dual=1763 zeros=89487310 viol=0 cegar=1 t=3.671s
+  exact[sample0] feas=0 rank=3682 incons=71 dual=1761 zeros=89488099 viol=0 cegar=1 t=3.678s
+  exact[sample0] feas=0 rank=3682 incons=61 dual=1783 zeros=89485132 viol=0 cegar=1 t=3.658s
+  exact[sample0] feas=0 rank=3682 incons=60 dual=1777 zeros=89485132 viol=0 cegar=1 t=3.570s
+  exact[sample0] feas=0 rank=3682 incons=63 dual=93 zeros=89481448 viol=0 cegar=1 t=3.542s
+  exact[sample0] feas=0 rank=3682 incons=64 dual=1761 zeros=89485651 viol=0 cegar=1 t=3.436s
+  exact[sample0] feas=0 rank=3682 incons=68 dual=1715 zeros=89484855 viol=0 cegar=1 t=3.474s
+  exact[sample0] feas=0 rank=3682 incons=55 dual=1755 zeros=89482195 viol=0 cegar=1 t=3.806s
+  exact[sample0] feas=0 rank=3682 incons=67 dual=15 zeros=89482195 viol=0 cegar=1 t=3.480s
+  exact[sample0] feas=0 rank=3682 incons=62 dual=1769 zeros=89486296 viol=0 cegar=1 t=3.477s
+  exact[sample0] feas=0 rank=3682 incons=62 dual=1775 zeros=89483737 viol=0 cegar=1 t=3.443s
+  exact[sample0] feas=0 rank=3682 incons=65 dual=1763 zeros=89482738 viol=0 cegar=1 t=3.480s
+  exact[sample0] feas=0 rank=3682 incons=55 dual=1793 zeros=89487269 viol=0 cegar=1 t=3.625s
+  exact[sample0] feas=0 rank=3682 incons=67 dual=93 zeros=89491167 viol=0 cegar=1 t=3.509s
+  exact[sample0] feas=0 rank=3682 incons=79 dual=1767 zeros=89483785 viol=0 cegar=1 t=3.644s
+  exact[final-best] feas=0 rank=3682 incons=70 dual=1795 zeros=89483785 viol=0 cegar=1 t=3.940s
+  exact[final-cur] feas=0 rank=3682 incons=68 dual=1787 zeros=89483785 viol=0 cegar=1 t=3.726s
+RESULT d=3 N=28 family=pure seed=1 found=0 time=84.214s acc=129 improved=39 best_sample_incons=0 best_dual=0 exact_incons=55 exact_dual=1755 exact_zeros=89483785
+STATS cub=106 quad=13 lin=10 deg=[5,11.36,21] ess=28 flatten=28 core=1 |Z\0|=89483785 sym=0
+N28 fam=pure seed=2
+  init score=1392011492 incons=1392 dual=15 feas=0 exact=0
+  exact[init] feas=0 rank=3682 incons=67 dual=93 zeros=90528473 viol=0 cegar=1 t=3.365s
+  it=16 best incons=1391 dual=15 rank=3609 zeros=5000 T=2.480 t=3.70
+  it=18 best incons=1383 dual=15 rank=3617 zeros=5000 T=2.478 t=3.73
+  it=32 best incons=1278 dual=15 rank=3589 zeros=5000 T=2.460 t=3.98
+  it=36 best incons=1274 dual=15 rank=3584 zeros=5000 T=2.455 t=4.05
+  it=90 best incons=1270 dual=15 rank=3576 zeros=5000 T=2.390 t=5.02
+  it=103 best incons=1269 dual=15 rank=3576 zeros=5000 T=2.374 t=5.25
+  it=122 best incons=1253 dual=15 rank=3595 zeros=5000 T=2.352 t=5.59
+  it=127 best incons=1252 dual=15 rank=3596 zeros=5000 T=2.346 t=5.68
+  it=131 best incons=1102 dual=15 rank=3617 zeros=5000 T=2.341 t=5.75
+  it=133 best incons=1101 dual=15 rank=3618 zeros=5000 T=2.339 t=5.79
+  it=135 best incons=1086 dual=15 rank=3618 zeros=5000 T=2.337 t=5.83
+  it=137 best incons=1082 dual=15 rank=3619 zeros=5000 T=2.334 t=5.86
+  it=139 best incons=826 dual=15 rank=3661 zeros=5000 T=2.332 t=5.90
+  it=140 best incons=798 dual=15 rank=3663 zeros=5000 T=2.331 t=5.92
+  it=154 best incons=797 dual=15 rank=3664 zeros=5000 T=2.315 t=6.19
+  it=159 best incons=766 dual=15 rank=3664 zeros=5000 T=2.309 t=6.29
+  it=171 best incons=654 dual=15 rank=3656 zeros=5000 T=2.295 t=6.53
+  it=172 best incons=650 dual=15 rank=3656 zeros=5000 T=2.294 t=6.54
+  it=175 best incons=649 dual=15 rank=3656 zeros=5000 T=2.290 t=6.60
+  it=176 best incons=630 dual=15 rank=3656 zeros=5000 T=2.289 t=6.62
+  it=178 best incons=590 dual=15 rank=3655 zeros=5000 T=2.287 t=6.66
+  it=184 best incons=577 dual=15 rank=3655 zeros=5000 T=2.280 t=6.78
+  it=206 best incons=558 dual=15 rank=3657 zeros=5000 T=2.255 t=7.20
+  it=225 best incons=539 dual=15 rank=3661 zeros=5000 T=2.234 t=7.57
+  it=229 best incons=538 dual=15 rank=3661 zeros=5000 T=2.229 t=7.65
+  exact[final-best] feas=0 rank=3682 incons=65 dual=93 zeros=89559860 viol=0 cegar=1 t=3.448s
+  exact[final-cur] feas=0 rank=3682 incons=62 dual=93 zeros=89532608 viol=0 cegar=1 t=3.852s
+RESULT d=3 N=28 family=pure seed=2 found=0 time=15.350s acc=113 improved=29 best_sample_incons=383 best_dual=15 exact_incons=62 exact_dual=93 exact_zeros=89559860
+STATS cub=107 quad=16 lin=5 deg=[5,11.46,18] ess=28 flatten=28 core=1 |Z\0|=89559860 sym=0
+N28 fam=pure seed=3
+  init score=1390011490 incons=1390 dual=15 feas=0 exact=0
+  exact[init] feas=0 rank=3682 incons=57 dual=93 zeros=90460166 viol=0 cegar=1 t=3.391s
+  exact[final-best] feas=0 rank=3682 incons=68 dual=93 zeros=90460166 viol=0 cegar=1 t=3.469s
+  exact[final-cur] feas=0 rank=3682 incons=66 dual=1777 zeros=89957423 viol=0 cegar=1 t=3.916s
+RESULT d=3 N=28 family=pure seed=3 found=0 time=15.222s acc=117 improved=0 best_sample_incons=1390 best_dual=15 exact_incons=57 exact_dual=93 exact_zeros=90460166
+STATS cub=74 quad=0 lin=0 deg=[4,7.93,12] ess=28 flatten=28 core=1 |Z\0|=90460166 sym=0
+N28 fam=pure seed=4
+  init score=1390011490 incons=1390 dual=15 feas=0 exact=0
+  exact[init] feas=0 rank=3682 incons=63 dual=93 zeros=90730242 viol=0 cegar=1 t=3.576s
+  it=3 best incons=1389 dual=15 rank=3611 zeros=5000 T=2.496 t=3.68
+  it=37 best incons=1388 dual=15 rank=3612 zeros=5000 T=2.454 t=4.29
+  it=39 best incons=1280 dual=15 rank=3636 zeros=5000 T=2.452 t=4.32
+  it=64 best incons=1261 dual=15 rank=3633 zeros=5000 T=2.421 t=4.78
+  it=76 best incons=1259 dual=15 rank=3634 zeros=5000 T=2.407 t=5.00
+  it=78 best incons=1258 dual=15 rank=3635 zeros=5000 T=2.404 t=5.04
+  it=140 best incons=1255 dual=15 rank=3622 zeros=5000 T=2.331 t=6.19
+  it=158 best incons=1071 dual=15 rank=3620 zeros=5000 T=2.310 t=6.51
+  it=172 best incons=823 dual=15 rank=3613 zeros=5000 T=2.294 t=6.76
+  it=176 best incons=823 dual=15 rank=3614 zeros=5000 T=2.289 t=6.82
+  it=184 best incons=803 dual=15 rank=3612 zeros=5000 T=2.280 t=6.96
+  it=188 best incons=789 dual=15 rank=3612 zeros=5000 T=2.276 t=7.03
+  it=189 best incons=788 dual=15 rank=3612 zeros=5000 T=2.275 t=7.04
+  it=190 best incons=768 dual=15 rank=3612 zeros=5000 T=2.273 t=7.06
+  it=218 best incons=751 dual=15 rank=3610 zeros=5000 T=2.242 t=7.53
+  it=224 best incons=750 dual=15 rank=3611 zeros=5000 T=2.235 t=7.63
+  it=248 best incons=733 dual=15 rank=3614 zeros=5000 T=2.208 t=8.04
+  exact[final-best] feas=0 rank=3682 incons=67 dual=93 zeros=89756200 viol=0 cegar=1 t=3.391s
+  exact[final-cur] feas=0 rank=3682 incons=67 dual=93 zeros=89756200 viol=0 cegar=1 t=3.399s
+RESULT d=3 N=28 family=pure seed=4 found=0 time=14.865s acc=118 improved=17 best_sample_incons=733 best_dual=15 exact_incons=63 exact_dual=93 exact_zeros=89756200
+STATS cub=101 quad=8 lin=1 deg=[4,10.82,16] ess=28 flatten=28 core=1 |Z\0|=89756200 sym=0
+N28 fam=perturb seed=1
+  init score=88359693 incons=88 dual=363 feas=0 exact=0
+  exact[init] feas=0 rank=3682 incons=76 dual=1763 zeros=89424037 viol=0 cegar=1 t=3.905s
+  it=0 best incons=88 dual=263 rank=3406 zeros=5000 T=2.500 t=4.01
+  it=1 best incons=87 dual=333 rank=3413 zeros=5000 T=2.499 t=4.07
+  it=2 best incons=34 dual=339 rank=3424 zeros=5000 T=2.498 t=4.11
+  it=5 best incons=31 dual=395 rank=3403 zeros=5000 T=2.494 t=4.23
+  it=6 best incons=17 dual=343 rank=3404 zeros=5000 T=2.493 t=4.27
+  it=7 best incons=17 dual=343 rank=3405 zeros=5000 T=2.491 t=4.31
+  it=8 best incons=17 dual=295 rank=3391 zeros=5000 T=2.490 t=4.36
+  it=11 best incons=15 dual=295 rank=3393 zeros=5000 T=2.486 t=4.50
+  it=12 best incons=1 dual=343 rank=3343 zeros=5000 T=2.485 t=4.54
+  it=14 best incons=1 dual=329 rank=3355 zeros=5000 T=2.483 t=4.63
+  it=16 best incons=1 dual=329 rank=3373 zeros=5000 T=2.480 t=4.71
+  it=19 best incons=1 dual=257 rank=3367 zeros=5000 T=2.476 t=4.83
+  it=27 best incons=0 dual=0 rank=3372 zeros=5000 T=2.466 t=5.16
+  exact[sample0] feas=0 rank=3682 incons=64 dual=1755 zeros=89450078 viol=0 cegar=1 t=3.714s
+  exact[sample0] feas=0 rank=3682 incons=69 dual=1777 zeros=89450078 viol=0 cegar=1 t=3.642s
+  it=30 best incons=0 dual=0 rank=3386 zeros=5000 T=2.463 t=12.66
+  exact[sample0] feas=0 rank=3682 incons=66 dual=1765 zeros=89451717 viol=0 cegar=1 t=3.618s
+  exact[sample0] feas=0 rank=3682 incons=62 dual=1753 zeros=89455370 viol=0 cegar=1 t=4.016s
+  exact[sample0] feas=0 rank=3682 incons=60 dual=1791 zeros=89450525 viol=0 cegar=1 t=3.698s
+  exact[sample0] feas=0 rank=3682 incons=65 dual=1733 zeros=89454271 viol=0 cegar=1 t=3.637s
+  exact[sample0] feas=0 rank=3682 incons=62 dual=1789 zeros=89454271 viol=0 cegar=1 t=4.251s
+  it=35 best incons=0 dual=0 rank=3387 zeros=5000 T=2.457 t=32.15
+  exact[sample0] feas=0 rank=3682 incons=57 dual=1767 zeros=89457731 viol=0 cegar=1 t=4.770s
+  it=36 best incons=0 dual=0 rank=3408 zeros=5000 T=2.455 t=36.97
+  exact[sample0] feas=0 rank=3682 incons=66 dual=1773 zeros=89451754 viol=0 cegar=1 t=3.705s
+  exact[sample0] feas=0 rank=3682 incons=72 dual=1789 zeros=89457595 viol=0 cegar=1 t=3.814s
+  it=38 best incons=0 dual=0 rank=3412 zeros=5000 T=2.453 t=44.59
+  exact[sample0] feas=0 rank=3682 incons=62 dual=1775 zeros=89458285 viol=0 cegar=1 t=3.683s
+  it=39 best incons=0 dual=0 rank=3433 zeros=5000 T=2.452 t=48.32
+  exact[sample0] feas=0 rank=3682 incons=62 dual=1781 zeros=89450834 viol=0 cegar=1 t=3.692s
+  exact[sample0] feas=0 rank=3682 incons=68 dual=1767 zeros=89450017 viol=0 cegar=1 t=3.727s
+  it=42 best incons=0 dual=0 rank=3440 zeros=5000 T=2.448 t=55.93
+  exact[sample0] feas=0 rank=3682 incons=77 dual=1775 zeros=89456894 viol=0 cegar=1 t=3.980s
+  exact[sample0] feas=0 rank=3682 incons=73 dual=1747 zeros=89451422 viol=0 cegar=1 t=3.876s
+  it=69 best incons=0 dual=0 rank=3455 zeros=5000 T=2.415 t=64.91
+  exact[sample0] feas=0 rank=3682 incons=64 dual=1791 zeros=89432734 viol=0 cegar=1 t=3.590s
+  exact[sample0] feas=0 rank=3682 incons=63 dual=1815 zeros=89442584 viol=0 cegar=1 t=3.550s
+  it=71 best incons=0 dual=0 rank=3456 zeros=5000 T=2.413 t=72.21
+  exact[sample0] feas=0 rank=3682 incons=55 dual=1761 zeros=89446226 viol=0 cegar=1 t=3.710s
+  exact[final-best] feas=0 rank=3682 incons=72 dual=1761 zeros=89446226 viol=0 cegar=1 t=3.669s
+  exact[final-cur] feas=0 rank=3682 incons=59 dual=1779 zeros=89446226 viol=0 cegar=1 t=3.601s
+RESULT d=3 N=28 family=perturb seed=1 found=0 time=83.214s acc=56 improved=21 best_sample_incons=0 best_dual=0 exact_incons=55 exact_dual=1761 exact_zeros=89446226
+STATS cub=3222 quad=374 lin=2 deg=[341,345.21,348] ess=28 flatten=28 core=1 |Z\0|=89446226 sym=0
+N28 fam=perturb seed=2
+  init score=533101736 incons=533 dual=105 feas=0 exact=0
+  exact[init] feas=0 rank=3682 incons=68 dual=1769 zeros=89473244 viol=0 cegar=1 t=3.709s
+  it=6 best incons=514 dual=105 rank=3364 zeros=5000 T=2.493 t=4.08
+  it=7 best incons=464 dual=137 rank=3366 zeros=5000 T=2.491 t=4.12
+  it=10 best incons=321 dual=15 rank=3545 zeros=5000 T=2.488 t=4.24
+  it=11 best incons=240 dual=15 rank=3497 zeros=5000 T=2.486 t=4.28
+  it=12 best incons=236 dual=15 rank=3497 zeros=5000 T=2.485 t=4.31
+  it=18 best incons=148 dual=59 rank=3543 zeros=5000 T=2.478 t=4.49
+  it=21 best incons=147 dual=59 rank=3539 zeros=5000 T=2.474 t=4.56
+  it=25 best incons=21 dual=117 rank=3612 zeros=5000 T=2.469 t=4.65
+  it=28 best incons=20 dual=111 rank=3606 zeros=5000 T=2.465 t=4.71
+  it=29 best incons=20 dual=111 rank=3607 zeros=5000 T=2.464 t=4.73
+  it=31 best incons=19 dual=113 rank=3606 zeros=5000 T=2.462 t=4.78
+  it=32 best incons=17 dual=95 rank=3595 zeros=5000 T=2.460 t=4.80
+  it=52 best incons=16 dual=99 rank=3242 zeros=5000 T=2.436 t=5.20
+  it=54 best incons=16 dual=91 rank=3248 zeros=5000 T=2.433 t=5.24
+  it=65 best incons=7 dual=151 rank=3161 zeros=5000 T=2.420 t=5.46
+  it=66 best incons=1 dual=165 rank=3030 zeros=5000 T=2.419 t=5.48
+  it=68 best incons=0 dual=0 rank=2988 zeros=5000 T=2.416 t=5.52
+  exact[sample0] feas=0 rank=3682 incons=69 dual=1761 zeros=89465024 viol=0 cegar=1 t=3.532s
+  exact[sample0] feas=0 rank=3682 incons=60 dual=1801 zeros=89462946 viol=0 cegar=1 t=3.642s
+  exact[sample0] feas=0 rank=3682 incons=66 dual=1753 zeros=89463071 viol=0 cegar=1 t=3.502s
+  it=71 best incons=0 dual=0 rank=2990 zeros=5000 T=2.413 t=16.29
+  exact[sample0] feas=0 rank=3682 incons=65 dual=1753 zeros=89460098 viol=0 cegar=1 t=3.528s
+  exact[sample0] feas=0 rank=3682 incons=64 dual=1767 zeros=89459940 viol=0 cegar=1 t=3.509s
+  exact[sample0] feas=0 rank=3682 incons=69 dual=1779 zeros=89460268 viol=0 cegar=1 t=3.545s
+  it=74 best incons=0 dual=0 rank=3025 zeros=5000 T=2.409 t=26.97
+  exact[sample0] feas=0 rank=3682 incons=70 dual=1763 zeros=89464620 viol=0 cegar=1 t=3.613s
+  exact[sample0] feas=0 rank=3682 incons=66 dual=1763 zeros=89463936 viol=0 cegar=1 t=3.526s
+  it=76 best incons=0 dual=0 rank=3030 zeros=5000 T=2.407 t=34.17
+  exact[sample0] feas=0 rank=3682 incons=63 dual=1767 zeros=89474217 viol=0 cegar=1 t=3.650s
+  it=78 best incons=0 dual=0 rank=3033 zeros=5000 T=2.404 t=37.87
+  exact[sample0] feas=0 rank=3682 incons=66 dual=1775 zeros=89473169 viol=0 cegar=1 t=3.517s
+  exact[sample0] feas=0 rank=3682 incons=55 dual=1767 zeros=89463278 viol=0 cegar=1 t=3.565s
+  exact[sample0] feas=0 rank=3682 incons=51 dual=1767 zeros=89461220 viol=0 cegar=1 t=3.670s
+  it=81 best incons=0 dual=0 rank=3034 zeros=5000 T=2.401 t=48.72
+  exact[sample0] feas=0 rank=3682 incons=69 dual=1773 zeros=89471198 viol=0 cegar=1 t=3.571s
+  exact[sample0] feas=0 rank=3682 incons=67 dual=1737 zeros=89478720 viol=0 cegar=1 t=3.653s
+  exact[sample0] feas=0 rank=3682 incons=67 dual=1775 zeros=89479453 viol=0 cegar=1 t=3.507s
+  it=84 best incons=0 dual=0 rank=3037 zeros=5000 T=2.397 t=59.55
+  exact[sample0] feas=0 rank=3682 incons=60 dual=1787 zeros=89478273 viol=0 cegar=1 t=3.473s
+  exact[sample0] feas=0 rank=3682 incons=62 dual=1759 zeros=89475764 viol=0 cegar=1 t=3.492s
+  exact[sample0] feas=0 rank=3682 incons=64 dual=1785 zeros=89482842 viol=0 cegar=1 t=3.500s
+  exact[sample0] feas=0 rank=3682 incons=71 dual=1765 zeros=89483449 viol=0 cegar=1 t=3.587s
+  exact[sample0] feas=0 rank=3682 incons=67 dual=1741 zeros=89492276 viol=0 cegar=1 t=3.478s
+  exact[final-best] feas=0 rank=3682 incons=57 dual=1783 zeros=89478273 viol=0 cegar=1 t=3.583s
+  exact[final-cur] feas=0 rank=3682 incons=65 dual=1785 zeros=89492276 viol=0 cegar=1 t=3.713s
+RESULT d=3 N=28 family=perturb seed=2 found=0 time=84.516s acc=59 improved=23 best_sample_incons=0 best_dual=0 exact_incons=51 exact_dual=1767 exact_zeros=89478273
+STATS cub=3226 quad=369 lin=5 deg=[340,345.64,348] ess=28 flatten=28 core=1 |Z\0|=89478273 sym=0
+N28 fam=perturb seed=3
+  init score=-3603 incons=0 dual=0 feas=1 exact=0
+  exact[init] feas=0 rank=3682 incons=66 dual=1771 zeros=89454838 viol=0 cegar=1 t=3.923s
+  exact[sample0] feas=0 rank=3682 incons=58 dual=1769 zeros=89453538 viol=0 cegar=1 t=4.553s
+  exact[sample0] feas=0 rank=3682 incons=70 dual=1779 zeros=89468316 viol=0 cegar=1 t=3.960s
+  exact[sample0] feas=0 rank=3682 incons=64 dual=1791 zeros=89456031 viol=0 cegar=1 t=3.600s
+  exact[sample0] feas=0 rank=3682 incons=69 dual=1777 zeros=89456031 viol=0 cegar=1 t=3.646s
+  exact[sample0] feas=0 rank=3682 incons=76 dual=1787 zeros=89474269 viol=0 cegar=1 t=3.797s
+  exact[sample0] feas=0 rank=3682 incons=64 dual=1761 zeros=89470260 viol=0 cegar=1 t=4.144s
+  exact[sample0] feas=0 rank=3682 incons=67 dual=1769 zeros=89464401 viol=0 cegar=1 t=3.574s
+  exact[sample0] feas=0 rank=3682 incons=64 dual=1757 zeros=89458067 viol=0 cegar=1 t=3.669s
+  exact[sample0] feas=0 rank=3682 incons=67 dual=1793 zeros=89455398 viol=0 cegar=1 t=3.728s
+  exact[sample0] feas=0 rank=3682 incons=71 dual=1779 zeros=89437896 viol=0 cegar=1 t=3.647s
+  exact[sample0] feas=0 rank=3682 incons=61 dual=1755 zeros=89429112 viol=0 cegar=1 t=3.670s
+  exact[sample0] feas=0 rank=3682 incons=62 dual=1779 zeros=89433039 viol=0 cegar=1 t=3.571s
+  exact[sample0] feas=0 rank=3682 incons=61 dual=1707 zeros=89441369 viol=0 cegar=1 t=3.803s
+  exact[sample0] feas=0 rank=3682 incons=57 dual=1767 zeros=89432068 viol=0 cegar=1 t=3.649s
+  exact[sample0] feas=0 rank=3682 incons=70 dual=1751 zeros=89425876 viol=0 cegar=1 t=3.714s
+  exact[sample0] feas=0 rank=3682 incons=62 dual=1783 zeros=89427216 viol=0 cegar=1 t=3.620s
+  exact[sample0] feas=0 rank=3682 incons=62 dual=1775 zeros=89436755 viol=0 cegar=1 t=3.598s
+  exact[sample0] feas=0 rank=3682 incons=62 dual=1771 zeros=89437330 viol=0 cegar=1 t=3.567s
+  exact[sample0] feas=0 rank=3682 incons=71 dual=1773 zeros=89431907 viol=0 cegar=1 t=3.651s
+  exact[final-best] feas=0 rank=3682 incons=70 dual=1777 zeros=89454838 viol=0 cegar=1 t=3.744s
+  exact[final-cur] feas=0 rank=3682 incons=59 dual=1757 zeros=89431907 viol=0 cegar=1 t=3.623s
+RESULT d=3 N=28 family=perturb seed=3 found=0 time=83.380s acc=19 improved=0 best_sample_incons=0 best_dual=0 exact_incons=0 exact_dual=0 exact_zeros=89454838
+STATS cub=3232 quad=376 lin=1 deg=[342,346.29,349] ess=28 flatten=28 core=1 |Z\0|=89454838 sym=0
+N28 fam=perturb seed=4
+  init score=1299663 incons=1 dual=303 feas=0 exact=0
+  exact[init] feas=0 rank=3682 incons=70 dual=1765 zeros=89420092 viol=0 cegar=1 t=3.786s
+  it=0 best incons=0 dual=0 rank=3455 zeros=5000 T=2.500 t=3.87
+  exact[sample0] feas=0 rank=3682 incons=67 dual=1745 zeros=89430464 viol=0 cegar=1 t=3.702s
+  exact[sample0] feas=0 rank=3682 incons=58 dual=1799 zeros=89430464 viol=0 cegar=1 t=4.119s
+  exact[sample0] feas=0 rank=3682 incons=67 dual=1765 zeros=89450962 viol=0 cegar=1 t=3.535s
+  exact[sample0] feas=0 rank=3682 incons=59 dual=1757 zeros=89478305 viol=0 cegar=1 t=3.555s
+  exact[sample0] feas=0 rank=3682 incons=57 dual=1777 zeros=89479439 viol=0 cegar=1 t=3.540s
+  exact[sample0] feas=0 rank=3682 incons=63 dual=1783 zeros=89474404 viol=0 cegar=1 t=3.622s
+  exact[sample0] feas=0 rank=3682 incons=70 dual=1791 zeros=89486059 viol=0 cegar=1 t=3.948s
+  exact[sample0] feas=0 rank=3682 incons=55 dual=1781 zeros=89480755 viol=0 cegar=1 t=3.570s
+  exact[sample0] feas=0 rank=3682 incons=71 dual=1739 zeros=89490805 viol=0 cegar=1 t=3.571s
+  exact[sample0] feas=0 rank=3682 incons=72 dual=1793 zeros=89483574 viol=0 cegar=1 t=3.503s
+  exact[sample0] feas=0 rank=3682 incons=59 dual=1771 zeros=89478123 viol=0 cegar=1 t=3.548s
+  exact[sample0] feas=0 rank=3682 incons=78 dual=1773 zeros=89487956 viol=0 cegar=1 t=3.528s
+  exact[sample0] feas=0 rank=3682 incons=51 dual=1755 zeros=89479489 viol=0 cegar=1 t=3.645s
+  exact[sample0] feas=0 rank=3682 incons=70 dual=1777 zeros=89483611 viol=0 cegar=1 t=3.690s
+  exact[sample0] feas=0 rank=3682 incons=66 dual=1767 zeros=89481285 viol=0 cegar=1 t=3.808s
+  exact[sample0] feas=0 rank=3682 incons=54 dual=1775 zeros=89475554 viol=0 cegar=1 t=3.850s
+  exact[sample0] feas=0 rank=3682 incons=57 dual=1785 zeros=89464935 viol=0 cegar=1 t=3.503s
+  exact[sample0] feas=0 rank=3682 incons=67 dual=1775 zeros=89473323 viol=0 cegar=1 t=3.495s
+  exact[sample0] feas=0 rank=3682 incons=65 dual=1759 zeros=89473149 viol=0 cegar=1 t=3.565s
+  exact[final-best] feas=0 rank=3682 incons=65 dual=1763 zeros=89430464 viol=0 cegar=1 t=3.600s
+  exact[final-cur] feas=0 rank=3682 incons=69 dual=1729 zeros=89473149 viol=0 cegar=1 t=3.639s
+RESULT d=3 N=28 family=perturb seed=4 found=0 time=84.457s acc=79 improved=1 best_sample_incons=0 best_dual=0 exact_incons=1 exact_dual=303 exact_zeros=89430464
+STATS cub=3242 quad=375 lin=0 deg=[345,347.36,350] ess=28 flatten=28 core=1 |Z\0|=89430464 sym=0
+=== degree sweep N=28 ===
+N28 sparse deg=6
+  init score=412011459 incons=412 dual=15 feas=0 exact=0
+  exact[init] feas=0 rank=3682 incons=64 dual=1781 zeros=89464653 viol=0 cegar=1 t=4.024s
+  it=1 best incons=411 dual=15 rank=3642 zeros=5000 T=2.499 t=4.10
+  it=2 best incons=400 dual=15 rank=3642 zeros=5000 T=2.498 t=4.13
+  it=3 best incons=388 dual=15 rank=3642 zeros=5000 T=2.496 t=4.15
+  it=4 best incons=313 dual=15 rank=3646 zeros=5000 T=2.495 t=4.17
+  it=5 best incons=274 dual=15 rank=3644 zeros=5000 T=2.494 t=4.19
+  it=12 best incons=270 dual=15 rank=3643 zeros=5000 T=2.485 t=4.35
+  it=15 best incons=255 dual=15 rank=3644 zeros=5000 T=2.481 t=4.42
+  it=17 best incons=162 dual=15 rank=3657 zeros=5000 T=2.479 t=4.47
+  it=20 best incons=160 dual=15 rank=3656 zeros=5000 T=2.475 t=4.55
+  it=23 best incons=159 dual=15 rank=3656 zeros=5000 T=2.471 t=4.62
+  it=24 best incons=158 dual=15 rank=3656 zeros=5000 T=2.470 t=4.65
+  it=32 best incons=138 dual=15 rank=3653 zeros=5000 T=2.460 t=4.85
+  it=35 best incons=138 dual=15 rank=3654 zeros=5000 T=2.457 t=4.93
+  it=37 best incons=134 dual=15 rank=3655 zeros=5000 T=2.454 t=4.99
+  it=43 best incons=129 dual=15 rank=3650 zeros=5000 T=2.447 t=5.15
+  it=68 best incons=127 dual=15 rank=3649 zeros=5000 T=2.416 t=5.86
+  it=75 best incons=99 dual=15 rank=3641 zeros=5000 T=2.408 t=6.06
+  it=81 best incons=86 dual=15 rank=3629 zeros=5000 T=2.401 t=6.24
+  it=219 best incons=84 dual=31 rank=3641 zeros=5000 T=2.241 t=10.35
+  exact[final-best] feas=0 rank=3682 incons=67 dual=1781 zeros=89480305 viol=0 cegar=1 t=3.655s
+  exact[final-cur] feas=0 rank=3682 incons=63 dual=1779 zeros=89479004 viol=0 cegar=1 t=4.004s
+RESULT d=3 N=28 family=sparse seed=11 found=0 time=18.949s acc=85 improved=19 best_sample_incons=84 best_dual=31 exact_incons=63 exact_dual=1779 exact_zeros=89480305
+STATS cub=74 quad=32 lin=25 deg=[3,7.93,13] ess=28 flatten=28 core=1 |Z\0|=89480305 sym=0
+N28 sparse deg=10
+  init score=221011517 incons=221 dual=15 feas=0 exact=0
+  exact[init] feas=0 rank=3682 incons=69 dual=1787 zeros=89481713 viol=0 cegar=1 t=3.537s
+  it=2 best incons=217 dual=15 rank=3584 zeros=5000 T=2.498 t=3.65
+  it=3 best incons=199 dual=15 rank=3581 zeros=5000 T=2.496 t=3.68
+  it=5 best incons=190 dual=15 rank=3596 zeros=5000 T=2.494 t=3.73
+  it=6 best incons=185 dual=15 rank=3593 zeros=5000 T=2.493 t=3.76
+  it=8 best incons=184 dual=15 rank=3593 zeros=5000 T=2.490 t=3.81
+  it=12 best incons=184 dual=15 rank=3594 zeros=5000 T=2.485 t=3.92
+  it=17 best incons=182 dual=15 rank=3506 zeros=5000 T=2.479 t=4.05
+  it=25 best incons=180 dual=15 rank=3507 zeros=5000 T=2.469 t=4.25
+  it=53 best incons=179 dual=15 rank=3490 zeros=5000 T=2.435 t=4.97
+  it=63 best incons=171 dual=15 rank=3464 zeros=5000 T=2.422 t=5.22
+  it=70 best incons=171 dual=15 rank=3472 zeros=5000 T=2.414 t=5.40
+  it=75 best incons=160 dual=15 rank=3491 zeros=5000 T=2.408 t=5.53
+  it=76 best incons=152 dual=15 rank=3497 zeros=5000 T=2.407 t=5.56
+  it=91 best incons=146 dual=15 rank=3498 zeros=5000 T=2.389 t=5.97
+  it=93 best incons=143 dual=15 rank=3498 zeros=5000 T=2.386 t=6.02
+  it=95 best incons=120 dual=15 rank=3493 zeros=5000 T=2.384 t=6.07
+  it=98 best incons=117 dual=15 rank=3471 zeros=5000 T=2.380 t=6.16
+  it=147 best incons=92 dual=15 rank=3479 zeros=5000 T=2.323 t=7.56
+  it=151 best incons=86 dual=15 rank=3472 zeros=5000 T=2.318 t=7.67
+  it=155 best incons=83 dual=15 rank=3469 zeros=5000 T=2.314 t=7.78
+  it=180 best incons=82 dual=15 rank=3467 zeros=5000 T=2.285 t=8.57
+  it=181 best incons=82 dual=15 rank=3468 zeros=5000 T=2.284 t=8.60
+  it=189 best incons=79 dual=15 rank=3464 zeros=5000 T=2.275 t=8.82
+  it=192 best incons=71 dual=23 rank=3465 zeros=5000 T=2.271 t=8.90
+  it=207 best incons=65 dual=23 rank=3463 zeros=5000 T=2.254 t=9.31
+  exact[final-best] feas=0 rank=3682 incons=73 dual=1741 zeros=89485289 viol=0 cegar=1 t=3.539s
+  exact[final-cur] feas=0 rank=3682 incons=60 dual=1779 zeros=89487732 viol=0 cegar=1 t=3.559s
+RESULT d=3 N=28 family=sparse seed=11 found=0 time=17.615s acc=111 improved=31 best_sample_incons=35 best_dual=31 exact_incons=60 exact_dual=1779 exact_zeros=89485289
+STATS cub=119 quad=42 lin=21 deg=[6,12.75,23] ess=28 flatten=28 core=1 |Z\0|=89485289 sym=0
+N28 sparse deg=14
+  init score=999011777 incons=999 dual=15 feas=0 exact=0
+  exact[init] feas=0 rank=3682 incons=54 dual=1751 zeros=89466479 viol=0 cegar=1 t=3.541s
+  it=2 best incons=670 dual=15 rank=3548 zeros=5000 T=2.498 t=3.64
+  it=3 best incons=662 dual=15 rank=3551 zeros=5000 T=2.496 t=3.67
+  it=4 best incons=654 dual=15 rank=3555 zeros=5000 T=2.495 t=3.69
+  it=5 best incons=653 dual=15 rank=3555 zeros=5000 T=2.494 t=3.71
+  it=6 best incons=335 dual=15 rank=3575 zeros=5000 T=2.493 t=3.73
+  it=8 best incons=249 dual=15 rank=3578 zeros=5000 T=2.490 t=3.77
+  it=9 best incons=159 dual=215 rank=3522 zeros=5000 T=2.489 t=3.80
+  it=12 best incons=152 dual=15 rank=3611 zeros=5000 T=2.485 t=3.87
+  it=13 best incons=144 dual=15 rank=3610 zeros=5000 T=2.484 t=3.89
+  it=27 best incons=136 dual=15 rank=3614 zeros=5000 T=2.466 t=4.21
+  it=41 best incons=109 dual=273 rank=3610 zeros=5000 T=2.449 t=4.53
+  it=45 best incons=106 dual=273 rank=3611 zeros=5000 T=2.444 t=4.62
+  it=70 best incons=100 dual=271 rank=3622 zeros=5000 T=2.414 t=5.19
+  it=76 best incons=85 dual=267 rank=3623 zeros=5000 T=2.407 t=5.33
+  it=78 best incons=84 dual=267 rank=3623 zeros=5000 T=2.404 t=5.38
+  it=90 best incons=83 dual=275 rank=3624 zeros=5000 T=2.390 t=5.65
+  it=97 best incons=83 dual=239 rank=3624 zeros=5000 T=2.382 t=5.82
+  it=104 best incons=82 dual=199 rank=3625 zeros=5000 T=2.373 t=5.98
+  it=105 best incons=72 dual=253 rank=3624 zeros=5000 T=2.372 t=6.01
+  it=107 best incons=71 dual=255 rank=3623 zeros=5000 T=2.370 t=6.05
+  exact[final-best] feas=0 rank=3682 incons=67 dual=1761 zeros=89490267 viol=0 cegar=1 t=3.539s
+  exact[final-cur] feas=0 rank=3682 incons=63 dual=1795 zeros=89479564 viol=0 cegar=1 t=3.513s
+RESULT d=3 N=28 family=sparse seed=11 found=0 time=16.561s acc=111 improved=20 best_sample_incons=71 best_dual=255 exact_incons=54 exact_dual=1751 exact_zeros=89490267
+STATS cub=141 quad=33 lin=15 deg=[8,15.11,20] ess=28 flatten=28 core=1 |Z\0|=89490267 sym=0
+=== extend N=27 sym -> 28 ===
+EXTEND found=0 N=28 trials=49 best_score=-3401 time=180.803s
+=== N=27 non-symmetric walk ===
+WALK tried=40 kept=0 time=75.660s core=27 sym=1 zeros=40186618
+STATS cub=2925 quad=351 lin=0 deg=[325,325.00,325] ess=27 flatten=27 core=27 |Z\0|=40186618 sym=1
+INTERNAL_VERIFY violations=0
+=== N=12 seed 8 near miss ===
+  init score=729000015 incons=729 dual=15 feas=0 exact=1
+  exact[init] feas=0 rank=78 incons=729 dual=15 zeros=1269 viol=0 cegar=1 t=0.001s
+  exact[final-best] feas=0 rank=78 incons=7 dual=19 zeros=1687 viol=0 cegar=1 t=0.001s
+  exact[final-cur] feas=0 rank=78 incons=446 dual=11 zeros=1358 viol=0 cegar=1 t=0.001s
+RESULT d=2 N=12 family=matching seed=8 found=0 time=18.002s acc=1644 improved=11 best_sample_incons=7 best_dual=19 exact_incons=7 exact_dual=19 exact_zeros=1687
+STATS cub=0 quad=12 lin=12 deg=[0,0.00,0] ess=12 flatten=0 core=1 |Z\0|=1687 sym=0
+decide feas=0 rank=78 incons=7 dual=19 zeros=1687 viol=0 cegar=1 t=0.002s
+dual_weight=19 points: 38 39 56 57 58 59 70 98 99 517 521 523 577 2053 2057 2059 2113 2561 2631
+=== done remaining 2026-12-20T07:51:48Z ===

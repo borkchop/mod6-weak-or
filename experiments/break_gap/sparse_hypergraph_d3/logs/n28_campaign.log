@@ -1,0 +1,123 @@
+=== extend symmetric N=27 -> N=28 ===
+EXTEND found=0 N=28 trials=67 best_score=-3655 time=303.724s
+EXTEND_SYM28:1
+=== sparse anneal N=28 ===
+FAMILY sparse SEED 1
+  init score=80791011418 incons=80791 dual=15 feas=0 exact=0
+  exact[init] feas=0 rank=3682 incons=79 dual=1771 zeros=89477269 viol=0 cegar=1 t=2.031s
+  it=0 best incons=80611 dual=15 rank=3682 zeros=166177 T=2.500 t=17.59
+  it=2 best incons=80127 dual=15 rank=3682 zeros=166247 T=2.498 t=33.40
+  it=3 best incons=80114 dual=15 rank=3682 zeros=166270 T=2.496 t=41.25
+  exact[final-best] feas=0 rank=3682 incons=64 dual=1765 zeros=89476648 viol=0 cegar=1 t=3.312s
+  exact[final-cur] feas=0 rank=3682 incons=61 dual=1767 zeros=89476648 viol=0 cegar=1 t=3.189s
+RESULT d=3 N=28 family=sparse seed=1 found=0 time=102.386s acc=3 improved=3 best_sample_incons=80114 best_dual=15 exact_incons=61 exact_dual=1767 exact_zeros=89476648
+STATS cub=76 quad=27 lin=20 deg=[2,8.14,14] ess=28 flatten=28 core=1 |Z\0|=89476648 sym=0
+FAMILY sparse SEED 2
+  init score=81208011418 incons=81208 dual=15 feas=0 exact=0
+  exact[init] feas=0 rank=3682 incons=56 dual=1781 zeros=89470190 viol=0 cegar=1 t=3.066s
+  it=1 best incons=80973 dual=15 rank=3682 zeros=166372 T=2.499 t=26.05
+  it=5 best incons=80716 dual=15 rank=3682 zeros=166383 T=2.494 t=56.90
+Terminated
+FAMILY sparse SEED 3
+  init score=80857011418 incons=80857 dual=15 feas=0 exact=0
+  exact[init] feas=0 rank=3682 incons=61 dual=1777 zeros=89489974 viol=0 cegar=1 t=3.278s
+  it=2 best incons=80800 dual=15 rank=3682 zeros=166357 T=2.498 t=34.98
+Terminated
+FAMILY steiner SEED 1
+  init score=2784011935 incons=2784 dual=15 feas=0 exact=0
+  exact[init] feas=0 rank=3682 incons=65 dual=1783 zeros=89487346 viol=0 cegar=1 t=2.987s
+  it=1 best incons=2757 dual=15 rank=3180 zeros=6000 T=2.499 t=3.07
+  it=3 best incons=2463 dual=15 rank=3414 zeros=6000 T=2.496 t=3.12
+  it=4 best incons=2462 dual=15 rank=3415 zeros=6000 T=2.495 t=3.15
+  it=6 best incons=2413 dual=15 rank=3429 zeros=6000 T=2.493 t=3.20
+  it=7 best incons=1932 dual=15 rank=3498 zeros=6000 T=2.491 t=3.23
+  it=9 best incons=1928 dual=15 rank=3498 zeros=6000 T=2.489 t=3.28
+  it=15 best incons=1347 dual=15 rank=3588 zeros=6000 T=2.481 t=3.43
+  it=18 best incons=1225 dual=15 rank=3604 zeros=6000 T=2.478 t=3.51
+  it=20 best incons=1200 dual=15 rank=3603 zeros=6000 T=2.475 t=3.56
+  it=21 best incons=1188 dual=15 rank=3605 zeros=6000 T=2.474 t=3.59
+  it=25 best incons=1176 dual=15 rank=3600 zeros=6000 T=2.469 t=3.69
+  it=37 best incons=1173 dual=15 rank=3601 zeros=6000 T=2.454 t=4.02
+  it=40 best incons=1119 dual=15 rank=3609 zeros=6000 T=2.450 t=4.10
+  it=42 best incons=1090 dual=15 rank=3609 zeros=6000 T=2.448 t=4.16
+  it=44 best incons=1079 dual=15 rank=3608 zeros=6000 T=2.446 t=4.22
+  it=47 best incons=1070 dual=15 rank=3609 zeros=6000 T=2.442 t=4.30
+  it=49 best incons=1067 dual=15 rank=3609 zeros=6000 T=2.439 t=4.36
+  it=55 best incons=1067 dual=15 rank=3610 zeros=6000 T=2.432 t=4.52
+  it=65 best incons=1063 dual=15 rank=3628 zeros=6000 T=2.420 t=4.80
+  it=68 best incons=1060 dual=15 rank=3628 zeros=6000 T=2.416 t=4.89
+  it=70 best incons=1026 dual=15 rank=3626 zeros=6000 T=2.414 t=4.94
+  it=71 best incons=941 dual=15 rank=3631 zeros=6000 T=2.413 t=4.97
+  it=81 best incons=940 dual=15 rank=3630 zeros=6000 T=2.401 t=5.25
+  it=83 best incons=918 dual=15 rank=3627 zeros=6000 T=2.398 t=5.31
+  it=87 best incons=906 dual=15 rank=3625 zeros=6000 T=2.394 t=5.42
+  it=131 best incons=693 dual=15 rank=3648 zeros=6000 T=2.341 t=6.71
+  exact[final-best] feas=0 rank=3682 incons=57 dual=1769 zeros=89486643 viol=0 cegar=1 t=3.055s
+  exact[final-cur] feas=0 rank=3682 incons=65 dual=1777 zeros=89473516 viol=0 cegar=1 t=3.058s
+RESULT d=3 N=28 family=steiner seed=1 found=0 time=20.746s acc=179 improved=54 best_sample_incons=523 best_dual=31 exact_incons=57 exact_dual=1769 exact_zeros=89486643
+STATS cub=158 quad=73 lin=9 deg=[11,16.93,23] ess=28 flatten=28 core=1 |Z\0|=89486643 sym=0
+FAMILY steiner SEED 2
+  init score=2970012092 incons=2970 dual=15 feas=0 exact=0
+  exact[init] feas=0 rank=3682 incons=59 dual=1759 zeros=89482733 viol=0 cegar=1 t=3.011s
+  it=1 best incons=2891 dual=15 rank=3074 zeros=6000 T=2.499 t=3.09
+  it=2 best incons=2865 dual=15 rank=3099 zeros=6000 T=2.498 t=3.11
+  it=5 best incons=2864 dual=15 rank=3099 zeros=6000 T=2.494 t=3.19
+  it=6 best incons=2418 dual=15 rank=3412 zeros=6000 T=2.493 t=3.21
+  it=9 best incons=2209 dual=15 rank=3439 zeros=6000 T=2.489 t=3.29
+  it=11 best incons=2207 dual=15 rank=3441 zeros=6000 T=2.486 t=3.34
+  it=12 best incons=2206 dual=15 rank=3442 zeros=6000 T=2.485 t=3.36
+  it=14 best incons=2185 dual=15 rank=3455 zeros=6000 T=2.483 t=3.41
+  it=17 best incons=2178 dual=15 rank=3455 zeros=6000 T=2.479 t=3.49
+  it=18 best incons=2033 dual=15 rank=3517 zeros=6000 T=2.478 t=3.51
+  it=19 best incons=2030 dual=15 rank=3517 zeros=6000 T=2.476 t=3.54
+  it=20 best incons=2029 dual=15 rank=3517 zeros=6000 T=2.475 t=3.56
+  it=21 best incons=1899 dual=15 rank=3521 zeros=6000 T=2.474 t=3.59
+  it=22 best incons=1887 dual=15 rank=3520 zeros=6000 T=2.473 t=3.61
+  it=23 best incons=1834 dual=15 rank=3532 zeros=6000 T=2.471 t=3.64
+  it=26 best incons=1763 dual=15 rank=3543 zeros=6000 T=2.468 t=3.72
+  it=27 best incons=1607 dual=15 rank=3554 zeros=6000 T=2.466 t=3.75
+  it=28 best incons=1559 dual=15 rank=3548 zeros=6000 T=2.465 t=3.78
+  it=31 best incons=1446 dual=15 rank=3597 zeros=6000 T=2.462 t=3.86
+  it=32 best incons=1394 dual=15 rank=3598 zeros=6000 T=2.460 t=3.89
+  it=33 best incons=1338 dual=15 rank=3598 zeros=6000 T=2.459 t=3.92
+  it=35 best incons=1231 dual=15 rank=3619 zeros=6000 T=2.457 t=3.98
+  it=36 best incons=1175 dual=15 rank=3626 zeros=6000 T=2.455 t=4.01
+  it=37 best incons=1173 dual=15 rank=3626 zeros=6000 T=2.454 t=4.04
+  it=38 best incons=1139 dual=15 rank=3629 zeros=6000 T=2.453 t=4.07
+  it=127 best incons=1026 dual=15 rank=3628 zeros=6000 T=2.346 t=7.04
+  it=383 best incons=979 dual=15 rank=3633 zeros=6000 T=2.064 t=15.79
+  exact[final-best] feas=0 rank=3682 incons=61 dual=1781 zeros=89486183 viol=0 cegar=1 t=3.345s
+  exact[final-cur] feas=0 rank=3682 incons=64 dual=1775 zeros=89478256 viol=0 cegar=1 t=3.488s
+RESULT d=3 N=28 family=steiner seed=2 found=0 time=23.188s acc=141 improved=60 best_sample_incons=979 best_dual=15 exact_incons=59 exact_dual=1759 exact_zeros=89486183
+STATS cub=150 quad=86 lin=12 deg=[10,16.07,21] ess=28 flatten=28 core=1 |Z\0|=89486183 sym=0
+FAMILY steiner SEED 3
+  init score=2799011922 incons=2799 dual=15 feas=0 exact=0
+  exact[init] feas=0 rank=3682 incons=68 dual=1777 zeros=89460004 viol=0 cegar=1 t=3.180s
+  it=1 best incons=2713 dual=15 rank=3230 zeros=6000 T=2.499 t=3.26
+  it=2 best incons=2704 dual=15 rank=3235 zeros=6000 T=2.498 t=3.29
+  it=3 best incons=1997 dual=15 rank=3566 zeros=6000 T=2.496 t=3.31
+  it=4 best incons=1990 dual=15 rank=3568 zeros=6000 T=2.495 t=3.34
+  it=5 best incons=1655 dual=15 rank=3600 zeros=6000 T=2.494 t=3.36
+  it=7 best incons=1643 dual=15 rank=3602 zeros=6000 T=2.491 t=3.41
+  it=9 best incons=1640 dual=15 rank=3604 zeros=6000 T=2.489 t=3.46
+  it=11 best incons=1633 dual=15 rank=3610 zeros=6000 T=2.486 t=3.51
+  it=12 best incons=1632 dual=15 rank=3611 zeros=6000 T=2.485 t=3.53
+  it=14 best incons=1535 dual=15 rank=3616 zeros=6000 T=2.483 t=3.58
+  it=15 best incons=1517 dual=15 rank=3616 zeros=6000 T=2.481 t=3.60
+  it=17 best incons=1516 dual=15 rank=3616 zeros=6000 T=2.479 t=3.65
+  it=18 best incons=1506 dual=15 rank=3618 zeros=6000 T=2.478 t=3.68
+  it=20 best incons=1416 dual=15 rank=3585 zeros=6000 T=2.475 t=3.73
+  it=21 best incons=1413 dual=15 rank=3588 zeros=6000 T=2.474 t=3.75
+  it=24 best incons=1374 dual=15 rank=3592 zeros=6000 T=2.470 t=3.82
+  it=25 best incons=1329 dual=15 rank=3594 zeros=6000 T=2.469 t=3.85
+  it=36 best incons=1324 dual=15 rank=3593 zeros=6000 T=2.455 t=4.13
+  it=41 best incons=922 dual=15 rank=3591 zeros=6000 T=2.449 t=4.26
+  it=42 best incons=919 dual=15 rank=3588 zeros=6000 T=2.448 t=4.28
+  it=45 best incons=916 dual=15 rank=3592 zeros=6000 T=2.444 t=4.36
+  it=48 best incons=898 dual=15 rank=3584 zeros=6000 T=2.441 t=4.43
+  it=50 best incons=873 dual=15 rank=3589 zeros=6000 T=2.438 t=4.48
+  it=56 best incons=872 dual=15 rank=3592 zeros=6000 T=2.431 t=4.63
+  it=62 best incons=637 dual=15 rank=3639 zeros=6000 T=2.424 t=4.78
+  it=103 best incons=485 dual=15 rank=3646 zeros=6000 T=2.374 t=5.87
+  it=228 best incons=352 dual=15 rank=3629 zeros=6000 T=2.231 t=9.27
+  it=377 best incons=308 dual=15 rank=3616 zeros=6000 T=2.070 t=13.26

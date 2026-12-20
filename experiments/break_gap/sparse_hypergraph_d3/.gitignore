@@ -1,0 +1,8 @@
+search
+search2
+verify
+*.o
+*.out
+runs/
+__pycache__/
+witnesses/try_*

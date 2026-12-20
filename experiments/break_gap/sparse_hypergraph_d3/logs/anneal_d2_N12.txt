@@ -1,0 +1,16 @@
+  init score=117000011 incons=117 dual=11 feas=0 exact=1
+  it=252 best incons=79 dual=19 rank=78 zeros=1333 T=1.166 t=0.59
+  it=293 best incons=77 dual=17 rank=78 zeros=1333 T=1.119 t=0.63
+  it=1276 best incons=67 dual=33 rank=78 zeros=1379 T=0.418 t=2.27
+  it=1290 best incons=65 dual=21 rank=78 zeros=1383 T=0.413 t=2.28
+  it=1322 best incons=46 dual=31 rank=78 zeros=1357 T=0.400 t=2.30
+  it=1369 best incons=46 dual=17 rank=78 zeros=1357 T=0.381 t=2.34
+  it=1538 best incons=41 dual=23 rank=78 zeros=1357 T=0.322 t=2.45
+  it=2057 best incons=39 dual=25 rank=78 zeros=1362 T=0.192 t=3.34
+  it=2113 best incons=39 dual=21 rank=78 zeros=1362 T=0.181 t=3.38
+  it=2143 best incons=35 dual=29 rank=78 zeros=1362 T=0.176 t=3.40
+  it=2319 best incons=33 dual=23 rank=78 zeros=1362 T=0.147 t=3.51
+  exact[final-best] feas=0 rank=78 incons=8 dual=33 zeros=1359 viol=0 cegar=1 t=0.001s
+  exact[final-cur] feas=0 rank=78 incons=37 dual=19 zeros=1353 viol=0 cegar=1 t=0.003s
+RESULT d=2 N=12 family=matching seed=9 found=0 time=22.694s acc=565 improved=22 best_sample_incons=5 best_dual=31 exact_incons=8 exact_dual=33 exact_zeros=1359
+STATS cub=0 quad=9 lin=12 deg=[0,0.00,0] ess=12 flatten=0 core=1 |Z\0|=1359 sym=0

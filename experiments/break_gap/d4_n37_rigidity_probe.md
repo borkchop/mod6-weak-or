@@ -226,3 +226,13 @@ pip install python-sat numpy
 python3 blocksat.py 4 1 1 1 1 33              # 4 free sites + 33
 xargs -P 3 -I{} sh -c 'timeout 600 python3 blocksat.py 4 {}' < guided4.txt
 ```
+
+## Follow-up: mod-6 interchangeable-core scan
+
+See [`d4_n37/CORE_SCAN.md`](d4_n37/CORE_SCAN.md). This ports Codex's compiled scanner to degree 4.
+
+* At N = 37, every split from 37+0 down to 28+9 is exactly UNSAT. This includes 32+5
+  (`1⁵ + 32`), which the scan decides in 1 ms after CaDiCaL timed out at 900 s.
+* 27+10 hits the 300 s cap with 4 of 12 roots done. The open roots include the d = 3 BBR pair
+  on the 27-site core, extended by 10 specials.
+* At d = 3, Codex's open 13+15 case is closed: UNSAT in 194 s with tie-break, 340 s without.

@@ -1,0 +1,1 @@
+scan D=4 N=37 37+0 tiebreak=0 unit=1 UNSAT roots=0 finished_roots=0 completed_nodes=0 wall=0.0009

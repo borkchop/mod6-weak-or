@@ -1,0 +1,5 @@
+root k=2 R=151 profiles=81 nodes=3403 UNSAT
+root k=2 R=531 profiles=81 nodes=3403 UNSAT
+root k=1 R=311 profiles=10 nodes=57472 UNSAT
+root k=1 R=351 profiles=10 nodes=64003 UNSAT
+scan D=4 N=37 31+6 tiebreak=0 unit=1 UNSAT roots=4 finished_roots=4 completed_nodes=128281 wall=0.0027

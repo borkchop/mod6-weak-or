@@ -1,0 +1,4 @@
+parent 1: |Z\0|=54 kappa=12 (q NOT unique), parent 2-subspaces in Z u 0: 40
+  extensions 59049: valid(full N=10 solve)=13 valid(slice test)=13 disagreements=0; |W| in [50,248]
+  kappa_10 (RM(2,10) dim 56 minus eval rank): 0:58397 1:454 2:87 3:78 4:24 7:3 11:6
+  w8 (3-dim subspace through x10, i.e. weight-8 dual codeword): 58958 / 59049 sampled

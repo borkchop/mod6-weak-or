@@ -1,0 +1,8 @@
+parent 1 (rmin=7): |Z\0|=162 kappa=1 (q unique), parent 2-subspaces in Z u 0: 1336
+  number of such 3-subspaces per extension: min 552, mean 2149.1
+parent 3 (rmin=6): |Z\0|=162 kappa=1 (q unique), parent 2-subspaces in Z u 0: 1336
+  number of such 3-subspaces per extension: min 378, mean 2169.5
+parent 13 (rmin=6): |Z\0|=162 kappa=1 (q unique), parent 2-subspaces in Z u 0: 1344
+  number of such 3-subspaces per extension: min 584, mean 2154.7
+parent 16 (rmin=5): |Z\0|=162 kappa=1 (q unique), parent 2-subspaces in Z u 0: 1344
+  number of such 3-subspaces per extension: min 689, mean 2156.2

@@ -132,3 +132,9 @@ Every b that is a function of ≤ 3 F₃-linear forms (all b with Boolean rank r
 no 11 found (time-limited).  High rank does not kill at small N: valid b with r_min = 7 exist at N = 9, but every valid b found at
 N = 10 has m_min ≤ 3.  The Gowers-U³ second-moment kill cannot fire below N = 13 for any b and fires for random b only at N = 16,
 so the analytic high-rank half does not meet the low-rank cap; at degree d the U^{d+1} route needs N ≳ d·2^{d+1} (≈ 40 at d = 3).
+
+## Follow-up: m = 4 closed and the N = 9 → 10 cliff — see `d2_m4_and_cliff.md`
+All 7 GL(4,3) classes of m = 4 zero sets are exhaustive (symmetry-reduced orderly generation): N_max = 10, so every b
+with r_min ≤ 3 has N ≤ 10, and all 26,932 valid N = 10 orbit representatives collapse to m_min ≤ 3; a valid N = 11 b needs
+m_min ≥ 5.  All 1,062,882 extensions of the 18 high-rank valid N = 9 pairs die to a weight-8 dual codeword (a punctured
+3-subspace through the new variable; ≥ 378 of them each), with full RM(2,10) spanning.

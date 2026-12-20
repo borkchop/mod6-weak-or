@@ -20,3 +20,5 @@ bcube
 rd_lowrank
 rd_highrank
 rd_qfirst
+rd_cliff
+rd_m4classes

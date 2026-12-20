@@ -1,0 +1,7 @@
+A3_eps1: 755/755 orbit reps ranked;  733 rmin=2  22 rmin=3 |  723 mmin=2  32 mmin=3 | cons=1: 755
+B4_eps1_Qs0_s0000: 76/76 orbit reps ranked;  76 rmin=2 |  76 mmin=2 | cons=1: 76
+B4_eps1_Qs1_s0001: 2421/2421 orbit reps ranked;  2352 rmin=2  69 rmin=3 |  2335 mmin=2  86 mmin=3 | cons=1: 2421
+B4_eps1_Qs0_s0111: 12/12 orbit reps ranked;  11 rmin=2  1 rmin=3 |  9 mmin=2  3 mmin=3 | cons=1: 12
+B4_eps2_Qs0_s0000: 7446/7446 orbit reps ranked;  7440 rmin=2  6 rmin=3 |  7440 mmin=2  6 mmin=3 | cons=1: 7446
+B4_eps2_Qs2_s0001: 713/713 orbit reps ranked;  702 rmin=2  11 rmin=3 |  698 mmin=2  15 mmin=3 | cons=1: 713
+B4_eps2_Qs0_s0011: 15509/15509 orbit reps ranked;  15450 rmin=2  59 rmin=3 |  15441 mmin=2  68 mmin=3 | cons=1: 15509

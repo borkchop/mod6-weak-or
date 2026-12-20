@@ -1,0 +1,108 @@
+# parent 1: c=112121111 m=220200100002000011022202001000220002 rmin=7
+parent 1: |Z\0|=162 kappa=1 (q unique), parent 2-subspaces in Z u 0: 1336
+  extensions 59049: valid(full N=10 solve)=0 valid(slice test)=0 disagreements=0; |W| in [117,225]
+  kappa_10 (RM(2,10) dim 56 minus eval rank): 0:59049
+  w4 slice certificate (2-flat in W with f-sum 1): 59049 / 59049
+  w8 (3-dim subspace through x10, i.e. weight-8 dual codeword): 59049 / 59049 sampled
+# parent 2: c=112121111 m=220200010002000011022202001000202002 rmin=7
+parent 2: |Z\0|=162 kappa=1 (q unique), parent 2-subspaces in Z u 0: 1336
+  extensions 59049: valid(full N=10 solve)=0 valid(slice test)=0 disagreements=0; |W| in [117,225]
+  kappa_10 (RM(2,10) dim 56 minus eval rank): 0:59049
+  w4 slice certificate (2-flat in W with f-sum 1): 59049 / 59049
+  w8 (3-dim subspace through x10, i.e. weight-8 dual codeword): 59049 / 59049 sampled
+# parent 3: c=112121111 m=220200010002000011002202001020222000 rmin=6
+parent 3: |Z\0|=162 kappa=1 (q unique), parent 2-subspaces in Z u 0: 1336
+  extensions 59049: valid(full N=10 solve)=0 valid(slice test)=0 disagreements=0; |W| in [127,222]
+  kappa_10 (RM(2,10) dim 56 minus eval rank): 0:59049
+  w4 slice certificate (2-flat in W with f-sum 1): 59049 / 59049
+  w8 (3-dim subspace through x10, i.e. weight-8 dual codeword): 59049 / 59049 sampled
+# parent 4: c=112121111 m=220200100002000011022202001020220000 rmin=6
+parent 4: |Z\0|=174 kappa=1 (q unique), parent 2-subspaces in Z u 0: 1600
+  extensions 59049: valid(full N=10 solve)=0 valid(slice test)=0 disagreements=0; |W| in [121,221]
+  kappa_10 (RM(2,10) dim 56 minus eval rank): 0:59049
+  w4 slice certificate (2-flat in W with f-sum 1): 59049 / 59049
+  w8 (3-dim subspace through x10, i.e. weight-8 dual codeword): 59049 / 59049 sampled
+# parent 5: c=112121111 m=220200000002000011002202001020220000 rmin=6
+parent 5: |Z\0|=162 kappa=1 (q unique), parent 2-subspaces in Z u 0: 1336
+  extensions 59049: valid(full N=10 solve)=0 valid(slice test)=0 disagreements=0; |W| in [121,220]
+  kappa_10 (RM(2,10) dim 56 minus eval rank): 0:59049
+  w4 slice certificate (2-flat in W with f-sum 1): 59049 / 59049
+  w8 (3-dim subspace through x10, i.e. weight-8 dual codeword): 59049 / 59049 sampled
+# parent 6: c=112121111 m=220200000002000011020202001000202002 rmin=6
+parent 6: |Z\0|=174 kappa=1 (q unique), parent 2-subspaces in Z u 0: 1600
+  extensions 59049: valid(full N=10 solve)=0 valid(slice test)=0 disagreements=0; |W| in [119,228]
+  kappa_10 (RM(2,10) dim 56 minus eval rank): 0:59049
+  w4 slice certificate (2-flat in W with f-sum 1): 59049 / 59049
+  w8 (3-dim subspace through x10, i.e. weight-8 dual codeword): 59049 / 59049 sampled
+# parent 7: c=112121111 m=220200000002000011020202001002202000 rmin=6
+parent 7: |Z\0|=162 kappa=1 (q unique), parent 2-subspaces in Z u 0: 1336
+  extensions 59049: valid(full N=10 solve)=0 valid(slice test)=0 disagreements=0; |W| in [121,220]
+  kappa_10 (RM(2,10) dim 56 minus eval rank): 0:59049
+  w4 slice certificate (2-flat in W with f-sum 1): 59049 / 59049
+  w8 (3-dim subspace through x10, i.e. weight-8 dual codeword): 59049 / 59049 sampled
+# parent 8: c=112121111 m=220200010002000011002202001002222000 rmin=6
+parent 8: |Z\0|=174 kappa=1 (q unique), parent 2-subspaces in Z u 0: 1600
+  extensions 59049: valid(full N=10 solve)=0 valid(slice test)=0 disagreements=0; |W| in [110,226]
+  kappa_10 (RM(2,10) dim 56 minus eval rank): 0:59049
+  w4 slice certificate (2-flat in W with f-sum 1): 59049 / 59049
+  w8 (3-dim subspace through x10, i.e. weight-8 dual codeword): 59049 / 59049 sampled
+# parent 9: c=112121111 m=220200100002000011020202001020222000 rmin=6
+parent 9: |Z\0|=174 kappa=1 (q unique), parent 2-subspaces in Z u 0: 1600
+  extensions 59049: valid(full N=10 solve)=0 valid(slice test)=0 disagreements=0; |W| in [110,226]
+  kappa_10 (RM(2,10) dim 56 minus eval rank): 0:59049
+  w4 slice certificate (2-flat in W with f-sum 1): 59049 / 59049
+  w8 (3-dim subspace through x10, i.e. weight-8 dual codeword): 59049 / 59049 sampled
+# parent 10: c=112121111 m=220200010002000011022202001002202000 rmin=6
+parent 10: |Z\0|=174 kappa=1 (q unique), parent 2-subspaces in Z u 0: 1600
+  extensions 59049: valid(full N=10 solve)=0 valid(slice test)=0 disagreements=0; |W| in [121,221]
+  kappa_10 (RM(2,10) dim 56 minus eval rank): 0:59049
+  w4 slice certificate (2-flat in W with f-sum 1): 59049 / 59049
+  w8 (3-dim subspace through x10, i.e. weight-8 dual codeword): 59049 / 59049 sampled
+# parent 11: c=112121111 m=220200000002000011002202001000220002 rmin=6
+parent 11: |Z\0|=174 kappa=1 (q unique), parent 2-subspaces in Z u 0: 1600
+  extensions 59049: valid(full N=10 solve)=0 valid(slice test)=0 disagreements=0; |W| in [119,228]
+  kappa_10 (RM(2,10) dim 56 minus eval rank): 0:59049
+  w4 slice certificate (2-flat in W with f-sum 1): 59049 / 59049
+  w8 (3-dim subspace through x10, i.e. weight-8 dual codeword): 59049 / 59049 sampled
+# parent 12: c=112121111 m=220200100002000011020202001002222000 rmin=6
+parent 12: |Z\0|=162 kappa=1 (q unique), parent 2-subspaces in Z u 0: 1336
+  extensions 59049: valid(full N=10 solve)=0 valid(slice test)=0 disagreements=0; |W| in [127,222]
+  kappa_10 (RM(2,10) dim 56 minus eval rank): 0:59049
+  w4 slice certificate (2-flat in W with f-sum 1): 59049 / 59049
+  w8 (3-dim subspace through x10, i.e. weight-8 dual codeword): 59049 / 59049 sampled
+# parent 13: c=222221222 m=012212110001100002100101101000001000 rmin=6
+parent 13: |Z\0|=162 kappa=1 (q unique), parent 2-subspaces in Z u 0: 1344
+  extensions 59049: valid(full N=10 solve)=0 valid(slice test)=0 disagreements=0; |W| in [127,229]
+  kappa_10 (RM(2,10) dim 56 minus eval rank): 0:59049
+  w4 slice certificate (2-flat in W with f-sum 1): 59049 / 59049
+  w8 (3-dim subspace through x10, i.e. weight-8 dual codeword): 59049 / 59049 sampled
+# parent 14: c=222221221 m=012212110001100002101101101001001000 rmin=6
+parent 14: |Z\0|=162 kappa=1 (q unique), parent 2-subspaces in Z u 0: 1344
+  extensions 59049: valid(full N=10 solve)=0 valid(slice test)=0 disagreements=0; |W| in [129,221]
+  kappa_10 (RM(2,10) dim 56 minus eval rank): 0:59049
+  w4 slice certificate (2-flat in W with f-sum 1): 59049 / 59049
+  w8 (3-dim subspace through x10, i.e. weight-8 dual codeword): 59049 / 59049 sampled
+# parent 15: c=222221222 m=012212110001100002100101011000010000 rmin=6
+parent 15: |Z\0|=162 kappa=1 (q unique), parent 2-subspaces in Z u 0: 1344
+  extensions 59049: valid(full N=10 solve)=0 valid(slice test)=0 disagreements=0; |W| in [127,229]
+  kappa_10 (RM(2,10) dim 56 minus eval rank): 0:59049
+  w4 slice certificate (2-flat in W with f-sum 1): 59049 / 59049
+  w8 (3-dim subspace through x10, i.e. weight-8 dual codeword): 59049 / 59049 sampled
+# parent 16: c=222221221 m=012212110001100002101101001001011000 rmin=5
+parent 16: |Z\0|=162 kappa=1 (q unique), parent 2-subspaces in Z u 0: 1344
+  extensions 59049: valid(full N=10 solve)=0 valid(slice test)=0 disagreements=0; |W| in [130,216]
+  kappa_10 (RM(2,10) dim 56 minus eval rank): 0:59049
+  w4 slice certificate (2-flat in W with f-sum 1): 59049 / 59049
+  w8 (3-dim subspace through x10, i.e. weight-8 dual codeword): 59049 / 59049 sampled
+# parent 17: c=222221212 m=012212110001100002110101011010010000 rmin=6
+parent 17: |Z\0|=162 kappa=1 (q unique), parent 2-subspaces in Z u 0: 1344
+  extensions 59049: valid(full N=10 solve)=0 valid(slice test)=0 disagreements=0; |W| in [129,221]
+  kappa_10 (RM(2,10) dim 56 minus eval rank): 0:59049
+  w4 slice certificate (2-flat in W with f-sum 1): 59049 / 59049
+  w8 (3-dim subspace through x10, i.e. weight-8 dual codeword): 59049 / 59049 sampled
+# parent 18: c=222221212 m=012212110001100002110101001010011000 rmin=5
+parent 18: |Z\0|=162 kappa=1 (q unique), parent 2-subspaces in Z u 0: 1344
+  extensions 59049: valid(full N=10 solve)=0 valid(slice test)=0 disagreements=0; |W| in [130,216]
+  kappa_10 (RM(2,10) dim 56 minus eval rank): 0:59049
+  w4 slice certificate (2-flat in W with f-sum 1): 59049 / 59049
+  w8 (3-dim subspace through x10, i.e. weight-8 dual codeword): 59049 / 59049 sampled

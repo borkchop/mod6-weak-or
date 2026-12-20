@@ -10,6 +10,7 @@
 // modes:  rand N count seed [u3]      uniform random b, one line each
 //         grow N0 N1 pool tries seed [bias=1: keep highest-rmin valid b; 0: keep a random sample] grow valid b one variable at a time (random extensions), report rank profile
 //         exhaust N0 N1 npar seed keep  all 3^{n+1} extensions of npar parents; keep highest-rmin valid
+//                                       (env NOSORT=1: keep a random sample; DUMPB=n: print every kept valid b at N = n)
 //         stdin N                    lines "c m" from stdin
 //         eval N "c..." "m..."        one given b (c: N digits, m: upper triangle row-major digits)
 #include <stdio.h>
@@ -84,6 +85,7 @@ int main(int argc,char**argv){ const char*mode=argv[1];
      int hist[MAXN+2]={0},mh[MAXN+3]={0};
      for(int k=0;k<nq;k++){ memcpy(c,Q[k].c,sizeof c); memcpy(mq,Q[k].m,sizeof mq); int rB,rm,mm; ranks(n+1,&rB,&rm,&mm); Q[k].rmin=(rm<<12)|(rnd()&4095); hist[rm]++; mh[mm]++; if(rm>maxr) maxr=rm; }
      if(!getenv("NOSORT")) for(int a=0;a<nq;a++) for(int b2=a+1;b2<nq;b2++) if(Q[b2].rmin>Q[a].rmin){B t=Q[a];Q[a]=Q[b2];Q[b2]=t;}
+     if(getenv("DUMPB")&&atoi(getenv("DUMPB"))==n+1) for(int k=0;k<nq;k++){ printf("b "); for(int i=0;i<=n;i++) printf("%d",Q[k].c[i]); printf(" "); for(int i=0;i<=n;i++) for(int j=i+1;j<=n;j++) printf("%d",Q[k].m[i][j]); printf(" rmin=%d\n",Q[k].rmin>>12); }
      printf("N=%d: %d parents, %ld extensions, %ld valid; rmin of %d kept:",n+1,np,tot,okc,nq); for(int r=0;r<=n+1;r++) if(hist[r]) printf(" r%d:%d",r,hist[r]);
      printf(" | mmin:"); for(int r=0;r<=n+2;r++) if(mh[r]) printf(" m%d:%d",r,mh[r]); printf("\n");
      if(nq){ printf("   max-rmin b: c="); for(int i=0;i<=n;i++) printf("%d",Q[0].c[i]); printf(" m="); for(int i=0;i<=n;i++) for(int j=i+1;j<=n;j++) printf("%d",Q[0].m[i][j]); printf(" (rmin %d)\n",Q[0].rmin>>12);}

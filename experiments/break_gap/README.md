@@ -120,3 +120,9 @@ See `norm_forms.md`.
 `origdeg.py`, `bdfs.c`, `signedgraph(A).c`, `quadquad.c`, `fixq_blocks.c`, `circ.c`,
 `circ_check.py`, `cegar3.c`, `pert_scan.sh`, `zt_scan.py`, `d2_n10_witness.py`,
 `cpsat_pair.py` (plain CP-SAT; did not solve d = 2, N = 10 in 10 min). Logs are in `runs/`.
+
+## Follow-up: coupled (q, b) probe at d = 2 — see `coupled_probe.md`
+Subspace-free quadratic b are common at N ≤ 7 and reachable by annealing at N = 8, but q almost never exists
+(N = 8: 0/60).  Certified minimum odd circuits: weight 12 = two 3-flats sharing a line (dominant; all 60 at N = 8),
+14 = two 3-flats sharing a point, 16 = Δ of three 3-flats, and one weight-20 RM(4,7)\RM(3,7) codeword that is a Δ of
+four but not three 3-flats.  Block-cube relaxation at N = 11 undecided (annealing best 3 triples; CEGAR stopped).

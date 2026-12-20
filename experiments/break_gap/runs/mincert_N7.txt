@@ -1,0 +1,56 @@
+inst 1: min|C|=12 (certified) |Z\0|=41 flats=2 meets=2 S=b 26 28 39 3c 46 4d 60 6e 7a 7f
+inst 6: min|C|=12 (certified) |Z\0|=40 flats=2 meets=2 S=13 18 1f 2c 33 34 3f 48 5c 64 70
+inst 11: min|C|=20 (certified) |Z\0|=33 flats=None meets=None S=1 5 7 d 13 16 1f 2b 2d 2f 3d 45 56 5b 5c 63 6a 6b 76
+inst 16: min|C|=12 (certified) |Z\0|=38 flats=2 meets=2 S=15 22 23 27 33 47 53 56 57 61 74
+inst 21: min|C|=12 (certified) |Z\0|=44 flats=2 meets=2 S=1 d e 18 1a 20 22 34 37 3a 3b
+inst 26: min|C|=12 (certified) |Z\0|=34 flats=2 meets=2 S=7 10 12 13 14 15 17 23 24 32 35
+inst 31: min|C|=12 (certified) |Z\0|=34 flats=2 meets=2 S=9 13 16 1a 1f 32 3b 46 4f 71 78
+inst 36: min|C|=12 (certified) |Z\0|=41 flats=2 meets=2 S=1 22 23 2e 2f 3e 3f 44 45 76 77
+inst 41: min|C|=12 (certified) |Z\0|=42 flats=2 meets=2 S=5 29 2c 48 49 58 5c 64 65 70 74
+inst 46: min|C|=14 (certified) |Z\0|=37 flats=2 meets=1 S=8 1d 1e 21 2a 41 49 51 54 5a 5c 65 6e
+inst 51: min|C|=12 (certified) |Z\0|=38 flats=2 meets=2 S=2 3 18 23 38 39 3b 4a 53 68 71
+inst 56: min|C|=12 (certified) |Z\0|=40 flats=2 meets=2 S=5 8 11 2f 36 3b 3e 4a 56 68 74
+inst 61: min|C|=12 (certified) |Z\0|=43 flats=2 meets=2 S=1 6 7 e f 14 15 28 29 34 35
+inst 66: min|C|=12 (certified) |Z\0|=35 flats=2 meets=2 S=8 f 1c 2a 36 39 3e 4b 50 66 7d
+inst 71: min|C|=16 (certified) |Z\0|=36 flats=3 meets=(1, 1, 2) S=2 10 12 23 25 26 28 33 38 3c 3f 42 48 51 5b
+inst 76: min|C|=12 (certified) |Z\0|=38 flats=2 meets=2 S=1 3 4 5 7 12 16 63 67 73 77
+inst 81: min|C|=16 (certified) |Z\0|=32 flats=3 meets=(1, 1, 2) S=f 10 18 1b 1c 33 36 39 3c 62 69 6a 6e 77 78
+inst 86: min|C|=14 (certified) |Z\0|=36 flats=2 meets=1 S=1 4 9 10 12 15 1b 41 44 47 4e 50 5c
+inst 91: min|C|=12 (certified) |Z\0|=30 flats=2 meets=2 S=13 29 3b 3e 3f 48 4c 4d 5a 60 73
+inst 100: min|C|=12 (certified) |Z\0|=38 flats=2 meets=2 S=4 7 1e 28 35 43 5e 6b 6c 6f 75
+inst 105: min|C|=14 (certified) |Z\0|=31 flats=2 meets=1 S=d 1a 1e 24 2c 32 33 48 4d 53 5f 76 7f
+inst 110: min|C|=12 (certified) |Z\0|=34 flats=2 meets=2 S=2 10 1e 21 23 33 3d 46 4a 65 69
+inst 115: min|C|=16 (certified) |Z\0|=29 flats=3 meets=(0, 2, 2) S=8 9 c 18 1e 27 2a 38 3e 44 4f 63 69 6a 6b
+inst 124: min|C|=12 (certified) |Z\0|=40 flats=2 meets=2 S=9 d 1f 29 32 42 46 4b 54 62 79
+inst 129: min|C|=12 (certified) |Z\0|=39 flats=2 meets=2 S=b 13 1c 38 3c 41 4e 56 5d 61 65
+inst 134: min|C|=12 (certified) |Z\0|=39 flats=2 meets=2 S=7 18 1e 3a 3b 4e 4f 6a 6c 73 74
+inst 139: min|C|=12 (certified) |Z\0|=41 flats=2 meets=2 S=4 9 d 19 1d 31 35 42 46 63 67
+inst 144: min|C|=14 (certified) |Z\0|=34 flats=2 meets=1 S=9 22 2d 32 36 39 3b 49 4f 52 5d 74 7d
+inst 149: min|C|=12 (certified) |Z\0|=33 flats=2 meets=2 S=7 12 16 2b 2c 3a 3e 41 42 6d 6e
+inst 154: min|C|=16 (certified) |Z\0|=34 flats=3 meets=(0, 2, 2) S=d 12 15 22 27 2a 2c 35 3c 56 5c 61 6f 7b 7f
+inst 159: min|C|=12 (certified) |Z\0|=30 flats=2 meets=2 S=a 10 11 37 3c 44 45 55 5f 62 69
+inst 164: min|C|=14 (certified) |Z\0|=36 flats=2 meets=1 S=8 b 1f 21 26 2d 36 4f 53 66 71 75 7e
+inst 169: min|C|=12 (certified) |Z\0|=39 flats=2 meets=2 S=6 a 1d 21 30 49 52 54 5e 64 75
+inst 174: min|C|=14 (certified) |Z\0|=33 flats=2 meets=1 S=10 14 16 2f 3d 40 44 4f 59 64 72 7b 7f
+inst 179: min|C|=14 (certified) |Z\0|=36 flats=2 meets=1 S=3 15 18 1a 1b 23 2f 34 37 53 5c 65 6a
+inst 184: min|C|=12 (certified) |Z\0|=36 flats=2 meets=2 S=7 f 11 19 1e 2c 32 40 5e 64 7a
+inst 189: min|C|=12 (certified) |Z\0|=35 flats=2 meets=2 S=10 26 2c 2f 35 44 4d 4e 57 62 72
+inst 194: min|C|=12 (certified) |Z\0|=39 flats=2 meets=2 S=3 9 a 19 1a 21 22 50 53 61 62
+inst 203: min|C|=16 (certified) |Z\0|=38 flats=3 meets=(1, 1, 2) S=e 16 1d 24 25 32 36 40 46 4c 4f 62 68 77 78
+inst 208: min|C|=12 (certified) |Z\0|=37 flats=2 meets=2 S=9 20 26 33 3c 49 4f 55 5a 60 69
+inst 213: min|C|=12 (certified) |Z\0|=42 flats=2 meets=2 S=10 15 16 21 32 43 50 61 64 67 71
+inst 218: min|C|=12 (certified) |Z\0|=32 flats=2 meets=2 S=2 13 16 1b 1c 25 27 31 34 3b 3c
+inst 223: min|C|=12 (certified) |Z\0|=35 flats=2 meets=2 S=3 10 11 14 16 25 26 31 33 34 35
+inst 228: min|C|=12 (certified) |Z\0|=36 flats=2 meets=2 S=6 26 2d 33 3e 47 4a 54 5f 79 7f
+inst 233: min|C|=12 (certified) |Z\0|=37 flats=2 meets=2 S=1 a f 31 35 51 54 5e 5f 6b 6f
+inst 238: min|C|=12 (certified) |Z\0|=34 flats=2 meets=2 S=3 c f 42 4d 50 5f 61 6e 70 7f
+inst 243: min|C|=12 (certified) |Z\0|=42 flats=2 meets=2 S=16 2e 38 40 50 5a 5c 62 64 68 78
+inst 248: min|C|=12 (certified) |Z\0|=35 flats=2 meets=2 S=1e 21 25 2a 30 47 59 62 66 6d 77
+inst 253: min|C|=12 (certified) |Z\0|=36 flats=2 meets=2 S=b 13 1f 3b 3c 40 47 63 6f 77 7c
+inst 262: min|C|=12 (certified) |Z\0|=36 flats=2 meets=2 S=11 16 1c 24 3f 40 47 4d 51 6e 75
+runs/coupled_rand_N7.txt
+  (12, 2, 2): 37
+  (14, 2, 1): 7
+  (16, 3, (0, 2, 2)): 2
+  (16, 3, (1, 1, 2)): 3
+  (20, None, None): 1

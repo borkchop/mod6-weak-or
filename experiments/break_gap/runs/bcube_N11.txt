@@ -1,0 +1,9 @@
+seed 0: min zero-Gram disjoint triples = 22
+seed 1: min zero-Gram disjoint triples = 20
+seed 2: min zero-Gram disjoint triples = 47
+seed 3: min zero-Gram disjoint triples = 81
+seed 4: min zero-Gram disjoint triples = 3
+seed 5: min zero-Gram disjoint triples = 32
+seed 6: min zero-Gram disjoint triples = 16
+seed 7: min zero-Gram disjoint triples = 46
+SUMMARY N=11: best 3

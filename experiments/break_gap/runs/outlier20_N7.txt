@@ -1,0 +1,13 @@
+b = 2*x2 + 1*x3 + 2*x13 + 1*x23 + 1*x4 + 2*x14 + 2*x24 + 2*x15 + 2*x25 + 1*x6 + 1*x16 + 1*x26 + 2*x36 + 2*x46 + 1*x56 + 2*x7 + 1*x27 + 1*x37 + 2*x47 + 2*x57 + 1*x67
+|Z(b)\0| = 33
+ANF degree of 1_C = 4
+C orthogonal to RM(2,7): True
+C orthogonal to RM(3,7): False
+linear rank of C: 7 affine dim: 7
+weights of S: [1, 2, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5]
+3-flats in F2^7: 188976
+C = 4-flat Delta 3-flat: no
+candidate 3-flats (>=4 aff-indep pts of C): 3256 max |F n C|: 6
+3-flat decompositions found: 0
+4-flat decomposition: found
+ sizes |F n C|: [5, 6, 4, 5]  pairwise meets: [0, 2, 1, 1, 1, 1]

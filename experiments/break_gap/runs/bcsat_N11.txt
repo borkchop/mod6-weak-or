@@ -1,0 +1,15 @@
+N=11: initial triples (sizes<=1) 165
+round 1: model has 11117 zero-Gram triples; clauses 693; 0s
+round 11: model has 1282 zero-Gram triples; clauses 361287; 1s
+round 21: model has 428 zero-Gram triples; clauses 621163; 2s
+round 31: model has 540 zero-Gram triples; clauses 880116; 4s
+round 41: model has 328 zero-Gram triples; clauses 1126608; 9s
+round 51: model has 268 zero-Gram triples; clauses 1344786; 16s
+round 61: model has 509 zero-Gram triples; clauses 1558319; 53s
+round 71: model has 300 zero-Gram triples; clauses 1752035; 90s
+round 81: model has 225 zero-Gram triples; clauses 1945398; 242s
+round 91: model has 275 zero-Gram triples; clauses 2116935; 340s
+round 101: model has 292 zero-Gram triples; clauses 2283444; 570s
+round 111: model has 168 zero-Gram triples; clauses 2438114; 859s
+round 121: model has 217 zero-Gram triples; clauses 2587079; 1349s
+round 131: model has 330 zero-Gram triples; clauses 2713221; 1946s

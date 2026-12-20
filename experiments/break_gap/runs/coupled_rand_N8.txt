@@ -1,0 +1,1 @@
+SUMMARY N=8 d=2: 300 seeds, 0 subspace-free b, 0 wins

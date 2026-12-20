@@ -1,0 +1,301 @@
+seed 0: subspaces(d+1) in Z(b) = 0, |Z\0| = 72 (density 0.281)
+  b: 1:2 2:1 3:1 4:2 6:1 9:1 a:2 c:1 10:1 12:1 14:1 20:2 22:1 28:2 40:1 44:2 48:2 80:2 82:2 84:2 90:1 a0:2 c0:1
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 12/31
+  weights: w1:1 w2:1 w3:1 w4:4 w5:2 w6:2
+  S: e9 13 6f f2 30 a5 be 2b 8 74 1b
+seed 1: subspaces(d+1) in Z(b) = 0, |Z\0| = 65 (density 0.254)
+  b: 3:2 4:2 5:2 6:2 8:2 a:1 c:1 11:2 12:1 21:1 22:2 24:1 28:2 30:1 40:2 41:2 42:1 44:1 48:1 80:2 81:2 82:2 88:2 90:2 c0:1
+  INCONSISTENT: minimal odd circuit |S| = 13 (|S u 0| = 14), RM-dual check OK, linear dim span(S) = 6, affine dim = 6, span zeros 22/63
+  weights: w1:2 w2:1 w3:1 w4:6 w5:3
+  S: 1 1e 1f 20 2f 35 3a 42 4c 56 59 5c 5d
+seed 2: subspaces(d+1) in Z(b) = 0, |Z\0| = 64 (density 0.250)
+  b: 1:1 2:1 3:1 5:2 6:1 8:2 9:2 a:2 c:1 10:2 11:1 12:2 14:2 20:2 22:2 30:1 40:1 42:1 48:1 50:1 60:1 81:1 82:2 84:1 88:1 a0:2 c0:1
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 15/31
+  weights: w2:1 w3:5 w4:2 w5:3
+  S: a2 f8 51 c8 83 1a c3 4b e9 88 b3
+seed 3: subspaces(d+1) in Z(b) = 0, |Z\0| = 70 (density 0.273)
+  b: 1:1 2:1 4:1 5:1 6:1 9:1 a:2 c:2 10:2 11:2 12:2 24:2 28:1 40:1 41:1 50:2 88:1 c0:1
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 11/31
+  weights: w1:2 w3:2 w4:3 w5:4
+  S: 20 9b 8 98 2b 73 c8 5b cb 78 53
+seed 4: subspaces(d+1) in Z(b) = 0, |Z\0| = 60 (density 0.234)
+  b: 1:2 2:1 3:2 4:1 c:1 10:2 12:1 14:2 18:2 21:2 24:2 30:1 40:1 41:2 42:2 44:2 50:2 80:2 82:1 84:2 88:2 90:1 a0:1 c0:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 11/31
+  weights: w1:1 w3:3 w4:4 w5:2 w6:1
+  S: 6b e1 e 8 39 52 8a 63 de b5 65
+seed 5: subspaces(d+1) in Z(b) = 0, |Z\0| = 65 (density 0.254)
+  b: 1:2 5:1 8:2 a:2 12:2 14:2 20:1 21:1 22:1 28:1 30:1 40:1 42:2 44:1 50:2 60:1 80:2 88:1 90:2 a0:1
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 13/31
+  weights: w2:2 w3:3 w4:4 w5:1 w6:1
+  S: 79 e1 db 99 78 d1 48 92 42 b e0
+seed 6: subspaces(d+1) in Z(b) = 0, |Z\0| = 64 (density 0.250)
+  b: 1:2 2:2 3:1 4:2 5:2 6:1 8:1 9:1 a:1 10:1 11:2 12:2 24:1 40:1 41:1 42:1 44:2 48:2 80:1 81:1 84:2 90:2 a0:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 11/31
+  weights: w1:1 w2:2 w3:2 w4:3 w5:3
+  S: 24 56 e3 b5 20 a0 47 15 f2 91 95
+seed 7: subspaces(d+1) in Z(b) = 0, |Z\0| = 70 (density 0.273)
+  b: 3:2 4:2 5:1 8:2 a:1 10:1 11:2 14:2 20:2 21:1 40:1 41:2 42:2 50:1 60:1 80:2 81:2 84:1 90:1
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 11/31
+  weights: w2:1 w3:5 w4:4 w5:1
+  S: 70 83 b2 ba 8b 41 31 d1 e0 98 a9
+seed 8: subspaces(d+1) in Z(b) = 0, |Z\0| = 66 (density 0.258)
+  b: 1:1 2:2 3:2 4:2 5:2 6:2 8:1 9:1 a:1 10:2 11:1 12:2 20:1 21:2 24:2 28:2 30:2 41:2 48:1 50:1 60:1 80:2 81:2 84:2 88:1 90:2 a0:1 c0:2
+  INCONSISTENT: minimal odd circuit |S| = 13 (|S u 0| = 14), RM-dual check OK, linear dim span(S) = 6, affine dim = 6, span zeros 19/63
+  weights: w2:2 w3:3 w4:3 w5:3 w6:1 w8:1
+  S: c7 c6 ff 19 c2 7c 41 83 3c e2 be e3 18
+seed 9: subspaces(d+1) in Z(b) = 0, |Z\0| = 64 (density 0.250)
+  b: 1:1 2:1 5:1 8:1 9:2 a:2 10:1 12:2 14:2 18:1 20:1 22:1 24:2 28:2 30:2 40:1 41:2 48:2 60:1 80:1 82:1 84:2 88:2 90:1 a0:1
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 14/31
+  weights: w2:2 w3:1 w4:3 w5:2 w6:2 w7:1
+  S: 6a cc 3e d6 77 9f 24 82 7 ef e8
+seed 10: subspaces(d+1) in Z(b) = 0, |Z\0| = 59 (density 0.230)
+  b: 1:2 2:2 4:2 10:2 11:1 12:1 22:2 24:2 28:1 30:2 40:1 41:1 42:2 44:2 48:2 50:1 80:1 81:2 82:1 90:1 a0:2 c0:1
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 11/31
+  weights: w1:1 w2:1 w3:5 w4:4
+  S: 7 8 f 84 86 8c 8e 91 94 99 9c
+seed 11: subspaces(d+1) in Z(b) = 0, |Z\0| = 67 (density 0.262)
+  b: 1:2 2:2 4:2 6:1 8:2 9:2 a:1 10:2 12:1 18:2 21:2 22:1 28:1 30:1 40:2 41:1 42:2 50:1 60:2 80:2 81:1 88:1 90:1 c0:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 16/31
+  weights: w3:4 w4:3 w5:4
+  S: a5 b 62 d9 da b8 b3 ad 61 15 1d
+seed 12: subspaces(d+1) in Z(b) = 0, |Z\0| = 72 (density 0.281)
+  b: 2:2 4:2 5:2 8:1 a:2 c:1 10:1 12:2 21:2 24:1 28:1 30:1 40:2 41:1 42:2 44:2 48:2 50:1 60:2 80:2 81:2 82:2 84:2 88:2 90:1 a0:1 c0:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 17/31
+  weights: w3:1 w4:5 w5:2 w6:2 w7:1
+  S: db a7 45 17 e2 d4 36 39 5d bf f5
+seed 13: subspaces(d+1) in Z(b) = 0, |Z\0| = 75 (density 0.293)
+  b: 1:2 3:1 4:1 5:1 6:1 8:2 9:2 c:1 10:1 11:1 14:2 22:1 40:2 41:2 44:1 48:1 81:1 84:2 90:1 a0:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 11/31
+  weights: w1:2 w2:2 w3:4 w4:1 w5:2
+  S: 2 3 7 18 1a 1b 1f 20 26 38 3e
+seed 14: subspaces(d+1) in Z(b) = 0, |Z\0| = 67 (density 0.262)
+  b: 1:1 2:2 4:2 5:2 6:1 9:2 10:2 11:1 12:1 18:2 20:1 21:1 22:1 24:1 30:1 40:1 41:2 42:1 44:2 48:2 50:1 60:1 81:2 84:2 88:2 90:2 a0:2 c0:2
+  INCONSISTENT: minimal odd circuit |S| = 13 (|S u 0| = 14), RM-dual check OK, linear dim span(S) = 6, affine dim = 6, span zeros 21/63
+  weights: w2:3 w3:2 w4:5 w5:2 w6:1
+  S: 3 9 1c 27 35 3b 3f 4a 5c 60 6a 6d 71
+seed 15: subspaces(d+1) in Z(b) = 0, |Z\0| = 74 (density 0.289)
+  b: 1:1 4:1 6:1 a:2 c:1 10:1 11:2 12:1 14:2 20:2 22:2 28:2 30:2 42:2 48:2 60:2 80:1 81:2 82:2 84:1 88:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 13/31
+  weights: w1:2 w2:1 w3:3 w4:2 w5:3
+  S: 2 8 b 1e 1f 24 26 2c 2f 3a 3b
+seed 16: subspaces(d+1) in Z(b) = 0, |Z\0| = 63 (density 0.246)
+  b: 1:1 2:2 3:2 4:2 5:1 6:2 8:1 a:1 c:1 10:1 14:2 20:1 21:2 22:2 24:2 28:1 30:2 40:2 42:1 44:1 48:1 50:2 60:1 80:2 84:2 a0:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 12/31
+  weights: w2:1 w3:4 w4:2 w5:1 w6:2 w7:1
+  S: 7d ee 19 64 6 62 8a 1e 8b 7a ef
+seed 17: subspaces(d+1) in Z(b) = 0, |Z\0| = 69 (density 0.270)
+  b: 1:2 3:1 4:2 8:1 a:1 10:2 18:2 20:1 22:2 24:2 30:2 40:2 42:1 44:1 48:2 50:2 60:2 80:1 81:1 84:2 88:2 90:1 a0:2 c0:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 14/31
+  weights: w3:4 w4:1 w5:4 w6:2
+  S: 79 65 7c 98 c2 bb c7 43 f8 23 de
+seed 18: subspaces(d+1) in Z(b) = 0, |Z\0| = 65 (density 0.254)
+  b: 2:2 4:2 6:1 8:1 9:1 10:1 11:1 12:2 14:1 21:2 24:2 40:1 42:2 48:2 50:2 80:1 81:1 82:2 84:1 90:2
+  INCONSISTENT: minimal odd circuit |S| = 13 (|S u 0| = 14), RM-dual check OK, linear dim span(S) = 6, affine dim = 6, span zeros 25/63
+  weights: w1:1 w3:4 w4:5 w5:3
+  S: d1 d2 93 4c 5b 39 a4 75 a9 61 9d 20 1a
+seed 19: subspaces(d+1) in Z(b) = 0, |Z\0| = 61 (density 0.238)
+  b: 2:1 3:2 4:1 5:2 6:2 9:1 a:2 c:1 10:1 12:1 14:1 20:2 22:2 24:2 28:2 40:2 41:2 42:1 44:1 50:1 60:2 81:2 82:2 84:2 88:1 c0:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 12/31
+  weights: w1:2 w2:2 w3:2 w4:1 w5:2 w6:2
+  S: 8 b4 51 8a a 82 e7 db 3e 6d 80
+seed 20: subspaces(d+1) in Z(b) = 0, |Z\0| = 67 (density 0.262)
+  b: 1:1 2:2 4:2 5:2 10:2 11:2 14:2 18:2 20:2 21:1 24:1 28:2 30:2 40:2 41:2 42:1 44:2 48:2 60:2 82:1 84:2 88:1 90:2 a0:1 c0:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 13/31
+  weights: w1:1 w3:1 w4:3 w5:3 w6:2 w7:1
+  S: b9 1b aa bd fd 8 1f 5f f1 a2 53
+seed 21: subspaces(d+1) in Z(b) = 0, |Z\0| = 58 (density 0.227)
+  b: 1:1 2:1 4:1 8:2 a:2 c:2 10:2 12:1 18:2 20:1 21:2 22:2 28:1 40:1 42:1 48:1 50:1 60:2 80:1 82:2 88:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 11/31
+  weights: w2:1 w3:2 w4:3 w5:4 w6:1
+  S: 2a f5 e5 17 d8 e6 dc f2 7 2e 14
+seed 22: subspaces(d+1) in Z(b) = 0, |Z\0| = 70 (density 0.273)
+  b: 1:1 2:2 3:1 4:1 6:1 8:2 9:2 a:2 c:1 11:2 12:1 14:1 18:2 20:2 21:2 22:2 24:1 30:2 40:1 41:1 42:2 48:2 80:1 82:1 88:2 90:2 a0:1 c0:2
+  INCONSISTENT: minimal odd circuit |S| = 13 (|S u 0| = 14), RM-dual check OK, linear dim span(S) = 6, affine dim = 6, span zeros 22/63
+  weights: w2:2 w3:3 w4:5 w5:2 w7:1
+  S: 3a 35 7c 41 98 ef 32 9b 90 a2 a6 aa d2
+seed 23: subspaces(d+1) in Z(b) = 0, |Z\0| = 71 (density 0.277)
+  b: 1:2 2:2 3:2 4:1 5:2 6:2 8:2 c:2 11:1 12:1 20:2 21:2 22:1 28:1 30:1 40:1 41:2 42:2 44:2 50:1 60:2 80:2 82:1
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 14/31
+  weights: w1:1 w2:1 w3:2 w4:5 w5:1 w6:1
+  S: 3 10 16 29 2f 3c 3f 59 5c 63 66
+seed 24: subspaces(d+1) in Z(b) = 0, |Z\0| = 66 (density 0.258)
+  b: 1:2 2:2 4:2 5:2 6:2 c:1 10:2 18:1 20:2 21:1 22:1 24:2 28:2 40:2 41:1 42:1 48:1 50:1 80:2 82:1 84:2 a0:1 c0:1
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 11/31
+  weights: w1:1 w2:2 w3:4 w4:1 w5:3
+  S: 8 13 18 24 2c 37 3c 49 4a 6d 6e
+seed 25: subspaces(d+1) in Z(b) = 0, |Z\0| = 60 (density 0.234)
+  b: 1:1 2:2 3:1 4:1 8:2 9:2 c:1 11:1 12:2 14:1 18:2 21:2 22:1 30:1 40:1 41:2 42:1 44:2 48:1 50:1 80:2 81:1 82:1 84:1 88:1 90:2 c0:1
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 12/31
+  weights: w1:1 w3:5 w4:3 w5:1 w7:1
+  S: df a1 f1 c6 49 e 20 70 98 d1 17
+seed 26: subspaces(d+1) in Z(b) = 0, |Z\0| = 66 (density 0.258)
+  b: 1:2 2:1 3:2 4:2 5:1 6:2 10:1 11:2 12:1 14:2 18:2 20:1 21:2 22:1 24:2 28:1 40:2 41:1 42:1 44:1 48:2 50:2 80:1 81:2 84:2 88:2 a0:2 c0:1
+  INCONSISTENT: minimal odd circuit |S| = 13 (|S u 0| = 14), RM-dual check OK, linear dim span(S) = 6, affine dim = 6, span zeros 20/63
+  weights: w2:2 w3:5 w4:2 w5:3 w6:1
+  S: 13 16 1f 22 29 2c 3d 47 58 5a 5f 60 7a
+seed 27: subspaces(d+1) in Z(b) = 0, |Z\0| = 70 (density 0.273)
+  b: 2:2 4:1 8:2 9:1 a:1 c:2 10:1 12:2 14:1 18:1 20:1 21:1 22:2 24:2 41:1 50:2 80:2 81:1 84:1
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 11/31
+  weights: w1:1 w3:4 w4:5 w5:1
+  S: f 15 1a 23 2f 36 3a 40 43 55 56
+seed 28: subspaces(d+1) in Z(b) = 0, |Z\0| = 64 (density 0.250)
+  b: 1:1 2:1 3:2 4:1 8:2 9:2 a:2 c:1 11:1 14:2 20:2 21:2 22:2 24:2 30:2 40:1 42:2 44:2 48:1 50:1 60:2 80:2 82:1 88:2 c0:1
+  INCONSISTENT: minimal odd circuit |S| = 13 (|S u 0| = 14), RM-dual check OK, linear dim span(S) = 6, affine dim = 6, span zeros 19/63
+  weights: w3:4 w4:7 w5:2
+  S: f 19 1f 29 2a 36 3c 4a 4f 55 59 63 6a
+seed 29: subspaces(d+1) in Z(b) = 0, |Z\0| = 66 (density 0.258)
+  b: 1:1 2:1 3:2 4:1 5:1 6:1 8:2 9:1 a:1 c:1 10:1 11:1 12:2 14:2 18:1 20:1 21:2 22:2 28:1 30:1 40:1 41:2 60:2 81:1 82:2 90:1 a0:1 c0:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 11/31
+  weights: w2:2 w3:3 w4:4 w5:1 w6:1
+  S: 6 27 2c 34 39 45 48 56 5d 71 77
+seed 30: subspaces(d+1) in Z(b) = 0, |Z\0| = 66 (density 0.258)
+  b: 1:1 2:2 3:2 4:2 5:2 6:1 8:1 a:1 c:2 10:2 11:2 12:2 14:1 18:2 24:2 28:1 30:1 40:1 44:2 80:1 81:1 82:2 84:2 88:2 90:2 a0:1
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 15/31
+  weights: w1:1 w2:1 w3:3 w4:3 w5:1 w6:1 w7:1
+  S: 1d 20 31 33 3f 42 51 53 5d 62 7f
+seed 31: subspaces(d+1) in Z(b) = 0, |Z\0| = 62 (density 0.242)
+  b: 1:1 2:2 3:2 5:2 6:2 a:2 c:1 10:1 12:1 18:2 20:2 22:1 30:2 41:1 42:2 44:2 48:2 50:1 80:2 82:1 84:2 88:2 a0:2 c0:1
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 11/31
+  weights: w2:1 w3:3 w4:3 w5:3 w8:1
+  S: 69 c3 31 e5 58 ce ff b0 d4 f2 81
+seed 32: subspaces(d+1) in Z(b) = 0, |Z\0| = 71 (density 0.277)
+  b: 1:2 2:1 5:2 8:1 9:1 10:1 11:1 12:2 14:2 18:2 20:1 21:1 22:2 28:2 30:2 40:1 41:2 44:1 48:1 80:1 81:1 84:2 88:1 90:2 c0:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 15/31
+  weights: w2:1 w3:3 w4:2 w5:3 w6:2
+  S: af c7 6f 1f 5b 43 d8 84 68 a8 9c
+seed 33: subspaces(d+1) in Z(b) = 0, |Z\0| = 67 (density 0.262)
+  b: 1:1 2:1 3:2 5:2 c:1 10:2 11:1 12:2 14:2 18:1 20:1 28:2 40:1 41:1 42:2 48:2 50:2 90:2
+  INCONSISTENT: minimal odd circuit |S| = 13 (|S u 0| = 14), RM-dual check OK, linear dim span(S) = 6, affine dim = 6, span zeros 23/63
+  weights: w1:2 w3:1 w4:6 w5:1 w6:3
+  S: e8 9d f6 d4 8 fa 87 3c 53 4 91 bb 63
+seed 34: subspaces(d+1) in Z(b) = 0, |Z\0| = 72 (density 0.281)
+  b: 1:2 3:2 6:1 8:1 9:2 a:1 c:2 10:2 11:1 12:1 20:2 30:1 40:2 41:2 42:1 44:1 48:2 50:2 80:1 88:1 a0:1 c0:1
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 15/31
+  weights: w2:1 w3:2 w4:3 w5:4 w6:1
+  S: d4 b8 38 43 88 73 17 f3 cb 1f dc
+seed 35: subspaces(d+1) in Z(b) = 0, |Z\0| = 64 (density 0.250)
+  b: 1:2 2:1 3:2 4:2 5:2 6:2 8:2 9:1 a:2 11:1 14:1 24:2 30:2 40:1 41:1 42:2 44:2 60:1 80:2 81:2 82:2 90:1 a0:2 c0:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 13/31
+  weights: w2:1 w3:3 w4:2 w5:3 w6:2
+  S: d9 78 55 cf e7 8c 89 6b 5 43 f4
+seed 36: subspaces(d+1) in Z(b) = 0, |Z\0| = 72 (density 0.281)
+  b: 1:1 2:1 3:2 a:1 c:2 11:2 12:2 14:1 18:1 20:2 22:2 24:2 28:2 40:2 41:1 42:2 44:1 48:1 50:1 60:2 80:1 81:2 88:2 90:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 12/31
+  weights: w1:2 w2:2 w4:3 w5:2 w6:2
+  S: 8 10 12 2d 2f 37 3f 55 5f 60 6a
+seed 37: subspaces(d+1) in Z(b) = 0, |Z\0| = 67 (density 0.262)
+  b: 1:2 2:2 4:1 5:1 8:1 9:2 a:1 c:1 10:2 11:2 18:2 22:2 30:1 41:2 44:1 50:1 80:2 81:1 82:1 88:2 90:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 11/31
+  weights: w1:2 w2:4 w3:2 w4:3
+  S: 6 20 23 30 35 40 43 50 55 60 66
+seed 38: subspaces(d+1) in Z(b) = 0, |Z\0| = 66 (density 0.258)
+  b: 1:2 2:1 3:1 5:2 6:1 8:1 9:2 a:1 10:2 11:1 12:1 14:2 18:2 21:1 24:1 28:2 30:1 40:1 42:2 44:1 48:2 80:1 81:1 82:2 84:1 88:1 90:1 a0:2 c0:2
+  INCONSISTENT: minimal odd circuit |S| = 13 (|S u 0| = 14), RM-dual check OK, linear dim span(S) = 6, affine dim = 6, span zeros 20/63
+  weights: w1:1 w2:1 w3:3 w4:4 w5:4
+  S: ba 88 35 f1 5d 27 36 ab 68 c4 ac 15 4
+seed 39: subspaces(d+1) in Z(b) = 0, |Z\0| = 70 (density 0.273)
+  b: 2:2 4:2 6:1 8:2 c:1 10:1 11:1 14:2 18:2 21:1 24:2 30:1 40:2 41:1 42:2 44:2 50:1 60:1 84:1 88:1 90:1 a0:2 c0:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 16/31
+  weights: w2:3 w3:1 w4:1 w5:4 w6:1 w7:1
+  S: 81 f3 b4 b9 42 89 bc 84 3d ce 7f
+seed 40: subspaces(d+1) in Z(b) = 0, |Z\0| = 70 (density 0.273)
+  b: 1:2 4:1 6:1 8:1 9:2 a:2 10:1 11:2 14:1 18:2 20:2 21:2 24:2 28:2 30:2 41:1 42:2 44:1 48:1 50:1 60:2 82:2 84:2 88:2 90:1 a0:2 c0:1
+  INCONSISTENT: minimal odd circuit |S| = 13 (|S u 0| = 14), RM-dual check OK, linear dim span(S) = 6, affine dim = 6, span zeros 23/63
+  weights: w1:1 w2:2 w3:3 w4:3 w5:1 w6:2 w7:1
+  S: 5f cc 88 a8 3a 41 8c 61 40 7a 96 f6 7f
+seed 41: subspaces(d+1) in Z(b) = 0, |Z\0| = 59 (density 0.230)
+  b: 1:2 2:1 4:2 5:1 6:1 8:2 9:1 a:1 c:1 10:2 12:2 20:1 21:1 22:2 24:1 30:2 40:2 44:1 48:2 60:2 80:1 81:1 88:2 90:1 a0:1 c0:1
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 13/31
+  weights: w2:2 w4:4 w5:1 w6:1 w7:3
+  S: fb 7f c6 53 5b df b1 d7 42 35 84
+seed 42: subspaces(d+1) in Z(b) = 0, |Z\0| = 59 (density 0.230)
+  b: 1:2 3:2 4:2 5:1 8:2 a:2 10:1 14:2 20:2 22:2 28:1 40:2 42:2 48:1 60:1 80:2 81:1 82:1 88:1 90:2 c0:1
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 15/31
+  weights: w2:1 w3:6 w4:2 w5:1 w7:1
+  S: 82 46 9e fe d4 2a 56 92 4a a4 70
+seed 43: subspaces(d+1) in Z(b) = 0, |Z\0| = 71 (density 0.277)
+  b: 1:1 2:2 3:1 5:1 6:1 9:2 11:2 14:2 18:2 20:2 21:2 22:2 24:2 28:1 30:2 42:2 48:1 50:1 80:2 82:1 84:1 88:2 90:2 a0:1
+  INCONSISTENT: minimal odd circuit |S| = 13 (|S u 0| = 14), RM-dual check OK, linear dim span(S) = 6, affine dim = 6, span zeros 21/63
+  weights: w1:1 w3:2 w4:2 w5:4 w6:3 w7:1
+  S: 40 7d 4e 5d d9 f7 b7 e7 43 b9 e c7 63
+seed 44: subspaces(d+1) in Z(b) = 0, |Z\0| = 63 (density 0.246)
+  b: 2:2 3:1 4:1 6:2 8:2 9:2 c:2 10:1 12:1 14:1 18:2 22:2 28:2 30:1 40:1 41:1 42:1 44:2 48:2 50:2 60:1 81:1 82:1 88:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 13/31
+  weights: w2:1 w3:3 w4:5 w6:1 w7:1
+  S: f5 4e 2d 14 96 df cc d8 70 7 a8
+seed 45: subspaces(d+1) in Z(b) = 0, |Z\0| = 61 (density 0.238)
+  b: 1:2 2:1 3:2 4:2 5:1 6:2 8:2 9:1 a:2 c:1 10:1 11:2 12:2 14:1 20:1 21:2 24:2 28:1 30:1 40:1 42:1 44:1 48:1 50:2 60:2 80:2 82:2 a0:2 c0:2
+  INCONSISTENT: minimal odd circuit |S| = 13 (|S u 0| = 14), RM-dual check OK, linear dim span(S) = 6, affine dim = 6, span zeros 20/63
+  weights: w2:2 w3:4 w4:5 w5:2
+  S: d 2c 2d 30 31 35 38 41 4d 5c 5d 75 78
+seed 46: subspaces(d+1) in Z(b) = 0, |Z\0| = 68 (density 0.266)
+  b: 1:1 2:1 4:1 6:2 9:2 a:2 c:1 10:2 12:1 14:1 18:2 20:2 21:1 22:2 24:1 30:1 40:1 44:1 48:2 80:1 81:2 84:2 88:1 a0:2 c0:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 16/31
+  weights: w1:1 w2:1 w3:4 w4:3 w5:1 w6:1
+  S: 2d a1 25 44 e6 4c 2e ee a9 8 26
+seed 47: subspaces(d+1) in Z(b) = 0, |Z\0| = 71 (density 0.277)
+  b: 1:1 4:1 6:2 8:2 9:2 a:1 c:2 10:1 12:2 22:1 28:1 40:2 41:2 50:2 60:2 80:2 82:2 88:1 a0:1 c0:1
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 14/31
+  weights: w1:1 w2:2 w3:2 w4:1 w5:3 w6:2
+  S: 6d 28 c4 f5 ec 2 19 81 ee 5e b2
+seed 48: subspaces(d+1) in Z(b) = 0, |Z\0| = 59 (density 0.230)
+  b: 1:2 2:2 3:1 4:1 5:2 8:2 9:2 a:2 10:2 14:1 18:2 20:1 21:2 22:2 24:2 28:2 30:1 40:1 42:2 44:2 48:1 50:2 80:1 81:1 82:2 88:1 90:1 c0:2
+  INCONSISTENT: minimal odd circuit |S| = 13 (|S u 0| = 14), RM-dual check OK, linear dim span(S) = 6, affine dim = 6, span zeros 20/63
+  weights: w2:1 w3:2 w4:4 w5:3 w6:2 w7:1
+  S: 57 d8 f7 89 de d2 aa 98 b7 c5 ea 5b c
+seed 49: subspaces(d+1) in Z(b) = 0, |Z\0| = 70 (density 0.273)
+  b: 1:2 3:2 4:2 5:1 6:1 8:1 9:1 a:2 c:1 10:2 12:2 14:1 18:2 21:1 24:2 30:1 41:2 42:1 44:2 48:1 50:2 80:2 81:1 88:1 c0:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 11/31
+  weights: w1:3 w2:3 w3:3 w4:2
+  S: 2 a 1c 20 22 2a 3c 40 54 60 74
+seed 50: subspaces(d+1) in Z(b) = 0, |Z\0| = 69 (density 0.270)
+  b: 3:2 4:2 6:1 8:2 9:1 10:1 12:2 20:2 21:2 24:1 42:1 44:1 48:1 60:1 80:1 82:1 84:1 90:2 a0:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 13/31
+  weights: w2:2 w3:2 w4:2 w5:3 w6:1 w7:1
+  S: 43 dd 6e fb f0 c2 b3 48 71 a7 14
+seed 51: subspaces(d+1) in Z(b) = 0, |Z\0| = 65 (density 0.254)
+  b: 2:1 3:2 4:2 5:2 6:1 8:1 a:1 c:2 11:2 12:2 14:1 18:2 20:2 22:1 28:2 30:1 40:1 44:2 48:2 50:1 80:2 81:1 c0:1
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 14/31
+  weights: w1:1 w2:3 w3:1 w4:3 w5:1 w6:1 w7:1
+  S: 18 78 fd 72 1 f6 60 12 96 61 9d
+seed 52: subspaces(d+1) in Z(b) = 0, |Z\0| = 62 (density 0.242)
+  b: 1:1 2:1 3:2 4:2 6:2 8:2 9:2 a:2 10:2 11:1 12:2 14:1 18:2 21:2 22:2 24:2 30:2 41:2 42:1 44:2 50:2 60:2 80:1 81:2 82:1 84:1 88:2 90:1 a0:2 c0:1
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 15/31
+  weights: w3:3 w4:4 w5:3 w6:1
+  S: 67 56 7b d9 26 3a d2 ce c5 1c 4a
+seed 53: subspaces(d+1) in Z(b) = 0, |Z\0| = 65 (density 0.254)
+  b: 1:1 4:1 6:1 8:1 a:1 11:2 12:1 14:2 20:2 22:1 30:1 40:2 41:2 42:1 44:2 48:2 50:1 60:1 80:1 82:2 84:2 88:1 90:1 a0:2 c0:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 13/31
+  weights: w1:2 w2:1 w3:2 w4:2 w5:2 w6:1 w8:1
+  S: 37 c8 35 27 58 82 10 2 6f b5 ff
+seed 54: subspaces(d+1) in Z(b) = 0, |Z\0| = 66 (density 0.258)
+  b: 3:1 4:1 5:1 6:1 8:1 9:2 a:1 10:1 12:2 14:2 18:2 20:1 22:1 24:1 30:2 40:1 48:2 80:1 81:1 88:2 a0:1 c0:1
+  INCONSISTENT: minimal odd circuit |S| = 13 (|S u 0| = 14), RM-dual check OK, linear dim span(S) = 6, affine dim = 6, span zeros 17/63
+  weights: w2:1 w3:3 w4:6 w5:3
+  S: ec b2 a3 c0 8f 79 8b 39 55 a8 23 36 91
+seed 55: subspaces(d+1) in Z(b) = 0, |Z\0| = 66 (density 0.258)
+  b: 1:1 2:1 3:2 4:1 6:1 8:1 11:1 12:1 14:2 18:2 20:1 21:2 22:1 28:2 40:2 41:1 42:1 50:2 60:1 81:2 82:1 84:1 88:1 90:2 a0:1
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 12/31
+  weights: w2:2 w3:2 w4:1 w5:6
+  S: 5b 81 f8 d9 98 38 a3 3b 22 7a 9b
+seed 56: subspaces(d+1) in Z(b) = 0, |Z\0| = 62 (density 0.242)
+  b: 1:2 3:1 4:2 5:1 6:2 8:1 c:2 10:1 12:2 20:1 22:1 24:1 28:2 40:1 44:2 60:1 84:2 88:1 90:2 a0:1
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 11/31
+  weights: w3:3 w4:4 w5:3 w6:1
+  S: e1 d3 86 b8 d2 54 3e 58 de 67 55
+seed 57: subspaces(d+1) in Z(b) = 0, |Z\0| = 65 (density 0.254)
+  b: 1:2 2:2 3:1 4:1 5:1 6:1 8:2 9:2 a:2 c:2 10:1 11:2 12:2 20:1 21:2 24:2 40:1 41:2 42:2 48:1 60:2 80:1 81:1 82:2 84:2 88:2 a0:1 c0:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 17/31
+  weights: w3:2 w4:3 w5:4 w6:2
+  S: 2d 5f 83 69 f1 d3 ae 7d 66 c8 c7
+seed 58: subspaces(d+1) in Z(b) = 0, |Z\0| = 64 (density 0.250)
+  b: 2:1 3:2 5:2 6:2 8:1 c:2 10:1 11:2 18:1 21:2 24:2 28:1 40:1 41:1 48:1 50:2 60:1 80:1 81:2 84:1 90:2 c0:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 15/31
+  weights: w2:1 w3:3 w4:5 w5:1 w8:1
+  S: 98 78 65 83 ff 9c e2 9e 1d 81 85
+seed 59: subspaces(d+1) in Z(b) = 0, |Z\0| = 64 (density 0.250)
+  b: 1:1 2:2 3:2 4:2 5:2 6:2 8:2 a:1 10:2 11:1 12:2 14:1 20:2 21:2 28:2 48:2 50:1 60:2 80:2 82:1 84:2 90:1 a0:2 c0:2
+  INCONSISTENT: minimal odd circuit |S| = 13 (|S u 0| = 14), RM-dual check OK, linear dim span(S) = 6, affine dim = 6, span zeros 24/63
+  weights: w2:2 w3:3 w4:4 w5:3 w6:1
+  S: e3 28 39 50 dd 2a 46 c9 7a cc 57 a2 99
+SUMMARY N=8 d=2: 60 seeds, 60 subspace-free b, 0 wins

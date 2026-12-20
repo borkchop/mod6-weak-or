@@ -15,3 +15,5 @@ __pycache__/
 runs/qfound_*
 kerq
 kerq_big
+coupled
+bcube

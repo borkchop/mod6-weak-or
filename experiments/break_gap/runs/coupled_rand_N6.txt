@@ -1,0 +1,767 @@
+seed 0: subspaces(d+1) in Z(b) = 0, |Z\0| = 27 (density 0.422)
+  *** WIN: q exists; brute-force violations = 0
+  b: 2:1 3:2 4:2 8:1 9:1 a:1 10:1 11:1 18:1 20:2 21:1 24:1 30:1
+  q: 1 4 9 a 11 18 20 21 24 30
+seed 1: subspaces(d+1) in Z(b) = 0, |Z\0| = 20 (density 0.312)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 4:1 5:2 6:1 8:2 a:2 c:1 12:2 14:1 18:2 20:1 30:2
+  q: 1 2 3 8 9 10 11
+seed 2: subspaces(d+1) in Z(b) = 0, |Z\0| = 16 (density 0.250)
+  *** WIN: q exists; brute-force violations = 0
+  b: 2:1 3:1 4:2 5:1 6:1 9:2 a:1 c:2 10:2 12:1 14:1 18:1 22:1 28:1 30:2
+  q: 1 2 3 8 a 20 21 28
+seed 6: subspaces(d+1) in Z(b) = 0, |Z\0| = 18 (density 0.281)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:1 3:1 5:1 6:2 8:1 9:2 a:1 10:1 11:1 14:2 18:1 20:2 22:2 24:2 28:1 30:1
+  q: 1 4 5 8 c 20 24
+seed 8: subspaces(d+1) in Z(b) = 0, |Z\0| = 23 (density 0.359)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 3:1 4:2 5:2 6:2 9:1 a:2 c:2 14:1 18:1 20:2 22:2 28:1 30:1
+  q: 1 2 3 4 6 8 9 a c 10 11 12 14
+seed 10: subspaces(d+1) in Z(b) = 0, |Z\0| = 18 (density 0.281)
+  *** WIN: q exists; brute-force violations = 0
+  b: 2:2 3:1 5:2 9:2 a:2 c:1 11:1 12:1 14:1 18:2 20:1 24:1 30:1
+  q: 1 4 5 8 c 10 14 20 24
+seed 11: subspaces(d+1) in Z(b) = 0, |Z\0| = 17 (density 0.266)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:2 3:1 4:1 5:1 6:1 9:2 a:2 10:1 11:1 14:1 18:2 20:2 21:1 24:1 30:2
+  q: 1 2 3 4 6 8 a
+seed 12: subspaces(d+1) in Z(b) = 0, |Z\0| = 23 (density 0.359)
+  b: 5:1 9:2 a:1 10:2 11:1 20:1 21:2 28:1 30:1
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 11/31
+  weights: w1:3 w2:2 w3:2 w4:3 w5:1
+  S: 6 c 2a 8 1e 2e 4 1a 3e 3a 2
+seed 13: subspaces(d+1) in Z(b) = 0, |Z\0| = 24 (density 0.375)
+  b: 1:1 2:2 3:2 4:1 5:2 8:1 c:1 12:1 14:2 18:1 20:1 21:2 24:2 30:1
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 14/31
+  weights: w2:3 w3:7 w5:1
+  S: 2c 16 c 25 26 6 1c a 2f 19 13
+seed 14: subspaces(d+1) in Z(b) = 0, |Z\0| = 19 (density 0.297)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:1 3:1 4:1 5:2 6:2 8:1 9:1 a:2 10:1 11:2 12:2 14:1 20:1 21:2 22:2 24:1 28:1 30:2
+  q: 1 10 11 20 30
+seed 15: subspaces(d+1) in Z(b) = 0, |Z\0| = 21 (density 0.328)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:2 3:2 4:2 5:1 6:1 8:2 a:1 c:1 10:2 14:1 18:2 21:2 22:1 24:2
+  q: 1 2 3 5 6 8 a c 10 11 14 18 20 22 30
+seed 16: subspaces(d+1) in Z(b) = 0, |Z\0| = 25 (density 0.391)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:2 3:2 4:1 5:1 8:2 9:2 a:1 10:2 11:1 18:1 20:2 21:2 22:1 30:1
+  q: 1 4 5 8 9 c 10 11 14 20 21 24
+seed 18: subspaces(d+1) in Z(b) = 0, |Z\0| = 27 (density 0.422)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:2 3:1 4:1 6:1 8:1 a:2 11:2 12:2 14:2 18:2 20:1 21:2 24:1 30:2
+  q: 1 3 4 8 a 10 11 12 14 18 20 21 24 30
+seed 20: subspaces(d+1) in Z(b) = 0, |Z\0| = 22 (density 0.344)
+  *** WIN: q exists; brute-force violations = 0
+  b: 2:2 3:1 4:2 5:2 9:1 c:1 11:2 14:2 18:2 20:2 21:2 22:1 24:2 28:2
+  q: 1 2 3 4 5 8 c 10 11 20 21 22 24
+seed 21: subspaces(d+1) in Z(b) = 0, |Z\0| = 25 (density 0.391)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:1 3:1 4:2 6:1 8:1 a:2 10:2 11:1 20:1 24:2 28:1 30:1
+  q: 3 4 6 10 11 28 30
+seed 23: subspaces(d+1) in Z(b) = 0, |Z\0| = 23 (density 0.359)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:2 3:1 4:1 5:2 6:2 9:2 c:1 10:1 18:2 22:1
+  q: 1 8 9 10 18 20 28
+seed 24: subspaces(d+1) in Z(b) = 0, |Z\0| = 18 (density 0.281)
+  b: 1:2 2:1 6:1 9:2 a:1 c:2 10:2 11:2 12:1 14:1 18:2 20:1 21:1 24:1 30:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 13/31
+  weights: w2:3 w3:3 w4:2 w5:3
+  S: 3 b d 11 14 2a 2f 33 35 3d 3e
+seed 28: subspaces(d+1) in Z(b) = 0, |Z\0| = 15 (density 0.234)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:2 3:2 4:2 5:1 6:2 8:2 c:1 10:2 12:1 20:2 21:2 22:1 24:2 30:2
+  q: 2 3 4 6 8 c 10 14
+seed 29: subspaces(d+1) in Z(b) = 0, |Z\0| = 18 (density 0.281)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 4:2 5:1 8:2 9:1 10:2 11:1 12:2 14:2 20:1 21:1 28:2
+  q: 2 4 20 22 24
+seed 30: subspaces(d+1) in Z(b) = 0, |Z\0| = 17 (density 0.266)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 3:2 4:2 6:1 8:2 c:2 11:2 12:2 18:1 21:1 22:1 28:2
+  q: 2 3 4 6 8 c 10 11 12 18 20 30
+seed 31: subspaces(d+1) in Z(b) = 0, |Z\0| = 20 (density 0.312)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 3:2 5:1 8:1 9:2 11:1 12:1 14:1 18:1 20:2 21:1 24:2 30:2
+  q: 1 2 3 4 5 6 10 18 20 22 24
+seed 35: subspaces(d+1) in Z(b) = 0, |Z\0| = 18 (density 0.281)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:2 4:1 8:1 9:2 a:1 c:1 12:1 18:1 20:1 21:1 22:1 30:2
+  q: 2 5 8 a 10 11 12 21
+seed 37: subspaces(d+1) in Z(b) = 0, |Z\0| = 16 (density 0.250)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:2 3:1 4:2 5:2 8:1 9:2 a:1 10:2 11:1 14:1 18:2 20:2 21:1 22:2 24:2 28:2 30:2
+  q: 1 2 4 5 6 8 c 10 14
+seed 38: subspaces(d+1) in Z(b) = 0, |Z\0| = 16 (density 0.250)
+  *** WIN: q exists; brute-force violations = 0
+  b: 2:2 3:1 4:1 5:2 6:2 8:2 9:2 14:1 20:1 21:1 22:1 28:2 30:2
+  q: 1 6 c 10 11 14
+seed 39: subspaces(d+1) in Z(b) = 0, |Z\0| = 19 (density 0.297)
+  *** WIN: q exists; brute-force violations = 0
+  b: 2:1 3:1 4:1 5:2 6:2 9:2 14:1 20:2 22:1 24:1 28:2 30:2
+  q: 1 2 4 5 6 8 9 a c 10 11 12 18
+seed 41: subspaces(d+1) in Z(b) = 0, |Z\0| = 24 (density 0.375)
+  b: 1:2 3:1 4:2 5:2 9:1 a:1 c:2 14:2 20:1 21:2 22:1 24:2 28:1 30:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 15/31
+  weights: w1:1 w2:2 w3:2 w4:5 w5:1
+  S: 30 2f 3c 3a 9 19 39 35 26 10 33
+seed 42: subspaces(d+1) in Z(b) = 0, |Z\0| = 21 (density 0.328)
+  b: 1:1 2:1 3:2 4:1 5:1 6:2 8:2 a:1 11:1 12:1 14:2 18:1 20:1 21:2 22:2 24:2 28:1 30:1
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 13/31
+  weights: w2:2 w3:6 w4:3
+  S: 5 13 14 15 17 23 26 31 32 33 35
+seed 44: subspaces(d+1) in Z(b) = 0, |Z\0| = 19 (density 0.297)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 3:2 4:2 5:2 6:2 8:1 9:1 a:1 c:1 10:2 12:1 14:1 20:2 22:1 24:1 30:1
+  q: 1 2 4 5 8 9 a
+seed 46: subspaces(d+1) in Z(b) = 0, |Z\0| = 18 (density 0.281)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:1 3:2 9:2 a:1 c:1 11:1 14:2 18:2 20:1 21:1 24:1 30:2
+  q: 1 2 4 8 9 10 11 12 14 18 20 21 30
+seed 47: subspaces(d+1) in Z(b) = 0, |Z\0| = 23 (density 0.359)
+  b: 1:1 3:1 6:2 9:1 10:1 11:2 12:1 14:1 18:1 20:1 21:2 22:2 24:2 30:2
+  INCONSISTENT: minimal odd circuit |S| = 15 (|S u 0| = 16), RM-dual check OK, linear dim span(S) = 6, affine dim = 6, span zeros 23/63
+  weights: w1:3 w2:1 w3:5 w4:4 w5:2
+  S: 2 4 8 a b 17 1a 1c 1e 25 2a 35 36 37 3b
+seed 48: subspaces(d+1) in Z(b) = 0, |Z\0| = 23 (density 0.359)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:2 3:2 9:1 c:1 12:2 14:2 18:1 21:1 22:1 24:2 28:2
+  q: 1 2 3 4 5 8 9 10 11 20 21 22 24 28 30
+seed 49: subspaces(d+1) in Z(b) = 0, |Z\0| = 21 (density 0.328)
+  *** WIN: q exists; brute-force violations = 0
+  b: 2:2 3:1 4:2 5:2 8:1 9:1 a:2 c:1 10:1 11:2 14:2 18:1 20:1 21:1 22:2 24:2 30:1
+  q: 1 4 8 10 11 14 18
+seed 51: subspaces(d+1) in Z(b) = 0, |Z\0| = 25 (density 0.391)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:1 3:1 4:1 5:1 6:1 9:2 a:2 c:2 10:1 12:1 14:2 18:1 20:2 24:2 30:1
+  q: 1 2 3 4 5 6 8 9 a c 14 24
+seed 54: subspaces(d+1) in Z(b) = 0, |Z\0| = 19 (density 0.297)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:2 3:1 4:2 6:1 8:1 c:2 10:2 11:1 12:1 20:1 21:2 22:1 28:1 30:2
+  q: 2 3 5 6 8 9 a 21 24
+seed 56: subspaces(d+1) in Z(b) = 0, |Z\0| = 21 (density 0.328)
+  *** WIN: q exists; brute-force violations = 0
+  b: 2:2 3:1 4:1 5:2 6:2 8:1 9:1 a:1 c:2 10:2 11:1 12:1 14:2 18:1 20:1 21:2 22:1 28:1 30:2
+  q: 1 6 12 14 20 21 22
+seed 58: subspaces(d+1) in Z(b) = 0, |Z\0| = 25 (density 0.391)
+  b: 3:2 4:1 5:1 8:2 9:2 a:2 c:2 12:1 14:1 18:1 20:2 21:1 22:2 28:1 30:1
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 15/31
+  weights: w1:1 w2:4 w3:4 w4:1 w5:1
+  S: 2 13 16 18 1f 21 24 2a 2d 30 32
+seed 61: subspaces(d+1) in Z(b) = 0, |Z\0| = 17 (density 0.266)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:1 4:1 6:2 8:1 9:1 a:2 c:2 10:2 12:2 18:2 20:2 21:1 24:1 28:1 30:1
+  q: 1 3 4 5 8 9 a 12 18 22 28
+seed 62: subspaces(d+1) in Z(b) = 0, |Z\0| = 21 (density 0.328)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 4:2 8:2 9:2 c:2 11:2 12:1 18:1 20:1 22:1 24:1 28:2 30:2
+  q: 2 8 a 10 12 18 20 28 30
+seed 64: subspaces(d+1) in Z(b) = 0, |Z\0| = 24 (density 0.375)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:1 3:1 4:1 5:2 6:2 c:2 11:1 12:1 14:1 18:2 20:2 22:1 30:2
+  q: 1 2 3 4 6 8 9 c 10 12 18 20 21 24 30
+seed 65: subspaces(d+1) in Z(b) = 0, |Z\0| = 18 (density 0.281)
+  *** WIN: q exists; brute-force violations = 0
+  b: 3:2 4:2 8:2 9:1 10:1 11:1 12:2 14:2 20:2 21:1 24:1
+  q: 1 2 10 11 12
+seed 66: subspaces(d+1) in Z(b) = 0, |Z\0| = 20 (density 0.312)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:2 3:1 4:1 5:2 6:2 8:2 c:1 11:1 12:1 14:1 20:2 21:1 22:1 24:2 28:2 30:2
+  q: 1 4 5 8 9 10 11 20 24 28 30
+seed 67: subspaces(d+1) in Z(b) = 0, |Z\0| = 21 (density 0.328)
+  *** WIN: q exists; brute-force violations = 0
+  b: 3:1 4:2 5:1 6:1 8:2 9:2 a:1 c:2 18:2 20:2 28:2 30:2
+  q: 1 2 3 4 5 6 8 a c 10 11 12 18 20 22 28
+seed 69: subspaces(d+1) in Z(b) = 0, |Z\0| = 21 (density 0.328)
+  b: 1:1 4:1 5:1 8:2 a:1 c:1 11:1 14:1 18:1 20:2 21:1 22:2 24:1 28:1 30:1
+  INCONSISTENT: minimal odd circuit |S| = 15 (|S u 0| = 16), RM-dual check OK, linear dim span(S) = 6, affine dim = 6, span zeros 21/63
+  weights: w1:2 w2:3 w3:4 w4:3 w5:2 w6:1
+  S: 2 5 7 9 d 10 12 1b 1d 23 27 31 37 3d 3f
+seed 70: subspaces(d+1) in Z(b) = 0, |Z\0| = 24 (density 0.375)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:1 3:1 4:2 5:1 6:2 9:2 11:1 12:2 14:2 18:2 21:2 22:1 24:1 28:1 30:2
+  q: 1 2 3 8 9 10 12 18 20 21 30
+seed 71: subspaces(d+1) in Z(b) = 0, |Z\0| = 14 (density 0.219)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:1 3:2 4:1 5:2 6:2 8:2 9:1 c:2 12:2 14:2 18:2 20:1 21:2 28:1 30:1
+  q: 8 10 18
+seed 74: subspaces(d+1) in Z(b) = 0, |Z\0| = 21 (density 0.328)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:1 3:1 4:2 5:1 6:2 9:2 a:1 11:1 12:1 14:1 18:1 21:1 24:2 28:1 30:2
+  q: 2 8 a 10 18 20 28
+seed 75: subspaces(d+1) in Z(b) = 0, |Z\0| = 16 (density 0.250)
+  *** WIN: q exists; brute-force violations = 0
+  b: 2:2 3:2 5:2 8:2 9:2 c:2 10:1 11:1 18:1 20:1 21:1 22:2 24:1 28:2
+  q: 1 2 3 4 6
+seed 76: subspaces(d+1) in Z(b) = 0, |Z\0| = 19 (density 0.297)
+  b: 1:2 4:1 5:1 8:2 9:2 c:2 10:2 11:1 14:1 18:1 20:1 21:2 22:1 24:1 30:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 13/31
+  weights: w1:1 w2:2 w3:2 w4:5 w5:1
+  S: 2 1c 1e 24 27 28 29 36 37 39 3a
+seed 77: subspaces(d+1) in Z(b) = 0, |Z\0| = 18 (density 0.281)
+  *** WIN: q exists; brute-force violations = 0
+  b: 2:2 4:1 6:2 8:1 9:1 a:2 c:2 11:1 12:2 20:1 21:1 24:2 30:2
+  q: 1 3 5 6 8 9 a c 10 11 22
+seed 79: subspaces(d+1) in Z(b) = 0, |Z\0| = 17 (density 0.266)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:1 3:1 4:2 5:1 6:2 9:2 a:2 10:2 11:1 12:1 18:2 20:1 21:1 24:2 30:2
+  q: 1 8 9 20 21
+seed 80: subspaces(d+1) in Z(b) = 0, |Z\0| = 20 (density 0.312)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 3:2 4:2 6:2 9:2 a:1 c:2 10:2 11:1 12:1 14:1 21:1 24:2 28:1 30:1
+  q: 1 2 3 8 9 10 12 18 20 21 22 28 30
+seed 83: subspaces(d+1) in Z(b) = 0, |Z\0| = 23 (density 0.359)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:1 5:2 6:1 a:2 c:2 10:1 11:1 12:1 20:2 28:1
+  q: 1 2 3 4 5 8 9 a c 10 11 12 14
+seed 84: subspaces(d+1) in Z(b) = 0, |Z\0| = 22 (density 0.344)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:2 4:2 5:2 6:1 9:2 c:1 10:1 12:2 20:2 21:2 22:2 24:1 28:2 30:1
+  q: 2 5 6 8 9 10 12 21 24 30
+seed 85: subspaces(d+1) in Z(b) = 0, |Z\0| = 19 (density 0.297)
+  *** WIN: q exists; brute-force violations = 0
+  b: 2:1 3:2 4:1 6:1 a:2 10:1 11:1 12:2 14:2 18:1 20:2 28:2 30:2
+  q: 1 6 8 9 12 20 21
+seed 86: subspaces(d+1) in Z(b) = 0, |Z\0| = 21 (density 0.328)
+  b: 1:2 3:2 4:1 5:2 6:2 8:1 9:2 a:2 10:2 11:1 12:2 14:1 18:2 20:1 22:1 24:2 28:1 30:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 13/31
+  weights: w2:1 w3:7 w4:2 w5:1
+  S: 6 7 e 15 1a 23 2a 2b 2d 37 38
+seed 87: subspaces(d+1) in Z(b) = 0, |Z\0| = 21 (density 0.328)
+  *** WIN: q exists; brute-force violations = 0
+  b: 3:1 4:2 5:1 6:1 8:2 9:2 a:2 c:1 10:2 11:2 20:1 21:1 22:1 24:1 28:2 30:2
+  q: 1 2 8 10 20 21 22 28 30
+seed 88: subspaces(d+1) in Z(b) = 0, |Z\0| = 15 (density 0.234)
+  *** WIN: q exists; brute-force violations = 0
+  b: 2:1 3:2 4:1 5:1 6:1 8:2 a:2 c:1 11:1 14:1 18:1 20:1 22:1 24:2 28:1 30:1
+  q: 1 2 3 4 6 9 a 10 11 14
+seed 89: subspaces(d+1) in Z(b) = 0, |Z\0| = 23 (density 0.359)
+  b: 2:2 3:2 4:1 5:1 9:2 a:1 c:2 10:2 12:1 18:2 20:2 22:2 24:1 28:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 15/31
+  weights: w1:1 w2:1 w3:5 w4:2 w5:2
+  S: 3d c 29 17 2a e 3e 19 16 1 1b
+seed 90: subspaces(d+1) in Z(b) = 0, |Z\0| = 21 (density 0.328)
+  b: 2:2 3:1 5:2 8:2 a:2 c:1 10:2 12:1 14:2 20:2 24:1 30:2
+  INCONSISTENT: minimal odd circuit |S| = 15 (|S u 0| = 16), RM-dual check OK, linear dim span(S) = 6, affine dim = 6, span zeros 21/63
+  weights: w1:2 w2:4 w3:4 w4:3 w5:2
+  S: 1 3 4 a c 13 15 1a 1d 1e 1f 30 31 36 37
+seed 92: subspaces(d+1) in Z(b) = 0, |Z\0| = 22 (density 0.344)
+  b: 1:2 2:1 3:2 5:1 8:2 9:1 a:1 10:2 11:1 12:2 14:1 18:2 20:1 22:2 30:1
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 11/31
+  weights: w1:1 w2:3 w3:5 w4:2
+  S: 4 5 7 b d 21 27 28 29 2b 2c
+seed 93: subspaces(d+1) in Z(b) = 0, |Z\0| = 24 (density 0.375)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:1 3:2 4:2 5:2 6:2 8:1 9:1 c:2 11:2 14:1 20:2 21:1 24:2 30:1
+  q: 4 5 9 10 14 20 21 24 30
+seed 94: subspaces(d+1) in Z(b) = 0, |Z\0| = 14 (density 0.219)
+  *** WIN: q exists; brute-force violations = 0
+  b: 3:1 4:1 5:1 8:2 9:1 c:2 11:2 14:1 18:2 20:2 21:2 24:1 28:2
+  q: 1 2 6 8 9 a c 10 11 12 14
+seed 95: subspaces(d+1) in Z(b) = 0, |Z\0| = 25 (density 0.391)
+  *** WIN: q exists; brute-force violations = 0
+  b: 2:1 3:2 4:1 5:2 6:2 a:2 c:2 14:1 18:1 22:2 24:2 28:2 30:1
+  q: 1 8 9 10 11 20 21
+seed 96: subspaces(d+1) in Z(b) = 0, |Z\0| = 25 (density 0.391)
+  b: 1:1 2:1 3:1 5:2 6:1 8:1 9:1 a:1 10:1 12:2 14:2 18:2 20:2 28:1 30:1
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 15/31
+  weights: w2:4 w3:4 w4:1 w5:2
+  S: 3 5 b 14 19 21 29 2a 2f 33 3e
+seed 98: subspaces(d+1) in Z(b) = 0, |Z\0| = 26 (density 0.406)
+  *** WIN: q exists; brute-force violations = 0
+  b: 3:1 4:2 5:2 6:1 8:2 9:1 10:1 11:2 12:2 14:2 20:2 21:1 22:2 24:1
+  q: 1 2 3 8 9 20 21
+seed 101: subspaces(d+1) in Z(b) = 0, |Z\0| = 18 (density 0.281)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:1 3:1 4:1 5:2 6:1 8:1 9:1 a:2 c:2 10:2 11:1 22:1 28:1 30:1
+  q: 3 6 9 a c 11 12 14 18 20 22
+seed 102: subspaces(d+1) in Z(b) = 0, |Z\0| = 15 (density 0.234)
+  *** WIN: q exists; brute-force violations = 0
+  b: 2:1 3:1 4:1 5:1 6:2 8:1 9:1 a:2 c:2 12:1 18:1 20:2 21:1 22:2 24:2 28:2 30:2
+  q: 1 4 5 10 11 20 21
+seed 104: subspaces(d+1) in Z(b) = 0, |Z\0| = 18 (density 0.281)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:1 3:1 4:2 5:1 6:2 9:1 a:1 c:2 10:2 11:2 12:1 14:2 18:1 20:2 21:1 22:2 24:1 28:2
+  q: 3 4 6 8 c 20 21 22 24
+seed 106: subspaces(d+1) in Z(b) = 0, |Z\0| = 18 (density 0.281)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 3:1 4:2 5:1 6:1 8:1 9:1 c:2 10:1 11:2 12:2 14:2 20:2 22:1 24:2 30:1
+  q: 1 2 3 8 9 c 24
+seed 107: subspaces(d+1) in Z(b) = 0, |Z\0| = 19 (density 0.297)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:2 3:1 5:1 6:2 8:1 a:2 c:1 10:2 12:1 18:1 22:1 24:1 30:1
+  q: 1 2 3 4 5 a c 12 20 22 24 28
+seed 109: subspaces(d+1) in Z(b) = 0, |Z\0| = 18 (density 0.281)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:1 3:2 4:2 6:2 8:1 9:1 c:2 11:1 14:1 18:1 21:2 24:2
+  q: 1 2 3 10 12 20 21 30
+seed 114: subspaces(d+1) in Z(b) = 0, |Z\0| = 19 (density 0.297)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 3:2 4:2 5:2 6:1 8:1 9:2 a:1 c:2 10:2 11:2 20:1 21:2 22:2 24:2 28:2
+  q: 2 8 10 12 18
+seed 115: subspaces(d+1) in Z(b) = 0, |Z\0| = 16 (density 0.250)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:1 3:2 4:1 5:2 8:2 a:1 c:1 10:2 14:2 18:1 20:1 21:1 22:1 28:2 30:1
+  q: 1 2 4 5 6 20 21 22
+seed 116: subspaces(d+1) in Z(b) = 0, |Z\0| = 22 (density 0.344)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 3:2 5:1 6:2 a:2 c:2 10:1 11:2 18:2 20:1 24:1 28:2 30:1
+  q: 1 2 3 4 5 8 10 11 18 22 24
+seed 117: subspaces(d+1) in Z(b) = 0, |Z\0| = 25 (density 0.391)
+  b: 3:2 4:2 5:1 6:1 8:2 11:1 12:1 18:2 24:2 28:2 30:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 14/31
+  weights: w1:2 w2:2 w3:2 w4:3 w5:2
+  S: 2 5 7 20 22 2d 2f 31 33 39 3b
+seed 118: subspaces(d+1) in Z(b) = 0, |Z\0| = 20 (density 0.312)
+  *** WIN: q exists; brute-force violations = 0
+  b: 2:2 3:2 4:2 6:2 9:1 a:2 12:2 14:2 21:2 24:1 28:2
+  q: 1 3 6 8 9 a 10 11 12 14 18 20 30
+seed 126: subspaces(d+1) in Z(b) = 0, |Z\0| = 21 (density 0.328)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 3:2 4:2 5:2 6:2 8:2 9:1 a:1 c:2 10:2 11:1 14:2 18:1 20:2 24:2 28:1
+  q: 1 2 3 4 5 8 9 a c 10 11 14 18 22 28
+seed 127: subspaces(d+1) in Z(b) = 0, |Z\0| = 20 (density 0.312)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 3:2 4:1 8:1 9:2 a:1 c:1 10:1 11:2 14:2 20:1 21:1 24:2 30:2
+  q: 1 2 9 c 10 12 14 20 28
+seed 128: subspaces(d+1) in Z(b) = 0, |Z\0| = 22 (density 0.344)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:1 3:1 4:1 5:1 6:2 a:2 c:2 10:2 11:1 14:1 20:1 21:2 22:1 24:2 28:2 30:1
+  q: 1 3 4 5 6 8 c 12 14 18 20 24 28 30
+seed 130: subspaces(d+1) in Z(b) = 0, |Z\0| = 18 (density 0.281)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:2 4:2 6:1 8:2 9:2 10:2 11:1 12:1 14:1 18:1 20:2 21:2 22:1 24:2
+  q: 1 4 5
+seed 131: subspaces(d+1) in Z(b) = 0, |Z\0| = 16 (density 0.250)
+  *** WIN: q exists; brute-force violations = 0
+  b: 3:2 4:1 6:1 8:2 9:2 a:1 c:2 10:2 11:2 20:1 21:2 22:2
+  q: 1 2 6 8 9 a 10
+seed 132: subspaces(d+1) in Z(b) = 0, |Z\0| = 19 (density 0.297)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:2 3:1 4:2 9:1 a:2 c:1 10:2 11:1 14:1 18:2 21:1 24:1 30:1
+  q: 8 20 28
+seed 133: subspaces(d+1) in Z(b) = 0, |Z\0| = 20 (density 0.312)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:2 3:2 6:2 9:2 a:1 10:2 11:2 12:1 14:1 18:1 20:1 21:1 22:2 24:1 28:2 30:1
+  q: 3 4 5 6 8 9 c 11 12
+seed 135: subspaces(d+1) in Z(b) = 0, |Z\0| = 21 (density 0.328)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 3:2 5:1 6:1 8:1 9:1 a:2 c:2 10:2 11:1 12:1 14:2 18:1 20:1 21:2 24:2
+  q: 2 3 4 8 9 a c 10 11 12 14 18 21
+seed 136: subspaces(d+1) in Z(b) = 0, |Z\0| = 16 (density 0.250)
+  *** WIN: q exists; brute-force violations = 0
+  b: 2:2 4:2 5:1 6:1 9:1 10:1 12:1 14:1 18:1 20:2 24:1 30:2
+  q: 1 2 4 5 6 8 9 a
+seed 137: subspaces(d+1) in Z(b) = 0, |Z\0| = 16 (density 0.250)
+  *** WIN: q exists; brute-force violations = 0
+  b: 2:2 3:1 4:1 5:1 8:2 c:2 11:1 12:1 14:1 18:2 20:2 22:1 30:2
+  q: 1 4 9 10 14
+seed 139: subspaces(d+1) in Z(b) = 0, |Z\0| = 17 (density 0.266)
+  *** WIN: q exists; brute-force violations = 0
+  b: 3:1 5:1 9:1 c:1 11:2 12:1 20:2 21:2 24:2 30:2
+  q: 1 2 4 5 6 8 9 a 10 14 18
+seed 140: subspaces(d+1) in Z(b) = 0, |Z\0| = 23 (density 0.359)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:2 4:1 6:1 9:2 a:2 c:2 10:2 11:2 12:2 14:1 24:1 28:2 30:2
+  q: 4 8 9 a c 11 12 14 18 20 24
+seed 141: subspaces(d+1) in Z(b) = 0, |Z\0| = 20 (density 0.312)
+  b: 1:2 2:1 3:1 4:1 5:2 6:2 a:2 c:1 11:2 12:1 14:1 18:1 20:1 22:1 28:2 30:2
+  INCONSISTENT: minimal odd circuit |S| = 13 (|S u 0| = 14), RM-dual check OK, linear dim span(S) = 6, affine dim = 6, span zeros 20/63
+  weights: w1:1 w2:5 w3:5 w4:2
+  S: 7 a b 10 16 21 22 28 2d 30 32 38 3c
+seed 142: subspaces(d+1) in Z(b) = 0, |Z\0| = 17 (density 0.266)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 3:1 4:1 5:2 8:1 9:1 c:2 10:1 12:1 18:2 20:2 21:1 22:2 24:1 28:1 30:2
+  q: 1 2 3 8 a c
+seed 143: subspaces(d+1) in Z(b) = 0, |Z\0| = 22 (density 0.344)
+  *** WIN: q exists; brute-force violations = 0
+  b: 2:2 3:1 4:2 5:1 6:2 8:2 a:1 c:2 10:2 11:1 14:2 18:2 21:1 22:2 30:1
+  q: 1 6 8 9 10 11 18 20 21 24 30
+seed 146: subspaces(d+1) in Z(b) = 0, |Z\0| = 20 (density 0.312)
+  *** WIN: q exists; brute-force violations = 0
+  b: 3:1 4:1 5:2 8:2 10:2 11:1 12:2 14:1 18:2 20:1 21:2 22:1 30:1
+  q: 1 2 4 5 6 8 c 10 11 12 18 20 21 22 28
+seed 147: subspaces(d+1) in Z(b) = 0, |Z\0| = 18 (density 0.281)
+  *** WIN: q exists; brute-force violations = 0
+  b: 2:2 3:2 4:2 6:1 c:2 10:2 11:1 12:1 14:1 20:2 21:2 22:2 24:2 28:1 30:2
+  q: 1 2 4 8 9 a c 10 11 12 14
+seed 149: subspaces(d+1) in Z(b) = 0, |Z\0| = 21 (density 0.328)
+  *** WIN: q exists; brute-force violations = 0
+  b: 4:2 9:1 a:1 10:2 11:1 12:1 14:2 20:2 21:1 22:2 24:1 28:2 30:2
+  q: 1 2 3 4 5 8 9 10 11 12 14 18
+seed 150: subspaces(d+1) in Z(b) = 0, |Z\0| = 18 (density 0.281)
+  *** WIN: q exists; brute-force violations = 0
+  b: 3:2 4:2 5:2 6:1 9:1 c:2 10:2 11:1 14:1 21:1 22:2 24:2 28:2 30:1
+  q: 1 2 3 8 a c 20 21
+seed 151: subspaces(d+1) in Z(b) = 0, |Z\0| = 17 (density 0.266)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:2 3:1 5:2 6:1 8:1 9:1 a:1 10:1 11:1 12:1 18:1 20:1 22:1 24:1
+  q: 3 4 9 c 11 12 18 28
+seed 152: subspaces(d+1) in Z(b) = 0, |Z\0| = 16 (density 0.250)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 4:1 8:2 9:1 a:1 c:1 10:2 12:1 20:1 21:2 28:1
+  q: 2 4 10 12 14
+seed 153: subspaces(d+1) in Z(b) = 0, |Z\0| = 22 (density 0.344)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:2 4:2 5:2 6:2 8:1 a:1 11:1 21:1 22:1 24:1 28:2 30:1
+  q: 1 4 5 10 11 14 20 21 24
+seed 154: subspaces(d+1) in Z(b) = 0, |Z\0| = 10 (density 0.156)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:1 3:2 4:2 5:1 8:2 9:1 10:2 12:1 14:1 18:2 20:2 22:2 28:1 30:1
+  q: 2 8 a
+seed 161: subspaces(d+1) in Z(b) = 0, |Z\0| = 24 (density 0.375)
+  b: 2:1 3:1 5:2 a:1 c:1 10:1 11:2 12:2 18:1 21:1 24:1 30:2
+  INCONSISTENT: minimal odd circuit |S| = 13 (|S u 0| = 14), RM-dual check OK, linear dim span(S) = 6, affine dim = 6, span zeros 24/63
+  weights: w1:2 w2:1 w3:5 w4:4 w5:1
+  S: b 32 17 f 1 8 3b 35 11 d 1a 1c 3c
+seed 163: subspaces(d+1) in Z(b) = 0, |Z\0| = 24 (density 0.375)
+  b: 1:2 2:2 3:2 4:1 5:1 6:1 8:1 9:1 a:2 11:1 12:2 14:1 18:1 20:1 21:2 24:1 28:2 30:1
+  INCONSISTENT: minimal odd circuit |S| = 13 (|S u 0| = 14), RM-dual check OK, linear dim span(S) = 6, affine dim = 6, span zeros 24/63
+  weights: w1:1 w2:3 w3:5 w4:2 w5:2
+  S: d 10 11 13 1f 22 23 24 29 2c 2d 37 3a
+seed 164: subspaces(d+1) in Z(b) = 0, |Z\0| = 19 (density 0.297)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 3:2 6:2 8:2 c:2 10:2 11:1 12:1 14:2 20:2 22:1 24:2 28:1 30:1
+  q: 2 4 6
+seed 165: subspaces(d+1) in Z(b) = 0, |Z\0| = 22 (density 0.344)
+  *** WIN: q exists; brute-force violations = 0
+  b: 3:2 5:1 6:2 9:2 a:2 c:1 10:2 11:1 14:1 21:2 22:2 24:1 30:1
+  q: 1 2 4 8 20 21 22 24 28
+seed 166: subspaces(d+1) in Z(b) = 0, |Z\0| = 21 (density 0.328)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 5:2 6:1 8:1 9:1 a:2 10:2 12:1 14:2 18:1 20:1 21:2 22:2 24:2 28:1
+  q: 1 2 4 6 9 10 11 12 18 21 28
+seed 170: subspaces(d+1) in Z(b) = 0, |Z\0| = 18 (density 0.281)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:1 3:1 4:1 6:1 8:2 a:1 c:1 10:1 11:2 12:2 14:1 18:2 21:2 22:2 24:1 28:2
+  q: 1 2 4 5 6 9 a c 10 11 12 14 18 20 21 22
+seed 172: subspaces(d+1) in Z(b) = 0, |Z\0| = 24 (density 0.375)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:1 3:2 4:2 9:2 a:2 10:2 11:1 18:1 21:2 22:1 24:2 28:2 30:1
+  q: 1 3 6 8 9 c 10 11 18 20 21 22 30
+seed 173: subspaces(d+1) in Z(b) = 0, |Z\0| = 24 (density 0.375)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 4:2 5:2 6:1 8:2 9:1 a:1 c:2 12:2 14:2 21:1 24:1 28:1
+  q: 1 2 5 9 c 10 20 22 30
+seed 178: subspaces(d+1) in Z(b) = 0, |Z\0| = 21 (density 0.328)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 3:2 4:1 5:2 6:1 8:2 9:2 a:2 c:1 14:1 18:2 20:1 21:2 22:1 24:2 28:1 30:1
+  q: 1 2 3 4 5 10 12 14 20 21 30
+seed 180: subspaces(d+1) in Z(b) = 0, |Z\0| = 20 (density 0.312)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:1 4:1 5:2 6:1 8:1 9:1 a:1 c:2 10:2 14:1 18:2 20:2 21:1 22:2 24:2 28:2 30:1
+  q: 3 4 5 8 c 10 14 21
+seed 181: subspaces(d+1) in Z(b) = 0, |Z\0| = 19 (density 0.297)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:1 3:1 6:2 9:2 a:1 c:2 10:2 11:2 12:1 14:2 18:2 20:1 24:1 28:1 30:2
+  q: 1 2 3 4 6 8 9 c 10 11 14
+seed 184: subspaces(d+1) in Z(b) = 0, |Z\0| = 16 (density 0.250)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:2 4:1 5:2 8:2 c:1 10:1 12:2 14:1 21:2 22:1 24:1 28:2
+  q: 4 5 a c 11 18 20 24
+seed 185: subspaces(d+1) in Z(b) = 0, |Z\0| = 12 (density 0.188)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:2 4:2 5:2 6:2 8:2 10:2 11:2 14:1 20:1 21:2 22:1 24:2 28:1 30:2
+  q: 1 2 3
+seed 186: subspaces(d+1) in Z(b) = 0, |Z\0| = 18 (density 0.281)
+  *** WIN: q exists; brute-force violations = 0
+  b: 2:1 3:1 4:1 6:1 8:1 9:2 a:2 c:2 11:1 12:2 14:2 18:1 20:2 21:2 22:2 28:2 30:2
+  q: 1 2 4 6 8 9 a c 10 12 14
+seed 188: subspaces(d+1) in Z(b) = 0, |Z\0| = 25 (density 0.391)
+  b: 1:2 2:1 3:2 4:2 5:1 6:2 a:1 10:1 12:2 21:1 22:1 24:1 28:2 30:2
+  INCONSISTENT: minimal odd circuit |S| = 15 (|S u 0| = 16), RM-dual check OK, linear dim span(S) = 6, affine dim = 6, span zeros 25/63
+  weights: w1:2 w2:3 w3:5 w4:4 w5:1
+  S: 8 b e 11 14 15 19 1b 1c 1d 1e 20 2d 30 3d
+seed 189: subspaces(d+1) in Z(b) = 0, |Z\0| = 22 (density 0.344)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:1 4:1 5:2 6:1 8:2 9:1 c:2 10:2 11:1 18:1 21:1 24:2 28:2 30:1
+  q: 2 8 a 10 12 20 22 28 30
+seed 193: subspaces(d+1) in Z(b) = 0, |Z\0| = 20 (density 0.312)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:1 3:2 5:1 8:1 9:2 a:1 11:2 18:1 20:1 21:2 24:1
+  q: 1 2 3 4 5 9 c 10 11 14 18 20 21
+seed 194: subspaces(d+1) in Z(b) = 0, |Z\0| = 22 (density 0.344)
+  b: 1:1 3:1 4:1 6:1 a:1 c:2 10:1 11:2 12:2 18:2 22:1 24:1
+  INCONSISTENT: minimal odd circuit |S| = 13 (|S u 0| = 14), RM-dual check OK, linear dim span(S) = 6, affine dim = 6, span zeros 22/63
+  weights: w1:2 w2:3 w3:5 w4:2 w5:1
+  S: 2 8 b 12 17 18 1c 23 25 28 2f 34 35
+seed 196: subspaces(d+1) in Z(b) = 0, |Z\0| = 19 (density 0.297)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:1 4:2 6:1 8:2 9:1 10:1 11:2 12:2 14:2 18:1 20:2 24:2 28:2 30:1
+  q: 3 5 8 9 10 18 20 28
+seed 197: subspaces(d+1) in Z(b) = 0, |Z\0| = 18 (density 0.281)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:1 3:1 5:1 8:1 9:2 a:1 10:1 14:1 20:1 28:1 30:2
+  q: 1 4 5 8 9 c
+seed 198: subspaces(d+1) in Z(b) = 0, |Z\0| = 23 (density 0.359)
+  b: 2:1 4:1 5:2 6:1 8:2 9:2 a:1 10:2 14:1 18:1 20:2 21:2 22:1 24:1 28:2 30:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 15/31
+  weights: w1:1 w2:4 w3:4 w4:1 w5:1
+  S: 2a 1 5 15 6 28 13 3b 39 16 12
+seed 199: subspaces(d+1) in Z(b) = 0, |Z\0| = 18 (density 0.281)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:1 4:1 8:2 a:1 c:2 10:1 11:2 14:1 18:1 20:2 21:2 22:1 24:1 28:1 30:1
+  q: 1 10 12 18 20 21
+seed 200: subspaces(d+1) in Z(b) = 0, |Z\0| = 15 (density 0.234)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:1 3:2 4:2 8:2 9:2 a:2 10:2 12:2 14:1 20:2 21:1 24:1 28:1
+  q: 1 2 3
+seed 201: subspaces(d+1) in Z(b) = 0, |Z\0| = 20 (density 0.312)
+  *** WIN: q exists; brute-force violations = 0
+  b: 2:1 3:1 4:1 8:2 9:2 a:2 10:2 12:2 14:1 20:1 24:2 28:2 30:2
+  q: 1 2 3 4 5 8 9 a c 11 12 14 18 20 21
+seed 202: subspaces(d+1) in Z(b) = 0, |Z\0| = 21 (density 0.328)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:2 3:2 4:2 9:2 a:1 c:2 10:1 12:1 14:1 21:2 24:2 30:1
+  q: 2 8 a c 10 20 24 28 30
+seed 203: subspaces(d+1) in Z(b) = 0, |Z\0| = 15 (density 0.234)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:1 3:1 5:2 6:2 8:2 a:2 11:2 20:1 28:2
+  q: 1 2 4 5 6 8 c 10 14
+seed 204: subspaces(d+1) in Z(b) = 0, |Z\0| = 17 (density 0.266)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:1 4:1 6:1 8:2 9:2 a:1 c:2 12:1 21:2 24:2 30:1
+  q: 3 6 8 a c 10 11 20 22
+seed 205: subspaces(d+1) in Z(b) = 0, |Z\0| = 17 (density 0.266)
+  *** WIN: q exists; brute-force violations = 0
+  b: 2:2 3:2 4:1 5:2 9:1 a:2 c:1 10:1 11:2 12:2 14:1 18:1 20:1 22:1 28:2
+  q: 1 4 5 8 c
+seed 206: subspaces(d+1) in Z(b) = 0, |Z\0| = 17 (density 0.266)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:2 3:1 4:1 6:1 8:2 a:1 10:2 12:2 14:1 20:2 21:1 24:1 30:1
+  q: 4 10 14
+seed 207: subspaces(d+1) in Z(b) = 0, |Z\0| = 19 (density 0.297)
+  *** WIN: q exists; brute-force violations = 0
+  b: 2:1 4:2 5:1 6:1 c:1 12:1 14:2 18:1 20:1 21:1 22:2 24:1
+  q: 1 2 3 4 5 8 9 a c 10 11 18 20 21 28
+seed 208: subspaces(d+1) in Z(b) = 0, |Z\0| = 20 (density 0.312)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:2 3:1 4:1 6:1 8:1 c:1 10:2 18:1 20:1 22:2 30:2
+  q: 5 8 10 18
+seed 209: subspaces(d+1) in Z(b) = 0, |Z\0| = 21 (density 0.328)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 3:1 4:2 5:2 8:1 a:2 10:2 11:2 12:1 14:1 18:2 20:2 21:1 22:2 24:2 28:2 30:2
+  q: 2 4 6 10 12
+seed 210: subspaces(d+1) in Z(b) = 0, |Z\0| = 22 (density 0.344)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:2 4:2 5:1 6:1 8:1 9:2 a:1 10:1 12:1 18:2 22:1 28:1
+  q: 2 3 4 5 6 11 20 22 30
+seed 212: subspaces(d+1) in Z(b) = 0, |Z\0| = 22 (density 0.344)
+  b: 1:1 2:2 3:1 5:2 8:2 c:2 10:1 11:2 12:2 14:1 18:1 22:1
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 15/31
+  weights: w1:1 w2:1 w3:4 w4:3 w5:1 w6:1
+  S: 9 13 16 17 1b 20 29 32 3a 3e 3f
+seed 213: subspaces(d+1) in Z(b) = 0, |Z\0| = 19 (density 0.297)
+  b: 3:1 4:2 a:2 10:1 12:2 14:1 18:1 20:1 22:1 24:1 28:1 30:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 11/31
+  weights: w1:2 w3:4 w4:3 w5:2
+  S: 1 2 7 1a 1e 23 27 38 39 3b 3e
+seed 214: subspaces(d+1) in Z(b) = 0, |Z\0| = 17 (density 0.266)
+  b: 3:2 4:2 6:1 8:2 a:1 c:1 10:2 11:2 12:2 14:1 21:1 22:2 24:1 30:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 11/31
+  weights: w1:3 w2:3 w3:3 w4:2
+  S: 1 2 6 a f 20 24 26 27 29 2c
+seed 217: subspaces(d+1) in Z(b) = 0, |Z\0| = 21 (density 0.328)
+  *** WIN: q exists; brute-force violations = 0
+  b: 4:2 5:2 6:1 8:1 9:2 c:1 10:1 12:1 14:1 18:1 20:2 21:2 22:1 28:2 30:2
+  q: 1 2 3 4 6 10 12
+seed 219: subspaces(d+1) in Z(b) = 0, |Z\0| = 18 (density 0.281)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:2 4:1 5:2 6:1 8:2 9:1 c:2 10:2 11:2 12:1 18:2 21:2 22:2 24:2 28:1 30:2
+  q: 3 4 8 a c 12 20 22 24 28
+seed 220: subspaces(d+1) in Z(b) = 0, |Z\0| = 19 (density 0.297)
+  b: 2:2 3:2 4:2 9:2 a:1 c:2 10:1 12:2 14:2 20:1 21:2 24:2 30:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 11/31
+  weights: w1:2 w2:3 w3:3 w4:2 w5:1
+  S: 1 8 a 19 1a 21 22 31 33 3a 3b
+seed 224: subspaces(d+1) in Z(b) = 0, |Z\0| = 18 (density 0.281)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:1 3:2 4:1 5:1 8:2 9:2 a:2 c:1 10:1 12:1 18:2 20:2 22:2 24:2
+  q: 1 3 4 5 12 20 24
+seed 229: subspaces(d+1) in Z(b) = 0, |Z\0| = 20 (density 0.312)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 3:1 4:1 9:1 a:1 c:2 12:1 14:2 18:2 20:1 21:1 22:1 28:1 30:2
+  q: 2 5 6 8 10 11 18 21 22
+seed 230: subspaces(d+1) in Z(b) = 0, |Z\0| = 23 (density 0.359)
+  b: 2:2 5:1 6:1 8:1 9:1 c:2 10:2 11:1 12:1 18:2 20:2 21:1 22:1 30:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 15/31
+  weights: w1:1 w2:4 w3:2 w4:3 w5:1
+  S: 1 a c 11 16 28 2f 33 35 38 39
+seed 234: subspaces(d+1) in Z(b) = 0, |Z\0| = 24 (density 0.375)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:2 5:1 6:1 8:1 a:2 c:1 10:2 14:1 21:2 24:1 28:2
+  q: 1 2 4 5 6 10 14 20 24
+seed 236: subspaces(d+1) in Z(b) = 0, |Z\0| = 19 (density 0.297)
+  *** WIN: q exists; brute-force violations = 0
+  b: 3:1 4:2 5:2 a:1 c:2 10:1 11:2 20:2 22:2 24:1
+  q: 1 2 6 8 9 a 10 11 21 28
+seed 237: subspaces(d+1) in Z(b) = 0, |Z\0| = 17 (density 0.266)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:2 5:1 6:1 8:2 11:1 14:1 18:1 20:1 28:1 30:1
+  q: 1 4 5 10 11 12 14 22
+seed 239: subspaces(d+1) in Z(b) = 0, |Z\0| = 16 (density 0.250)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 4:1 5:2 8:2 a:1 12:1 20:2 21:2 24:2 28:1
+  q: 1 2 3 4 5 6 10 12 18
+seed 241: subspaces(d+1) in Z(b) = 0, |Z\0| = 17 (density 0.266)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 3:2 4:2 5:2 6:1 8:1 9:1 c:1 12:2 14:1 18:1 20:2 24:1 28:2 30:2
+  q: 1 2 3 5 8 9 10 12 18
+seed 242: subspaces(d+1) in Z(b) = 0, |Z\0| = 18 (density 0.281)
+  *** WIN: q exists; brute-force violations = 0
+  b: 3:1 4:1 5:2 8:1 9:1 a:1 c:1 10:1 12:1 14:1 18:2 20:2 22:2 24:1 28:1 30:1
+  q: 1 2 4 5 6 a 12
+seed 243: subspaces(d+1) in Z(b) = 0, |Z\0| = 16 (density 0.250)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:1 3:2 4:2 6:2 8:2 a:2 10:2 11:2 12:1 14:2 20:1 28:2
+  q: 4 8 a 10 14
+seed 248: subspaces(d+1) in Z(b) = 0, |Z\0| = 24 (density 0.375)
+  *** WIN: q exists; brute-force violations = 0
+  b: 3:2 4:2 8:1 9:1 11:1 12:2 14:2 18:2 22:1 28:1
+  q: 1 2 4 5 6 10 14 20 21 22 30
+seed 249: subspaces(d+1) in Z(b) = 0, |Z\0| = 11 (density 0.172)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 4:1 5:2 6:1 8:2 9:2 a:2 c:1 11:1 12:2 18:1 20:2 22:2 24:1 28:2
+  q: 1 2 3 8 9 10 12 18
+seed 250: subspaces(d+1) in Z(b) = 0, |Z\0| = 19 (density 0.297)
+  *** WIN: q exists; brute-force violations = 0
+  b: 2:1 4:2 5:2 6:2 8:2 c:1 10:2 12:1 14:2 18:2 20:2 21:1 22:1 28:2 30:2
+  q: 1 3 5 8 10 11 18
+seed 251: subspaces(d+1) in Z(b) = 0, |Z\0| = 17 (density 0.266)
+  *** WIN: q exists; brute-force violations = 0
+  b: 2:1 3:2 4:1 5:1 9:2 c:2 10:1 11:2 12:2 20:2 22:1 24:2 28:2 30:2
+  q: 1 8 9 12
+seed 253: subspaces(d+1) in Z(b) = 0, |Z\0| = 13 (density 0.203)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:1 3:2 5:1 6:1 9:1 a:2 c:1 10:1 11:2 12:1 20:2 22:2 24:2 30:2
+  q: 1 2 4 5 6 8 9 a
+seed 255: subspaces(d+1) in Z(b) = 0, |Z\0| = 18 (density 0.281)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:1 3:1 6:1 8:1 9:2 a:1 c:1 10:1 11:2 12:2 14:2 18:2 20:1 21:2 22:2
+  q: 2 4 5 11 12
+seed 256: subspaces(d+1) in Z(b) = 0, |Z\0| = 19 (density 0.297)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 3:2 4:1 6:2 8:2 a:2 c:2 10:1 12:1 14:1 18:2 20:2 21:1 22:2 28:1 30:2
+  q: 1 2 10 11 12 20 21 22
+seed 257: subspaces(d+1) in Z(b) = 0, |Z\0| = 18 (density 0.281)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:2 3:1 8:1 9:1 c:2 10:1 12:1 14:2 22:2 24:1 28:2 30:2
+  q: 2 3 4 5 6 9 11 20 24
+seed 260: subspaces(d+1) in Z(b) = 0, |Z\0| = 22 (density 0.344)
+  b: 2:2 5:1 9:1 a:1 c:2 11:2 12:1 20:2 22:1 24:2 28:1 30:2
+  INCONSISTENT: minimal odd circuit |S| = 15 (|S u 0| = 16), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 15/31
+  weights: w1:4 w2:4 w3:4 w4:3
+  S: 1 4 7 8 a 10 12 14 15 16 17 18 19 1d 1e
+seed 261: subspaces(d+1) in Z(b) = 0, |Z\0| = 14 (density 0.219)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 5:2 6:1 8:2 a:2 11:1 12:2 20:1 21:1 22:1 28:2
+  q: 2 4 9 10 11 12 14 20
+seed 262: subspaces(d+1) in Z(b) = 0, |Z\0| = 23 (density 0.359)
+  b: 3:1 4:1 5:1 6:1 8:2 9:2 a:1 10:1 11:1 12:1 14:2 18:2 20:2 21:1 22:2 28:1 30:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 15/31
+  weights: w2:3 w3:3 w4:4 w5:1
+  S: a c d 16 1d 21 26 27 2b 36 3d
+seed 263: subspaces(d+1) in Z(b) = 0, |Z\0| = 21 (density 0.328)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:2 3:1 5:2 6:2 8:1 9:1 a:2 10:1 12:2 18:1 21:1 24:2 28:1 30:1
+  q: 1 3 4 5 6 9 c 18 20 21 22 24 28 30
+seed 264: subspaces(d+1) in Z(b) = 0, |Z\0| = 20 (density 0.312)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:1 3:1 4:1 5:1 6:1 8:2 9:2 a:2 10:2 11:2 12:2 14:1 18:1 20:1 21:1 30:1
+  q: 1 3 5 6 8 9 10 11 12 14 18 21 30
+seed 266: subspaces(d+1) in Z(b) = 0, |Z\0| = 22 (density 0.344)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:2 3:1 4:2 9:1 10:2 11:1 14:1 20:1 21:2 28:2 30:1
+  q: 1 2 3 4 8 9 14
+seed 267: subspaces(d+1) in Z(b) = 0, |Z\0| = 16 (density 0.250)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 3:1 5:2 6:1 8:1 c:1 10:2 11:2 12:1 20:2 21:2 22:2 24:2 28:2
+  q: 1 2 3 4 5 8 9
+seed 268: subspaces(d+1) in Z(b) = 0, |Z\0| = 23 (density 0.359)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 3:2 5:2 a:2 c:2 10:2 11:2 12:2 21:2 24:1 28:2
+  q: 1 2 3 4 6 8 9 c 10 11 20 22 28
+seed 269: subspaces(d+1) in Z(b) = 0, |Z\0| = 17 (density 0.266)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:1 4:1 5:1 6:2 8:1 a:2 c:1 10:1 11:1 14:1 18:2 21:2 22:1 24:1
+  q: 1 2 3 4 5 12 20 21
+seed 271: subspaces(d+1) in Z(b) = 0, |Z\0| = 26 (density 0.406)
+  b: 1:2 2:1 3:2 4:2 5:2 8:1 9:1 a:2 c:1 11:2 12:2 14:2 18:1 20:2 21:2 22:2 24:2 28:2 30:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 16/31
+  weights: w1:1 w3:4 w4:5 w5:1
+  S: b 10 13 17 1f 25 2e 32 35 36 3a
+seed 272: subspaces(d+1) in Z(b) = 0, |Z\0| = 23 (density 0.359)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 3:2 5:1 6:2 9:1 a:1 10:1 11:1 14:2 18:1 21:2 22:1 24:2 28:2 30:1
+  q: 1 2 3 4 5 6 8 9 c 10 11 14 20 21 24
+seed 274: subspaces(d+1) in Z(b) = 0, |Z\0| = 18 (density 0.281)
+  b: 1:1 3:1 4:2 5:1 6:2 8:1 9:1 a:2 c:1 14:1 18:1 20:1 21:1 22:1 24:1 28:1
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 15/31
+  weights: w1:1 w2:3 w3:3 w4:4
+  S: 9 b f 10 1d 21 28 2a 2e 31 3c
+seed 275: subspaces(d+1) in Z(b) = 0, |Z\0| = 19 (density 0.297)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:1 5:1 6:2 8:2 9:1 c:1 10:1 14:1 20:1 21:1 22:2 28:1 30:2
+  q: 2 4 5 6 9 18 21 22 24
+seed 277: subspaces(d+1) in Z(b) = 0, |Z\0| = 18 (density 0.281)
+  b: 1:2 3:1 5:2 6:2 8:1 c:2 10:1 11:1 14:2 18:2 21:1 22:2 24:2
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 13/31
+  weights: w1:3 w2:4 w3:2 w4:1 w5:1
+  S: 2 3 4 9 c 20 21 23 27 2a 2f
+seed 278: subspaces(d+1) in Z(b) = 0, |Z\0| = 19 (density 0.297)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 3:2 4:1 5:1 6:2 8:1 9:2 a:1 c:2 11:2 12:1 14:1 18:2 20:2 21:2 22:1
+  q: 1 2 3 4 6 8 9 a c 10 12 18
+seed 282: subspaces(d+1) in Z(b) = 0, |Z\0| = 20 (density 0.312)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:1 3:1 4:2 8:2 a:2 10:1 14:2 18:2 20:2 21:1 22:1 28:1 30:2
+  q: 1 2 3 4 5 6 8 9 a 10 11 12 20 21 22
+seed 283: subspaces(d+1) in Z(b) = 0, |Z\0| = 10 (density 0.156)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:2 3:1 6:1 8:2 9:2 11:1 12:2 14:2 18:2 20:1 21:2 22:1 28:1 30:2
+  q: 3 4 5 8 a 10
+seed 286: subspaces(d+1) in Z(b) = 0, |Z\0| = 24 (density 0.375)
+  b: 1:2 2:2 4:1 5:2 6:2 9:1 a:1 10:1 11:2 12:1 14:2 18:1 20:2 21:1 24:1 30:1
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 13/31
+  weights: w1:1 w2:1 w3:5 w4:2 w5:2
+  S: d 25 1a 29 3e 3b 33 8 3a 16 9
+seed 287: subspaces(d+1) in Z(b) = 0, |Z\0| = 21 (density 0.328)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 2:1 3:1 5:2 6:2 8:1 9:1 c:2 11:1 14:1 18:2 20:1
+  q: 1 2 3 4 5 6 8 9 c 10 18 21 22
+seed 288: subspaces(d+1) in Z(b) = 0, |Z\0| = 21 (density 0.328)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:1 3:2 4:2 5:1 6:2 8:1 9:1 a:2 11:2 14:2 20:2 21:1 28:2 30:2
+  q: 2 8 a 10 12 20 22
+seed 289: subspaces(d+1) in Z(b) = 0, |Z\0| = 18 (density 0.281)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:2 3:2 4:1 9:1 c:1 10:2 11:1 12:1 14:2 20:1 21:1 22:1 24:2 28:2 30:1
+  q: 2 4 6 8 a 10 12 14 18
+seed 290: subspaces(d+1) in Z(b) = 0, |Z\0| = 20 (density 0.312)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:1 4:2 5:2 6:1 8:2 10:2 11:1 14:1 18:2 21:2 22:2 28:2
+  q: 1 4 5 6 8 10 11 14 18 20
+seed 292: subspaces(d+1) in Z(b) = 0, |Z\0| = 20 (density 0.312)
+  b: 2:2 3:1 6:2 9:2 a:1 10:2 11:1 12:1 20:2 24:2 28:1
+  INCONSISTENT: minimal odd circuit |S| = 11 (|S u 0| = 12), RM-dual check OK, linear dim span(S) = 5, affine dim = 5, span zeros 11/31
+  weights: w1:1 w2:4 w3:2 w4:3 w5:1
+  S: 1 3 c 11 1f 27 28 2a 2b 34 3a
+seed 294: subspaces(d+1) in Z(b) = 0, |Z\0| = 16 (density 0.250)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:2 3:2 4:2 5:2 8:1 a:2 c:1 12:1 14:2 18:1 20:1 24:2 28:2
+  q: 1 2 3 4 5 10 11 12 14
+seed 295: subspaces(d+1) in Z(b) = 0, |Z\0| = 22 (density 0.344)
+  *** WIN: q exists; brute-force violations = 0
+  b: 1:2 2:1 3:2 4:2 9:1 10:1 11:1 18:1 20:1 21:2 24:2
+  q: 2 4 6 8 a
+seed 296: subspaces(d+1) in Z(b) = 0, |Z\0| = 19 (density 0.297)
+  *** WIN: q exists; brute-force violations = 0
+  b: 3:1 4:2 5:1 6:1 8:1 9:2 a:1 c:1 10:1 11:1 12:2 14:2 18:2 20:1 22:1 28:2 30:1
+  q: 1 2 3 8 9 c 10 11 12 14 18 20 21 30
+seed 297: subspaces(d+1) in Z(b) = 0, |Z\0| = 19 (density 0.297)
+  b: 2:2 3:2 4:2 5:1 6:2 8:1 9:2 a:2 12:1 18:1 20:1 21:1 22:2 24:1 28:2 30:2
+  INCONSISTENT: minimal odd circuit |S| = 13 (|S u 0| = 14), RM-dual check OK, linear dim span(S) = 6, affine dim = 6, span zeros 19/63
+  weights: w1:1 w2:4 w3:6 w4:1 w5:1
+  S: 1 6 7 b c d e 11 15 2b 2f 30 34
+SUMMARY N=6 d=2: 300 seeds, 183 subspace-free b, 149 wins

@@ -1,0 +1,5 @@
+seed 2: subspaces(d+1) in Z(b) = 0, |Z\0| = 131 (density 0.256)
+  b: 1:1 2:2 3:2 4:2 5:2 6:2 12:2 21:1 22:1 24:1 28:1 40:2 41:2 42:2 44:1 60:1 80:2 90:1 a0:1 100:1 102:1 110:1 120:1
+  INCONSISTENT: minimal odd circuit |S| = 17 (|S u 0| = 18), RM-dual check OK, linear dim span(S) = 8, affine dim = 8, span zeros 71/255
+  weights: w2:1 w3:4 w4:5 w5:2 w6:3 w7:2
+  S: eb ee 42 e 188 149 17e 1e8 34 12c 141 170 1ee 12f 18b 47 3a

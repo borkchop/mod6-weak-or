@@ -1,0 +1,4 @@
+seed 0: min zero-Gram disjoint triples = 59
+seed 1: min zero-Gram disjoint triples = 62
+seed 2: min zero-Gram disjoint triples = 57
+seed 3: min zero-Gram disjoint triples = 109

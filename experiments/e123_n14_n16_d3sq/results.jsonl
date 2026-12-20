@@ -1,0 +1,7 @@
+{"N": 12, "D": 3, "dimA": 11, "unique_points": 1368, "solutions": 1, "nodes": 12, "secs": 0.0, "witness_terms": 134}
+{"N": 13, "D": 3, "dimA": 0, "unique_points": 3, "solutions": -1, "nodes": 0, "secs": 0.0}
+{"N": 14, "D": 3, "dimA": 0, "unique_points": 3, "solutions": -1, "nodes": 0, "secs": 0.0}
+{"N": 15, "D": 3, "dimA": 0, "unique_points": 3, "solutions": -1, "nodes": 0, "secs": 0.0}
+{"N": 14, "D": 4, "dimA": 14, "unique_points": 11912, "solutions": 0, "nodes": 138, "secs": 0.0}
+{"N": 15, "D": 4, "dimA": 15, "unique_points": 23954, "solutions": 0, "nodes": 138, "secs": 0.0}
+{"N": 16, "D": 4, "dimA": 15, "unique_points": 47906, "solutions": 0, "nodes": 68, "secs": 0.0}

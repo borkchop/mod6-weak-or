@@ -1,0 +1,61 @@
+{"N": 13, "blocks": [1, 12], "orbits": 4, "found": false}
+{"N": 13, "blocks": [2, 11], "orbits": 5, "found": true, "witness": "out/orbitb_N13_2-11.npz"}
+{"N": 13, "blocks": [3, 10], "orbits": 5, "found": false}
+{"N": 13, "blocks": [4, 9], "orbits": 5, "found": false}
+{"N": 13, "blocks": [5, 8], "orbits": 5, "found": true, "witness": "out/orbitb_N13_5-8.npz"}
+{"N": 13, "blocks": [6, 7], "orbits": 5, "found": false}
+{"N": 13, "blocks": [1, 1, 11], "orbits": 7, "found": true, "witness": "out/orbitb_N13_1-1-11.npz"}
+{"N": 13, "blocks": [1, 2, 10], "orbits": 8, "found": true, "witness": "out/orbitb_N13_1-2-10.npz"}
+{"N": 13, "blocks": [1, 3, 9], "orbits": 8, "found": false}
+{"N": 13, "blocks": [1, 4, 8], "orbits": 8, "found": true, "witness": "out/orbitb_N13_1-4-8.npz"}
+{"N": 13, "blocks": [1, 5, 7], "orbits": 8, "found": true, "witness": "out/orbitb_N13_1-5-7.npz"}
+{"N": 13, "blocks": [1, 6, 6], "orbits": 8, "found": false}
+{"N": 13, "blocks": [2, 2, 9], "orbits": 9, "found": true, "witness": "out/orbitb_N13_2-2-9.npz"}
+{"N": 13, "blocks": [2, 3, 8], "orbits": 9, "found": true, "witness": "out/orbitb_N13_2-3-8.npz"}
+{"N": 13, "blocks": [2, 4, 7], "orbits": 9, "found": true, "witness": "out/orbitb_N13_2-4-7.npz"}
+{"N": 13, "blocks": [2, 5, 6], "orbits": 9, "found": true, "witness": "out/orbitb_N13_2-5-6.npz"}
+{"N": 13, "blocks": [3, 3, 7], "orbits": 9, "found": false}
+{"N": 13, "blocks": [3, 4, 6], "orbits": 9, "found": false}
+{"N": 13, "blocks": [3, 5, 5], "orbits": 9, "found": true, "witness": "out/orbitb_N13_3-5-5.npz"}
+{"N": 13, "blocks": [4, 4, 5], "orbits": 9, "found": true, "witness": "out/orbitb_N13_4-4-5.npz"}
+{"N": 12, "blocks": [1, 11], "orbits": 4, "found": true, "witness": "out/orbitb_N12_1-11.npz"}
+{"N": 12, "blocks": [2, 10], "orbits": 5, "found": true, "witness": "out/orbitb_N12_2-10.npz"}
+{"N": 12, "blocks": [3, 9], "orbits": 5, "found": false}
+{"N": 12, "blocks": [4, 8], "orbits": 5, "found": true, "witness": "out/orbitb_N12_4-8.npz"}
+{"N": 12, "blocks": [5, 7], "orbits": 5, "found": true, "witness": "out/orbitb_N12_5-7.npz"}
+{"N": 12, "blocks": [6, 6], "orbits": 5, "found": false}
+{"N": 12, "blocks": [1, 1, 10], "orbits": 7, "found": true, "witness": "out/orbitb_N12_1-1-10.npz"}
+{"N": 12, "blocks": [1, 2, 9], "orbits": 8, "found": true, "witness": "out/orbitb_N12_1-2-9.npz"}
+{"N": 12, "blocks": [1, 3, 8], "orbits": 8, "found": true, "witness": "out/orbitb_N12_1-3-8.npz"}
+{"N": 12, "blocks": [1, 4, 7], "orbits": 8, "found": true, "witness": "out/orbitb_N12_1-4-7.npz"}
+{"N": 12, "blocks": [1, 5, 6], "orbits": 8, "found": true, "witness": "out/orbitb_N12_1-5-6.npz"}
+{"N": 12, "blocks": [2, 2, 8], "orbits": 9, "found": true, "witness": "out/orbitb_N12_2-2-8.npz"}
+{"N": 12, "blocks": [2, 3, 7], "orbits": 9, "found": true, "witness": "out/orbitb_N12_2-3-7.npz"}
+{"N": 12, "blocks": [2, 4, 6], "orbits": 9, "found": true, "witness": "out/orbitb_N12_2-4-6.npz"}
+{"N": 12, "blocks": [2, 5, 5], "orbits": 9, "found": true, "witness": "out/orbitb_N12_2-5-5.npz"}
+{"N": 12, "blocks": [3, 3, 6], "orbits": 9, "found": false}
+{"N": 12, "blocks": [3, 4, 5], "orbits": 9, "found": true, "witness": "out/orbitb_N12_3-4-5.npz"}
+{"N": 12, "blocks": [4, 4, 4], "orbits": 9, "found": true, "witness": "out/orbitb_N12_4-4-4.npz"}
+{"N": 14, "blocks": [1, 13], "orbits": 4, "found": false}
+{"N": 14, "blocks": [2, 12], "orbits": 5, "found": false}
+{"N": 14, "blocks": [3, 11], "orbits": 5, "found": false}
+{"N": 14, "blocks": [4, 10], "orbits": 5, "found": false}
+{"N": 14, "blocks": [5, 9], "orbits": 5, "found": false}
+{"N": 14, "blocks": [6, 8], "orbits": 5, "found": false}
+{"N": 14, "blocks": [7, 7], "orbits": 5, "found": false}
+{"N": 14, "blocks": [1, 1, 12], "orbits": 7, "found": false}
+{"N": 14, "blocks": [1, 2, 11], "orbits": 8, "found": false}
+{"N": 14, "blocks": [1, 3, 10], "orbits": 8, "found": false}
+{"N": 14, "blocks": [1, 4, 9], "orbits": 8, "found": false}
+{"N": 14, "blocks": [1, 5, 8], "orbits": 8, "found": false}
+{"N": 14, "blocks": [1, 6, 7], "orbits": 8, "found": false}
+{"N": 14, "blocks": [2, 2, 10], "orbits": 9, "found": false}
+{"N": 14, "blocks": [2, 3, 9], "orbits": 9, "found": false}
+{"N": 14, "blocks": [2, 4, 8], "orbits": 9, "found": false}
+{"N": 14, "blocks": [2, 5, 7], "orbits": 9, "found": false}
+{"N": 14, "blocks": [2, 6, 6], "orbits": 9, "found": false}
+{"N": 14, "blocks": [3, 3, 8], "orbits": 9, "found": false}
+{"N": 14, "blocks": [3, 4, 7], "orbits": 9, "found": false}
+{"N": 14, "blocks": [3, 5, 6], "orbits": 9, "found": false}
+{"N": 14, "blocks": [4, 4, 6], "orbits": 9, "found": false}
+{"N": 14, "blocks": [4, 5, 5], "orbits": 9, "found": false}

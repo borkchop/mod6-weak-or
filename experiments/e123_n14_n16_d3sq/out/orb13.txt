@@ -1,0 +1,21 @@
+{"N": 13, "D": 4, "blocks": [13], "orbits": 5, "dim": 1, "found": false, "nodes": 0}
+{"N": 13, "D": 4, "blocks": [1, 12], "orbits": 9, "dim": 2, "found": false, "nodes": 0}
+{"N": 13, "D": 4, "blocks": [2, 11], "orbits": 12, "dim": 3, "found": true, "nodes": 9, "witness": "out/orbit01_N13_D4_2-11.npz"}
+{"N": 13, "D": 4, "blocks": [3, 10], "orbits": 14, "dim": 3, "found": false, "nodes": 0}
+{"N": 13, "D": 4, "blocks": [4, 9], "orbits": 15, "dim": 3, "found": false, "nodes": 0}
+{"N": 13, "D": 4, "blocks": [5, 8], "orbits": 15, "dim": 3, "found": true, "nodes": 4, "witness": "out/orbit01_N13_D4_5-8.npz"}
+{"N": 13, "D": 4, "blocks": [6, 7], "orbits": 15, "dim": 3, "found": false, "nodes": 0}
+{"N": 13, "D": 4, "blocks": [1, 1, 11], "orbits": 16, "dim": 4, "found": true, "nodes": 19, "witness": "out/orbit01_N13_D4_1-1-11.npz"}
+{"N": 13, "D": 4, "blocks": [1, 2, 10], "orbits": 21, "dim": 5, "found": true, "nodes": 33, "witness": "out/orbit01_N13_D4_1-2-10.npz"}
+{"N": 13, "D": 4, "blocks": [1, 3, 9], "orbits": 24, "dim": 5, "found": false, "nodes": 0}
+{"N": 13, "D": 4, "blocks": [1, 4, 8], "orbits": 25, "dim": 5, "found": true, "nodes": 16, "witness": "out/orbit01_N13_D4_1-4-8.npz"}
+{"N": 13, "D": 4, "blocks": [1, 5, 7], "orbits": 25, "dim": 5, "found": true, "nodes": 19, "witness": "out/orbit01_N13_D4_1-5-7.npz"}
+{"N": 13, "D": 4, "blocks": [1, 6, 6], "orbits": 25, "dim": 5, "found": false, "nodes": 0}
+{"N": 13, "D": 4, "blocks": [2, 2, 9], "orbits": 27, "dim": 6, "found": true, "nodes": 41, "witness": "out/orbit01_N13_D4_2-2-9.npz"}
+{"N": 13, "D": 4, "blocks": [2, 3, 8], "orbits": 30, "dim": 6, "found": true, "nodes": 41, "witness": "out/orbit01_N13_D4_2-3-8.npz"}
+{"N": 13, "D": 4, "blocks": [2, 4, 7], "orbits": 31, "dim": 6, "found": true, "nodes": 41, "witness": "out/orbit01_N13_D4_2-4-7.npz"}
+{"N": 13, "D": 4, "blocks": [2, 5, 6], "orbits": 31, "dim": 6, "found": true, "nodes": 41, "witness": "out/orbit01_N13_D4_2-5-6.npz"}
+{"N": 13, "D": 4, "blocks": [3, 3, 7], "orbits": 33, "dim": 6, "found": false, "nodes": 0}
+{"N": 13, "D": 4, "blocks": [3, 4, 6], "orbits": 34, "dim": 6, "found": false, "nodes": 0}
+{"N": 13, "D": 4, "blocks": [3, 5, 5], "orbits": 34, "dim": 6, "found": true, "nodes": 20, "witness": "out/orbit01_N13_D4_3-5-5.npz"}
+{"N": 13, "D": 4, "blocks": [4, 4, 5], "orbits": 35, "dim": 6, "found": true, "nodes": 7, "witness": "out/orbit01_N13_D4_4-4-5.npz"}

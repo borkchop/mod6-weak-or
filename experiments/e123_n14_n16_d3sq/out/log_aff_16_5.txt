@@ -1,0 +1,1 @@
+N=16 D=5 |Z|=16512 cols=6885 FEASIBLE dim(A_D)=135 3.4s

@@ -4,3 +4,4 @@ experiments/__pycache__/
 experiments/non_direct_sum/modm
 experiments/primal_probe/wd
 experiments/non_direct_sum/__pycache__/
+experiments/**/__pycache__/

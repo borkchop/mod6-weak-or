@@ -1,0 +1,39 @@
+== tri001 1:0 2:0 4:0 3:0 5:0 6:0 7:1
+N=28 b=0*e1+2*e2+1*e3 + 7 perturbation terms; |Zb\0|=82486496 density=0.3073; q-monomials=3682
+INCONSISTENT: no degree-3 q works for this b (rank 2076)
+== tri002 1:0 2:0 4:0 3:0 5:0 6:0 7:2
+N=28 b=0*e1+2*e2+1*e3 + 7 perturbation terms; |Zb\0|=80373237 density=0.2994; q-monomials=3682
+INCONSISTENT: no degree-3 q works for this b (rank 2077)
+== tri010 1:0 2:0 4:0 3:1 5:1 6:1 7:0
+N=28 b=0*e1+2*e2+1*e3 + 7 perturbation terms; |Zb\0|=87416277 density=0.3257; q-monomials=3682
+INCONSISTENT: no degree-3 q works for this b (rank 1311)
+== tri011 1:0 2:0 4:0 3:1 5:1 6:1 7:1
+N=28 b=0*e1+2*e2+1*e3 + 7 perturbation terms; |Zb\0|=89529536 density=0.3335; q-monomials=3682
+INCONSISTENT: no degree-3 q works for this b (rank 1311)
+== tri012 1:0 2:0 4:0 3:1 5:1 6:1 7:2
+N=28 b=0*e1+2*e2+1*e3 + 7 perturbation terms; |Zb\0|=87416277 density=0.3257; q-monomials=3682
+INCONSISTENT: no degree-3 q works for this b (rank 800)
+== tri020 1:0 2:0 4:0 3:2 5:2 6:2 7:0
+N=28 b=0*e1+2*e2+1*e3 + 7 perturbation terms; |Zb\0|=84874809 density=0.3162; q-monomials=3682
+INCONSISTENT: no degree-3 q works for this b (rank 871)
+== tri021 1:0 2:0 4:0 3:2 5:2 6:2 7:1
+N=28 b=0*e1+2*e2+1*e3 + 7 perturbation terms; |Zb\0|=86988068 density=0.3241; q-monomials=3682
+INCONSISTENT: no degree-3 q works for this b (rank 2151)
+== tri022 1:0 2:0 4:0 3:2 5:2 6:2 7:2
+N=28 b=0*e1+2*e2+1*e3 + 7 perturbation terms; |Zb\0|=84874809 density=0.3162; q-monomials=3682
+INCONSISTENT: no degree-3 q works for this b (rank 2152)
+== tri100 1:1 2:1 4:1 3:0 5:0 6:0 7:0
+N=28 b=0*e1+2*e2+1*e3 + 7 perturbation terms; |Zb\0|=89376381 density=0.3330; q-monomials=3682
+INCONSISTENT: no degree-3 q works for this b (rank 2223)
+== tri101 1:1 2:1 4:1 3:0 5:0 6:0 7:1
+N=28 b=0*e1+2*e2+1*e3 + 7 perturbation terms; |Zb\0|=91489640 density=0.3408; q-monomials=3682
+INCONSISTENT: no degree-3 q works for this b (rank 943)
+== tri102 1:1 2:1 4:1 3:0 5:0 6:0 7:2
+N=28 b=0*e1+2*e2+1*e3 + 7 perturbation terms; |Zb\0|=89376381 density=0.3330; q-monomials=3682
+INCONSISTENT: no degree-3 q works for this b (rank 1456)
+== tri110 1:1 2:1 4:1 3:1 5:1 6:1 7:0
+N=28 b=0*e1+2*e2+1*e3 + 7 perturbation terms; |Zb\0|=84874809 density=0.3162; q-monomials=3682
+INCONSISTENT: no degree-3 q works for this b (rank 2148)
+== tri111 1:1 2:1 4:1 3:1 5:1 6:1 7:1
+N=28 b=0*e1+2*e2+1*e3 + 7 perturbation terms; |Zb\0|=86988068 density=0.3241; q-monomials=3682
+INCONSISTENT: no degree-3 q works for this b (rank 3682)

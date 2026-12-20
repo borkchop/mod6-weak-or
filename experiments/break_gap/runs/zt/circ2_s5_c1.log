@@ -1,0 +1,4 @@
+N=28 b=0*e1+2*e2+1*e3 + 28 perturbation terms; |Zb\0|=90362313 density=0.3366; q-monomials=3682
+iter 1 rank 340 violations(q=0 on Zb) 51685237 added 256
+iter 2 rank 852 violations(q=0 on Zb) 44726702 added 512
+INCONSISTENT: no degree-3 q works for this b (rank 852)

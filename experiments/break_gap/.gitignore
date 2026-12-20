@@ -1,0 +1,15 @@
+# compiled binaries
+bdfs
+bfirst
+blocksearch
+circ
+circ_eval
+cegar3
+fixq_blocks
+quadquad
+signedgraph
+signedgraphA
+symdeg
+verify_sym
+__pycache__/
+runs/qfound_*

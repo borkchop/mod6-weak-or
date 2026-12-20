@@ -1,0 +1,18 @@
+== lin1 1:1
+N=28 b=0*e1+2*e2+1*e3 + 1 perturbation terms; |Zb\0|=88682380 density=0.3304; q-monomials=3682
+INCONSISTENT: no degree-3 q works for this b (rank 3682)
+== quad1 3:1
+N=28 b=0*e1+2*e2+1*e3 + 1 perturbation terms; |Zb\0|=84834176 density=0.3160; q-monomials=3682
+INCONSISTENT: no degree-3 q works for this b (rank 2077)
+== cub1 7:1
+N=28 b=0*e1+2*e2+1*e3 + 1 perturbation terms; |Zb\0|=82486496 density=0.3073; q-monomials=3682
+INCONSISTENT: no degree-3 q works for this b (rank 2076)
+== lin2 1:2
+N=28 b=0*e1+2*e2+1*e3 + 1 perturbation terms; |Zb\0|=85721965 density=0.3193; q-monomials=3682
+INCONSISTENT: no degree-3 q works for this b (rank 2426)
+== quad2 3:2
+N=28 b=0*e1+2*e2+1*e3 + 1 perturbation terms; |Zb\0|=81873761 density=0.3050; q-monomials=3682
+INCONSISTENT: no degree-3 q works for this b (rank 2102)
+== cub2 7:2
+N=28 b=0*e1+2*e2+1*e3 + 1 perturbation terms; |Zb\0|=80373237 density=0.2994; q-monomials=3682
+INCONSISTENT: no degree-3 q works for this b (rank 2077)

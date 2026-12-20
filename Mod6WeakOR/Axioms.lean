@@ -94,6 +94,8 @@ import Mod6WeakOR.VanishingEnlargement
 import Mod6WeakOR.ActiveShiftReduction
 import Mod6WeakOR.DerivativeCrossing
 import Mod6WeakOR.EnlargedSeparatorN28
+import Mod6WeakOR.QuadraticRestriction
+import Mod6WeakOR.QuadraticExtension
 import Mod6WeakOR.TraceCubicGate
 
 /-! Axiom check for the main theorems. Each should print exactly
@@ -1204,6 +1206,24 @@ rank-1 bound `N ≤ 8`. -/
 #print axioms Mod6Statements.DerivativeCrossing.positive_and_hard
 #print axioms Mod6Statements.DerivativeCrossing.forced_vanishing
 #print axioms Mod6Statements.DerivativeCrossing.perturbed_hard
+
+-- Hard shifts from quadratic restrictions and extensions
+#print axioms Mod6Statements.QuadraticRestriction.separator_iff
+#print axioms Mod6Statements.QuadraticRestriction.Cover.moments
+#print axioms Mod6Statements.QuadraticRestriction.Cover.lower
+#print axioms Mod6Statements.QuadraticRestriction.crossing
+#print axioms Mod6Statements.QuadraticRestriction.hyperplane
+#print axioms Mod6Statements.QuadraticRestriction.kernel_cover
+#print axioms Mod6Statements.QuadraticRestriction.tail_sizes
+#print axioms Mod6Statements.QuadraticRestriction.linear_pullback
+#print axioms Mod6Statements.QuadraticRestriction.two_forms
+#print axioms Mod6Statements.QuadraticRestriction.three_forms
+#print axioms Mod6Statements.QuadraticRestriction.Extension.coordinate
+#print axioms Mod6Statements.QuadraticRestriction.Extension.dense
+#print axioms Mod6Statements.QuadraticRestriction.Extension.cover28
+#print axioms Mod6Statements.QuadraticRestriction.hyperplane_agreement28
+#print axioms Mod6Statements.QuadraticRestriction.face_exact28
+#print axioms Mod6Statements.QuadraticRestriction.Cover.no_partner28
 
 -- Common separator for the enlarged zero sets at N = 28
 #print axioms Mod6Statements.EnlargedSeparatorN28.union_iff

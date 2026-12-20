@@ -2800,6 +2800,284 @@ lemma residualEdges_eq_oddTriplesThrough
           · exact mem_insert_of_mem (mem_erase.mpr ⟨hzv, hz⟩)
       exact this
 
+/-- Changed pairs are genuine pairs. -/
+lemma changedPairs_card {q : Poly (ZMod 2) (Fin 28) 3}
+    {e : Finset (Fin 28)} (he : e ∈ changedPairs q) : e.card = 2 :=
+  (mem_changedPairs.mp he).2
+
+lemma pairCount_eq_edgesIn (q : Poly (ZMod 2) (Fin 28) 3)
+    (V : Finset (Fin 28)) :
+    pairCount q V = (edgesIn (changedPairs q) V).card := by
+  rfl
+
+/-- If `D` vanishes on singletons and triples, every odd triple is a
+changed `q`-monomial, so `|G| + T ≤ flipCount`. -/
+lemma changedPairs_add_oddTriples_le_flipCount
+    {q : Poly (ZMod 2) (Fin 28) 3} {b : Poly (ZMod 3) (Fin 28) 3}
+    (hsmall : deltaVanishesOnSmall q) :
+    (changedPairs q).card + (oddTriples (changedPairs q)).card ≤
+      flipCount q b := by
+  have hdisj : Disjoint (changedPairs q) (oddTriples (changedPairs q)) := by
+    refine disjoint_left.mpr ?_
+    intro e heP heT
+    have h2 : e.card = 2 := changedPairs_card heP
+    have h3 : e.card = 3 :=
+      (mem_powersetCard.mp (mem_filter.mp heT).1).2
+    omega
+  have hsub : changedPairs q ∪ oddTriples (changedPairs q) ⊆ qFlips q := by
+    intro e he
+    rcases mem_union.mp he with he | he
+    · exact (mem_changedPairs.mp he).1
+    · have hcard : e.card = 3 :=
+        (mem_powersetCard.mp (mem_filter.mp he).1).2
+      have hodd : (edgesIn (changedPairs q) e).card % 2 = 1 :=
+        (mem_filter.mp he).2
+      have hcoeff : (deltaQ q).coeff e = 1 := by
+        rw [deltaQ_triple_coeff_eq_pair_sum hsmall hcard]
+        have hsum :
+            ∑ s ∈ e.powersetCard 2, (deltaQ q).coeff s =
+              ((e.powersetCard 2).filter fun s => s ∈ changedPairs q).card := by
+          have hrew :
+              ∑ s ∈ e.powersetCard 2, (deltaQ q).coeff s =
+                ∑ s ∈ e.powersetCard 2,
+                  (if s ∈ changedPairs q then (1 : ZMod 2) else 0) := by
+            refine sum_congr rfl ?_
+            intro s hs
+            exact pair_coeff_eq_ite_changed (mem_powersetCard.mp hs).2
+          rw [hrew, ← sum_filter, sum_const, nsmul_eq_mul, mul_one]
+        -- The sum is the edge count, which is odd, hence `1` in `ZMod 2`.
+        have hcast :
+            (((e.powersetCard 2).filter fun s => s ∈ changedPairs q).card : ZMod 2) =
+              1 := by
+          have hmod : ((e.powersetCard 2).filter fun s => s ∈ changedPairs q).card % 2 = 1 := by
+            simpa [edgesIn] using hodd
+          rw [natCast_mod_two, hmod]
+          rfl
+        rw [hsum]
+        exact hcast
+      have hmono : e ∈ monomials28 := mem_monomials28.mpr ⟨by omega, by omega⟩
+      exact (mem_qFlips_iff_delta hmono).mpr (by simp [hcoeff])
+  have hcard := card_le_card hsub
+  rw [card_union_of_disjoint hdisj] at hcard
+  exact hcard.trans (Nat.le_add_right _ _)
+
+/-- Summing edges over triples counts each residual edge `26` times. -/
+lemma sum_edgesIn_triples
+    {G : Finset (Finset (Fin 28))}
+    (hG : ∀ e ∈ G, e.card = 2) :
+    ∑ T ∈ (univ : Finset (Fin 28)).powersetCard 3, (edgesIn G T).card =
+      26 * G.card := by
+  have hswap :
+      ∑ T ∈ (univ : Finset (Fin 28)).powersetCard 3, (edgesIn G T).card =
+        ∑ e ∈ G, ∑ T ∈ (univ : Finset (Fin 28)).powersetCard 3,
+          if e ⊆ T then 1 else 0 := by
+    have hinner : ∀ T ∈ (univ : Finset (Fin 28)).powersetCard 3,
+        (edgesIn G T).card =
+          ∑ e ∈ G, if e ⊆ T then 1 else 0 := by
+      intro T _
+      unfold edgesIn
+      rw [card_eq_sum_ones, sum_filter]
+      -- Count pairs of `T` that lie in `G`.
+      have hsub : T.powersetCard 2 ∩ G = G.filter fun e => e ⊆ T := by
+        ext e
+        constructor
+        · intro he
+          have he' := mem_inter.mp he
+          exact mem_filter.mpr ⟨he'.2, (mem_powersetCard.mp he'.1).1⟩
+        · intro he
+          have he' := mem_filter.mp he
+          refine mem_inter.mpr ⟨mem_powersetCard.mpr ⟨he'.2, hG e he'.1⟩, he'.1⟩
+      -- `|T.powersetCard 2 ∩ G| = ∑_{e ∈ G} [e ⊆ T]`
+      rw [← card_filter]
+      -- `edgesIn` filters pairs of `T`; relate to filtering `G`.
+      have : (T.powersetCard 2).filter (fun e => e ∈ G) = G.filter fun e => e ⊆ T := by
+        ext e
+        constructor
+        · intro he
+          have he' := mem_filter.mp he
+          exact mem_filter.mpr ⟨he'.2, (mem_powersetCard.mp he'.1).1⟩
+        · intro he
+          have he' := mem_filter.mp he
+          exact mem_filter.mpr ⟨mem_powersetCard.mpr ⟨he'.2, hG e he'.1⟩, he'.1⟩
+      rw [this, card_eq_sum_ones, sum_filter]
+    rw [sum_congr rfl hinner, sum_comm]
+  rw [hswap]
+  have hcount : ∀ e ∈ G,
+      ∑ T ∈ (univ : Finset (Fin 28)).powersetCard 3,
+        (if e ⊆ T then 1 else 0) = 26 := by
+    intro e he
+    have hcard := hG e he
+    -- Triples containing `e` are `insert x e` for `x ∉ e`.
+    have himage :
+        ((univ : Finset (Fin 28)).powersetCard 3).filter (fun T => e ⊆ T) =
+          ((univ : Finset (Fin 28)) \ e).image fun x => insert x e := by
+      ext T
+      constructor
+      · intro hT
+        have hmem := mem_filter.mp hT
+        have hTcard : T.card = 3 := (mem_powersetCard.mp hmem.1).2
+        have heT : e ⊆ T := hmem.2
+        have hdiff : (T \ e).card = 1 := by
+          rw [card_sdiff_of_subset heT, hTcard, hcard]
+        obtain ⟨x, hx⟩ := card_eq_one.mp hdiff
+        have hxmem : x ∈ T \ e := by simp [hx]
+        refine mem_image.mpr ⟨x, mem_sdiff.mpr ⟨mem_univ _, (mem_sdiff.mp hxmem).2⟩, ?_⟩
+        apply eq_of_subset_of_card_le
+        · intro z hz
+          rcases mem_insert.mp hz with hz | hz
+          · rw [hz]; exact (mem_sdiff.mp hxmem).1
+          · exact heT hz
+        · rw [hTcard, card_insert_of_notMem (mem_sdiff.mp hxmem).2, hcard]
+      · intro hT
+        obtain ⟨x, hx, rfl⟩ := mem_image.mp hT
+        have hxe : x ∉ e := (mem_sdiff.mp hx).2
+        refine mem_filter.mpr ⟨mem_powersetCard.mpr ⟨subset_univ _, ?_⟩, subset_insert _ _⟩
+        rw [card_insert_of_notMem hxe, hcard]
+    rw [← sum_filter, sum_const, nsmul_eq_mul, mul_one, himage,
+      card_image_of_injOn]
+    · rw [card_sdiff_of_subset (subset_univ _), card_univ_fin28, hcard]
+      decide
+    · intro x hx y hy hxy
+      have hxy' : insert x e = insert y e := hxy
+      have hxe : x ∉ e := (mem_sdiff.mp hx).2
+      have : x ∈ insert y e := by
+        have : x ∈ insert x e := mem_insert_self _ _
+        rwa [hxy'] at this
+      rcases mem_insert.mp this with h | h
+      · exact h
+      · exact (hxe h).elim
+  rw [sum_congr rfl hcount, sum_const, nsmul_eq_mul]
+  simp [mul_comm]
+
+/-- A triple with two or three edges determines a unique pair of its edges. -/
+lemma card_heavy_triples_le_choose
+    {G : Finset (Finset (Fin 28))}
+    (hG : ∀ e ∈ G, e.card = 2) :
+    (((univ : Finset (Fin 28)).powersetCard 3).filter fun T =>
+        2 ≤ (edgesIn G T).card).card ≤ G.card.choose 2 := by
+  -- Inject heavy triples into unordered pairs of edges.
+  let heavy := ((univ : Finset (Fin 28)).powersetCard 3).filter fun T =>
+    2 ≤ (edgesIn G T).card
+  have hpick : ∀ T ∈ heavy, ∃ e1 ∈ edgesIn G T, ∃ e2 ∈ edgesIn G T, e1 ≠ e2 := by
+    intro T hT
+    have hcard : 2 ≤ (edgesIn G T).card := (mem_filter.mp hT).2
+    obtain ⟨e1, he1, e2, he2, hne⟩ := one_lt_card.mp (by omega : 1 < (edgesIn G T).card)
+    exact ⟨e1, he1, e2, he2, hne⟩
+  -- The two edges determine the triple as the union of their endpoints.
+  have hinj : ∀ T1 ∈ heavy, ∀ T2 ∈ heavy,
+      (∃ e1 e2, e1 ∈ edgesIn G T1 ∧ e2 ∈ edgesIn G T1 ∧ e1 ≠ e2 ∧
+        e1 ∈ edgesIn G T2 ∧ e2 ∈ edgesIn G T2) → T1 = T2 := by
+    intro T1 hT1 T2 hT2 ⟨e1, e2, he11, he12, hne, he21, he22⟩
+    have hsub1 : e1 ⊆ T1 := (mem_powersetCard.mp (mem_filter.mp he11).1).1
+    have hsub2 : e2 ⊆ T1 := (mem_powersetCard.mp (mem_filter.mp he12).1).1
+    have hsub1' : e1 ⊆ T2 := (mem_powersetCard.mp (mem_filter.mp he21).1).1
+    have hsub2' : e2 ⊆ T2 := (mem_powersetCard.mp (mem_filter.mp he22).1).1
+    have hcard1 : T1.card = 3 := (mem_powersetCard.mp (mem_filter.mp hT1).1).2
+    have hcard2 : T2.card = 3 := (mem_powersetCard.mp (mem_filter.mp hT2).1).2
+    have he1card : e1.card = 2 := hG e1 (mem_filter.mp he11).2
+    have he2card : e2.card = 2 := hG e2 (mem_filter.mp he12).2
+    have hunion : (e1 ∪ e2).card = 3 := by
+      have hle : (e1 ∪ e2).card ≤ 3 := by
+        have : e1 ∪ e2 ⊆ T1 := union_subset hsub1 hsub2
+        exact (card_le_card this).trans_eq hcard1
+      have hge : 3 ≤ (e1 ∪ e2).card := by
+        -- Two distinct pairs cannot have union of size ≤ 2.
+        by_contra hlt
+        have hle2 : (e1 ∪ e2).card ≤ 2 := by omega
+        have hU : e1 = e1 ∪ e2 :=
+          eq_of_subset_of_card_le subset_union_left (by omega)
+        have hsub : e2 ⊆ e1 := by
+          intro z hz
+          have hzU : z ∈ e1 ∪ e2 := mem_union_right _ hz
+          rwa [← hU] at hzU
+        have : e2 = e1 := eq_of_subset_of_card_le hsub (by omega)
+        exact hne this.symm
+      omega
+    have hU1 : e1 ∪ e2 = T1 :=
+      eq_of_subset_of_card_le (union_subset hsub1 hsub2) (by omega)
+    have hU2 : e1 ∪ e2 = T2 :=
+      eq_of_subset_of_card_le (union_subset hsub1' hsub2') (by omega)
+    exact hU1.symm.trans hU2
+  -- Bound by the number of pairs of edges.
+  have hpairs : (G.powersetCard 2).card = G.card.choose 2 := card_powersetCard _ _
+  -- Choose, for each heavy triple, one pair of its edges.
+  classical
+  let pick : (T : Finset (Fin 28)) → T ∈ heavy → Finset (Finset (Fin 28)) :=
+    fun T hT =>
+      let h := hpick T hT
+      {Classical.choose h, Classical.choose (Classical.choose_spec h).2}
+  have hpick_mem : ∀ T hT, pick T hT ∈ G.powersetCard 2 := by
+    intro T hT
+    have h := hpick T hT
+    let e1 := Classical.choose h
+    let he1 := (Classical.choose_spec h).1
+    let e2 := Classical.choose (Classical.choose_spec h).2
+    let he2 := (Classical.choose_spec (Classical.choose_spec h).2).1
+    let hne := (Classical.choose_spec (Classical.choose_spec h).2).2
+    refine mem_powersetCard.mpr ⟨?_, ?_⟩
+    · intro e he
+      simp only [pick, mem_insert, mem_singleton] at he
+      rcases he with rfl | rfl
+      · exact (mem_filter.mp he1).2
+      · exact (mem_filter.mp he2).2
+    · rw [card_pair]
+      exact hne
+  have hpick_inj : ∀ T1 h1 T2 h2, pick T1 h1 = pick T2 h2 → T1 = T2 := by
+    intro T1 h1 T2 h2 heq
+    have hp1 := hpick T1 h1
+    have hp2 := hpick T2 h2
+    let e1 := Classical.choose hp1
+    let e2 := Classical.choose (Classical.choose_spec hp1).2
+    have he1 : e1 ∈ pick T1 h1 := by simp [pick, e1]
+    have he2 : e2 ∈ pick T1 h1 := by simp [pick, e2]
+    have he1' : e1 ∈ pick T2 h2 := by rwa [← heq]
+    have he2' : e2 ∈ pick T2 h2 := by rwa [← heq]
+    -- Both chosen edges of `T1` are edges of `T2`.
+    have hedge : ∀ e ∈ pick T2 h2, e ∈ edgesIn G T2 := by
+      intro e he
+      have hp := hpick T2 h2
+      simp only [pick, mem_insert, mem_singleton] at he
+      rcases he with rfl | rfl
+      · exact (Classical.choose_spec hp).1
+      · exact (Classical.choose_spec (Classical.choose_spec hp).2).1
+    have hne : e1 ≠ e2 :=
+      (Classical.choose_spec (Classical.choose_spec hp1).2).2
+    exact hinj T1 h1 T2 h2 ⟨e1, e2,
+      (Classical.choose_spec hp1).1,
+      (Classical.choose_spec (Classical.choose_spec hp1).2).1,
+      hne, hedge e1 he1', hedge e2 he2'⟩
+  -- The image of heavy under `pick` injects into pairs of edges.
+  let f : {T // T ∈ heavy} → Finset (Finset (Fin 28)) := fun T => pick T.1 T.2
+  have hf : Function.Injective f := by
+    intro T1 T2 h
+    exact Subtype.ext (hpick_inj T1.1 T1.2 T2.1 T2.2 h)
+  have himage : (univ : Finset {T // T ∈ heavy}).image f ⊆ G.powersetCard 2 := by
+    intro P hP
+    obtain ⟨T, _, rfl⟩ := mem_image.mp hP
+    exact hpick_mem T.1 T.2
+  have hcard_heavy : heavy.card = (univ : Finset {T // T ∈ heavy}).card := by
+    simp
+  have := card_le_card himage
+  rw [card_image_of_injective _ hf, ← hcard_heavy, hpairs] at this
+  exact this
+
+lemma edgesIn_card_le_three
+    {G : Finset (Finset (Fin 28))} {T : Finset (Fin 28)}
+    (hT : T.card = 3) :
+    (edgesIn G T).card ≤ 3 := by
+  have : edgesIn G T ⊆ T.powersetCard 2 := filter_subset _ _
+  have hcard := card_le_card this
+  rw [card_powersetCard, hT] at hcard
+  exact hcard.trans (by decide)
+
+/-- Edge count equals odd parity plus twice the heavy indicator. -/
+lemma edgesIn_eq_parity_add_heavy
+    {G : Finset (Finset (Fin 28))} {T : Finset (Fin 28)}
+    (hT : T.card = 3) :
+    (edgesIn G T).card =
+      (edgesIn G T).card % 2 + 2 * (if 2 ≤ (edgesIn G T).card then 1 else 0) := by
+  have hle := edgesIn_card_le_three (G := G) hT
+  interval_cases h : (edgesIn G T).card <;> simp
+
 end Deg3LocalRigidity
 end Mod6Statements
-

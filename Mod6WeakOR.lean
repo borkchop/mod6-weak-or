@@ -87,4 +87,5 @@ import Mod6WeakOR.GluedFlatObstruction
 import Mod6WeakOR.QuadraticNormCap
 import Mod6WeakOR.LinearRankCap
 import Mod6WeakOR.Deg3LocalRigidity
+import Mod6WeakOR.SubcubeCovering
 import Mod6WeakOR.Axioms

@@ -13,3 +13,5 @@ symdeg
 verify_sym
 __pycache__/
 runs/qfound_*
+kerq
+kerq_big

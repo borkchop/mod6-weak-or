@@ -108,6 +108,13 @@ My symmetric-dual test (`symdual.py`) is strictly weaker: it only kills N ≥ 40
 * **Upper side.** Every structured family tried here caps out at `O(dq·db)`: symmetric, block, period-q with any `b`, circulant, and local perturbations of the optimum. The new F₂ obstruction (no punctured 4-dim, or generally (dq+1)-dim, linear subspace inside `Z(b)`) is the F₂ dual of the user's F₃ block-cube argument. Together they pin both zero sets.
 * **Lower side.** No progress. Turning the "dense `Z(b)` contains a (dq+1)-dim subspace" heuristic into a theorem needs a density–subspace (Ramsey/Szemerédi-type) bound. In F₂^N such bounds only handle constant dimension, while `dq ~ log N` is exactly the hard regime.
 
+## Follow-up: norm-form b
+
+See `norm_forms.md`.
+* Linear-inner norm forms `b = N_m(Hx)` cap at `N ≤ 5d`: 10, 15, 20 at d = 2, 3, 4, all attained.
+* The reason: `ker(H) ∩ {0,1}^N` is closed under disjoint union, so disjoint zero-sum column sets stack into block cubes.
+* Quadratic-inner `N₂(Q₁, Q₂)` at d = 4, N = 37 is killed by explicit 5-dim block cubes.
+
 ## Files
 `sym_max.py`, `symdeg.c`, `verify_sym.c`, `symdual.py`, `blocksearch.c`, `bfirst.c`, `gens.py`,
 `origdeg.py`, `bdfs.c`, `signedgraph(A).c`, `quadquad.c`, `fixq_blocks.c`, `circ.c`,

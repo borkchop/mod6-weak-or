@@ -1,0 +1,13 @@
+d=4 sizes=1+1+2+33 N=37 UNSAT iters=20 rows=316 wall=0.72s
+d=4 sizes=1+1+9+26 N=37 UNSAT iters=21 rows=405 wall=7.23s
+d=4 sizes=1+9+13+14 N=37 UNSAT iters=53 rows=1027 wall=61.11s
+d=4 sizes=1+4+16+16 N=37 UNSAT iters=39 rows=753 wall=75.52s
+d=4 sizes=4 4 4 25 TIMEOUT(600s)
+d=4 sizes=2 9 9 17 TIMEOUT(600s)
+d=4 sizes=4 9 12 12 TIMEOUT(600s)
+d=4 sizes=1+12+12+12 N=37 UNSAT iters=46 rows=895 wall=22.44s
+d=4 sizes=5 8 12 12 TIMEOUT(600s)
+d=4 sizes=9 9 9 10 TIMEOUT(600s)
+d=4 sizes=3 10 12 12 TIMEOUT(600s)
+d=4 sizes=6 9 11 11 TIMEOUT(600s)
+d=4 sizes=1+9+9+18 N=37 UNSAT iters=51 rows=992 wall=76.07s  (separate earlier run)

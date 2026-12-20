@@ -24,6 +24,8 @@ maximum and reduces the symmetric length at 63 from 641,235 for
 (0,3,1,1) to 637,581. The one-sided symmetry proof allows the other
 test to have arbitrarily many classes.
 
+See also the [71-to-81 extension and finite-geometry exclusions](lift81.md).
+
 ## How to reconstruct every matrix
 
 The two calibration matrices contain all singletons once. Partition the

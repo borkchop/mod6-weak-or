@@ -1,0 +1,15 @@
+four small full histograms and SAT controls passed
+71-site control length=14051397 rank=71 degrees=(7, 8) bad=0 SAT=UNSAT
+CRT identity, paired digits and order-three bounds passed
+71+10 seed+I10 length=14051407 degrees=(7, 8) bad=61724988690852809371886 SAT=(17, 5)
+71+10 switches=15 exhausted=32768 rounds=42 cuts=42
+71+10 split seed length=118210679 degrees=(7, 8) bad=89053542046175740823094 SAT=(24, 0) old failures=[24, 32, 48, 64]
+AG(4,3) split covered length=78617457 degrees=(7, 8) bad=100823021950027523358164 SAT=0x119539b3087b1f8c1fec5
+AG(4,3) split covered exhausted=262144 rounds=2 cuts=48 best audited bad=48866613962307986717308
+AG(4,3) quintic covered length=30701745 degrees=(7, 8) bad=100875366119362919841253 SAT=0x153745d89628033613f8b
+AG(4,3) quintic covered exhausted=262144 rounds=21 cuts=96 best audited bad=24985769700516269924725
+AG(4,3) split marked length=78617218 degrees=(7, 8) bad=90724970277458913281292 SAT=0x1d7ddeb800b829f7bfff3
+AG(4,3) split marked exhausted=262144 rounds=3 cuts=21 best audited bad=90724970277458913281292
+AG(4,3) quintic marked length=30701506 degrees=(7, 8) bad=82679541330605765398056 SAT=0x194fe7edea003051bc8ab
+AG(4,3) quintic marked exhausted=262144 rounds=2 cuts=11 best audited bad=82679541330605765398056
+Anchored bases=1078 full multisets=1442 nodes=3569 survivors=0

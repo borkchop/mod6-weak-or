@@ -247,6 +247,20 @@ A degree-`7` separator is forced to vanish only when the unrestricted
 derivative degree exceeds `2·7+1 = 15`. The weight-`2` value `14` meets the
 threshold `14` and stays below that stronger cut.
 
+### Proved — crossing the degree-15 derivative threshold
+
+At N = 28, `DerivativeCrossing.base_degree` proves K = 7 for e₁+e₂+e₃.
+Every shift of weight 7, 11, 17 or 21 has derivative origin degree at least
+16 and forces every degree-7 origin separator to vanish there.
+Matching numerical certificates give exactly 16 on these 45,316,440
+shifts and at most 15 on every other positive shift.
+For the rank-two perturbation obtained by adding x₀ times total parity,
+`DerivativeCrossing.perturbed_hard` gives degree at least N−1 for a shift
+of x₀ and one other bit. Both families exclude **every** degree-8
+derivative separator at positive shifts at N = 28. See the [exact tables
+and nonlinear gate](experiments/exact_derivatives/README.md) for scaling,
+the separate high-K example, and independent replay.
+
 ### Checked — coefficient-correlation combiner
 
 The combination `G_c = Σ_a c_a P(x) P(x+a) (1-x_{i(a)})` is an origin

@@ -92,6 +92,7 @@ import Mod6WeakOR.CoeffCorrelation
 import Mod6WeakOR.RecursiveGlue
 import Mod6WeakOR.VanishingEnlargement
 import Mod6WeakOR.ActiveShiftReduction
+import Mod6WeakOR.DerivativeCrossing
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -1193,3 +1194,11 @@ rank-1 bound `N ≤ 8`. -/
 #print axioms Mod6Statements.corrComb_degree_drop_separator_q
 #print axioms Mod6Statements.bpFlip_coeff_of_mem
 #print axioms Mod6Statements.separator_mod3_identity
+
+-- Exact derivative crossing at N = 28
+#print axioms Mod6Statements.DerivativeCrossing.base_degree
+#print axioms Mod6Statements.DerivativeCrossing.multiplier
+#print axioms Mod6Statements.DerivativeCrossing.separator_ge_sixteen
+#print axioms Mod6Statements.DerivativeCrossing.positive_and_hard
+#print axioms Mod6Statements.DerivativeCrossing.forced_vanishing
+#print axioms Mod6Statements.DerivativeCrossing.perturbed_hard

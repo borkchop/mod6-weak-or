@@ -1,0 +1,20 @@
+{
+  "verdict": "PARTIAL CASE SPLIT",
+  "N_star_2_lower_bound": 10,
+  "N10_witness_violations": 0,
+  "e2_origin_degree_N10": 4,
+  "e2_origin_degree_N11": 5,
+  "eulerian_representatives_N10": 1182004,
+  "orbit_sum": 35184372088832,
+  "q10_survivors": 4410,
+  "q10_survivors_with_separator": 4410,
+  "lift_splits": 99348480,
+  "lift_kept": 264284,
+  "q11_representatives": 39,
+  "q11_origin_degree": 5,
+  "q11_degree4_separators": 0,
+  "independent_sieve_representatives_matched": 180000,
+  "sampled_N10_kills_verified": 24,
+  "random_N11_forms_checked": 40,
+  "random_N11_forms_with_degree4_separator": 0
+}

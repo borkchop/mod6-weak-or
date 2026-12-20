@@ -236,3 +236,15 @@ See [`d4_n37/CORE_SCAN.md`](d4_n37/CORE_SCAN.md). This ports Codex's compiled sc
 * 27+10 hits the 300 s cap with 4 of 12 roots done. The open roots include the d = 3 BBR pair
   on the 27-site core, extended by 10 specials.
 * At d = 3, Codex's open 13+15 case is closed: UNSAT in 194 s with tie-break, 340 s without.
+
+## Follow-up: k = 0 lifts and the q = q₀ b-only problem
+
+See [`d4_n37/K0_AND_QFIXED.md`](d4_n37/K0_AND_QFIXED.md).
+
+* **27+10, k = 0 roots.** S₁₀ is UNSAT for both roots, and S₅×S₅ is UNSAT for root (3,5,1).
+  The cyclic and dihedral couplings and the unrestricted lift are undecided at 60 s. No lift
+  was found.
+* **q = q₀ b-only.** Structured AGL-type searches are inconclusive: mod-3 masters time out
+  even on a solvable calibration.
+* **Linear F₃ certificate.** It provably does not exist, because `Σ_{j≤8} (−1)^j e_j = [9 | |x|]`
+  vanishes on all 17 layers.

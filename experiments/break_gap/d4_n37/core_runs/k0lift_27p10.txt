@@ -1,0 +1,16 @@
+k0lift c=27 s=10 root=(3,1,5) k=0 group=S10 orbits=10 UNSAT iters=13 rows=460 wall=0.05s
+k0lift c=27 s=10 root=(3,1,5) k=0 group=S6xS4 TIMEOUT(60s)
+k0lift c=27 s=10 root=(3,1,5) k=0 group=C10 TIMEOUT(60s)
+k0lift c=27 s=10 root=(3,1,5) k=0 group=S5xS5 TIMEOUT(60s)
+k0lift c=27 s=10 root=(3,1,5) k=0 group=D10 TIMEOUT(60s)
+k0lift c=27 s=10 root=(3,5,1) k=0 group=S10 orbits=10 UNSAT iters=10 rows=361 wall=0.03s
+k0lift c=27 s=10 root=(3,5,1) k=0 group=S5xS5 orbits=30 UNSAT iters=31 rows=1052 wall=35.41s
+k0lift c=27 s=10 root=(3,1,5) k=0 group=C5x2 TIMEOUT(60s)
+k0lift c=27 s=10 root=(3,1,5) k=0 group=D5x2 TIMEOUT(60s)
+k0lift c=27 s=10 root=(3,1,5) k=0 group=trivial TIMEOUT(60s)
+k0lift c=27 s=10 root=(3,5,1) k=0 group=S6xS4 TIMEOUT(60s)
+k0lift c=27 s=10 root=(3,5,1) k=0 group=C10 TIMEOUT(60s)
+k0lift c=27 s=10 root=(3,5,1) k=0 group=D10 TIMEOUT(60s)
+k0lift c=27 s=10 root=(3,5,1) k=0 group=C5x2 TIMEOUT(60s)
+k0lift c=27 s=10 root=(3,5,1) k=0 group=D5x2 TIMEOUT(60s)
+k0lift c=27 s=10 root=(3,5,1) k=0 group=trivial TIMEOUT(60s)

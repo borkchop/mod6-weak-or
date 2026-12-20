@@ -1,0 +1,7 @@
+# attack 2 (q = q0 fixed, b-only, N = 37), all with hard external caps
+qfixed.py 36 --master cadical (CaDiCaL, AGL K=64, 340 initial rows): no first solve within 60 s / 120 s caps -> TIMEOUT
+qfixed.py 36 --drop37 --master cpsat --cap 120: qfixed h=36 K=64 TIMEOUT(cap 120.0s) rows=320 wall=120.0s   [b0 is a known solution here]
+qfixed_ls.py 36 --drop37 --m 5000 --cap 60: best_zeros=1496 / 5000
+qfixed_ls.py 36 --drop37 --m 5000 --cap 20 --from-b0 3: best_zeros=1436 / 5000
+pipeline check (drop37, 20000 samples): b0 zeros via compiled oracle 0, via orbit rows 0, via direct weight formula 0
+qfixed_dual.py: P = sum_j (-1)^j e_j (j<=8) = [9 | w]; P(0)=1; P = 0 on all 17 layers; b0 zero layers: [37]

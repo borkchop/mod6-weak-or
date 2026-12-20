@@ -17,6 +17,8 @@ def digit_tags(d):
 
 def digit_block(n, d):
     ut, vt = digit_tags(d)
+    # C(w, k) vanishes for all w <= n when k > n: drop coordinates that are identically zero
+    ut, vt = [t for t in ut if t <= n], [t for t in vt if t <= n]
     B = Block(n, ut, vt, images=[])
     imgs = {}
     for w in range(1, n + 1):

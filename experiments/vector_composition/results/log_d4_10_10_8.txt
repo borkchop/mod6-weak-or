@@ -1,0 +1,1 @@
+  master: 21 Q-monomials, 27 B-monomials, vars=54983, clauses=298550, build 0.3s

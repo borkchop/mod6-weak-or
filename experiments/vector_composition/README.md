@@ -11,7 +11,7 @@
   counts, 8 × 10 with one linear and some quadratic coordinates on each side
   (a ≤ 4, b ≥ 3, r = 4). Exact joint CEGAR runs there ended UNKNOWN.
 
-These are computations outside Lean. The base is `origin/main`, rebased to `177a406`.
+These are computations outside Lean. The base is `origin/main` at `d6153f6` (PR #33).
 
 **Labels.** "Unrestricted within VC" means that every gadget of the stated shape and every
 outer pair (Q, B) is covered, with no symmetry imposed. "Restricted" marks symmetric,
@@ -101,9 +101,12 @@ known block result.
 
 | profile | N | result |
 |---|---|---|
-| (8,8,6) | 22 | in progress at commit time (round 75 after 784 s); see `results/batch_nontight.txt` |
-| (10,10,6) | 26 | queued |
-| (10,10,8) | 28 | queued |
+| (8,8,6) | 22 | UNKNOWN: 75+ rounds (600 tuple clauses); one master solve overran the 900 s cap and the run was killed at 1,800 s |
+| (10,10,6) | 26 | UNKNOWN after 1,070 s (368 tuple clauses) |
+| (10,10,8) | 28 | running at push time |
+
+The free-gadget joint search is the bottleneck. Each tuple clause can be dodged by changing
+the gadget's image set, and each master solve must also find extremal inner gadgets.
 
 The d = 3 cases were not run, so none of the e₁+e₂+e₃ or e₂+e₃ families covered by
 `E123N28.lean` was retested.
@@ -145,6 +148,27 @@ r = 4, d = 7. That gives 2,446 Q-monomials and 16,254 B-monomials.
   outright. Z(v) = {0} alone is SAT in 8 s.
 
 No witness at N ≥ 78 is claimed.
+
+## 5. Positive-witness hunt (in progress)
+
+[`hunt.py`](hunt.py) is a CEGAR over the outer polynomials only, with the gadgets held
+fixed. The master is CryptoMiniSat with native XOR for Q(t), and no proof files are
+written. The oracle searches the image product space exhaustively when it has at most
+3 × 10⁶ tuples, and by SAT otherwise. Any SAT result is a genuine pair, whatever the
+gadget restriction. Calibration: with trimmed digit coordinates it reproduces (62), (63),
+(4,62) and (4,63) at d = 6, and (71) and (6,71) at d = 7. The (6,71) witness, found again
+in 1.3 s, passes `verify_orbit.py` (0 violations over 503 classes). A copy with one
+coefficient changed fails with 40 violations.
+
+* A random 6-site vector gadget (u = (linear, quadratic), v = (linear, quadratic)) next to
+  a 62-site digit core gives **UNSAT** at N = 68. This is gadget-restricted, and it is
+  worse than the symmetric (4,62) at N = 66 for d = 6.
+* **d = 7, N = 78 sweep.** A symmetric core plus 5–17 tiny blocks. Digit gadgets on
+  blocks of at most 2 sites are degree-≤ 2 vector gadgets: e₁, e₂ mod 2 and e₁ mod 3.
+  These runs are symmetry-restricted (block-symmetric). They cover profiles that the
+  exact 2- and 3-block maximum of 77 does not. The profiles are (62, 2⁸), (60, 3⁶),
+  (62, 4⁴), (54, 3⁸), (56, 2¹¹), (60, 6³) and (62, 1¹⁶). Status at push time: no
+  witness yet. See `results/hunt.jsonl` and `results/log_h78_*.txt`.
 
 ## Reproduce
 

@@ -1,0 +1,9 @@
+{"name": "hcal_6_71", "d": 7, "r": 7, "specs": ["digit:6", "digit:71"], "N": 77, "seed": 0, "result": "SAT", "rounds": 37, "tuples": 367, "seconds": 1.3, "label": "gadget-restricted (fixed gadgets); SAT is unconditional"}
+{"name": "hcal_7_62", "d": 7, "r": 7, "specs": ["digit:62", "g:6:12:12"], "N": 68, "seed": 0, "result": "UNSAT", "rounds": 7, "tuples": 112, "seconds": 0.0, "label": "gadget-restricted (fixed gadgets); SAT is unconditional"}
+{"name": "hcal2_6_71", "d": 7, "r": 7, "specs": ["digit:6", "digit:71"], "N": 77, "seed": 0, "result": "SAT", "rounds": 37, "tuples": 367, "seconds": 1.3, "label": "gadget-restricted (fixed gadgets); SAT is unconditional"}
+{"name": "hcal_trim", "d": 6, "r": 6, "specs": ["digit:62"], "N": 62, "seed": 0, "result": "SAT", "rounds": 2, "tuples": 14, "seconds": 0.0, "label": "gadget-restricted (fixed gadgets); SAT is unconditional"}
+{"name": "hcal_trim", "d": 6, "r": 6, "specs": ["digit:63"], "N": 63, "seed": 0, "result": "UNSAT", "rounds": 5, "tuples": 21, "seconds": 0.0, "label": "gadget-restricted (fixed gadgets); SAT is unconditional"}
+{"name": "hcal_trim", "d": 6, "r": 6, "specs": ["digit:4", "digit:62"], "N": 66, "seed": 0, "result": "SAT", "rounds": 20, "tuples": 215, "seconds": 0.1, "label": "gadget-restricted (fixed gadgets); SAT is unconditional"}
+{"name": "hcal_trim", "d": 6, "r": 6, "specs": ["digit:4", "digit:63"], "N": 67, "seed": 0, "result": "UNSAT", "rounds": 7, "tuples": 96, "seconds": 0.0, "label": "gadget-restricted (fixed gadgets); SAT is unconditional"}
+{"name": "hcal_trim", "d": 7, "r": 7, "specs": ["digit:71"], "N": 71, "seed": 0, "result": "SAT", "rounds": 2, "tuples": 8, "seconds": 0.0, "label": "gadget-restricted (fixed gadgets); SAT is unconditional"}
+{"name": "hcal_trim", "d": 7, "r": 7, "specs": ["digit:6", "digit:71"], "N": 77, "seed": 0, "result": "SAT", "rounds": 37, "tuples": 367, "seconds": 1.3, "label": "gadget-restricted (fixed gadgets); SAT is unconditional"}

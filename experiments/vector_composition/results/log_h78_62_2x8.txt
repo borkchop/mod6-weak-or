@@ -1,0 +1,2 @@
+  9679 Q-mon, 5999 B-mon, image space 413343
+    round 50: 800 tuples, 323s

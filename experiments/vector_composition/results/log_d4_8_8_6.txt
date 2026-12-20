@@ -1,0 +1,4 @@
+  master: 21 Q-monomials, 27 B-monomials, vars=13607, clauses=72110, build 0.1s
+    round 25: 200 tuple clauses, 5s
+    round 50: 400 tuple clauses, 60s
+    round 75: 600 tuple clauses, 784s

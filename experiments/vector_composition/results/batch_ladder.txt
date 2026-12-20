@@ -1,0 +1,1 @@
+{"tau1": false, "name": "d4_8_8_6_6", "d": 4, "r": 2, "blocks": ["8:22:22", "8:22:22", "6:22:22", "6:22:22"], "N": 28, "result": "UNKNOWN", "tuples": 912, "Qmon": 36, "Bmon": 44, "seconds": 958.7}

@@ -1,0 +1,6 @@
+  master: 36 Q-monomials, 44 B-monomials, vars=15124, clauses=79608, build 0.1s
+    round 25: 200 tuple clauses, 2s
+    round 50: 400 tuple clauses, 13s
+    round 75: 600 tuple clauses, 99s
+    round 100: 800 tuple clauses, 375s
+{"tau1": false, "name": "d4_8_8_6_6", "d": 4, "r": 2, "blocks": ["8:22:22", "8:22:22", "6:22:22", "6:22:22"], "N": 28, "result": "UNKNOWN", "tuples": 912, "Qmon": 36, "Bmon": 44, "seconds": 958.7}

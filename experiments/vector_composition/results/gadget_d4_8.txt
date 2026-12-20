@@ -1,0 +1,1 @@
+n=8 utags=[2, 2] vtags=[2, 2] ['tau1', 'vzero']: SAT (191.2s, check None)

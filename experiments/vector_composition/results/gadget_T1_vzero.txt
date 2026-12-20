@@ -1,0 +1,1 @@
+n=10 utags=[1, 2] vtags=[1, 2, 2] ['vzero']: SAT (8.3s, check None)

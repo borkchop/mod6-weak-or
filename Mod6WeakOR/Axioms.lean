@@ -54,6 +54,7 @@ import Mod6WeakOR.QuarticFifth
 import Mod6WeakOR.PinnedWitt
 import Mod6WeakOR.PolarRankTwoComplete
 import Mod6WeakOR.PolarPlane
+import Mod6WeakOR.E123N28
 import Mod6WeakOR.GluedCover
 import Mod6WeakOR.FourParity
 import Mod6WeakOR.PolarRankSix
@@ -86,6 +87,8 @@ import Mod6WeakOR.LinearRankCap
 import Mod6WeakOR.Deg3LocalRigidity
 import Mod6WeakOR.SubcubeCovering
 import Mod6WeakOR.TwoBlockRecords
+import Mod6WeakOR.RecursiveGlue
+import Mod6WeakOR.VanishingEnlargement
 import Mod6WeakOR.ActiveShiftReduction
 
 /-! Axiom check for the main theorems. Each should print exactly
@@ -1140,6 +1143,23 @@ rank-1 bound `N ≤ 8`. -/
 #print axioms Mod6Statements.Design.PolarPlane.rank_four_origin
 #print axioms Mod6Statements.Design.PolarPlane.certificate28
 #print axioms Mod6Statements.Design.PolarPlane.rank_four_weakOR
+#print axioms Mod6Statements.e1e2e3_separator_degree_ge_seven
+#print axioms Mod6Statements.e1e2e3_originDegree_ge_seven
+#print axioms Mod6Statements.e1e2e3_originDegree_gt_six
+#print axioms Mod6Statements.e1e2e3_certificate28
+
+-- Recursive F3 gluing and active-shift separator vanishing
+#print axioms Mod6Statements.OriginSeparator.Annihilates.add
+#print axioms Mod6Statements.OriginSeparator.Annihilates.smul
+#print axioms Mod6Statements.OriginSeparator.Certificate.combination
+#print axioms Mod6Statements.OriginSeparator.f2_even_card_not_f3_mass
+#print axioms Mod6Statements.OriginSeparator.bpEval_shiftSeparator_origin
+#print axioms Mod6Statements.OriginSeparator.shiftSeparator_origin_eq_zero_of_vanishing
+#print axioms Mod6Statements.OriginSeparator.shiftSeparator_not_f3Sep_of_vanishing
+#print axioms Mod6Statements.shift_separator_of_nonzero
+#print axioms Mod6Statements.hard_shift_vanishes
+#print axioms Mod6Statements.disjoint_vanishing_subcube_degree_ge
+#print axioms Mod6Statements.separator_degree_ge_of_forced_cube
 
 -- Exact active-shift reduction and the one-step derivative gap
 #print axioms Mod6Statements.originSep_of_f3Sep

@@ -59,6 +59,7 @@ import Mod6WeakOR.QuarticFifth
 import Mod6WeakOR.PinnedWitt
 import Mod6WeakOR.PolarRankTwoComplete
 import Mod6WeakOR.PolarPlane
+import Mod6WeakOR.E123N28
 import Mod6WeakOR.GluedCover
 import Mod6WeakOR.FourParity
 import Mod6WeakOR.PolarRankSix
@@ -91,5 +92,7 @@ import Mod6WeakOR.LinearRankCap
 import Mod6WeakOR.Deg3LocalRigidity
 import Mod6WeakOR.SubcubeCovering
 import Mod6WeakOR.TwoBlockRecords
+import Mod6WeakOR.RecursiveGlue
+import Mod6WeakOR.VanishingEnlargement
 import Mod6WeakOR.ActiveShiftReduction
 import Mod6WeakOR.Axioms

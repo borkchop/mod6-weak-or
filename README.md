@@ -233,6 +233,15 @@ quartic `e₁ + e₄` has origin degree at least `⌊M / 8⌋` for every `M`
 (`e1e4_origin_ge_eighth`), and a weak-OR pair with `e₁ + e₄` satisfies
 `M ≤ 16b + 7` (`e1e4_weakOR_eighth`).
 
+### Checked — recursive glued-flat measures
+
+`OriginSeparator.Certificate.combination` glues `F₃` dual measures with
+explicit coefficients, so overlapping supports cancel in `F₃`. The
+derivative separator requires `P(a) ≠ 0`. On `e₁+e₂+e₃` at `N = 27`,
+weight-1 shifts have polar rank `26` and derivative origin degree `9`,
+while weight-2 shifts have polar rank `2` and derivative origin degree
+`13`. See [RecursiveGlued.md](RecursiveGlued.md).
+
 ### Proved — symmetric quartic ratio
 
 `σ₁ + σ₄` has origin degree exactly `2` for every `M` with `7 ≤ M ≤ 14`

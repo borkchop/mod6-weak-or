@@ -66,12 +66,13 @@ with `P(a) ≠ 0` only forces `o(Z(Q_a)) ≤ 13`. A contradiction would need
 origin degree at least 14. The reducing weight-one shift has origin
 degree 9. The shifts of origin degree 13 are invisible to this separator.
 
-At `N = 28` the same family has no degree-three partner. The weight-two
-derivative has origin degree 14 exactly, and `14 > 2·6+1`. Any
-hypothetical degree-six origin separator of `e1+e2+e3` on 28 bits would
-therefore vanish on every weight-two shift. The remaining unrestricted
-problem is to decide whether a cheap separator of an arbitrary cubic can
-vanish on every shift whose derivative origin degree exceeds `2K+1`.
+At `N = 28` the same family already has origin degree at least 7 by
+`e1e2e3_originDegree_ge_seven`, so it has no degree-six origin separator.
+The weight-two derivative has origin degree 14 exactly, and `14 > 2·6+1`.
+The remaining unrestricted problem is to decide whether a cheap separator
+of an arbitrary cubic can vanish on every shift whose derivative origin
+degree exceeds `2K+1`. The overlapping vanishing criterion for
+`F₃` separators is `hard_shift_vanishes`.
 
 ## Sharp next step
 

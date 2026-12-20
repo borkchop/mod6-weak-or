@@ -1930,5 +1930,296 @@ lemma eval_deltaQ_even_eq_pair_parity
       rfl
     rw [hzero, add_zero, hpairs]
 
+/-! ### Cut toggling -/
+
+/-- Unordered pairs with one endpoint in `A` and one outside `A`. -/
+def cutPairs (A : Finset (Fin 28)) : Finset (Finset (Fin 28)) :=
+  ((univ : Finset (Fin 28)).powersetCard 2).filter fun e =>
+    (e ∩ A).card = 1
+
+/-- Toggle the cut of `A`: symmetric difference with the cut pairs. -/
+def toggleCut (G : Finset (Finset (Fin 28))) (A : Finset (Fin 28)) :
+    Finset (Finset (Fin 28)) :=
+  (G ∪ cutPairs A).filter fun e => ¬ (e ∈ G ∧ e ∈ cutPairs A)
+
+lemma mem_cutPairs {A e : Finset (Fin 28)} :
+    e ∈ cutPairs A ↔ e.card = 2 ∧ (e ∩ A).card = 1 := by
+  simp [cutPairs, mem_filter, mem_powersetCard, subset_univ]
+
+lemma cut_meets_triple_even {A T : Finset (Fin 28)} (hT : T.card = 3) :
+    ((T.powersetCard 2).filter fun e => e ∈ cutPairs A).card % 2 = 0 := by
+  -- A cut meets a triangle in 0 or 2 edges.
+  let tA := T ∩ A
+  have hcases : tA.card = 0 ∨ tA.card = 1 ∨ tA.card = 2 ∨ tA.card = 3 := by
+    have : tA.card ≤ 3 := (card_le_card inter_subset_left).trans_eq hT
+    omega
+  have hcount :
+      ((T.powersetCard 2).filter fun e => e ∈ cutPairs A).card =
+        tA.card * (T.card - tA.card) := by
+    -- Cut edges inside `T` are pairs with exactly one end in `T ∩ A`.
+    have himage :
+        (T.powersetCard 2).filter (fun e => e ∈ cutPairs A) =
+          (tA ×ˢ (T \ tA)).image fun p => ({p.1, p.2} : Finset (Fin 28)) := by
+      ext e
+      constructor
+      · intro he
+        have he' := mem_filter.mp he
+        have hecard : e.card = 2 := (mem_powersetCard.mp he'.1).2
+        have hesub : e ⊆ T := (mem_powersetCard.mp he'.1).1
+        have hcut : (e ∩ A).card = 1 := (mem_cutPairs.mp he'.2).2
+        obtain ⟨x, hx⟩ := card_eq_one.mp hcut
+        have hxmem : x ∈ e ∩ A := by simp [hx]
+        have hxE : x ∈ e := (mem_inter.mp hxmem).1
+        have hxA : x ∈ A := (mem_inter.mp hxmem).2
+        have hdiff : (e \ {x}).card = 1 := by
+          rw [card_sdiff_of_subset (by simp [hxE]), hecard]
+          simp
+        obtain ⟨y, hy⟩ := card_eq_one.mp hdiff
+        have hymem : y ∈ e \ {x} := by simp [hy]
+        have hyE : y ∈ e := (mem_sdiff.mp hymem).1
+        have hyx : y ≠ x := by
+          intro h
+          exact (mem_sdiff.mp hymem).2 (by simp [h])
+        have hyA : y ∉ A := by
+          intro hyA
+          have : y ∈ e ∩ A := mem_inter.mpr ⟨hyE, hyA⟩
+          have : y = x := by simpa [hx] using this
+          exact hyx this
+        have heq : e = {x, y} := by
+          apply eq_of_subset_of_card_le
+          · intro z hz
+            by_cases hzx : z = x
+            · simp [hzx]
+            · have : z ∈ e \ {x} := mem_sdiff.mpr ⟨hz, by simp [hzx]⟩
+              have : z = y := by simpa [hy] using this
+              simp [this]
+          · rw [hecard, card_pair hyx.symm]
+        refine mem_image.mpr ⟨(x, y), ?_, heq.symm⟩
+        refine mem_product.mpr ⟨?_, ?_⟩
+        · exact mem_inter.mpr ⟨hesub hxE, hxA⟩
+        · refine mem_sdiff.mpr ⟨hesub hyE, ?_⟩
+          intro hyTA
+          exact hyA (mem_inter.mp hyTA).2
+      · intro he
+        obtain ⟨⟨x, y⟩, hp, rfl⟩ := mem_image.mp he
+        have hx := (mem_product.mp hp).1
+        have hy := (mem_product.mp hp).2
+        have hxT : x ∈ T := (mem_inter.mp hx).1
+        have hxA : x ∈ A := (mem_inter.mp hx).2
+        have hyT : y ∈ T := (mem_sdiff.mp hy).1
+        have hyA : y ∉ A := fun h => (mem_sdiff.mp hy).2 (mem_inter.mpr ⟨hyT, h⟩)
+        have hxy : x ≠ y := fun h => hyA (h ▸ hxA)
+        refine mem_filter.mpr ⟨mem_powersetCard.mpr ⟨?_, card_pair hxy⟩, ?_⟩
+        · intro z hz
+          rcases mem_insert.mp hz with rfl | hz
+          · exact hxT
+          · rw [mem_singleton.mp hz]
+            exact hyT
+        · refine mem_cutPairs.mpr ⟨card_pair hxy, ?_⟩
+          have : ({x, y} ∩ A) = {x} := by
+            ext z
+            constructor
+            · intro hz
+              have hzA : z ∈ A := (mem_inter.mp hz).2
+              have : z = x ∨ z = y := by simpa using (mem_inter.mp hz).1
+              rcases this with rfl | rfl
+              · simp
+              · exact (hyA hzA).elim
+            · intro hz
+              have : z = x := mem_singleton.mp hz
+              subst this
+              exact mem_inter.mpr ⟨by simp, hxA⟩
+          simp [this]
+    rw [himage, card_image_of_injOn]
+    · rw [card_product, card_sdiff_of_subset inter_subset_left, hT]
+    · intro p hp q hq hpq
+      -- `{p.1,p.2} = {q.1,q.2}` with `p.1,q.1 ∈ tA` and `p.2,q.2 ∉ tA`.
+      have hp1 : p.1 ∈ tA := (mem_product.mp hp).1
+      have hq1 : q.1 ∈ tA := (mem_product.mp hq).1
+      have hp2 : p.2 ∉ tA := (mem_sdiff.mp (mem_product.mp hp).2).2
+      have hq2 : q.2 ∉ tA := (mem_sdiff.mp (mem_product.mp hq).2).2
+      have hpq' : ({p.1, p.2} : Finset (Fin 28)) = {q.1, q.2} := hpq
+      have h1 : p.1 ∈ ({q.1, q.2} : Finset (Fin 28)) := by
+        have hpMem : p.1 ∈ ({p.1, p.2} : Finset (Fin 28)) := by simp
+        rwa [hpq'] at hpMem
+      have h2 : p.2 ∈ ({q.1, q.2} : Finset (Fin 28)) := by
+        have hpMem : p.2 ∈ ({p.1, p.2} : Finset (Fin 28)) := by simp
+        rwa [hpq'] at hpMem
+      have hp1q : p.1 = q.1 := by
+        rcases mem_insert.mp h1 with h | h
+        · exact h
+        · have heq : p.1 = q.2 := mem_singleton.mp h
+          exact (hq2 (heq ▸ hp1)).elim
+      have hp2q : p.2 = q.2 := by
+        rcases mem_insert.mp h2 with h | h
+        · have heq : p.2 = q.1 := h
+          exact (hp2 (heq ▸ hq1)).elim
+        · exact mem_singleton.mp h
+      exact Prod.ext hp1q hp2q
+  rw [hcount]
+  rcases hcases with h | h | h | h <;> simp [h, hT]
+
+/-- Edges of `G` contained in `T`. -/
+def edgesIn (G : Finset (Finset (Fin 28))) (T : Finset (Fin 28)) :
+    Finset (Finset (Fin 28)) :=
+  (T.powersetCard 2).filter fun e => e ∈ G
+
+lemma toggleCut_subset_pairs {G : Finset (Finset (Fin 28))}
+    {A : Finset (Fin 28)}
+    (hG : ∀ e ∈ G, e.card = 2) :
+    ∀ e ∈ toggleCut G A, e.card = 2 := by
+  intro e he
+  have := (mem_filter.mp he).1
+  rcases mem_union.mp this with h | h
+  · exact hG e h
+  · exact (mem_cutPairs.mp h).1
+
+lemma edgesIn_toggle_card_mod_two
+    {G : Finset (Finset (Fin 28))} {A T : Finset (Fin 28)}
+    (hT : T.card = 3) :
+    (edgesIn (toggleCut G A) T).card % 2 = (edgesIn G T).card % 2 := by
+  -- Symmetric difference changes the edge count by the even cut contribution,
+  -- up to the usual inclusion of edges outside `G`.
+  let C := (T.powersetCard 2).filter fun e => e ∈ cutPairs A
+  have hC : C.card % 2 = 0 := cut_meets_triple_even hT
+  have hset :
+      edgesIn (toggleCut G A) T =
+        ((edgesIn G T) ∪ C).filter fun e => ¬ (e ∈ edgesIn G T ∧ e ∈ C) := by
+    ext e
+    constructor
+    · intro he
+      have heT : e ∈ T.powersetCard 2 := (mem_filter.mp he).1
+      have heTog : e ∈ toggleCut G A := (mem_filter.mp he).2
+      have hmem := mem_filter.mp heTog
+      refine mem_filter.mpr ⟨?_, ?_⟩
+      · rcases mem_union.mp hmem.1 with hG | hCmem
+        · exact mem_union.mpr (Or.inl (mem_filter.mpr ⟨heT, hG⟩))
+        · exact mem_union.mpr (Or.inr (mem_filter.mpr ⟨heT, hCmem⟩))
+      · intro hboth
+        apply hmem.2
+        exact ⟨(mem_filter.mp hboth.1).2, (mem_filter.mp hboth.2).2⟩
+    · intro he
+      have hmem := mem_filter.mp he
+      have heT : e ∈ T.powersetCard 2 := by
+        rcases mem_union.mp hmem.1 with h | h
+        · exact (mem_filter.mp h).1
+        · exact (mem_filter.mp h).1
+      refine mem_filter.mpr ⟨heT, ?_⟩
+      refine mem_filter.mpr ⟨?_, ?_⟩
+      · rcases mem_union.mp hmem.1 with h | h
+        · exact mem_union.mpr (Or.inl (mem_filter.mp h).2)
+        · exact mem_union.mpr (Or.inr (mem_filter.mp h).2)
+      · intro hboth
+        apply hmem.2
+        exact ⟨mem_filter.mpr ⟨heT, hboth.1⟩, mem_filter.mpr ⟨heT, hboth.2⟩⟩
+  -- `|X Δ Y| ≡ |X| + |Y| (mod 2)`.
+  have hmod :
+      (((edgesIn G T) ∪ C).filter fun e => ¬ (e ∈ edgesIn G T ∧ e ∈ C)).card % 2 =
+        ((edgesIn G T).card + C.card) % 2 := by
+    let X := edgesIn G T
+    have hdisj : Disjoint (X \ C) (C \ X) := disjoint_sdiff_sdiff
+    have hunion :
+        ((X ∪ C).filter fun e => ¬ (e ∈ X ∧ e ∈ C)) = (X \ C) ∪ (C \ X) := by
+      ext e
+      simp [mem_sdiff, mem_union]
+      tauto
+    rw [hunion, card_union_of_disjoint hdisj]
+    have hX : (X \ C).card = X.card - (X ∩ C).card := by
+      rw [card_sdiff, inter_comm]
+    -- Use the standard identity `|X \ C| + |C \ X| + 2|X ∩ C| = |X| + |C|`.
+    have hsum :
+        (X \ C).card + (C \ X).card + 2 * (X ∩ C).card = X.card + C.card := by
+      have h1 := card_sdiff_add_card_inter X C
+      have h2 := card_sdiff_add_card_inter C X
+      -- `|X \ C| + |X ∩ C| = |X|`, `|C \ X| + |C ∩ X| = |C|`.
+      rw [inter_comm C X] at h2
+      omega
+    have hmod2 :
+        ((X \ C).card + (C \ X).card) % 2 = (X.card + C.card) % 2 := by
+      rw [← hsum]
+      omega
+    exact hmod2
+  rw [hset, hmod, Nat.add_mod, hC]
+  simp
+
+/-- Odd triples of a pair graph. -/
+def oddTriples (G : Finset (Finset (Fin 28))) : Finset (Finset (Fin 28)) :=
+  ((univ : Finset (Fin 28)).powersetCard 3).filter fun T =>
+    (edgesIn G T).card % 2 = 1
+
+lemma toggleCut_preserves_oddTriples
+    (G : Finset (Finset (Fin 28))) (A : Finset (Fin 28)) :
+    oddTriples (toggleCut G A) = oddTriples G := by
+  ext T
+  simp only [oddTriples, mem_filter]
+  constructor
+  · intro h
+    exact ⟨h.1, by rw [← edgesIn_toggle_card_mod_two (G := G) (A := A)
+      (mem_powersetCard.mp h.1).2, h.2]⟩
+  · intro h
+    exact ⟨h.1, by rw [edgesIn_toggle_card_mod_two (G := G) (A := A)
+      (mem_powersetCard.mp h.1).2, h.2]⟩
+
+/-- Neighbours of `v` in the pair graph `G`. -/
+def graphNeighbors (G : Finset (Finset (Fin 28))) (v : Fin 28) :
+    Finset (Fin 28) :=
+  (univ : Finset (Fin 28)).filter fun u => u ≠ v ∧ ({u, v} : Finset (Fin 28)) ∈ G
+
+lemma card_univ_fin28 : (univ : Finset (Fin 28)).card = 28 := by
+  simp
+
+/-- Odd triples containing `v`. -/
+def oddTriplesThrough (G : Finset (Finset (Fin 28))) (v : Fin 28) :
+    Finset (Finset (Fin 28)) :=
+  (oddTriples G).filter fun T => v ∈ T
+
+lemma sum_oddTriplesThrough (G : Finset (Finset (Fin 28))) :
+    ∑ v : Fin 28, (oddTriplesThrough G v).card = 3 * (oddTriples G).card := by
+  have hswap :
+      ∑ v : Fin 28, (oddTriplesThrough G v).card =
+        ∑ T ∈ oddTriples G, ∑ v : Fin 28, if v ∈ T then 1 else 0 := by
+    simp only [oddTriplesThrough]
+    simp_rw [card_eq_sum_ones, sum_filter]
+    rw [sum_comm]
+  rw [hswap]
+  have hinner : ∀ T ∈ oddTriples G,
+      ∑ v : Fin 28, (if v ∈ T then 1 else 0) = 3 := by
+    intro T hT
+    have hcard : T.card = 3 :=
+      (mem_powersetCard.mp (mem_filter.mp hT).1).2
+    have hfilter : (univ : Finset (Fin 28)).filter (fun v => v ∈ T) = T := by
+      ext v
+      simp
+    rw [← sum_filter, hfilter, ← card_eq_sum_ones, hcard]
+  rw [sum_congr rfl hinner, sum_const, nsmul_eq_mul]
+  simp [mul_comm]
+
+lemma exists_vertex_few_odd_triples (G : Finset (Finset (Fin 28))) :
+    ∃ v : Fin 28, 28 * (oddTriplesThrough G v).card ≤ 3 * (oddTriples G).card := by
+  by_contra h
+  have h : ∀ v : Fin 28, 3 * (oddTriples G).card < 28 * (oddTriplesThrough G v).card := by
+    intro v
+    exact Nat.not_le.mp (fun hv => h ⟨v, hv⟩)
+  have hsum := sum_oddTriplesThrough G
+  have hlt :
+      ∑ v : Fin 28, 3 * (oddTriples G).card <
+        ∑ v : Fin 28, 28 * (oddTriplesThrough G v).card := by
+    refine sum_lt_sum ?_ ?_
+    · intro v _
+      exact le_of_lt (h v)
+    · exact ⟨0, mem_univ _, h 0⟩
+  have hleft : ∑ v : Fin 28, 3 * (oddTriples G).card =
+      28 * (3 * (oddTriples G).card) := by
+    simp [sum_const]
+  have hright : ∑ v : Fin 28, 28 * (oddTriplesThrough G v).card =
+      28 * ∑ v : Fin 28, (oddTriplesThrough G v).card := by
+    rw [mul_sum]
+  rw [hleft, hright, hsum] at hlt
+  omega
+
 end Deg3LocalRigidity
 end Mod6Statements
+
+
+
+

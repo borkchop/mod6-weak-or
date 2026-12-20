@@ -1,0 +1,19 @@
+{
+  "group": "S8_pairs",
+  "n": 28,
+  "M": 8,
+  "orbits": [
+    1,
+    2,
+    5
+  ],
+  "seed_profiles": 8,
+  "status": "UNSAT",
+  "require_nonsymmetric": false,
+  "iterations": 1,
+  "profiles": 178,
+  "vars": 9335,
+  "clauses": 33451,
+  "wall_s": 54.889,
+  "log": "/agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/logs/S8_pairs_n28.log"
+}

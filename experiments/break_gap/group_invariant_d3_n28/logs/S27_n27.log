@@ -1,0 +1,9 @@
+group=S27 n=27 orbits=[1, 1, 1] M=3 gens=2
+seed weight<=3: 3 distinct profiles
+enumerated subset_orbits=27 unique_profiles=27
+enumerated seed profiles added: 24
+  solve 0.003s sat=True
+iter=1 profiles=27 viol=0 sample=0 q=111 b=012
+checker reported 0 violations; independent: independent n=27 scanned=134217727 violations=0
+verified witness -> /agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/artifacts/WITNESS_S27_n27.json symmetric=True
+{"group": "S27", "n": 27, "M": 3, "orbits": [1, 1, 1], "seed_profiles": 3, "status": "SAT", "require_nonsymmetric": false, "symmetric": true, "independent": "independent n=27 scanned=134217727 violations=0", "iterations": 1, "profiles": 27, "vars": 163, "clauses": 682, "wall_s": 16.604, "log": "/agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/logs/S27_n27.log"}

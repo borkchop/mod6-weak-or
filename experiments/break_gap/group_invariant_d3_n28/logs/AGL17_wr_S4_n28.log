@@ -1,0 +1,7 @@
+group=AGL17_wr_S4 n=28 orbits=[1, 2, 4] M=7 gens=4
+seed weight<=3: 7 distinct profiles
+enumerated subset_orbits=714 unique_profiles=48
+forced q=0 or b=0 profiles added: 48
+UNSAT at iter=1 profiles=55 vars=1878 clauses=6664
+wrote unsat profile certificate /agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/proofs/AGL17_wr_S4_n28.unsat.json masks=55
+{"group": "AGL17_wr_S4", "n": 28, "M": 7, "orbits": [1, 2, 4], "seed_profiles": 7, "status": "UNSAT", "require_nonsymmetric": false, "iterations": 1, "profiles": 55, "vars": 1878, "clauses": 6664, "wall_s": 32.446, "log": "/agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/logs/AGL17_wr_S4_n28.log"}

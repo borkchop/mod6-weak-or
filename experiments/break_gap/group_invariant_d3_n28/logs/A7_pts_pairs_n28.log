@@ -1,0 +1,19 @@
+group=A7_pts_pairs n=28 orbits=[2, 5, 14] M=21 gens=2
+seed weight<=3: 21 distinct profiles
+enumerated subset_orbits=119775 unique_profiles=110
+forced q=0 or b=0 profiles added: 110
+iter=1 profiles=131 viol=42484765 sample=256 q=010001100000000000100 b=100110010120000022222
+  added 56 new profiles
+iter=2 profiles=187 viol=25916187 sample=256 q=011111101111101011111 b=102110011022222222222
+  added 58 new profiles
+iter=3 profiles=245 viol=42997713 sample=256 q=111111111110111111111 b=002110021020000022222
+  added 51 new profiles
+iter=4 profiles=296 viol=17467604 sample=256 q=111111111111111111111 b=101220001201111111111
+  added 28 new profiles
+iter=5 profiles=324 viol=1 sample=1 q=111111111111111111111 b=002222211111111111111
+  added 1 new profiles
+iter=6 profiles=325 viol=5981668 sample=256 q=110111100001111111111 b=102222200001111111111
+  added 51 new profiles
+UNSAT at iter=7 profiles=376 vars=47565 clauses=169624
+wrote unsat profile certificate /agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/proofs/A7_pts_pairs_n28.unsat.json masks=376
+{"group": "A7_pts_pairs", "n": 28, "M": 21, "orbits": [2, 5, 14], "seed_profiles": 21, "status": "UNSAT", "require_nonsymmetric": false, "iterations": 7, "profiles": 376, "vars": 47565, "clauses": 169624, "wall_s": 24.834, "log": "/agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/logs/A7_pts_pairs_n28.log"}

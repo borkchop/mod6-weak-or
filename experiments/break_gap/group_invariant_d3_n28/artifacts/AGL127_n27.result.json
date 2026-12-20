@@ -1,0 +1,39 @@
+{
+  "group": "AGL127",
+  "n": 27,
+  "M": 7,
+  "orbits": [
+    1,
+    1,
+    5
+  ],
+  "seed_profiles": 7,
+  "status": "SAT",
+  "require_nonsymmetric": false,
+  "q_orbit": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "b_orbit": [
+    0,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "symmetric": true,
+  "independent": "independent n=27 scanned=134217727 violations=0",
+  "iterations": 1,
+  "profiles": 296,
+  "vars": 13342,
+  "clauses": 47884,
+  "wall_s": 16.752,
+  "log": "/agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/logs/AGL127_n27.log"
+}

@@ -1,0 +1,6 @@
+group=F3cubed_translations_apex n=28 orbits=[2, 14, 130] M=146 gens=3
+seed weight<=3: 146 distinct profiles
+enumerated subset_orbits=9943039 unique_profiles=2735
+enumerated seed profiles added: 2646
+  solve timeout after 90.751s
+{"group": "F3cubed_translations_apex", "n": 28, "M": 146, "orbits": [2, 14, 130], "seed_profiles": 146, "status": "TIMEOUT", "require_nonsymmetric": false, "iterations": 1, "profiles": 2792, "vars": 320950, "clauses": 1367471, "wall_s": 147.055, "log": "/agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/logs/F3cubed_translations_apex_n28.log"}

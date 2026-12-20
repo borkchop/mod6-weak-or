@@ -1,0 +1,8 @@
+group=AGL127 n=27 orbits=[1, 1, 5] M=7 gens=4
+seed weight<=3: 7 distinct profiles
+enumerated subset_orbits=191847 unique_profiles=15919
+forced q=0 or b=0 profiles added: 289
+iter=1 profiles=296 viol=0 sample=0 q=1111111 b=0122222
+checker reported 0 violations; independent: independent n=27 scanned=134217727 violations=0
+verified witness -> /agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/artifacts/WITNESS_AGL127_n27.json symmetric=True
+{"group": "AGL127", "n": 27, "M": 7, "orbits": [1, 1, 5], "seed_profiles": 7, "status": "SAT", "require_nonsymmetric": false, "symmetric": true, "independent": "independent n=27 scanned=134217727 violations=0", "iterations": 1, "profiles": 296, "vars": 13342, "clauses": 47884, "wall_s": 16.752, "log": "/agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/logs/AGL127_n27.log"}

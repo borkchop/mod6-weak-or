@@ -1,0 +1,6 @@
+group=D14_x_C2 n=28 orbits=[1, 15, 65] M=81 gens=3
+seed weight<=3: 81 distinct profiles
+enumerated subset_orbits=4808706 unique_profiles=4221
+enumerated seed profiles added: 4146
+  solve timeout after 91.222s
+{"group": "D14_x_C2", "n": 28, "M": 81, "orbits": [1, 15, 65], "seed_profiles": 81, "status": "TIMEOUT", "require_nonsymmetric": false, "iterations": 1, "profiles": 4227, "vars": 508885, "clauses": 2192033, "wall_s": 139.382, "log": "/agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/logs/D14_x_C2_n28.log"}

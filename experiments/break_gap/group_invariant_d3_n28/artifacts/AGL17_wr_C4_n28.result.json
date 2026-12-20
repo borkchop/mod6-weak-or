@@ -1,0 +1,19 @@
+{
+  "group": "AGL17_wr_C4",
+  "n": 28,
+  "M": 10,
+  "orbits": [
+    1,
+    3,
+    6
+  ],
+  "seed_profiles": 10,
+  "status": "UNSAT",
+  "require_nonsymmetric": false,
+  "iterations": 1,
+  "profiles": 85,
+  "vars": 4284,
+  "clauses": 15263,
+  "wall_s": 21.99,
+  "log": "/agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/logs/AGL17_wr_C4_n28.log"
+}

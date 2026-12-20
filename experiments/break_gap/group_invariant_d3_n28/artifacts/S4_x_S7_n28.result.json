@@ -1,0 +1,19 @@
+{
+  "group": "S4_x_S7",
+  "n": 28,
+  "M": 10,
+  "orbits": [
+    1,
+    3,
+    6
+  ],
+  "seed_profiles": 10,
+  "status": "UNSAT",
+  "require_nonsymmetric": false,
+  "iterations": 1,
+  "profiles": 139,
+  "vars": 9036,
+  "clauses": 32345,
+  "wall_s": 30.754,
+  "log": "/agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/logs/S4_x_S7_n28.log"
+}

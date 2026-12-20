@@ -1,0 +1,19 @@
+{
+  "group": "GL32_fano",
+  "n": 28,
+  "M": 51,
+  "orbits": [
+    2,
+    8,
+    41
+  ],
+  "seed_profiles": 51,
+  "status": "TIMEOUT",
+  "require_nonsymmetric": false,
+  "iterations": 1,
+  "profiles": 2586,
+  "vars": 175677,
+  "clauses": 753498,
+  "wall_s": 109.379,
+  "log": "/agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/logs/GL32_fano_n28.log"
+}

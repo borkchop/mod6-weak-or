@@ -1,0 +1,478 @@
+{
+  "n27": [
+    {
+      "name": "S27",
+      "family": "validation",
+      "note": "full symmetric",
+      "n": 27,
+      "order": null,
+      "point_orbits": [
+        27
+      ],
+      "m1": 1,
+      "m2": 1,
+      "m3": 1,
+      "M": 3
+    },
+    {
+      "name": "AGL127",
+      "family": "validation",
+      "note": "AGL(1,27)",
+      "n": 27,
+      "order": 702,
+      "point_orbits": [
+        27
+      ],
+      "m1": 1,
+      "m2": 1,
+      "m3": 5,
+      "M": 7
+    },
+    {
+      "name": "AGL127_index2",
+      "family": "validation",
+      "note": "index-2 squares",
+      "n": 27,
+      "order": 351,
+      "point_orbits": [
+        27
+      ],
+      "m1": 1,
+      "m2": 1,
+      "m3": 9,
+      "M": 11
+    },
+    {
+      "name": "F3cubed_translations",
+      "family": "validation",
+      "note": "translations",
+      "n": 27,
+      "order": 27,
+      "point_orbits": [
+        27
+      ],
+      "m1": 1,
+      "m2": 13,
+      "m3": 117,
+      "M": 131
+    },
+    {
+      "name": "C27",
+      "family": "validation",
+      "note": "cyclic",
+      "n": 27,
+      "order": 27,
+      "point_orbits": [
+        27
+      ],
+      "m1": 1,
+      "m2": 13,
+      "m3": 109,
+      "M": 123
+    }
+  ],
+  "n26": [
+    {
+      "name": "S26",
+      "family": "validation",
+      "note": "full symmetric",
+      "n": 26,
+      "order": null,
+      "point_orbits": [
+        26
+      ],
+      "m1": 1,
+      "m2": 1,
+      "m3": 1,
+      "M": 3
+    },
+    {
+      "name": "C26",
+      "family": "validation",
+      "note": "cyclic",
+      "n": 26,
+      "order": 26,
+      "point_orbits": [
+        26
+      ],
+      "m1": 1,
+      "m2": 13,
+      "m3": 100,
+      "M": 114
+    },
+    {
+      "name": "C13_x_C2",
+      "family": "validation",
+      "note": "two 13-cycles with swap",
+      "n": 26,
+      "order": 26,
+      "point_orbits": [
+        26
+      ],
+      "m1": 1,
+      "m2": 13,
+      "m3": 100,
+      "M": 114
+    }
+  ],
+  "n28": [
+    {
+      "name": "S8_pairs",
+      "family": "projective",
+      "note": "S8 on unordered pairs of 8 points",
+      "n": 28,
+      "order": 40320,
+      "point_orbits": [
+        28
+      ],
+      "m1": 1,
+      "m2": 2,
+      "m3": 5,
+      "M": 8
+    },
+    {
+      "name": "PSL28_conj_pairs",
+      "family": "projective",
+      "note": "PSL(2,8) on 28 conjugate pairs in GF(64)",
+      "n": 28,
+      "order": 504,
+      "point_orbits": [
+        28
+      ],
+      "m1": 1,
+      "m2": 3,
+      "m3": 14,
+      "M": 18
+    },
+    {
+      "name": "PGL27_pairs",
+      "family": "projective",
+      "note": "PGL(2,7) on unordered pairs of P^1(F7)",
+      "n": 28,
+      "order": 336,
+      "point_orbits": [
+        28
+      ],
+      "m1": 1,
+      "m2": 4,
+      "m3": 19,
+      "M": 24
+    },
+    {
+      "name": "PSL27_pairs",
+      "family": "projective",
+      "note": "PSL(2,7) on unordered pairs of P^1(F7)",
+      "n": 28,
+      "order": 168,
+      "point_orbits": [
+        28
+      ],
+      "m1": 1,
+      "m2": 5,
+      "m3": 29,
+      "M": 35
+    },
+    {
+      "name": "S7_pts_pairs",
+      "family": "projective",
+      "note": "S7 on 7 points plus 21 pairs",
+      "n": 28,
+      "order": 5040,
+      "point_orbits": [
+        7,
+        21
+      ],
+      "m1": 2,
+      "m2": 5,
+      "m3": 14,
+      "M": 21
+    },
+    {
+      "name": "A7_pts_pairs",
+      "family": "projective",
+      "note": "A7 on 7 points plus 21 pairs",
+      "n": 28,
+      "order": 2520,
+      "point_orbits": [
+        7,
+        21
+      ],
+      "m1": 2,
+      "m2": 5,
+      "m3": 14,
+      "M": 21
+    },
+    {
+      "name": "GL32_fano",
+      "family": "projective",
+      "note": "GL(3,2) on Fano nonzero vectors plus pairs",
+      "n": 28,
+      "order": 168,
+      "point_orbits": [
+        7,
+        21
+      ],
+      "m1": 2,
+      "m2": 8,
+      "m3": 41,
+      "M": 51
+    },
+    {
+      "name": "SL33_affine_apex",
+      "family": "1+27",
+      "note": "F3^3 rtimes SL(3,3) plus apex",
+      "n": 28,
+      "order": 151632,
+      "point_orbits": [
+        27,
+        1
+      ],
+      "m1": 2,
+      "m2": 2,
+      "m3": 3,
+      "M": 7
+    },
+    {
+      "name": "AGL127_apex",
+      "family": "1+27",
+      "note": "AGL(1,27) plus apex",
+      "n": 28,
+      "order": 702,
+      "point_orbits": [
+        27,
+        1
+      ],
+      "m1": 2,
+      "m2": 2,
+      "m3": 6,
+      "M": 10
+    },
+    {
+      "name": "AGL127_index2_apex",
+      "family": "1+27",
+      "note": "F3^3 rtimes C13 plus apex",
+      "n": 28,
+      "order": 351,
+      "point_orbits": [
+        27,
+        1
+      ],
+      "m1": 2,
+      "m2": 2,
+      "m3": 10,
+      "M": 14
+    },
+    {
+      "name": "F3cubed_translations_apex",
+      "family": "1+27",
+      "note": "27 translations plus apex",
+      "n": 28,
+      "order": 27,
+      "point_orbits": [
+        27,
+        1
+      ],
+      "m1": 2,
+      "m2": 14,
+      "m3": 130,
+      "M": 146
+    },
+    {
+      "name": "S4_wr_S7_blocks",
+      "family": "4x7",
+      "note": "S7 wr S4: independent S7 on 4 blocks of 7",
+      "n": 28,
+      "order": null,
+      "point_orbits": [
+        28
+      ],
+      "m1": 1,
+      "m2": 2,
+      "m3": 3,
+      "M": 6
+    },
+    {
+      "name": "S4_x_AGL17",
+      "family": "4x7",
+      "note": "S4 x AGL(1,7) diagonal on 4x7",
+      "n": 28,
+      "order": 1008,
+      "point_orbits": [
+        28
+      ],
+      "m1": 1,
+      "m2": 3,
+      "m3": 10,
+      "M": 14
+    },
+    {
+      "name": "S4_x_S7",
+      "family": "4x7",
+      "note": "S4 x S7 diagonal on 4x7",
+      "n": 28,
+      "order": 120960,
+      "point_orbits": [
+        28
+      ],
+      "m1": 1,
+      "m2": 3,
+      "m3": 6,
+      "M": 10
+    },
+    {
+      "name": "S4_x_D7",
+      "family": "4x7",
+      "note": "S4 x D7 diagonal on 4x7",
+      "n": 28,
+      "order": 336,
+      "point_orbits": [
+        28
+      ],
+      "m1": 1,
+      "m2": 7,
+      "m3": 24,
+      "M": 32
+    },
+    {
+      "name": "S4_x_C7",
+      "family": "4x7",
+      "note": "S4 x C7 diagonal on 4x7",
+      "n": 28,
+      "order": 168,
+      "point_orbits": [
+        28
+      ],
+      "m1": 1,
+      "m2": 7,
+      "m3": 38,
+      "M": 46
+    },
+    {
+      "name": "AGL17_wr_C4",
+      "family": "4x7",
+      "note": "AGL(1,7) wr C4 on 4 blocks of 7",
+      "n": 28,
+      "order": null,
+      "point_orbits": [
+        28
+      ],
+      "m1": 1,
+      "m2": 3,
+      "m3": 6,
+      "M": 10
+    },
+    {
+      "name": "AGL17_wr_S4",
+      "family": "4x7",
+      "note": "AGL(1,7) wr S4 on 4 blocks of 7",
+      "n": 28,
+      "order": null,
+      "point_orbits": [
+        28
+      ],
+      "m1": 1,
+      "m2": 2,
+      "m3": 4,
+      "M": 7
+    },
+    {
+      "name": "C4_x_AGL17",
+      "family": "4x7",
+      "note": "C4 x AGL(1,7) diagonal on 4x7",
+      "n": 28,
+      "order": 168,
+      "point_orbits": [
+        28
+      ],
+      "m1": 1,
+      "m2": 5,
+      "m3": 23,
+      "M": 29
+    },
+    {
+      "name": "C4_x_D7",
+      "family": "4x7",
+      "note": "C4 x D7 diagonal on 4x7",
+      "n": 28,
+      "order": 56,
+      "point_orbits": [
+        28
+      ],
+      "m1": 1,
+      "m2": 11,
+      "m3": 65,
+      "M": 77
+    },
+    {
+      "name": "C4_x_C7",
+      "family": "4x7",
+      "note": "C4 x C7 diagonal on 4x7",
+      "n": 28,
+      "order": 28,
+      "point_orbits": [
+        28
+      ],
+      "m1": 1,
+      "m2": 14,
+      "m3": 117,
+      "M": 132
+    },
+    {
+      "name": "S7_x_S4_blocks",
+      "family": "7x4",
+      "note": "S7 x S4 diagonal on 7 blocks of 4",
+      "n": 28,
+      "order": 120960,
+      "point_orbits": [
+        28
+      ],
+      "m1": 1,
+      "m2": 3,
+      "m3": 6,
+      "M": 10
+    },
+    {
+      "name": "S7_wr_S4_blocks",
+      "family": "7x4",
+      "note": "S4 wr S7: independent S4 on 7 blocks of 4",
+      "n": 28,
+      "order": null,
+      "point_orbits": [
+        28
+      ],
+      "m1": 1,
+      "m2": 2,
+      "m3": 3,
+      "M": 6
+    },
+    {
+      "name": "D14_x_C2",
+      "family": "2x14",
+      "note": "D14 x C2 on 2x14",
+      "n": 28,
+      "order": 56,
+      "point_orbits": [
+        28
+      ],
+      "m1": 1,
+      "m2": 15,
+      "m3": 65,
+      "M": 81
+    },
+    {
+      "name": "S27_plus_fix",
+      "family": "symmetric",
+      "note": "S27 on 27 points, last fixed; calibration-like",
+      "n": 28,
+      "order": null,
+      "point_orbits": [
+        27,
+        1
+      ],
+      "m1": 2,
+      "m2": 2,
+      "m3": 2,
+      "M": 6
+    }
+  ]
+}

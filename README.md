@@ -271,6 +271,17 @@ measure supported on the union with zero moments through degree 7 has
 zero origin mass. See [the proof](Mod6WeakOR/EnlargedSeparatorN28.lean)
 and [exact orbit checks](experiments/enlarged_n28/README.md).
 
+### Proved — the degree-six gate for cubic extensions
+
+At 28 inputs, every cubic agreeing with e₁+e₂+e₃ on any binary linear
+hyperplane has unrestricted origin degree at least 7. On a coordinate
+hyperplane the result is exactly 7 for all 2^379 choices of the free
+coefficients. The proof puts a subspace inside Z(q) ∪ S₁₄ and constructs
+a pointed ternary dual there. It also excludes degree-six separators for
+several families with quadratic restrictions. See the
+[family bounds, scaling and independent checks](experiments/quadratic_extensions/README.md).
+The case of arbitrary cubics remains open.
+
 ### Checked — coefficient-correlation combiner
 
 The combination `G_c = Σ_a c_a P(x) P(x+a) (1-x_{i(a)})` is an origin

@@ -1,0 +1,7 @@
+1629: 5584 valid N=10 b;    5516  rmin=2      68  rmin=3 |    5496 mmin=2      88 mmin=3 
+c0ae9: 3600 valid N=10 b;    3600  rmin=2 |    3600 mmin=2 
+43c99: 1200 valid N=10 b;    1200  rmin=2 |    1200 mmin=2 
+c1355: 44 valid N=10 b;      44  rmin=2 |      36 mmin=2       8 mmin=3 
+A3_eps1: 600 valid N=10 b;     579  rmin=2      21  rmin=3 |     579 mmin=2      21 mmin=3 
+A3_eps2: 600 valid N=10 b;     574  rmin=2      26  rmin=3 |     574 mmin=2      26 mmin=3 
+B4_eps1_Qs1_s0001: 600 valid N=10 b;     597  rmin=2       3  rmin=3 |     597 mmin=2       3 mmin=3 

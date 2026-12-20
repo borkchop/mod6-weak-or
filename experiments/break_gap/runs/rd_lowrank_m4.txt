@@ -1,0 +1,56 @@
+# A3_eps1 seed=0
+m=4 Z=1009389c4ed86c36001 Nmax_found=10 (ABORTED: lower bound only) nodes=3844096 time=40.0s
+  valid multisets by N: 1:2 2:82 3:3190 4:73157 5:786137 6:1763407 7:884154 8:303252 9:26478 10:4236
+  witness columns (F3^m points, digits y_0..y_{m-1}): 1000 1000 1000 1000 1000 1000 1000 1000 0100 0100
+# A3_eps1 seed=1
+m=4 Z=1009389c4ed86c36001 Nmax_found=10 (ABORTED: lower bound only) nodes=3337216 time=40.0s
+  valid multisets by N: 1:1 2:3 3:174 4:7231 5:178940 6:1918181 7:1186133 8:45452 9:1098 10:2
+  witness columns (F3^m points, digits y_0..y_{m-1}): 1022 2121 2121 2121 2121 2121 2121 0011 2100 2100
+# A3_eps1 seed=2
+m=4 Z=1009389c4ed86c36001 Nmax_found=9 (ABORTED: lower bound only) nodes=3685376 time=40.0s
+  valid multisets by N: 1:1 2:4 3:242 4:9313 5:213206 6:2179946 7:1249092 8:32862 9:709
+  witness columns (F3^m points, digits y_0..y_{m-1}): 1210 1011 1011 1100 1100 1100 1100 1100 2211
+# A3_eps2 seed=0
+m=4 Z=1b0d81380201d81389c01 Nmax_found=10 (ABORTED: lower bound only) nodes=3682304 time=40.0s
+  valid multisets by N: 1:2 2:82 3:3189 4:73117 5:785287 6:1750906 7:820264 8:228483 9:18625 10:2348
+  witness columns (F3^m points, digits y_0..y_{m-1}): 1000 1000 1000 1000 1000 1000 1000 1000 0100 0100
+# A3_eps2 seed=1
+m=4 Z=1b0d81380201d81389c01 Nmax_found=10 (ABORTED: lower bound only) nodes=2253824 time=40.0s
+  valid multisets by N: 1:1 2:1 3:15 4:1057 5:38201 6:681813 7:1346179 8:176586 9:9943 10:27
+  witness columns (F3^m points, digits y_0..y_{m-1}): 1022 1022 1022 1022 1022 1022 1022 2120 2120 0211
+# A3_eps2 seed=2
+m=4 Z=1b0d81380201d81389c01 Nmax_found=10 (ABORTED: lower bound only) nodes=1978368 time=40.0s
+  valid multisets by N: 1:1 2:1 3:9 4:650 5:25123 6:493575 7:1219590 8:220379 9:17057 10:1982
+  witness columns (F3^m points, digits y_0..y_{m-1}): 1210 1210 1210 1210 1210 1210 1210 1210 1011 1102
+# B4_eps1_Qs0_s0000 seed=0
+m=4 Z=4e276c09c4ed86c36001 Nmax_found=10 (ABORTED: lower bound only) nodes=2868224 time=40.0s
+  valid multisets by N: 1:2 2:86 3:3368 4:71017 5:610115 6:1710924 7:380015 8:87194 9:4215 10:1287
+  witness columns (F3^m points, digits y_0..y_{m-1}): 1000 1000 1000 1000 1000 1000 1000 1000 0100 0100
+# B4_eps1_Qs0_s0111 seed=0
+m=4 Z=401b0d86d89c48db1389 Nmax_found=10 (ABORTED: lower bound only) nodes=4709376 time=40.0s
+  valid multisets by N: 1:2 2:90 3:3710 4:85829 5:948774 6:3029298 7:599531 8:39803 9:2293 10:45
+  witness columns (F3^m points, digits y_0..y_{m-1}): 1000 1000 1000 1000 1000 1000 1000 1000 0220 0202
+# B4_eps1_Qs1_s0001 seed=0
+m=4 Z=10093b61b000ec36001 Nmax_found=10 (ABORTED: lower bound only) nodes=5207040 time=40.0s
+  valid multisets by N: 1:2 2:82 3:3223 4:77449 5:967801 6:2947143 7:841700 8:287668 9:74848 10:7123
+  witness columns (F3^m points, digits y_0..y_{m-1}): 1000 1000 1000 1000 1000 1000 1000 1000 0100 0100
+# B4_eps1_Qs2_s0011 seed=0
+m=4 Z=1b0271389c01009380201 Nmax_found=10 (ABORTED: lower bound only) nodes=5028864 time=40.1s
+  valid multisets by N: 1:2 2:82 3:3223 4:77449 5:967798 6:2946533 7:816609 8:183341 9:29840 10:3986
+  witness columns (F3^m points, digits y_0..y_{m-1}): 1000 1000 1000 1000 1000 1000 1000 1000 0100 0100
+# B4_eps2_Qs0_s0000 seed=0
+m=4 Z=1009380201276c36001 Nmax_found=8 (ABORTED: lower bound only) nodes=6199296 time=40.0s
+  valid multisets by N: 1:1 2:9 3:640 4:23624 5:471279 6:3129657 7:1813799 8:760286
+  witness columns (F3^m points, digits y_0..y_{m-1}): 0000 1000 1000 1000 1000 1000 0100 0100
+# B4_eps2_Qs0_s0011 seed=0
+m=4 Z=1d86c09c01009380201 Nmax_found=8 (ABORTED: lower bound only) nodes=7890944 time=40.0s
+  valid multisets by N: 1:1 2:29 3:1851 4:57995 5:942143 6:4695655 7:1996496 8:196773
+  witness columns (F3^m points, digits y_0..y_{m-1}): 0000 1000 1000 1000 1000 1000 0100 0100
+# B4_eps2_Qs1_s0010 seed=0
+m=4 Z=1b02713b604e271380201 Nmax_found=10 (ABORTED: lower bound only) nodes=2336768 time=40.0s
+  valid multisets by N: 1:2 2:82 3:3148 4:68124 5:606359 6:1031066 7:494965 8:123485 9:7902 10:1634
+  witness columns (F3^m points, digits y_0..y_{m-1}): 1000 1000 1000 1000 1000 1000 1000 1000 0100 0100
+# B4_eps2_Qs2_s0001 seed=0
+m=4 Z=4e276c361b000ec36001 Nmax_found=10 (ABORTED: lower bound only) nodes=2457600 time=40.0s
+  valid multisets by N: 1:2 2:82 3:3147 4:68016 5:601620 6:970352 7:613623 8:182731 9:15425 10:2601
+  witness columns (F3^m points, digits y_0..y_{m-1}): 1000 1000 1000 1000 1000 1000 1000 1000 0100 0100

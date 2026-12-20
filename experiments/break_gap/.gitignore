@@ -17,3 +17,6 @@ kerq
 kerq_big
 coupled
 bcube
+rd_lowrank
+rd_highrank
+rd_qfirst

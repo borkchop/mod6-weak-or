@@ -1,0 +1,4 @@
+N=11 rB=11 rmin=7 mmin=8 |Z|=688 erank=67/67 kappa=0 cons=0 bias=0.0329 3^-r/2=0.0214 U3=0.2435 need<0.1672
+N=11 rB=9 rmin=7 mmin=7 |Z|=701 erank=67/67 kappa=0 cons=0 bias=0.0165 3^-r/2=0.0214 U3=0.2418 need<0.1704
+N=11 rB=11 rmin=7 mmin=8 |Z|=684 erank=67/67 kappa=0 cons=0 bias=0.0058 3^-r/2=0.0214 U3=0.2402 need<0.1663
+N=11 rB=10 rmin=7 mmin=8 |Z|=669 erank=67/67 kappa=0 cons=0 bias=0.0093 3^-r/2=0.0214 U3=0.2414 need<0.1626

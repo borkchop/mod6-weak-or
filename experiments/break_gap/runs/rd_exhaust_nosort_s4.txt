@@ -1,0 +1,7 @@
+N=7: 300 parents, 656100 extensions, 16611 valid; rmin of 3000 kept: r3:77 r4:2149 r5:774 | mmin: m3:1 m4:624 m5:2344 m6:31
+   max-rmin b: c=1112000 m=012110011100111210221 (rmin 4)
+N=8: 300 parents, 1968300 extensions, 68 valid; rmin of 68 kept: r4:12 r5:52 r6:4 | mmin: m4:6 m5:26 m6:36
+   max-rmin b: c=01121111 m=1120010222122121010011121101 (rmin 5)
+N=9: 68 parents, 1338444 extensions, 6 valid; rmin of 6 kept: r5:2 r6:4 | mmin: m6:2 m7:4
+   max-rmin b: c=222221222 m=012212110001100002100101101000001000 (rmin 6)
+N=10: 6 parents, 354294 extensions, 0 valid; rmin of 0 kept: | mmin:

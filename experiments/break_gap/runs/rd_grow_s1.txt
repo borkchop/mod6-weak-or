@@ -1,0 +1,7 @@
+N=6: tried 20000 extensions, 11716 valid; rmin histogram of 200 sampled valid: r2:1 r3:85 r4:114  | mmin: m3:9 m4:157 m5:34
+   top b: c=210202 m=002220211212100 (rmin 4)
+N=7: tried 20000 extensions, 391 valid; rmin histogram of 200 sampled valid: r4:146 r5:54  | mmin: m4:37 m5:162 m6:1
+   top b: c=0212201 m=110222000011202202121 (rmin 5)
+N=8: tried 20000 extensions, 1 valid; rmin histogram of 1 sampled valid: r6:1  | mmin: m6:1
+   top b: c=22111111 m=1202120220200010000002202000 (rmin 6)
+N=9: tried 200 extensions, 0 valid; rmin histogram of 0 sampled valid:  | mmin:

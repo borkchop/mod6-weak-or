@@ -126,3 +126,9 @@ Subspace-free quadratic b are common at N ≤ 7 and reachable by annealing at N 
 (N = 8: 0/60).  Certified minimum odd circuits: weight 12 = two 3-flats sharing a line (dominant; all 60 at N = 8),
 14 = two 3-flats sharing a point, 16 = Δ of three 3-flats, and one weight-20 RM(4,7)\RM(3,7) codeword that is a Δ of
 four but not three 3-flats.  Block-cube relaxation at N = 11 undecided (annealing best 3 triples; CEGAR stopped).
+
+## Follow-up: rank dichotomy at d = 2 — see `rank_dichotomy_d2.md`
+Every b that is a function of ≤ 3 F₃-linear forms (all b with Boolean rank r_min ≤ 2) has N ≤ 10, exhaustively; m = 4 reaches 10,
+no 11 found (time-limited).  High rank does not kill at small N: valid b with r_min = 7 exist at N = 9, but every valid b found at
+N = 10 has m_min ≤ 3.  The Gowers-U³ second-moment kill cannot fire below N = 13 for any b and fires for random b only at N = 16,
+so the analytic high-rank half does not meet the low-rank cap; at degree d the U^{d+1} route needs N ≳ d·2^{d+1} (≈ 40 at d = 3).

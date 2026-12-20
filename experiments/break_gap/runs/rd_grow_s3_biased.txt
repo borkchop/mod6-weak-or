@@ -1,0 +1,3 @@
+N=7: tried 90000 extensions, 1724 valid; rmin histogram of 120 sampled valid: r3:3 r4:88 r5:29  | mmin: m4:21 m5:99
+   top b: c=2100120 m=101000110210102021110 (rmin 5)
+N=8: tried 90000 extensions, 0 valid; rmin histogram of 0 sampled valid:  | mmin:

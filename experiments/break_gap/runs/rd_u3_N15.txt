@@ -1,0 +1,1 @@
+N=15 rB=-1 rmin=-1 mmin=-1 |Z|=10864 erank=121/121 kappa=0 cons=0 bias=0.0026 3^-r/2=1.7321 U3=0.1718 need<0.1657

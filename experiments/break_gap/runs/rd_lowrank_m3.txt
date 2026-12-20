@@ -1,0 +1,24 @@
+# class 3 1629 3 3 6
+m=3 Z=1629 Nmax_found=10 (exhaustive) nodes=2728354 time=21.5s
+  valid multisets by N: 1:27 2:378 3:3646 4:26943 5:156279 6:655782 7:1397520 8:439702 9:42492 10:5584
+  witness columns (F3^m points, digits y_0..y_{m-1}): 100 100 100 100 100 100 100 100 020 002
+# class 3 43c99 2 3 9
+m=3 Z=43c99 Nmax_found=10 (exhaustive) nodes=699572 time=3.3s
+  valid multisets by N: 1:27 2:378 3:3637 4:26365 5:139384 6:376620 7:121182 8:27290 9:3488 10:1200
+  witness columns (F3^m points, digits y_0..y_{m-1}): 100 100 100 100 100 100 100 100 021 021
+# class 3 c1355 2 3 9
+m=3 Z=c1355 Nmax_found=10 (exhaustive) nodes=722862 time=3.3s
+  valid multisets by N: 1:27 2:378 3:3627 4:26039 5:134822 6:372000 7:162762 8:21070 9:2092 10:44
+  witness columns (F3^m points, digits y_0..y_{m-1}): 100 210 210 210 210 210 210 210 221 221
+# class 3 43745 3 3 9
+m=3 Z=43745 Nmax_found=9 (exhaustive) nodes=629801 time=2.7s
+  valid multisets by N: 1:27 2:378 3:3631 4:26113 5:134208 6:345992 7:106578 8:11229 9:1644
+  witness columns (F3^m points, digits y_0..y_{m-1}): 100 010 102 102 102 102 102 102 102
+# class 3 c0ae9 3 3 9
+m=3 Z=c0ae9 Nmax_found=10 (exhaustive) nodes=824438 time=5.4s
+  valid multisets by N: 1:27 2:378 3:3617 4:25697 5:129348 6:352920 7:224448 8:74106 9:10296 10:3600
+  witness columns (F3^m points, digits y_0..y_{m-1}): 100 100 100 100 100 100 100 100 011 011
+# class 3 cd793 3 3 12
+m=3 Z=cd793 Nmax_found=9 (exhaustive) nodes=204789 time=0.6s
+  valid multisets by N: 1:27 2:378 3:3589 4:24045 5:92058 6:72354 7:11000 8:1165 9:172
+  witness columns (F3^m points, digits y_0..y_{m-1}): 200 010 010 010 010 010 010 010 012

@@ -1,0 +1,32 @@
+# class m=1 Z=1 |Z(G)|=1 r=0 m_eff=1
+m=1 Z=1 Nmax_found=8 (exhaustive) nodes=54 time=0.0s
+  valid multisets by N: 1:3 2:6 3:9 4:11 5:10 6:8 7:4 8:2
+  witness columns (F3^m points, digits y_0..y_{m-1}): 1 1 1 1 1 1 1 1
+# class m=1 Z=3 |Z(G)|=2 r=1 m_eff=1
+m=1 Z=3 Nmax_found=4 (exhaustive) nodes=23 time=0.0s
+  valid multisets by N: 1:3 2:6 3:8 4:5
+  witness columns (F3^m points, digits y_0..y_{m-1}): 0 1 1 1
+# class m=2 Z=b |Z(G)|=3 r=1 m_eff=2
+m=2 Z=b Nmax_found=9 (exhaustive) nodes=2834 time=0.0s
+  valid multisets by N: 1:9 2:45 3:162 4:446 5:878 6:943 7:288 8:56 9:6
+  witness columns (F3^m points, digits y_0..y_{m-1}): 20 21 21 21 21 21 21 21 21
+# class m=2 Z=1 |Z(G)|=1 r=2 m_eff=2
+m=2 Z=1 Nmax_found=10 (exhaustive) nodes=17461 time=0.2s
+  valid multisets by N: 1:9 2:45 3:164 4:482 5:1184 6:2416 7:3928 8:4648 9:3384 10:1200
+  witness columns (F3^m points, digits y_0..y_{m-1}): 10 10 10 10 10 10 10 10 01 01
+# class m=2 Z=3 |Z(G)|=2 r=2 m_eff=2
+m=2 Z=3 Nmax_found=9 (exhaustive) nodes=5538 time=0.0s
+  valid multisets by N: 1:9 2:45 3:163 4:464 5:1025 6:1588 7:1448 8:657 9:138
+  witness columns (F3^m points, digits y_0..y_{m-1}): 20 01 01 01 01 01 01 01 01
+# class m=2 Z=1b |Z(G)|=4 r=2 m_eff=2
+m=2 Z=1b Nmax_found=8 (exhaustive) nodes=1280 time=0.0s
+  valid multisets by N: 1:9 2:45 3:160 4:402 5:534 6:115 7:10 8:4
+  witness columns (F3^m points, digits y_0..y_{m-1}): 20 12 12 12 12 12 12 12
+# class m=2 Z=4f |Z(G)|=5 r=2 m_eff=2
+m=2 Z=4f Nmax_found=8 (exhaustive) nodes=687 time=0.0s
+  valid multisets by N: 1:9 2:45 3:146 4:266 5:156 6:52 7:8 8:4
+  witness columns (F3^m points, digits y_0..y_{m-1}): 11 11 11 11 11 11 11 11
+# class m=2 Z=57 |Z(G)|=5 r=2 m_eff=2
+m=2 Z=57 Nmax_found=8 (exhaustive) nodes=869 time=0.0s
+  valid multisets by N: 1:9 2:45 3:152 4:318 5:262 6:68 7:10 8:4
+  witness columns (F3^m points, digits y_0..y_{m-1}): 01 21 21 21 21 21 21 21

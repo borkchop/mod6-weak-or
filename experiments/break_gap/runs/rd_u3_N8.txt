@@ -1,0 +1,4 @@
+N=8 rB=8 rmin=5 mmin=6 |Z|=99 erank=37/37 kappa=0 cons=0 bias=0.1094 3^-r/2=0.0642 U3=0.3225 need<0.1875
+N=8 rB=8 rmin=5 mmin=6 |Z|=97 erank=37/37 kappa=0 cons=0 bias=0.1051 3^-r/2=0.0642 U3=0.3215 need<0.1836
+N=8 rB=8 rmin=5 mmin=6 |Z|=79 erank=37/37 kappa=0 cons=0 bias=0.0870 3^-r/2=0.0642 U3=0.3089 need<0.1484
+N=8 rB=8 rmin=5 mmin=5 |Z|=88 erank=37/37 kappa=0 cons=0 bias=0.0614 3^-r/2=0.0642 U3=0.3115 need<0.1660

@@ -1,0 +1,4 @@
+N=13 rB=12 rmin=9 mmin=9 |Z|=2753 erank=92/92 kappa=0 cons=0 bias=0.0076 3^-r/2=0.0071 U3=0.2038 need<0.1678
+N=13 rB=13 rmin=9 mmin=10 |Z|=2724 erank=92/92 kappa=0 cons=0 bias=0.0023 3^-r/2=0.0071 U3=0.2028 need<0.1661
+N=13 rB=13 rmin=9 mmin=10 |Z|=2695 erank=92/92 kappa=0 cons=0 bias=0.0064 3^-r/2=0.0071 U3=0.2047 need<0.1643
+N=13 rB=13 rmin=9 mmin=10 |Z|=2684 erank=92/92 kappa=0 cons=0 bias=0.0084 3^-r/2=0.0071 U3=0.2029 need<0.1636

@@ -88,6 +88,7 @@ import Mod6WeakOR.Deg3LocalRigidity
 import Mod6WeakOR.SubcubeCovering
 import Mod6WeakOR.TwoBlockRecords
 import Mod6WeakOR.UnrestrictedDerivativeN28
+import Mod6WeakOR.CoeffCorrelation
 import Mod6WeakOR.RecursiveGlue
 import Mod6WeakOR.VanishingEnlargement
 import Mod6WeakOR.ActiveShiftReduction
@@ -1180,3 +1181,15 @@ rank-1 bound `N ≤ 8`. -/
 #print axioms Mod6Statements.e1e2e3_weightTwo_deriv_originDegree_gt_thirteen
 #print axioms Mod6Statements.e1e2e3_weightTwo_deriv_certificate28
 #print axioms Mod6Statements.e1e2e3_unrestricted_hardShift_nonempty_N28
+
+-- Coefficient-correlation combiner
+#print axioms Mod6Statements.corrComb_vanishes_on_q
+#print axioms Mod6Statements.corrComb_f3Sep_of_q
+#print axioms Mod6Statements.shiftSeparator_vanishes_on_deriv
+#print axioms Mod6Statements.corrComb_vanishes_on_common_deriv
+#print axioms Mod6Statements.corrComb_f3Sep_of_common_deriv
+#print axioms Mod6Statements.corrComb_vanishes_on_deriv_inter
+#print axioms Mod6Statements.corrComb_degree_drop_separator
+#print axioms Mod6Statements.corrComb_degree_drop_separator_q
+#print axioms Mod6Statements.bpFlip_coeff_of_mem
+#print axioms Mod6Statements.separator_mod3_identity

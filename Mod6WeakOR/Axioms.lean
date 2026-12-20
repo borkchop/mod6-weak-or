@@ -82,6 +82,7 @@ import Mod6WeakOR.GluedFlatObstruction
 import Mod6WeakOR.QuadraticNormCap
 import Mod6WeakOR.LinearRankCap
 import Mod6WeakOR.Deg3LocalRigidity
+import Mod6WeakOR.SubcubeCovering
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -1100,4 +1101,13 @@ rank-1 bound `N ≤ 8`. -/
 #print axioms Mod6Statements.Deg3LocalRigidity.residualEdges_eq_oddTriplesThrough
 #print axioms Mod6Statements.Deg3LocalRigidity.changedPairs_add_oddTriples_le_flipCount
 #print axioms Mod6Statements.Deg3LocalRigidity.card_heavy_triples_le_choose
+
+/-! `(d+1)`-cube Möbius / Turán covering obstruction. -/
+#print axioms Mod6Statements.SubcubeCovering.sum_eval_Subcube_eq_zero
+#print axioms Mod6Statements.SubcubeCovering.sum_eval_SubcubeNonzero_eq_zero
+#print axioms Mod6Statements.SubcubeCovering.exists_eval_b_ne_zero_on_Subcube
+#print axioms Mod6Statements.SubcubeCovering.exists_monomial_subset
+#print axioms Mod6Statements.SubcubeCovering.homogeneous_support_mul_card_ge_choose
+#print axioms Mod6Statements.SubcubeCovering.homogeneous_support_succ_mul_card_ge_choose
+#print axioms Mod6Statements.SubcubeCovering.d4_N37_homogeneous_support_card_ge
 

@@ -1,6 +1,8 @@
 .lake/
 .DS_Store
 experiments/__pycache__/
+experiments/coeff_correlation/__pycache__/
+experiments/coeff_correlation/witnesses/
 experiments/non_direct_sum/modm
 experiments/primal_probe/wd
 experiments/non_direct_sum/__pycache__/

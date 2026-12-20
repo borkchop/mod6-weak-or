@@ -225,6 +225,18 @@ quartic `e₁ + e₄` has origin degree at least `⌊M / 8⌋` for every `M`
 (`e1e4_origin_ge_eighth`), and a weak-OR pair with `e₁ + e₄` satisfies
 `M ≤ 16b + 7` (`e1e4_weakOR_eighth`).
 
+### Checked — coefficient-correlation combiner
+
+The combination `G_c = Σ_a c_a P(x) P(x+a) (1-x_{i(a)})` is an origin
+separator of `Z(q)` whenever it is nonzero at the origin, because every
+term contains the factor `P(x)`. It separates a derivative only on a
+common-derivative class, or on the intersection of the participating
+derivative zero sets. On `e₁+e₂+e₃` at `N = 12..16` those classes have
+size at most `2`, and the class combination stays at degree `2K+1`.
+Unrestricted cancellation reaches degree `K+1` on the recovered rows and
+does not separate the participating derivatives. See
+[experiments/coeff_correlation/README.md](experiments/coeff_correlation/README.md).
+
 ### Checked — recursive glued-flat measures
 
 `OriginSeparator.Certificate.combination` glues `F₃` dual measures with

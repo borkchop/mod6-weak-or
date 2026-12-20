@@ -87,6 +87,7 @@ import Mod6WeakOR.LinearRankCap
 import Mod6WeakOR.Deg3LocalRigidity
 import Mod6WeakOR.SubcubeCovering
 import Mod6WeakOR.TwoBlockRecords
+import Mod6WeakOR.CoeffCorrelation
 import Mod6WeakOR.RecursiveGlue
 import Mod6WeakOR.VanishingEnlargement
 
@@ -1159,3 +1160,15 @@ rank-1 bound `N ≤ 8`. -/
 #print axioms Mod6Statements.hard_shift_vanishes
 #print axioms Mod6Statements.disjoint_vanishing_subcube_degree_ge
 #print axioms Mod6Statements.separator_degree_ge_of_forced_cube
+
+-- Coefficient-correlation combiner
+#print axioms Mod6Statements.corrComb_vanishes_on_q
+#print axioms Mod6Statements.corrComb_f3Sep_of_q
+#print axioms Mod6Statements.shiftSeparator_vanishes_on_deriv
+#print axioms Mod6Statements.corrComb_vanishes_on_common_deriv
+#print axioms Mod6Statements.corrComb_f3Sep_of_common_deriv
+#print axioms Mod6Statements.corrComb_vanishes_on_deriv_inter
+#print axioms Mod6Statements.corrComb_degree_drop_separator
+#print axioms Mod6Statements.corrComb_degree_drop_separator_q
+#print axioms Mod6Statements.bpFlip_coeff_of_mem
+#print axioms Mod6Statements.separator_mod3_identity

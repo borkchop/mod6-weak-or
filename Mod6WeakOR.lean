@@ -94,4 +94,5 @@ import Mod6WeakOR.SubcubeCovering
 import Mod6WeakOR.TwoBlockRecords
 import Mod6WeakOR.RecursiveGlue
 import Mod6WeakOR.VanishingEnlargement
+import Mod6WeakOR.CoeffCorrelation
 import Mod6WeakOR.Axioms

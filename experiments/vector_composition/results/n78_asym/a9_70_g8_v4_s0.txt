@@ -1,0 +1,2 @@
+  25 Q-mon, 140 B-mon, image space 12425
+*** ASSERTION FAILURE in delete_gausswatch() [/project/src/gaussian.cpp:705]: at != numeric_limits<uint32_t>::max()

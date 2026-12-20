@@ -1,0 +1,8 @@
+{"d": 6, "profile": [62], "N": 62, "result": "SAT", "expected": "SAT", "match": true, "tuples": 62, "seconds": 0.0, "class": "symmetry-restricted (block-symmetric digit gadgets)"}
+{"d": 6, "profile": [63], "N": 63, "result": "UNSAT", "expected": "UNSAT", "match": true, "tuples": 63, "seconds": 0.0, "class": "symmetry-restricted"}
+{"d": 6, "profile": [4, 62], "N": 66, "result": "SAT", "expected": "SAT", "match": true, "tuples": 314, "seconds": 0.08, "class": "symmetry-restricted"}
+{"d": 6, "profile": [4, 63], "N": 67, "result": "UNSAT", "expected": "UNSAT", "match": true, "tuples": 319, "seconds": 0.03, "class": "symmetry-restricted"}
+{"d": 7, "profile": [71], "N": 71, "result": "SAT", "expected": "SAT", "match": true, "tuples": 71, "seconds": 0.0, "class": "symmetry-restricted"}
+{"d": 7, "profile": [72], "N": 72, "result": "UNSAT-trivial", "expected": "UNSAT", "match": true, "tuples": 0, "seconds": 0.0, "class": "symmetry-restricted"}
+{"d": 7, "profile": [6, 71], "N": 77, "result": "SAT", "expected": "SAT", "match": true, "tuples": 503, "seconds": 0.14, "class": "symmetry-restricted"}
+{"d": 7, "profile": [7, 71], "N": 78, "result": "UNSAT", "expected": "UNSAT", "match": true, "solver": "CryptoMiniSat native XOR (cms_digits.py), no proof file", "seconds": 4394.8, "class": "symmetry-restricted"}

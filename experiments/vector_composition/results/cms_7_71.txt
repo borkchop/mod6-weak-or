@@ -1,0 +1,1 @@
+(7, 71) UNSAT 4394.8s vars 24667 clauses 96524 xors 575

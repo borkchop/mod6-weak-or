@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/home/user/mod6-weak-or/experiments/vector_composition/hunt.py", line 159, in <module>
+    blocks = make_blocks(specs, d, seed)
+  File "/home/user/mod6-weak-or/experiments/vector_composition/hunt.py", line 147, in make_blocks
+    blocks.append(fixed_block(n, ut, vt, polys))
+                  ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/home/user/mod6-weak-or/experiments/vector_composition/find_gadget.py", line 56, in fixed_block
+    assert z == 0 and 0 not in cnt
+           ^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

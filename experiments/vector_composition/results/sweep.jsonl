@@ -1,0 +1,12 @@
+{"name": "t_d4_1x10", "d": 4, "r": 2, "blocks": ["10:22:22"], "N": 10, "result": "SAT", "tuples": 12, "Qmon": 3, "Bmon": 5, "seconds": 4.0}
+{"name": "d4_10_10_8_8", "d": 4, "r": 2, "blocks": ["10:22:22", "10:22:22", "8:22:22", "8:22:22"], "N": 36, "result": "UNKNOWN", "tuples": 552, "Qmon": 36, "Bmon": 44, "seconds": 1936.3}
+{"tau1": false, "name": "d4_8_8_6_6", "d": 4, "r": 2, "blocks": ["8:22:22", "8:22:22", "6:22:22", "6:22:22"], "N": 28, "result": "UNKNOWN", "tuples": 912, "Qmon": 36, "Bmon": 44, "seconds": 958.7}
+{"name": "d7_8x10_a12_b122", "d": 7, "r": 4, "blocks": ["10:12:122 x8"], "N": 80, "result": "UNKNOWN (stopped, superseded by tau1 run)", "tuples": 400, "rounds": 50, "seconds": 2584, "class": "unrestricted within VC (free gadgets)"}
+{"name": "d7_8x10_a12_b122_tau1", "d": 7, "r": 4, "blocks": ["10:12:122 x8"], "N": 80, "result": "UNKNOWN (stopped after ~83 min, < 25 rounds)", "tau1": true, "class": "unrestricted within VC (tau1 is implied by Lemma 3)"}
+{"name": "d4_10_10_8_8_tau1", "d": 4, "r": 2, "blocks": ["10:22:22", "10:22:22", "8:22:22", "8:22:22"], "N": 36, "result": "UNKNOWN (stopped after ~35 min, < 25 rounds)", "tau1": true, "class": "unrestricted within VC"}
+{"name": "gadget_T1_vzero_tau1", "n": 10, "utags": [1, 2], "vtags": [1, 2, 2], "result": "UNKNOWN (3000 s CaDiCaL)", "note": "single-block existence; UNSAT would refute 8x10 outright"}
+{"name": "gadget_T1_vzero", "n": 10, "utags": [1, 2], "vtags": [1, 2, 2], "result": "SAT (8.3 s)"}
+{"name": "gadget_d4_8_vzero_tau1", "n": 8, "utags": [2, 2], "vtags": [2, 2], "result": "SAT (191 s)"}
+{"name": "tau1_l_Q_w", "n": "6..10", "utags": [1, 2], "result": "SAT for every n <= 10 (10.6 s at n = 10)"}
+{"tau1": false, "name": "d4_8_8_6", "d": 4, "r": 2, "blocks": ["8:22:22", "8:22:22", "6:22:22"], "N": 22, "result": "UNKNOWN", "tuples": 632, "Qmon": 21, "Bmon": 27, "seconds": 944.5}
+{"tau1": false, "name": "d4_10_10_6", "d": 4, "r": 2, "blocks": ["10:22:22", "10:22:22", "6:22:22"], "N": 26, "result": "UNKNOWN", "tuples": 368, "Qmon": 21, "Bmon": 27, "seconds": 1069.8}

@@ -1,0 +1,4 @@
+  master: 36 Q-monomials, 44 B-monomials, vars=61076, clauses=330904, build 0.3s
+    round 25: 200 tuple clauses, 112s
+    round 50: 400 tuple clauses, 627s
+{"name": "d4_10_10_8_8", "d": 4, "r": 2, "blocks": ["10:22:22", "10:22:22", "8:22:22", "8:22:22"], "N": 36, "result": "UNKNOWN", "tuples": 552, "Qmon": 36, "Bmon": 44, "seconds": 1936.3}

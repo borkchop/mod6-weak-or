@@ -1,0 +1,48 @@
+a1_71_g7skew	rc=0	wall=0.3s	7 digit:71 g:7:12:122
+b1_10x6_9x2_r4	rc=1	wall=0.9s	7 g:10:12:122 g:10:12:122 g:10:12:122 g:10:12:122 g:10:12:122 g:10:12:122 g:9:12:122 g:9:12:122 --r 4
+b2_mixdims_r4	rc=1	wall=1.0s	7 g:10:12:122 g:10:12:122 g:10:12:122 g:10:12:122 g:10:12:1222 g:10:12:1222 g:9:122:122 g:9:122:122 --r 4
+a1_71_g7skew_s1	rc=0	wall=0.3s	7 digit:71 g:7:12:122 --seed 1
+a1b_71_g7skewT_s1	rc=0	wall=0.2s	7 digit:71 g:7:122:12 --seed 1
+a1c_70_g8_s1	rc=0	wall=0.3s	7 digit:70 g:8:12:122 --seed 1
+a1_71_g7skew_s2	rc=0	wall=0.2s	7 digit:71 g:7:12:122 --seed 2
+a1b_71_g7skewT_s2	rc=0	wall=0.2s	7 digit:71 g:7:122:12 --seed 2
+a1c_70_g8_s2	rc=0	wall=0.2s	7 digit:70 g:8:12:122 --seed 2
+a1_71_g7skew_s3	rc=0	wall=0.2s	7 digit:71 g:7:12:122 --seed 3
+a1b_71_g7skewT_s3	rc=0	wall=0.2s	7 digit:71 g:7:122:12 --seed 3
+a1c_70_g8_s3	rc=0	wall=0.3s	7 digit:70 g:8:12:122 --seed 3
+a1_71_g7skew_s4	rc=0	wall=0.3s	7 digit:71 g:7:12:122 --seed 4
+a1b_71_g7skewT_s4	rc=0	wall=0.3s	7 digit:71 g:7:122:12 --seed 4
+a1c_70_g8_s4	rc=0	wall=0.3s	7 digit:70 g:8:12:122 --seed 4
+a1_71_g7skew_s5	rc=0	wall=0.2s	7 digit:71 g:7:12:122 --seed 5
+a1b_71_g7skewT_s5	rc=0	wall=0.2s	7 digit:71 g:7:122:12 --seed 5
+a1c_70_g8_s5	rc=0	wall=0.2s	7 digit:70 g:8:12:122 --seed 5
+a1_71_g7skew_s6	rc=0	wall=0.2s	7 digit:71 g:7:12:122 --seed 6
+a1b_71_g7skewT_s6	rc=0	wall=0.2s	7 digit:71 g:7:122:12 --seed 6
+a1c_70_g8_s6	rc=0	wall=0.3s	7 digit:70 g:8:12:122 --seed 6
+a1_71_g7skew_s7	rc=0	wall=0.2s	7 digit:71 g:7:12:122 --seed 7
+a1b_71_g7skewT_s7	rc=0	wall=0.2s	7 digit:71 g:7:122:12 --seed 7
+a1c_70_g8_s7	rc=0	wall=0.3s	7 digit:70 g:8:12:122 --seed 7
+a1_71_g7skew_s8	rc=0	wall=0.3s	7 digit:71 g:7:12:122 --seed 8
+a1b_71_g7skewT_s8	rc=0	wall=0.2s	7 digit:71 g:7:122:12 --seed 8
+a1c_70_g8_s8	rc=0	wall=0.2s	7 digit:70 g:8:12:122 --seed 8
+a2_66_g7_g5skew	rc=124	wall=180.0s	7 digit:66 g:7:12:122 g:5:122:12
+a3_64_g8_g6skew	rc=124	wall=180.0s	7 digit:64 g:8:12:122 g:6:122:12
+b1_9x8_6_r4	rc=124	wall=180.1s	7 g:9:12:122 g:9:12:122 g:9:12:122 g:9:12:122 g:9:12:122 g:9:12:122 g:9:12:122 g:9:12:122 g:6:122:12 --r 4
+b2_9x6_8x3_mixdims_r4	rc=124	wall=180.2s	7 g:9:12:122 g:9:12:122 g:9:12:122 g:9:12:122 g:9:122:122 g:9:122:122 g:8:12:1222 g:8:12:1222 g:8:1:122 --r 4
+a7_68_g5_g5skew	rc=0	wall=10.7s	7 digit:68 g:5:12:122 g:5:122:12
+a8_70_g8skewT_s0	rc=0	wall=0.3s	7 digit:70 g:8:122:12 --seed 0
+a9_70_g8_v4_s0	rc=134	wall=39.3s	7 digit:70 g:8:12:1222 --seed 0
+a10_69_g9_s0	rc=0	wall=0.4s	7 digit:69 g:9:12:122 --seed 0
+a11_72core_g6_s0	rc=0	wall=0.2s	7 digit:72 g:6:12:122 --seed 0
+a8_70_g8skewT_s1	rc=0	wall=0.2s	7 digit:70 g:8:122:12 --seed 1
+a9_70_g8_v4_s1	rc=0	wall=0.4s	7 digit:70 g:8:12:1222 --seed 1
+a10_69_g9_s1	rc=0	wall=0.3s	7 digit:69 g:9:12:122 --seed 1
+a11_72core_g6_s1	rc=0	wall=0.2s	7 digit:72 g:6:12:122 --seed 1
+a8_70_g8skewT_s2	rc=0	wall=0.2s	7 digit:70 g:8:122:12 --seed 2
+a9_70_g8_v4_s2	rc=0	wall=0.4s	7 digit:70 g:8:12:1222 --seed 2
+a10_69_g9_s2	rc=0	wall=0.3s	7 digit:69 g:9:12:122 --seed 2
+a11_72core_g6_s2	rc=0	wall=0.1s	7 digit:72 g:6:12:122 --seed 2
+a8_70_g8skewT_s3	rc=0	wall=0.2s	7 digit:70 g:8:122:12 --seed 3
+a9_70_g8_v4_s3	rc=0	wall=1.0s	7 digit:70 g:8:12:1222 --seed 3
+a10_69_g9_s3	rc=0	wall=0.3s	7 digit:69 g:9:12:122 --seed 3
+a11_72core_g6_s3	rc=0	wall=0.1s	7 digit:72 g:6:12:122 --seed 3

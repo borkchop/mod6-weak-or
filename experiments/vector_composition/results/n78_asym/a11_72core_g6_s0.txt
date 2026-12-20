@@ -1,0 +1,2 @@
+  25 Q-mon, 83 B-mon, image space 3650
+{"name": "a11_72core_g6_s0", "d": 7, "r": 7, "specs": ["digit:72", "g:6:12:122"], "N": 78, "seed": 0, "result": "UNSAT", "rounds": 1, "tuples": 16, "seconds": 0.0, "label": "gadget-restricted (fixed gadgets); SAT is unconditional"}

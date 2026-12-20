@@ -1,0 +1,2 @@
+  rejected non-separating gadget for g:6:122:12
+  127 Q-mon, 297 B-mon, image space 275730

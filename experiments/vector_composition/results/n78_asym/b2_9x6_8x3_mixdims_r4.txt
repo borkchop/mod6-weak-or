@@ -1,0 +1,6 @@
+  rejected non-separating gadget for g:9:12:122
+  rejected non-separating gadget for g:9:12:122
+  rejected non-separating gadget for g:9:122:122
+  rejected non-separating gadget for g:9:122:122
+  4825 Q-mon, 31594 B-mon, image space 8617332714585154560
+{"name": "b2_9x6_8x3_mixdims_r4", "d": 7, "r": 4, "specs": ["g:9:12:122", "g:9:12:122", "g:9:12:122", "g:9:12:122", "g:9:122:122", "g:9:122:122", "g:8:12:1222", "g:8:12:1222", "g:8:1:122"], "N": 78, "seed": 0, "result": "UNKNOWN", "rounds": 16, "tuples": 256, "seconds": 172.1, "label": "gadget-restricted (fixed gadgets); SAT is unconditional"}

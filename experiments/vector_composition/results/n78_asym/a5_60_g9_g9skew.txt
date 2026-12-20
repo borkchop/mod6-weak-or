@@ -1,0 +1,6 @@
+  rejected non-separating gadget for g:9:122:12
+  rejected non-separating gadget for g:9:122:12
+  rejected non-separating gadget for g:9:122:12
+  rejected non-separating gadget for g:9:122:12
+  rejected non-separating gadget for g:9:122:12
+  127 Q-mon, 441 B-mon, image space 1137528

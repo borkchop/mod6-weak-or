@@ -1,0 +1,11 @@
+census
+census_f3r
+solve_pair
+search_columns
+hunt_thin
+exact_zerosum
+zerosum_blocks
+verify
+B_hunt_found.txt
+__pycache__/
+*.pyc

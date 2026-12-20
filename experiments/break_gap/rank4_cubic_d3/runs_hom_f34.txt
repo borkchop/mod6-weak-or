@@ -1,0 +1,71 @@
+F_3^4 Q=81 monomials=81 le3=30 hom=20
+norm_f27 zeros on F_3^3: 1 (expect 1)
+
+=== structured families on F_3^4 ===
+family N_F27(y1,y2,y3)                            |Z|=3 fullrank=0 subspaceZ=1
+family N+y4                                       |Z|=27 fullrank=1 subspaceZ=0
+family N+y4^2*y1                                  |Z|=15 fullrank=1 subspaceZ=0
+family N+y4*y1*y2                                 |Z|=15 fullrank=1 subspaceZ=0
+family N+y4*y1                                    |Z|=21 fullrank=1 subspaceZ=0
+homogeneous cubic forms on F_3^4: 20 monomials, 3^20 = 3486784401
+  ... 100000000 / 3486784401  minz=3 min_fullrank=9
+  ... 200000000 / 3486784401  minz=3 min_fullrank=9
+  ... 300000000 / 3486784401  minz=3 min_fullrank=9
+  ... 400000000 / 3486784401  minz=3 min_fullrank=9
+  ... 500000000 / 3486784401  minz=3 min_fullrank=9
+  ... 600000000 / 3486784401  minz=3 min_fullrank=9
+  ... 700000000 / 3486784401  minz=3 min_fullrank=9
+  ... 800000000 / 3486784401  minz=3 min_fullrank=9
+  ... 900000000 / 3486784401  minz=3 min_fullrank=9
+  ... 1000000000 / 3486784401  minz=3 min_fullrank=9
+  ... 1100000000 / 3486784401  minz=3 min_fullrank=9
+  ... 1200000000 / 3486784401  minz=3 min_fullrank=9
+  ... 1300000000 / 3486784401  minz=3 min_fullrank=9
+  ... 1400000000 / 3486784401  minz=3 min_fullrank=9
+  ... 1500000000 / 3486784401  minz=3 min_fullrank=9
+  ... 1600000000 / 3486784401  minz=3 min_fullrank=9
+  ... 1700000000 / 3486784401  minz=3 min_fullrank=9
+  ... 1800000000 / 3486784401  minz=3 min_fullrank=9
+  ... 1900000000 / 3486784401  minz=3 min_fullrank=9
+  ... 2000000000 / 3486784401  minz=3 min_fullrank=9
+  ... 2100000000 / 3486784401  minz=3 min_fullrank=9
+  ... 2200000000 / 3486784401  minz=3 min_fullrank=9
+  ... 2300000000 / 3486784401  minz=3 min_fullrank=9
+  ... 2400000000 / 3486784401  minz=3 min_fullrank=9
+  ... 2500000000 / 3486784401  minz=3 min_fullrank=9
+  ... 2600000000 / 3486784401  minz=3 min_fullrank=9
+  ... 2700000000 / 3486784401  minz=3 min_fullrank=9
+  ... 2800000000 / 3486784401  minz=3 min_fullrank=9
+  ... 2900000000 / 3486784401  minz=3 min_fullrank=9
+  ... 3000000000 / 3486784401  minz=3 min_fullrank=9
+  ... 3100000000 / 3486784401  minz=3 min_fullrank=9
+  ... 3200000000 / 3486784401  minz=3 min_fullrank=9
+  ... 3300000000 / 3486784401  minz=3 min_fullrank=9
+  ... 3400000000 / 3486784401  minz=3 min_fullrank=9
+enumerated 3486784401 forms, nonzero 3486784400
+zero-count histogram:
+  |Z|=3 : 11520
+  |Z|=9 : 5468320
+  |Z|=15 : 137535840
+  |Z|=21 : 783679104
+  |Z|=27 : 1388750720
+  |Z|=33 : 908079120
+  |Z|=39 : 236377440
+  |Z|=45 : 25761840
+  |Z|=51 : 1100736
+  |Z|=57 : 18720
+  |Z|=63 : 1040
+  |Z|=81 : 1
+min |Z| = 3  example: 2*y1 + 2*y2 + y1^2y2 + 2*y1y2^2 + 2*y3 + y2^2y3 + y1y3^2
+min full-rank |Z| among |Z|<=18 : 9  example: y1 + y1y2^2 + y2^2y3 + y1y3^2 + 2*y4 + y1^2y4
+zeros: (0,0,0,0) (0,1,0,0) (0,2,0,0) (0,0,1,0) (0,0,2,0) (0,1,1,1) (0,2,1,1) (0,1,2,2) (0,2,2,2)
+thin full-rank histogram:
+  fullrank |Z|=9 : 5391360
+  fullrank |Z|=15 : 137311200
+thin rank<=3 histogram:
+  rank<=3 |Z|=3 : 11520
+  rank<=3 |Z|=9 : 76960
+  rank<=3 |Z|=15 : 224640
+thin subspace zero sets:
+  subspace |Z|=3 : 11520
+  subspace |Z|=9 : 76960

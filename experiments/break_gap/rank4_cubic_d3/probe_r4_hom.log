@@ -1,0 +1,43 @@
+probing 12 templates
+  B=B_cat_4_0_z9.txt z=9 N=13 ok=True seed=1
+  B=B_cat_4_0_z9.txt z=9 N=14 ok=True seed=7
+  B=B_cat_4_0_z9.txt z=9 N=16 ok=False seed=None
+TEMPLATE B_cat_4_0_z9.txt z=9 maxN>=14
+  B=B_cat_4_10_z9.txt z=9 N=13 ok=True seed=1
+  B=B_cat_4_10_z9.txt z=9 N=14 ok=True seed=1
+  B=B_cat_4_10_z9.txt z=9 N=16 ok=False seed=None
+TEMPLATE B_cat_4_10_z9.txt z=9 maxN>=14
+  B=B_cat_4_11_z9.txt z=9 N=13 ok=True seed=4
+  B=B_cat_4_11_z9.txt z=9 N=14 ok=False seed=None
+TEMPLATE B_cat_4_11_z9.txt z=9 maxN>=13
+  B=B_cat_4_12_z9.txt z=9 N=13 ok=True seed=1
+  B=B_cat_4_12_z9.txt z=9 N=14 ok=True seed=1
+  B=B_cat_4_12_z9.txt z=9 N=16 ok=False seed=None
+TEMPLATE B_cat_4_12_z9.txt z=9 maxN>=14
+  B=B_cat_4_13_z9.txt z=9 N=13 ok=True seed=1
+  B=B_cat_4_13_z9.txt z=9 N=14 ok=True seed=1
+  B=B_cat_4_13_z9.txt z=9 N=16 ok=False seed=None
+TEMPLATE B_cat_4_13_z9.txt z=9 maxN>=14
+  B=B_cat_4_14_z9.txt z=9 N=13 ok=True seed=1
+  B=B_cat_4_14_z9.txt z=9 N=14 ok=True seed=1
+  B=B_cat_4_14_z9.txt z=9 N=16 ok=False seed=None
+TEMPLATE B_cat_4_14_z9.txt z=9 maxN>=14
+  B=B_cat_4_15_z9.txt z=9 N=13 ok=True seed=1
+  B=B_cat_4_15_z9.txt z=9 N=14 ok=False seed=None
+TEMPLATE B_cat_4_15_z9.txt z=9 maxN>=13
+  B=B_cat_4_16_z9.txt z=9 N=13 ok=True seed=1
+  B=B_cat_4_16_z9.txt z=9 N=14 ok=False seed=None
+TEMPLATE B_cat_4_16_z9.txt z=9 maxN>=13
+  B=B_cat_4_17_z9.txt z=9 N=13 ok=True seed=3
+  B=B_cat_4_17_z9.txt z=9 N=14 ok=False seed=None
+TEMPLATE B_cat_4_17_z9.txt z=9 maxN>=13
+  B=B_cat_4_18_z9.txt z=9 N=13 ok=True seed=3
+  B=B_cat_4_18_z9.txt z=9 N=14 ok=False seed=None
+TEMPLATE B_cat_4_18_z9.txt z=9 maxN>=13
+  B=B_cat_4_19_z9.txt z=9 N=13 ok=True seed=3
+  B=B_cat_4_19_z9.txt z=9 N=14 ok=False seed=None
+TEMPLATE B_cat_4_19_z9.txt z=9 maxN>=13
+  B=B_cat_4_1_z9.txt z=9 N=13 ok=True seed=5
+  B=B_cat_4_1_z9.txt z=9 N=14 ok=False seed=None
+TEMPLATE B_cat_4_1_z9.txt z=9 maxN>=13
+BEST_MAXN 14

@@ -76,6 +76,7 @@ import Mod6WeakOR.WLocalCaps
 import Mod6WeakOR.CodeWeightOps
 import Mod6WeakOR.BlockCap
 import Mod6WeakOR.NormFormCap
+import Mod6WeakOR.Deg3SymKill
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -1023,3 +1024,13 @@ derivative reduction down to a quadratic. -/
 #print axioms Mod6Statements.NormFormCap.no_normForm_weakOR_d3_N28
 #print axioms Mod6Statements.NormFormCap.twoBlock_weakORPair
 #print axioms Mod6Statements.NormFormCap.twoBlock_witness_ten
+
+/-! Exact `d = 3` symmetric boundary: witness at `N = 27`, both sides killed at `N = 28`. -/
+#print axioms Mod6Statements.eval_e1e2e3
+#print axioms Mod6Statements.eval_twoE2PlusE3
+#print axioms Mod6Statements.two_e2_plus_e3_weight_eq_zero_iff
+#print axioms Mod6Statements.deg3_sym_witness_27
+#print axioms Mod6Statements.twoE2PlusE3_no_weakORPair_N28
+#print axioms Mod6Statements.e1e2e3_no_weakORPair_N28
+#print axioms Mod6Statements.symF28_no_weakORPair
+#print axioms Mod6Statements.symQ28_no_weakORPair

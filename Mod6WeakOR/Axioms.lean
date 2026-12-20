@@ -72,6 +72,7 @@ import Mod6WeakOR.H3CosetCollapse
 import Mod6WeakOR.CodeWeight
 import Mod6WeakOR.CodeWeightLower
 import Mod6WeakOR.CutWeakOR
+import Mod6WeakOR.CutM6Exact
 import Mod6WeakOR.WLocalCaps
 import Mod6WeakOR.CodeWeightOps
 import Mod6WeakOR.BlockCap
@@ -993,6 +994,9 @@ derivative reduction down to a quadratic. -/
 #print axioms Mod6Statements.CutWeakOR.cut_card_le_k_one
 #print axioms Mod6Statements.CutWeakOR.cut_witness_six
 #print axioms Mod6Statements.CutWeakOR.cut_exact_three
+#print axioms Mod6Statements.CutM6Exact.cut_m6_card_le_seven
+#print axioms Mod6Statements.CutM6Exact.cut_m6_max_eq_seven
+#print axioms Mod6Statements.CutM6Exact.qLinear_deg2_card_le_seven
 #print axioms Mod6Statements.CutWeakOR.cut_card_le_blocks
 #print axioms Mod6Statements.CutWeakOR.greedy_blocks
 #print axioms Mod6Statements.CutWeakOR.colWeight_blockCols

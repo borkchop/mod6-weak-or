@@ -261,6 +261,16 @@ derivative separator at positive shifts at N = 28. See the [exact tables
 and nonlinear gate](experiments/exact_derivatives/README.md) for scaling,
 the separate high-K example, and independent replay.
 
+### Proved — adjoining the crossing shifts still gives degree 7
+
+At N = 28, a single polynomial separates the union of both enlarged sets
+Z(q) ∪ S₁₆(q) for the symmetric cubic and its rank-two perturbation.
+It is `(1 − x₀)(1 − (2e₂ + e₃)²)` over F₃. Each enlarged set and their
+union have unrestricted origin degree exactly 7. Consequently every
+measure supported on the union with zero moments through degree 7 has
+zero origin mass. See [the proof](Mod6WeakOR/EnlargedSeparatorN28.lean)
+and [exact orbit checks](experiments/enlarged_n28/README.md).
+
 ### Checked — coefficient-correlation combiner
 
 The combination `G_c = Σ_a c_a P(x) P(x+a) (1-x_{i(a)})` is an origin

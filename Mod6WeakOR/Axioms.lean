@@ -93,6 +93,7 @@ import Mod6WeakOR.RecursiveGlue
 import Mod6WeakOR.VanishingEnlargement
 import Mod6WeakOR.ActiveShiftReduction
 import Mod6WeakOR.DerivativeCrossing
+import Mod6WeakOR.EnlargedSeparatorN28
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -1202,3 +1203,12 @@ rank-1 bound `N ≤ 8`. -/
 #print axioms Mod6Statements.DerivativeCrossing.positive_and_hard
 #print axioms Mod6Statements.DerivativeCrossing.forced_vanishing
 #print axioms Mod6Statements.DerivativeCrossing.perturbed_hard
+
+-- Common separator for the enlarged zero sets at N = 28
+#print axioms Mod6Statements.EnlargedSeparatorN28.union_iff
+#print axioms Mod6Statements.EnlargedSeparatorN28.shared_separator
+#print axioms Mod6Statements.EnlargedSeparatorN28.shared_intrinsic
+#print axioms Mod6Statements.EnlargedSeparatorN28.sym_exact
+#print axioms Mod6Statements.EnlargedSeparatorN28.pert_exact
+#print axioms Mod6Statements.EnlargedSeparatorN28.union_exact
+#print axioms Mod6Statements.EnlargedSeparatorN28.no_pointed_dual

@@ -78,6 +78,7 @@ import Mod6WeakOR.BlockCap
 import Mod6WeakOR.NormFormCap
 import Mod6WeakOR.Deg3SymKill
 import Mod6WeakOR.GluedFlatObstruction
+import Mod6WeakOR.QuadraticNormCap
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -1048,4 +1049,17 @@ derivative reduction down to a quadratic. -/
 #print axioms Mod6Statements.pointGlued_card
 #print axioms Mod6Statements.no_weakORPair_of_lineGluedFlats_a2
 #print axioms Mod6Statements.no_weakORPair_of_pointGluedFlats_a2
+
+/-! Quadratic-inner isotropic block-cube obstruction and the sharp `d = 2`
+linear norm-form cap. -/
+#print axioms Mod6Statements.QuadraticNormCap.crossTerm
+#print axioms Mod6Statements.QuadraticNormCap.eval_biUnion_eq_zero_of_isotropic
+#print axioms Mod6Statements.QuadraticNormCap.quadNormPoly
+#print axioms Mod6Statements.QuadraticNormCap.eval_quadNormPoly
+#print axioms Mod6Statements.QuadraticNormCap.quadNorm_no_weakORPair_of_isotropic_blocks
+#print axioms Mod6Statements.QuadraticNormCap.quadNorm_no_weakORPair_of_five_isotropic_blocks
+#print axioms Mod6Statements.QuadraticNormCap.exists_three_disjoint_zerosums_zmod3_sq
+#print axioms Mod6Statements.QuadraticNormCap.normForm_weakOR_card_le_d2_sharp
+#print axioms Mod6Statements.QuadraticNormCap.no_normForm_weakOR_d2_N11
+#print axioms Mod6Statements.QuadraticNormCap.normForm_weakOR_fin_card_le_d2_sharp
 

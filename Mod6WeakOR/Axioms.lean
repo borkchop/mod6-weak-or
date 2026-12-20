@@ -89,6 +89,7 @@ import Mod6WeakOR.SubcubeCovering
 import Mod6WeakOR.TwoBlockRecords
 import Mod6WeakOR.UnrestrictedDerivativeN28
 import Mod6WeakOR.CoeffCorrelation
+import Mod6WeakOR.EnlargedDualMeasure
 import Mod6WeakOR.RecursiveGlue
 import Mod6WeakOR.VanishingEnlargement
 import Mod6WeakOR.ActiveShiftReduction
@@ -1212,3 +1213,18 @@ rank-1 bound `N ≤ 8`. -/
 #print axioms Mod6Statements.EnlargedSeparatorN28.pert_exact
 #print axioms Mod6Statements.EnlargedSeparatorN28.union_exact
 #print axioms Mod6Statements.EnlargedSeparatorN28.no_pointed_dual
+
+-- Enlarged dual measures on Z(q) ∪ S(q, K)
+#print axioms Mod6Statements.exists_f3Sep_iff_originSep
+#print axioms Mod6Statements.separator_vanishes_on_enlarged
+#print axioms Mod6Statements.EnlargedCertificate.excludes
+#print axioms Mod6Statements.EnlargedCertificate.degree_ge
+#print axioms Mod6Statements.enlargedCertificate_of_certificate
+#print axioms Mod6Statements.certificate_is_enlarged_special_case
+#print axioms Mod6Statements.no_f3Sep_iff_enlarged_certificate
+#print axioms Mod6Statements.cubeAlt_annihilates
+#print axioms Mod6Statements.cubeAlt_enlargedCertificate
+#print axioms Mod6Statements.cube_in_enlarged_gives_dual
+#print axioms Mod6Statements.disjoint_vanishing_subcube_of_enlarged_dual
+#print axioms Mod6Statements.cube_dual_recovers_vanishing_subcube
+#print axioms Mod6Statements.noncube_enlarged_dual_excludes

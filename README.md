@@ -434,3 +434,13 @@ codimension-`2` flat on seven variables has `o_F3 ≥ 3` by the closed form
 least `o_F3 / M` are not the minimum-weight flats.  For `M ≤ 6` the same
 scan finds that the minimum agrees with that flat formula, which is at least
 `⌊M / 3⌋`.
+
+## Trace cubics
+
+`Tr(x^3)` is quadratic over `F₂`, while `Tr(x^7)` is cubic. On the
+eight-bit model, `trace7m8_originDegree_ge_four` gives unrestricted origin
+degree at least `4`, and `trace7m8_certificate` gives the matching
+degree-`3` dual. `originDegree_le_arity` and
+`not_hard_shift_of_arity_lt` show that the hard-shift threshold is
+impossible once `2K+2` exceeds the arity. The exact tables, separators and
+duals are in [`experiments/trace_cubic_gate/README.md`](experiments/trace_cubic_gate/README.md).

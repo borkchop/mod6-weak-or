@@ -79,6 +79,7 @@ import Mod6WeakOR.NormFormCap
 import Mod6WeakOR.Deg3SymKill
 import Mod6WeakOR.GluedFlatObstruction
 import Mod6WeakOR.QuadraticNormCap
+import Mod6WeakOR.LinearRankCap
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -1062,4 +1063,25 @@ linear norm-form cap. -/
 #print axioms Mod6Statements.QuadraticNormCap.normForm_weakOR_card_le_d2_sharp
 #print axioms Mod6Statements.QuadraticNormCap.no_normForm_weakOR_d2_N11
 #print axioms Mod6Statements.QuadraticNormCap.normForm_weakOR_fin_card_le_d2_sharp
+
+/-! Linear-rank weak-OR caps: `F₂` kernel flats, general `F₃` Olson
+factorization, determinant/Pfaffian corollaries, and the sharp `d = 2`
+rank-1 bound `N ≤ 8`. -/
+#print axioms Mod6Statements.LinearRankCap.no_weakORPair_of_zero_subspace
+#print axioms Mod6Statements.LinearRankCap.no_weakORPair_of_f2Linear
+#print axioms Mod6Statements.LinearRankCap.no_weakORPair_of_f2Linear_bool
+#print axioms Mod6Statements.LinearRankCap.f2Linear_weakOR_card_le
+#print axioms Mod6Statements.LinearRankCap.no_weakORPair_of_f3Linear
+#print axioms Mod6Statements.LinearRankCap.no_weakORPair_of_f3Linear_bool
+#print axioms Mod6Statements.LinearRankCap.f3Linear_weakOR_card_le
+#print axioms Mod6Statements.LinearRankCap.no_weakORPair_of_f3Linear_fintype
+#print axioms Mod6Statements.LinearRankCap.f3Linear_fintype_weakOR_card_le
+#print axioms Mod6Statements.LinearRankCap.detF3_weakOR_card_le
+#print axioms Mod6Statements.LinearRankCap.f2Matrix_weakOR_card_le
+#print axioms Mod6Statements.LinearRankCap.detF2_weakOR_card_le
+#print axioms Mod6Statements.LinearRankCap.skewF3_weakOR_card_le
+#print axioms Mod6Statements.LinearRankCap.skewF2_weakOR_card_le
+#print axioms Mod6Statements.LinearRankCap.f2Linear_fintype_weakOR_card_le
+#print axioms Mod6Statements.LinearRankCap.f3Linear_weakOR_card_le_d2_rank1
+#print axioms Mod6Statements.LinearRankCap.no_weakORPair_d2_rank1_N9
 

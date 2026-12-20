@@ -80,4 +80,5 @@ import Mod6WeakOR.CutWeakOR
 import Mod6WeakOR.WLocalCaps
 import Mod6WeakOR.CodeWeightOps
 import Mod6WeakOR.BlockCap
+import Mod6WeakOR.NormFormCap
 import Mod6WeakOR.Axioms

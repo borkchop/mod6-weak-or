@@ -81,6 +81,7 @@ import Mod6WeakOR.Deg3SymKill
 import Mod6WeakOR.GluedFlatObstruction
 import Mod6WeakOR.QuadraticNormCap
 import Mod6WeakOR.LinearRankCap
+import Mod6WeakOR.Deg3LocalRigidity
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -1088,4 +1089,15 @@ rank-1 bound `N ≤ 8`. -/
 #print axioms Mod6Statements.LinearRankCap.f2Linear_fintype_weakOR_card_le
 #print axioms Mod6Statements.LinearRankCap.f3Linear_weakOR_card_le_d2_rank1
 #print axioms Mod6Statements.LinearRankCap.no_weakORPair_d2_rank1_N9
+
+/-! Local rigidity of the symmetric `d = 3` seed at `N = 28`. -/
+#print axioms Mod6Statements.Deg3LocalRigidity.no_weakORPair_of_qFlips_empty
+#print axioms Mod6Statements.Deg3LocalRigidity.no_weakORPair_of_fFlips_empty
+#print axioms Mod6Statements.Deg3LocalRigidity.flipCount_ge_25_of_weakORPair
+#print axioms Mod6Statements.Deg3LocalRigidity.no_weakORPair_near_sym_24
+#print axioms Mod6Statements.Deg3LocalRigidity.interpolation_fin25
+#print axioms Mod6Statements.Deg3LocalRigidity.eval_deltaQ_even_eq_pair_parity
+#print axioms Mod6Statements.Deg3LocalRigidity.residualEdges_eq_oddTriplesThrough
+#print axioms Mod6Statements.Deg3LocalRigidity.changedPairs_add_oddTriples_le_flipCount
+#print axioms Mod6Statements.Deg3LocalRigidity.card_heavy_triples_le_choose
 

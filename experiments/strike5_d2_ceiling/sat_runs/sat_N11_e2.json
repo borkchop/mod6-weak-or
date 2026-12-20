@@ -1,0 +1,11 @@
+{
+  "N": 11,
+  "d": 2,
+  "mode": "e2",
+  "solver": "cadical",
+  "vars": 516870,
+  "clauses": 1695562,
+  "encode_seconds": 1.388,
+  "status": "TIMEOUT",
+  "solve_seconds": 170
+}

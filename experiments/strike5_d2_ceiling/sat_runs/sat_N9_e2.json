@@ -1,0 +1,12 @@
+{
+  "N": 9,
+  "d": 2,
+  "mode": "e2",
+  "solver": "cadical",
+  "vars": 91058,
+  "clauses": 297441,
+  "encode_seconds": 0.385,
+  "status": "SAT",
+  "solve_seconds": 2.202,
+  "witness": "sat_runs/witness_N9_e2.json"
+}

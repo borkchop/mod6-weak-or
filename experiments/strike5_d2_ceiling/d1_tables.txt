@@ -1,0 +1,8 @@
+N=1 n_q_with_partner=2 n_pairs=5 example_q=0 example_b=1
+N=2 n_q_with_partner=4 n_pairs=20 example_q=0 example_b=11
+N=3 n_q_with_partner=7 n_pairs=44 example_q=1 example_b=011
+N=4 n_q_with_partner=5 n_pairs=10 example_q=7 example_b=2221
+N=5 n_q_with_partner=1 n_pairs=2 example_q=31 example_b=11111
+N=6 n_q_with_partner=0 n_pairs=0
+N=7 n_q_with_partner=0 n_pairs=0
+N_star_1=5

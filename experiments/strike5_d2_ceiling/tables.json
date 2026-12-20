@@ -1,0 +1,13 @@
+{
+  "symmetric_ceilings": {
+    "d1": 5,
+    "d2": 8,
+    "d3": 27,
+    "d4": 36
+  },
+  "N_star_1": 5,
+  "N_star_2_lower_bound": 10,
+  "N_star_2_exact": "UNKNOWN",
+  "e2_N11": "KILL_by_degree4_dual",
+  "verdict": "UNKNOWN"
+}

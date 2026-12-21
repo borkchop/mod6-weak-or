@@ -16,7 +16,7 @@ Direct count-vector SAT, one instance per profile, no CEGIS master.
 | 4 | 37 | two-block, both blocks ≤ 36 | 18 | all UNSAT |
 | 4 | 37 | three-block, every block ≤ 36 | 114 | all UNSAT |
 | 4 | 37 | selected four-block | 5 | all UNSAT; the sweep hit the script cap before the remaining four-block profiles |
-| 7 | 78 | two-block, both blocks ≤ 71 | 33 | all UNSAT, including `(7, 71)`, `(15, 63)`, `(16, 62)` and `(17, 61)` |
+| 7 | 78 | two-block, both blocks ≤ 71 | 33 | all UNSAT. The 25 s sweep left `(7, 71)` UNKNOWN; a 50 s recheck returned UNSAT in 37 s. Also UNSAT: `(15, 63)`, `(16, 62)`, `(17, 61)` |
 | 7 | 78 | singleton lift of each N = 77 two-block seed, seed slice frozen | 12 | all UNSAT |
 
 A swap class larger than 36 at degree 4, or larger than 71 at degree 7, is already impossible: the restriction to that class would be a symmetric pair past `N_sym(4) = 36` or `N_sym(7) = 71`. The solver reproduced both symmetric bounds, and it reproduced SAT on `(6, 71)` and UNSAT on `(7, 71)`.

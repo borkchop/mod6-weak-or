@@ -1,0 +1,7 @@
+WITNESS benchmark_e1_plus_e4_n14 N=14 d=4 K=2 ratio=1.750000 mode=exhaustive
+WITNESS mask15_n18_degree5 N=18 d=4 K=5 ratio=0.900000 mode=exhaustive
+WITNESS twoblock_n16_d4_k3 N=16 d=4 K=3 ratio=1.333333 mode=exhaustive
+SYMMETRIC_CENSUS N=22..30 masks=15 lower_bound_ge4=135 open=0
+VERIFIED 3/3
+TAMPER_REJECTED 9/9
+BEST_VERIFIED_RATIO 1.750000 id=benchmark_e1_plus_e4_n14 beats_1_75=0

@@ -1,0 +1,43 @@
+{
+  "convention": {
+    "q_at_0": 0,
+    "P_at_0": 1,
+    "separator": "for every x != 0, q(x) = 0 implies P(x) = 0",
+    "ratio": "N / (deg_F2(q) * deg_F3(P))"
+  },
+  "witnesses": [
+    {
+      "id": "benchmark_e1_plus_e4_n14",
+      "kind": "symmetric",
+      "N": 14,
+      "d": 4,
+      "K": 2,
+      "blocks": [14],
+      "q_sym": [1, 4],
+      "P_sym": {"0": 1, "1": 2, "2": 1},
+      "note": "Repo benchmark sigma1+sigma4. Ratio 14/8 = 1.75."
+    },
+    {
+      "id": "mask15_n18_degree5",
+      "kind": "symmetric",
+      "N": 18,
+      "d": 4,
+      "K": 5,
+      "blocks": [18],
+      "q_sym": [1, 2, 3, 4],
+      "P_sym": {"0": 1, "1": 2, "2": 1, "3": 1, "4": 2, "5": 1},
+      "note": "Symmetric separator of degree 5 for e1+e2+e3+e4 at N=18. Exact origin degree is 5 because degrees 3 and 4 are impossible."
+    },
+    {
+      "id": "twoblock_n16_d4_k3",
+      "kind": "twoblock",
+      "N": 16,
+      "d": 4,
+      "K": 3,
+      "blocks": [7, 9],
+      "q_bidegree": [[0, 1], [0, 2], [0, 3], [1, 0], [1, 1], [1, 2], [1, 3], [2, 0], [2, 1], [3, 0], [3, 1]],
+      "P_bidegree": {"0,0": 1, "0,2": 1, "0,3": 2, "1,1": 1, "1,2": 2, "2,0": 1, "2,1": 2, "3,0": 2},
+      "note": "Verified 2-block pair. Ratio 16/12 = 4/3, below the benchmark 1.75."
+    }
+  ]
+}

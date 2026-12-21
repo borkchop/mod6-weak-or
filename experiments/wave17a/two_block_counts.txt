@@ -1,0 +1,15 @@
+SANITY ok e1+e4 N=14 blocks=7,7 pdeg=2 zeros=31
+TWO N=18 tested=108791 hits_K3=0 hits_deg4_K3=0
+TWO N=19 tested=108791 hits_K3=0 hits_deg4_K3=0
+TWO N=20 tested=125174 hits_K3=0 hits_deg4_K3=0
+TWO N=21 tested=125174 hits_K3=0 hits_deg4_K3=0
+TWO N=22 tested=141557 hits_K3=0 hits_deg4_K3=0
+TWO N=23 tested=141557 hits_K3=0 hits_deg4_K3=0
+TWO N=24 tested=157940 hits_K3=0 hits_deg4_K3=0
+TWO N=25 tested=157940 hits_K3=0 hits_deg4_K3=0
+TWO N=26 tested=174323 hits_K3=0 hits_deg4_K3=0
+TWO N=27 tested=174323 hits_K3=0 hits_deg4_K3=0
+TWO N=28 tested=190706 hits_K3=0 hits_deg4_K3=0
+TWO N=29 tested=190706 hits_K3=0 hits_deg4_K3=0
+TWO N=30 tested=207089 hits_K3=0 hits_deg4_K3=0
+TWO_TOTAL tested=2004071 deg4=1935040 hits_K3=0 hits_deg4_K3=0 best N=0 d=0 K=99

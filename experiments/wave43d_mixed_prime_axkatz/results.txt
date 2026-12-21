@@ -1,0 +1,27 @@
+STATS linear N=5 d=1 |Zq|=16 |Zf|=11 |inter|=1 H2=1 H0=2 v2_Zq=4 ax=4 v2_sumH=4 v3_sumH=0 v2_sumQP=4 v3_sumQP=2
+AMBIENT linear N=5 count=1296 product=1296 mr_mod=1
+AMBIENT linear modulus 6^2 = 36 divides yes
+STATS twoblock N=10 d=2 |Zq|=256 |Zf|=121 |inter|=1 H2=1 H0=2 v2_Zq=8 ax=4 v2_sumH=8 v3_sumH=0 v2_sumQP=10 v3_sumQP=1
+AMBIENT twoblock N=10 count=5059584 |Zq|=256 |ZF3|=19764 product=5059584
+AMBIENT twoblock modulus 6^2 = 36 divides yes
+STATS sym27 N=27 d=3 |Zq|=33550336 |Zf|=40186619 |inter|=1 H2=1 H0=2 v2_Zq=12 ax=8 v2_sumH=24 v3_sumH=0 v2_sumQP=22 v3_sumQP=2
+STATS sym36 N=36 d=4 |Zq|=31961192704 |Zf|=18145365694 |inter|=1 H2=1 H0=2 v2_Zq=8 ax=8 v2_sumH=33 v3_sumH=0 v2_sumQP=27 v3_sumQP=1
+STATS twoblock66 N=66 d=6 |Zq|=34650743239828733952 |Zf|=492050740667276512 |inter|=1 H2=1 H0=2 v2_Zq=15 ax=10 v2_sumH=60 v3_sumH=0 v2_sumQP=52 v3_sumQP=1
+F3SPACE sym d=3 N=8 zeros=2826 ax_mod=9
+CUBE sym d=3 N=8 |Zf_bool|=65
+RANDOM sample=0 N=10 d=3 |Zq|=552 ax_ok=1 origin_deg=5
+RANDOM sample=1 N=10 d=3 |Zq|=528 ax_ok=1 origin_deg=5
+RANDOM sample=2 N=10 d=3 |Zq|=544 ax_ok=1 origin_deg=5
+RANDOM sample=3 N=10 d=3 |Zq|=504 ax_ok=1 origin_deg=5
+RANDOM sample=4 N=10 d=3 |Zq|=488 ax_ok=1 origin_deg=5
+RANDOM sample=5 N=10 d=3 |Zq|=504 ax_ok=1 origin_deg=5
+RANDOM sample=6 N=10 d=3 |Zq|=528 ax_ok=1 origin_deg=5
+RANDOM sample=7 N=10 d=3 |Zq|=536 ax_ok=1 origin_deg=5
+RANDOM origin_deg_gt_2d_count=0 of 8
+STRUCT cubic N=8 origin_deg=2
+STRUCT cubic N=10 origin_deg=2
+SYM27 |Zq|=33550336 counting_budget_2d=397594
+TAMPER_REJECTED
+VERIFIED 62/62
+MUSE_3_GATES_OK
+BASE_CRUSHED no

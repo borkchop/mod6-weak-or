@@ -1,0 +1,8 @@
+RING_OR r=2 covered=36 of 36 origin_ok=1
+RING r=2 bestS=36 M2=4 M3=9 prod=36 LAMBDA_LE_1 yes exhaustive=yes
+RING_OR r=3 covered=216 of 216 origin_ok=1
+RING r=3 bestS=216 M2=8 M3=27 prod=216 LAMBDA_LE_1 yes exhaustive=no
+RING_OR r=4 covered=1296 of 1296 origin_ok=1
+RING r=4 bestS=1296 M2=16 M3=81 prod=1296 LAMBDA_LE_1 yes exhaustive=no
+RING_LAMBDA_GT_1 no
+RING_DONE elapsed=23.328

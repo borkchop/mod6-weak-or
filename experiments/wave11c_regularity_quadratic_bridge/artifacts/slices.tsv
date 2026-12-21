@@ -1,0 +1,13 @@
+family	N	o	dim_coord	coord_min	coord_med	lin_min	lin_med	quad_min	quad_med	shift_min	shift_med	shift_max	shift_kind
+rand_cubic	10	5	3	4	4	4	4	4	4	4	4	5	weight1_zero
+rand_cubic	12	6	3	5	6	5	5	5	5	5	5	5	weight1_zero
+rand_cubic	14	7	4	6	7	6	6	6	6	6	6	6	weight1_zero
+tr7	10	5	1	4	4	4	4	4	4	5	5	5	weight1_zero
+tr7	12	6	4	5	5	5	5	5	5	5	5	5	weight1_zero
+tr7	14	7	3	6	7	6	6	6	6	6	6	6	weight1_zero
+tr37	10	5	2	5	5	4	4	4	4	5	5	5	weight1_zero
+tr37	12	6	3	5	6	5	5	5	5	5	5	5	weight1_zero
+tr37	14	7	3	6	6	6	6	6	6	6	6	6	weight1_zero
+e123	10	2	0	2	2	2	2	2	2	2	2	2	low_weight_zero
+e123	12	3	0	2	2	2	2	2	3	3	3	3	low_weight_zero
+e123	14	3	0	3	3	3	3	3	3	3	3	3	low_weight_zero

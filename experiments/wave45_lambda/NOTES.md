@@ -83,3 +83,26 @@ settle the question. For L = {0, 1, 3} with w = 5, the counts are 1, 3, 7, 14
 and 16 at h = 6..10. At h = 9 that already exceeds the Deza–Erdős–Frankl
 value of 10.8, because the bound holds only for h > h₀(w). The decisive step
 is theory or a structured construction, not brute force.
+
+### Literature check on chain exponents (Füredi 1983; Frankl–Füredi; 2025 survey)
+
+- **Upper bound (rigorous, Füredi's structure theorem).** A positive fraction F* of any (n, k, L)-family has an intersection-closed structure ℳ ⊆ 2^[k] with all sizes in L. Each A ∈ F* owns an r(ℳ)-subset that no other member contains, where r(ℳ) is the size of the smallest set not covered by ℳ. So the exponent is at most max r(ℳ).
+- **Deza–Erdős–Frankl.** The divisibility chain is necessary for Θ(n^{|L|}), but not sufficient.
+  - |L| = 2: the exponent is 1 or 2 (Babai–Frankl).
+  - |L| = 3: necessary and sufficient conditions for Θ(n³) are unknown.
+  - Non-integer exponents occur: Θ(n^{3/2}) (Frankl) and Θ(n^{4/3}) (Füredi).
+  - Source: the delta-system survey, arXiv:2508.20132, §0.2.5 and §0.4.
+- **The 2025 result** "Θ(n^{|L|}) iff ℓ₁, …, ℓ_s, k form an arithmetic progression" (Zhao–Zhang, arXiv:2503.16229) concerns a graph variant: cliques with L-intersecting r-cliques. It does not settle plain families.
+- **No construction** in the literature attains exponent |L| for multi-point, multi-scale chains. The geometric (affine-flat) chains {0, 1, q, …, q^{d−1}} do attain it, but they have |L| ≈ log w, so κ → 0.
+
+### New closure: chains with a pure-prime covering
+
+If the covering is pure mod p (one of g2, g3 identically zero), then P(z) = g_p(w − |z|) gives an MV family over the prime ℤ/p. The prime bound |F| ≤ C(n + p − 2, p − 1), with n = C(h, ≤ d), caps the exponent at (p − 1)·d_p. That is the symmetric value (W3 ≤ 2·d3, and W2 ≤ d2).
+
+Example: the smallest gaining chain is L = {0, 1, 3} with w = 5. Its covered set S = {2, 4, 5} avoids 3ℤ at degree (0, 1), and the Deza–Erdős–Frankl value is h³. The cap gives at most h² ≍ (h + 1)², matching the explicit construction. The Deza–Erdős–Frankl bound is therefore not attained there.
+
+### Status of lane 3
+
+- **Closed:** arithmetic-progression chains (proof above), pure-prime chains (prime MV bound), and geometric chains (κ → 0).
+- **Open:** only mixed mod-2/mod-3 multi-scale chains, where no polynomial bound exists. Deciding them amounts to building composite-modulus restricted-intersection set systems beyond Grolmusz, which is the open problem itself.
+- **No construction** with κ > 2 exists, in the literature or in this repository.

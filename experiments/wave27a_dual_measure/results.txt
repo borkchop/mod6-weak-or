@@ -1,0 +1,92 @@
+family	N	d	deg	seed	Z	origin	dualK	dual_ok	dual_supp	sep_at_o	gramK	gram_alpha	gram_rank	mon_sol	mon_rank	char_sol	char_rank	gram_dual_ok
+pair	parity_mod3_indicator	N=5	degq=1	degF=2	common_nonzero_fail=0
+pair	parity_weight_mod3	N=5	degq=1	degF=1	common_nonzero_fail=0
+origin_parity_N5	2
+e1e2_N10_deg	2	origin	4
+pair	e1e2_weight_mod3	N=10	degq=2	degF=1	common_nonzero_fail=120
+pair	e1e2_F3_e1e2	N=10	degq=2	degF=2	common_nonzero_fail=165
+pair	e1e2_partner	N=10	degq=2	degF=10	common_nonzero_fail=0
+pair	e1e2_partner	N=10	degq=2	degF=10	common_nonzero_fail=0
+parity_N10_origin	5
+N27_separator_weight_classes	zeros_weights=7	violations=0
+N27_cube_lower	6
+matching5_N10_deg	2	origin	5	zeros	528
+same
+origin_e123_N8	2
+origin_e123_N12	3
+origin_parity_N10	5
+
+K	sep	dual	char_gram	char_rank	M	mon_gram	gram_dual	hom_dual
+0	0	0	1	1	1	1	0	0
+1	0	1	1	6	6	1	0	0
+2	1	0	1	16	16	1	0	0
+3	1	0	1	16	26	1	0	0
+4	1	0	1	16	31	1	0	0
+5	1	0	0	16	32	1	0	0
+
+K	sep	dual	char_gram	char_rank	M	mon_gram	gram_dual	hom_dual
+0	0	0	0	0	1	0	0	1
+1	0	1	0	0	9	0	0	1
+2	1	0	1	17	37	1	0	0
+3	1	0	1	45	93	1	0	0
+4	1	0	0	72	163	1	0	0
+5	1	0	0	72	219	1	0	0
+6	1	0	0	52	247	1	0	0
+7	1	0	0	52	255	1	0	0
+
+K	sep	dual	char_gram	char_rank	M	mon_gram	gram_dual	hom_dual
+0	0	0	1	1	1	1	0	0
+1	0	1	0	8	11	0	0	1
+2	0	1	0	53	56	0	0	1
+3	0	1	1	176	176	1	0	0
+4	0	1	1	385	386	0	0	1
+5	1	0	0	478	638	1	0	0
+6	1	0	0	223	848	1	0	0
+7	1	0	0	224	968	1	0	0
+
+slice_base	N=8	o=2
+slice	a=1	q(a)=1	o_deriv=5
+slice	a=2	q(a)=1	o_deriv=5
+slice	a=4	q(a)=1	o_deriv=5
+slice	a=8	q(a)=1	o_deriv=5
+slice	a=16	q(a)=1	o_deriv=5
+slice	a=32	q(a)=1	o_deriv=5
+slice	a=64	q(a)=1	o_deriv=5
+slice	a=128	q(a)=1	o_deriv=5
+slice	a=3	q(a)=1	o_deriv=4
+slice	a=5	q(a)=1	o_deriv=4
+slice	a=9	q(a)=1	o_deriv=4
+slice	a=17	q(a)=1	o_deriv=4
+slice	a=33	q(a)=1	o_deriv=4
+slice	a=65	q(a)=1	o_deriv=4
+slice	a=129	q(a)=1	o_deriv=4
+slice	a=6	q(a)=1	o_deriv=4
+slice	a=10	q(a)=1	o_deriv=4
+slice	a=18	q(a)=1	o_deriv=4
+slice	a=34	q(a)=1	o_deriv=4
+slice	a=66	q(a)=1	o_deriv=4
+slice_best	checked=20	a=1	o_deriv=5	base_o=2
+
+family	N	d	deg	seed	Z	origin	dualK	dual_ok	dual_supp	sep_at_o	gramK	gram_alpha	gram_rank	mon_sol	mon_rank	char_sol	char_rank	gram_dual_ok
+minhunt	N=8	d=3	samples=40	min_o=4	max_o=4	mean_o=4.000	surv_o>d=40	surv_o>floorlog=40	surv_o>2d=0	floorlog=3
+
+family	N	d	deg	seed	Z	origin	dualK	dual_ok	dual_supp	sep_at_o	gramK	gram_alpha	gram_rank	mon_sol	mon_rank	char_sol	char_rank	gram_dual_ok
+prand	N=8	d=3	K=3	samples=40	unres=1.0000	eempty=0.8250	gram_dual=0.0000	hom_dual=0.3000
+
+family	N	d	deg	seed	Z	origin	dualK	dual_ok	dual_supp	sep_at_o	gramK	gram_alpha	gram_rank	mon_sol	mon_rank	char_sol	char_rank	gram_dual_ok
+minhunt	N=10	d=2	samples=80	min_o=5	max_o=6	mean_o=5.025	surv_o>d=80	surv_o>floorlog=80	surv_o>2d=80	floorlog=3
+
+family	N	d	deg	seed	Z	origin	dualK	dual_ok	dual_supp	sep_at_o	gramK	gram_alpha	gram_rank	mon_sol	mon_rank	char_sol	char_rank	gram_dual_ok
+prand	N=10	d=2	K=2	samples=80	unres=1.0000	eempty=0.7625	gram_dual=0.0000	hom_dual=0.4875
+
+family	N	d	deg	seed	Z	origin	dualK	dual_ok	dual_supp	sep_at_o	gramK	gram_alpha	gram_rank	mon_sol	mon_rank	char_sol	char_rank	gram_dual_ok
+minhunt	N=10	d=3	samples=24	min_o=5	max_o=5	mean_o=5.000	surv_o>d=24	surv_o>floorlog=24	surv_o>2d=0	floorlog=3
+
+family	N	d	deg	seed	Z	origin	dualK	dual_ok	dual_supp	sep_at_o	gramK	gram_alpha	gram_rank	mon_sol	mon_rank	char_sol	char_rank	gram_dual_ok
+prand	N=10	d=3	K=3	samples=24	unres=1.0000	eempty=0.7083	gram_dual=0.0000	hom_dual=0.2083
+
+family	N	d	deg	seed	Z	origin	dualK	dual_ok	dual_supp	sep_at_o	gramK	gram_alpha	gram_rank	mon_sol	mon_rank	char_sol	char_rank	gram_dual_ok
+minhunt	N=12	d=3	samples=16	min_o=6	max_o=6	mean_o=6.000	surv_o>d=16	surv_o>floorlog=16	surv_o>2d=0	floorlog=3
+
+family	N	d	deg	seed	Z	origin	dualK	dual_ok	dual_supp	sep_at_o	gramK	gram_alpha	gram_rank	mon_sol	mon_rank	char_sol	char_rank	gram_dual_ok
+prand	N=12	d=3	K=3	samples=16	unres=1.0000	eempty=0.8750	gram_dual=0.0000	hom_dual=0.1250

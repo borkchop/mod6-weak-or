@@ -1,0 +1,37 @@
+family	d	N	status	detail
+symmetric	3	27	SAT	q=e1+e2+e3 F=2e2+e3
+symmetric	3	28	UNSAT	symmetric seed dies
+symmetric	4	36	SAT	q=e1+e2+e3+e4 F=e2+e3+e4
+symmetric	4	37	UNSAT	symmetric seed dies
+2block	3	27	SAT	all scanned splits include 14+13 and 1+26
+2block	3	28	UNSAT	every split 1+27 through 14+14
+2block	3	29	UNSAT	every split
+2block	3	30	UNSAT	every split
+2block	4	36	SAT	split 1+35
+2block	4	37	UNSAT	every split 1+36 through 18+19
+2block	4	38	UNSAT	every split
+2block	4	39	UNSAT	every split
+2block	4	40	UNSAT	every split
+2block	4	41	UNSAT	every split
+2block	4	42	UNSAT	every split
+3block	3	27	SAT	split 9+9+9
+3block	3	28	UNSAT	every composition; MiniSat
+4block	3	27	SAT	split 24+1+1+1
+4block	3	28	UNSAT	every composition; MiniSat
+4block	3	29	UNSAT	every composition; MiniSat
+4block	3	30	UNSAT	every composition; MiniSat
+4block	3	31	UNSAT	every composition; MiniSat
+4block	3	32	UNSAT	every composition; MiniSat
+4block	3	33	UNSAT	every composition; MiniSat
+4block	3	34	PARTIAL	52 compositions UNSAT; scan stopped at wall-clock cap
+3block	4	36	SAT	split 34+1+1
+3block	4	37	UNSAT	every composition; MiniSat
+3block	4	38	UNSAT	every composition; MiniSat
+3block	4	39	UNSAT	every composition; 29+5+5 re-solved UNSAT after timeout
+3block	4	40	UNSAT	every composition; MiniSat
+3block	4	41	UNSAT	every composition; MiniSat
+3block	4	42	UNSAT	every composition; MiniSat
+4block	4	37	UNSAT	split 10+9+9+9 only
+5block	3	28	UNSAT	split 6+6+6+5+5 only
+target	3	28	NO_WITNESS	no bad=0 pair in completed families
+target	4	37	NO_WITNESS	no bad=0 pair in completed families

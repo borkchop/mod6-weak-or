@@ -1,0 +1,6 @@
+WALK d=3 M=34 types=4095 sizes=7,7,7,7, best_bad=67
+WALK d=3 M=34 types=3464 sizes=10,8,6,4, best_bad=61
+WALK d=3 M=34 types=3199 sizes=9,9,7,3, best_bad=39
+WALK d=4 M=34 types=2365 sizes=12,12,13, best_bad=39
+WALK d=4 M=34 types=2365 sizes=13,12,12, best_bad=48
+WALK d=4 M=69 types=10999 sizes=10,9,9,9, best_bad=780

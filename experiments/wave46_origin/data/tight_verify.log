@@ -1,0 +1,10 @@
+== 11 2 1,4
+q = sum e_j, j in [1, 4], N=11: o3(Z(q))=2 upper=True lower=True
+reducing shift weights: [3, 6, 9]
+  shift weight 3: o3(Z(Q_a))=2K+1=5 upper=True lower=True; claim 2K rejected=True
+  shift weight 6: o3(Z(Q_a))=2K+1=5 upper=True lower=True; claim 2K rejected=True
+  shift weight 9: o3(Z(Q_a))=2K+1=5 upper=True lower=True; claim 2K rejected=True
+VERIFIED TAMPER_REJECTED
+== 14 2 1,4
+q = sum e_j, j in [1, 4], N=14: o3(Z(q))=2 upper=True lower=True
+reducing shift weights: [3, 6, 9, 12]

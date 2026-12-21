@@ -54,10 +54,15 @@ The rank-26 weight-one derivative meets the quadratic floor
 13, four larger, and the degree-six separator vanishes on it.
 
 **General improvement from `2K+1` to `2K`.** This is false even under
-`P(a) ≠ 0`. For `e1+e2+e3` on eight bits, `o(Z(q)) = 2` and the
-weight-one derivative has `P(a) = 1` and origin degree `5 = 2·2+1`.
-A degree-`2K` separator of that derivative does not exist, so no
-reduction that outputs degree `2K` can hold for every reducing shift.
+`P(a) ≠ 0`. An earlier version of this note cited the weight-one shift of
+`e1+e2+e3` on eight bits. That shift is **not** reducing: every degree-2
+separator vanishes at weights 1 and 7. The genuine reducing shifts there have
+origin degree `4 = 2K`. A verified witness is `e1+e2+e3` on **eleven** bits.
+There `o(Z(q)) = 2` exactly, the reducing shifts are the weights 3, 6 and 9,
+and every one of them has `o(Z(Q_a)) = 5 = 2K+1`. So no reduction that outputs
+degree `2K` holds for every reducing shift. See
+[wave 46](experiments/wave46_origin/README.md) and
+`scripts/verify_descent_tight.py 11 2 1,2,3`.
 
 ## The live one-step gap
 

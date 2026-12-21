@@ -37,7 +37,7 @@ sequence".
 | BBR 1994 → Grolmusz 2000 / DGY 2010 Lemma 11 | `f_i` of degree `p_i^{e_i} − 1` (Gopalan 2006, Thm 2.16), cover `2^a 3^b − 1` | 1 | 1/4 | No explicit `c` in Grolmusz or DGY (both write `exp(c (log n)^2 / log log n)` with an unspecified constant). Dvir's lecture notes state `C = 1/81` in a cruder form. |
 | Bhowmick–Lovett 2014, Appendix A, Thm A.1 | degree `max_i 2 p_i^{e_i − 1}` via `z1^2 − q z2^2` (`z1^2 + z1 z2 + z2^2` at `p = 2`) | 3/2 | 3/8 | No. BL state only the degree bound `2⌈n^{1/r}⌉`. `3/8` is this conversion. |
 | Repository, `QuotientMVLift.liftFamily` | degrees `(2^i − 1, 10·3^j − 1)` cover `19·2^i·3^j − 1` | 19/10 | 19/40 = 0.475 | Lean core on branch `claude/muse-quotient-mv-breaker`; the `λ → c` conversion is not formalized. |
-| Repository, pure ternary seeds | degree `3^b`, cover `2·3^b` | → 2 | → 1/2 | Numerical only; wave33b proves `λ < 2` for symmetric pairs, so `c < 1/2` on this route. |
+| Repository, pure ternary seeds + the same doubling/tripling lifts | seed degree `3^b`, cover `2·3^b`; λ = 2 − 1/(3^b + 1) | → 2 (from below) | → 1/2 (from below) | Only b = 3 (which gives 19/10) is in Lean. b = 2..5 are checked numerically (`verify_seeds_lifts.py` on the quotient-MV branch). Cloud PRs #174 (λ = 4375/2188, b = 7) and #178 (λ = 1.998630, degree 729) are further members of this known family. wave33b proves `λ < 2` for symmetric pairs, so `c < 1/2` on this route. |
 
 ## Verdict
 
@@ -47,6 +47,11 @@ sequence".
 * The phrase "the Grolmusz value 1/2" in `docs/wave33b_lambda_barrier.md`
   (line 151) is wrong. `1/2` is the limit of the repository's own seed route,
   not a published value. That line should say so.
+* Strongest supported statement: the repository's lifted seed family gives
+  `c` arbitrarily close to `1/2` from below (19/40 Lean-checked at the seed
+  level, larger seeds numerical). That is a constant improvement inside the
+  DGY pipeline. It is **not** `c > 1/2` and does not break the `λ < 2`
+  barrier.
 * Honest framing: *"In the Grolmusz–DGY matching-vector pipeline, the
   exponent constant improves from 1/4 (3/8 implied by Bhowmick–Lovett 2014)
   to 19/40, along a sequence of dimensions. The covering family is
@@ -56,10 +61,17 @@ sequence".
 
 ## Caveats
 
-* Bhatnagar–Gopalan–Lipton (FOCS 2003 / JCSS 2006, ECCC TR03-047) could not be
-  read in full (ECCC was down). Its abstract concerns lower bounds for
-  symmetric representations of `Mod_r` and threshold functions, not an OR
-  construction, but this is unconfirmed.
+* Bhatnagar–Gopalan–Lipton (JCSS 2006, doi:10.1016/j.jcss.2005.06.007; ECCC
+  TR03-047) could not be read in full, because ECCC was down on two attempts.
+  Its abstract proves an equivalence between symmetric polynomials over `Z_m`
+  and simultaneous communication protocols, and uses it for linear degree
+  lower bounds for weakly representing `Mod_r`. It gives no OR construction
+  that could beat these constants, but the full text is unread.
+* Kutin (2002, CPC 11(5)) is closed access. Its abstract (Frankl-type set
+  systems plus BBR polynomials) matches the λ = 1, c = 1/4 baseline.
+* The sequence that matters for c is the lifted family. The `λ` of a bare
+  pure-ternary seed (d2 = 0) does not convert to `c` by itself; `c = λ/4`
+  needs the balanced lift D2 ≈ D3.
 * The pure mod-3 seed (degree `n/2` covering `n`) is classical (degree
   `n/(p−1)` is optimal for one prime). Novelty is in the composite lift.
 * No search can prove absence. An expert in matching-vector codes should

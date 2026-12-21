@@ -9,6 +9,7 @@ block weights mod P3 (Lucas). One clause per occurring pair
 (q-class, F-residue) of a nonzero box point:  Q_c  or  F(r) != 0.
 """
 
+import os
 import sys
 from itertools import product
 from math import comb
@@ -117,7 +118,7 @@ def main():
     for c, r in pairs:
         cls.append([Qv[c], -Zv[r]])
 
-    with Solver(name="cadical195", bootstrap_with=cls) as s:
+    with Solver(name=os.environ.get("MB_SOLVER", "cadical195"), bootstrap_with=cls) as s:
         ok = s.solve()
         if not ok:
             print(f"UNSAT d={d} dq={dq} dF={df} blocks={blocks} N={sum(blocks)} vars={nv[0]} clauses={len(cls)}")

@@ -1,0 +1,326 @@
+[
+  {
+    "m": 4,
+    "M_BBR_compact": 4,
+    "BBR_construction": {
+      "n": 2,
+      "d": 2,
+      "kind": "bbr_symmetric",
+      "M": 4,
+      "compact_dim": 4,
+      "grolmusz_binary_dim": 9
+    },
+    "M_linear_or_BBR": 8,
+    "M_best_lowdegree_compact": 8,
+    "best_poly_construction": {
+      "n": 3,
+      "d": 1,
+      "kind": "linear_weight",
+      "M": 8,
+      "compact_dim": 4,
+      "grolmusz_binary_dim": 7
+    },
+    "upper_trivial_6m": 1296,
+    "upper_DGY": 1247,
+    "upper_DH13": 1296,
+    "upper_min": 1247,
+    "upper_notes": "DGY Thm 30: min over p|6 of floor(5*6^m / p^{(m-1)/2}). DH13 Thm 1.1: floor(100*6^{m/2+8.47}), then min with 6^m. The square-free 4+o(1) form is not used as a finite bound."
+  },
+  {
+    "m": 6,
+    "M_BBR_compact": 4,
+    "BBR_construction": {
+      "n": 2,
+      "d": 2,
+      "kind": "bbr_symmetric",
+      "M": 4,
+      "compact_dim": 4,
+      "grolmusz_binary_dim": 9
+    },
+    "M_linear_or_BBR": 32,
+    "M_best_lowdegree_compact": 32,
+    "best_poly_construction": {
+      "n": 5,
+      "d": 1,
+      "kind": "linear_weight",
+      "M": 32,
+      "compact_dim": 6,
+      "grolmusz_binary_dim": 11
+    },
+    "upper_trivial_6m": 46656,
+    "upper_DGY": 14964,
+    "upper_DH13": 46656,
+    "upper_min": 14964,
+    "upper_notes": "DGY Thm 30: min over p|6 of floor(5*6^m / p^{(m-1)/2}). DH13 Thm 1.1: floor(100*6^{m/2+8.47}), then min with 6^m. The square-free 4+o(1) form is not used as a finite bound."
+  },
+  {
+    "m": 8,
+    "M_BBR_compact": 8,
+    "BBR_construction": {
+      "n": 3,
+      "d": 2,
+      "kind": "bbr_symmetric",
+      "M": 8,
+      "compact_dim": 7,
+      "grolmusz_binary_dim": 19
+    },
+    "M_linear_or_BBR": 32,
+    "M_best_lowdegree_compact": 32,
+    "best_poly_construction": {
+      "n": 5,
+      "d": 1,
+      "kind": "linear_weight",
+      "M": 32,
+      "compact_dim": 6,
+      "grolmusz_binary_dim": 11
+    },
+    "upper_trivial_6m": 1679616,
+    "upper_DGY": 179579,
+    "upper_DH13": 1679616,
+    "upper_min": 179579,
+    "upper_notes": "DGY Thm 30: min over p|6 of floor(5*6^m / p^{(m-1)/2}). DH13 Thm 1.1: floor(100*6^{m/2+8.47}), then min with 6^m. The square-free 4+o(1) form is not used as a finite bound."
+  },
+  {
+    "m": 9,
+    "M_BBR_compact": 8,
+    "BBR_construction": {
+      "n": 3,
+      "d": 2,
+      "kind": "bbr_symmetric",
+      "M": 8,
+      "compact_dim": 7,
+      "grolmusz_binary_dim": 19
+    },
+    "M_linear_or_BBR": 32,
+    "M_best_lowdegree_compact": 32,
+    "best_poly_construction": {
+      "n": 5,
+      "d": 1,
+      "kind": "linear_weight",
+      "M": 32,
+      "compact_dim": 6,
+      "grolmusz_binary_dim": 11
+    },
+    "upper_trivial_6m": 10077696,
+    "upper_DGY": 622080,
+    "upper_DH13": 10077696,
+    "upper_min": 622080,
+    "upper_notes": "DGY Thm 30: min over p|6 of floor(5*6^m / p^{(m-1)/2}). DH13 Thm 1.1: floor(100*6^{m/2+8.47}), then min with 6^m. The square-free 4+o(1) form is not used as a finite bound."
+  },
+  {
+    "m": 10,
+    "M_BBR_compact": 8,
+    "BBR_construction": {
+      "n": 3,
+      "d": 2,
+      "kind": "bbr_symmetric",
+      "M": 8,
+      "compact_dim": 7,
+      "grolmusz_binary_dim": 19
+    },
+    "M_linear_or_BBR": 32,
+    "M_best_lowdegree_compact": 32,
+    "best_poly_construction": {
+      "n": 5,
+      "d": 1,
+      "kind": "linear_weight",
+      "M": 32,
+      "compact_dim": 6,
+      "grolmusz_binary_dim": 11
+    },
+    "upper_trivial_6m": 60466176,
+    "upper_DGY": 2154948,
+    "upper_DH13": 60466176,
+    "upper_min": 2154948,
+    "upper_notes": "DGY Thm 30: min over p|6 of floor(5*6^m / p^{(m-1)/2}). DH13 Thm 1.1: floor(100*6^{m/2+8.47}), then min with 6^m. The square-free 4+o(1) form is not used as a finite bound."
+  },
+  {
+    "m": 12,
+    "M_BBR_compact": 16,
+    "BBR_construction": {
+      "n": 4,
+      "d": 2,
+      "kind": "bbr_symmetric",
+      "M": 16,
+      "compact_dim": 11,
+      "grolmusz_binary_dim": 33
+    },
+    "M_linear_or_BBR": 32,
+    "M_best_lowdegree_compact": 32,
+    "best_poly_construction": {
+      "n": 5,
+      "d": 1,
+      "kind": "linear_weight",
+      "M": 32,
+      "compact_dim": 6,
+      "grolmusz_binary_dim": 11
+    },
+    "upper_trivial_6m": 2176782336,
+    "upper_DGY": 25859379,
+    "upper_DH13": 2176782336,
+    "upper_min": 25859379,
+    "upper_notes": "DGY Thm 30: min over p|6 of floor(5*6^m / p^{(m-1)/2}). DH13 Thm 1.1: floor(100*6^{m/2+8.47}), then min with 6^m. The square-free 4+o(1) form is not used as a finite bound."
+  },
+  {
+    "m": 15,
+    "M_BBR_compact": 16,
+    "BBR_construction": {
+      "n": 4,
+      "d": 2,
+      "kind": "bbr_symmetric",
+      "M": 16,
+      "compact_dim": 11,
+      "grolmusz_binary_dim": 33
+    },
+    "M_linear_or_BBR": 32,
+    "M_best_lowdegree_compact": 32,
+    "best_poly_construction": {
+      "n": 5,
+      "d": 1,
+      "kind": "linear_weight",
+      "M": 32,
+      "compact_dim": 6,
+      "grolmusz_binary_dim": 11
+    },
+    "upper_trivial_6m": 470184984576,
+    "upper_DGY": 1074954240,
+    "upper_DH13": 470184984576,
+    "upper_min": 1074954240,
+    "upper_notes": "DGY Thm 30: min over p|6 of floor(5*6^m / p^{(m-1)/2}). DH13 Thm 1.1: floor(100*6^{m/2+8.47}), then min with 6^m. The square-free 4+o(1) form is not used as a finite bound."
+  },
+  {
+    "m": 16,
+    "M_BBR_compact": 32,
+    "BBR_construction": {
+      "n": 5,
+      "d": 2,
+      "kind": "bbr_symmetric",
+      "M": 32,
+      "compact_dim": 16,
+      "grolmusz_binary_dim": 51
+    },
+    "M_linear_or_BBR": 32,
+    "M_best_lowdegree_compact": 32,
+    "best_poly_construction": {
+      "n": 5,
+      "d": 1,
+      "kind": "linear_weight",
+      "M": 32,
+      "compact_dim": 6,
+      "grolmusz_binary_dim": 11
+    },
+    "upper_trivial_6m": 2821109907456,
+    "upper_DGY": 3723750718,
+    "upper_DH13": 2821109907456,
+    "upper_min": 3723750718,
+    "upper_notes": "DGY Thm 30: min over p|6 of floor(5*6^m / p^{(m-1)/2}). DH13 Thm 1.1: floor(100*6^{m/2+8.47}), then min with 6^m. The square-free 4+o(1) form is not used as a finite bound."
+  },
+  {
+    "m": 18,
+    "M_BBR_compact": 32,
+    "BBR_construction": {
+      "n": 5,
+      "d": 2,
+      "kind": "bbr_symmetric",
+      "M": 32,
+      "compact_dim": 16,
+      "grolmusz_binary_dim": 51
+    },
+    "M_linear_or_BBR": 32,
+    "M_best_lowdegree_compact": 32,
+    "best_poly_construction": {
+      "n": 5,
+      "d": 1,
+      "kind": "linear_weight",
+      "M": 32,
+      "compact_dim": 6,
+      "grolmusz_binary_dim": 11
+    },
+    "upper_trivial_6m": 101559956668416,
+    "upper_DGY": 44685008627,
+    "upper_DH13": 101559956668416,
+    "upper_min": 44685008627,
+    "upper_notes": "DGY Thm 30: min over p|6 of floor(5*6^m / p^{(m-1)/2}). DH13 Thm 1.1: floor(100*6^{m/2+8.47}), then min with 6^m. The square-free 4+o(1) form is not used as a finite bound."
+  },
+  {
+    "m": 20,
+    "M_BBR_compact": 32,
+    "BBR_construction": {
+      "n": 5,
+      "d": 2,
+      "kind": "bbr_symmetric",
+      "M": 32,
+      "compact_dim": 16,
+      "grolmusz_binary_dim": 51
+    },
+    "M_linear_or_BBR": 32,
+    "M_best_lowdegree_compact": 32,
+    "best_poly_construction": {
+      "n": 5,
+      "d": 1,
+      "kind": "linear_weight",
+      "M": 32,
+      "compact_dim": 6,
+      "grolmusz_binary_dim": 11
+    },
+    "upper_trivial_6m": 3656158440062976,
+    "upper_DGY": 536220103533,
+    "upper_DH13": 3656158440062976,
+    "upper_min": 536220103533,
+    "upper_notes": "DGY Thm 30: min over p|6 of floor(5*6^m / p^{(m-1)/2}). DH13 Thm 1.1: floor(100*6^{m/2+8.47}), then min with 6^m. The square-free 4+o(1) form is not used as a finite bound."
+  },
+  {
+    "m": 24,
+    "M_BBR_compact": 32,
+    "BBR_construction": {
+      "n": 5,
+      "d": 2,
+      "kind": "bbr_symmetric",
+      "M": 32,
+      "compact_dim": 16,
+      "grolmusz_binary_dim": 51
+    },
+    "M_linear_or_BBR": 32,
+    "M_best_lowdegree_compact": 64,
+    "best_poly_construction": {
+      "n": 6,
+      "d": 2,
+      "kind": "cpsat_deg2",
+      "M": 64,
+      "compact_dim": 22,
+      "grolmusz_binary_dim": 73
+    },
+    "upper_trivial_6m": 4738381338321616896,
+    "upper_DGY": 77215694908835,
+    "upper_DH13": 848703699661153536,
+    "upper_min": 77215694908835,
+    "upper_notes": "DGY Thm 30: min over p|6 of floor(5*6^m / p^{(m-1)/2}). DH13 Thm 1.1: floor(100*6^{m/2+8.47}), then min with 6^m. The square-free 4+o(1) form is not used as a finite bound."
+  },
+  {
+    "m": 30,
+    "M_BBR_compact": 32,
+    "BBR_construction": {
+      "n": 5,
+      "d": 2,
+      "kind": "bbr_symmetric",
+      "M": 32,
+      "compact_dim": 16,
+      "grolmusz_binary_dim": 51
+    },
+    "M_linear_or_BBR": 32,
+    "M_best_lowdegree_compact": 128,
+    "best_poly_construction": {
+      "n": 7,
+      "d": 2,
+      "kind": "cpsat_deg2",
+      "M": 128,
+      "compact_dim": 29,
+      "grolmusz_binary_dim": 99
+    },
+    "upper_trivial_6m": 221073919720733357899776,
+    "upper_DGY": 133428720802467184,
+    "upper_DH13": 183319999126809182208,
+    "upper_min": 133428720802467184,
+    "upper_notes": "DGY Thm 30: min over p|6 of floor(5*6^m / p^{(m-1)/2}). DH13 Thm 1.1: floor(100*6^{m/2+8.47}), then min with 6^m. The square-free 4+o(1) form is not used as a finite bound."
+  }
+]

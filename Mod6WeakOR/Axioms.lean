@@ -98,6 +98,7 @@ import Mod6WeakOR.QuadraticRestriction
 import Mod6WeakOR.QuadraticExtension
 import Mod6WeakOR.TraceCubicGate
 import Mod6WeakOR.Wave24fTB
+import Mod6WeakOR.Wave24gFlatCeiling
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -1255,3 +1256,13 @@ rank-1 bound `N ≤ 8`. -/
 #print axioms Mod6Statements.Wave24f.weakOR_lt_tbThreshold
 #print axioms Mod6Statements.Wave24f.universal_dual
 #print axioms Mod6Statements.Wave24f.quadratic_partner_ceiling
+
+-- Wave 24G flat-weight ceiling below the design bound
+#print axioms Mod6Statements.Wave24g.flatNumerator_lt_design
+#print axioms Mod6Statements.Wave24g.weakOR_flat_numerator
+#print axioms Mod6Statements.Wave24g.weakOR_flat_ceiling
+#print axioms Mod6Statements.Wave24g.flatCeiling_lt_designCeiling
+#print axioms Mod6Statements.Wave24g.weakOR_lt_designCeiling
+#print axioms Mod6Statements.Wave24g.flatCeiling_two
+#print axioms Mod6Statements.Wave24g.flatCeiling_three
+#print axioms Mod6Statements.Wave24g.flatCeiling_four

@@ -103,4 +103,5 @@ import Mod6WeakOR.QuadraticRestriction
 import Mod6WeakOR.QuadraticExtension
 import Mod6WeakOR.TraceCubicGate
 import Mod6WeakOR.Wave24fTB
+import Mod6WeakOR.Wave24gFlatCeiling
 import Mod6WeakOR.Axioms

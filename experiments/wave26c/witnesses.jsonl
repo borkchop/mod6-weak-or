@@ -1,0 +1,16 @@
+{"N":4,"d":2,"deg_q":2,"deg_F":2,"family":"reverse_pair_int","detail":"N=4"}
+{"N":5,"d":2,"deg_q":2,"deg_F":2,"family":"reverse_pair_int","detail":"N=5"}
+{"N":6,"d":2,"deg_q":2,"deg_F":2,"family":"reverse_pair_int","detail":"N=6"}
+{"N":7,"d":2,"deg_q":2,"deg_F":2,"family":"reverse_pair_int","detail":"N=7"}
+{"N":8,"d":2,"deg_q":2,"deg_F":2,"family":"reverse_pair_int","detail":"N=8"}
+{"N":9,"d":2,"deg_q":2,"deg_F":2,"family":"reverse_pair_int","detail":"N=9"}
+{"N":10,"d":2,"deg_q":2,"deg_F":2,"family":"reverse_pair_int","detail":"N=10"}
+{"N":12,"d":3,"deg_q":3,"deg_F":3,"family":"sym_d3","detail":"N=12_slice"}
+{"N":27,"d":3,"deg_q":3,"deg_F":3,"family":"sym_d3","detail":"e1+e2+e3 / 2e2+e3"}
+{"N":3,"d":1,"deg_q":1,"deg_F":1,"family":"trace_power+weight","detail":"k=3,emb=powers,r=1,beta=1"}
+{"N":4,"d":4,"deg_q":4,"deg_F":1,"family":"trace_power+weight","detail":"k=4,emb=powers,r=15,beta=8"}
+{"N":4,"d":1,"deg_q":1,"deg_F":1,"family":"trace_power+weight","detail":"k=4,emb=arith,r=8,beta=2"}
+{"N":5,"d":4,"deg_q":4,"deg_F":1,"family":"trace_power+weight","detail":"k=4,emb=arith,r=15,beta=8"}
+{"N":6,"d":4,"deg_q":4,"deg_F":1,"family":"trace_power+weight","detail":"k=4,emb=arith,r=15,beta=8"}
+{"N":7,"d":4,"deg_q":4,"deg_F":1,"family":"trace_power+weight","detail":"k=4,emb=arith,r=15,beta=8"}
+{"N":8,"d":4,"deg_q":2,"deg_F":4,"family":"revpair_q+quad_char","detail":"l=4,b=0"}

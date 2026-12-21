@@ -7,6 +7,11 @@ experiments/non_direct_sum/modm
 experiments/primal_probe/wd
 experiments/non_direct_sum/__pycache__/
 experiments/**/__pycache__/
+experiments/wave34b/orbit_search
+experiments/wave34b/high_weight
+experiments/wave34b/materialize
+experiments/wave34b/verify_family
+experiments/wave34b/ruin_recreate
 experiments/unrestricted_derivative_n28/cube_dual
 experiments/unrestricted_derivative_n28/even_product_sep
 experiments/unrestricted_derivative_n28/unrestricted_degree

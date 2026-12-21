@@ -1,0 +1,29 @@
+{
+  "verified": 5,
+  "total": 5,
+  "tamper_rejected": 1,
+  "bbr_sanity_ok": true,
+  "captures": 0,
+  "checks": [
+    {
+      "name": "n27_d3_symmetric",
+      "ok": true
+    },
+    {
+      "name": "n28_symmetric_seed_rejected",
+      "ok": true
+    },
+    {
+      "name": "tamper_n27",
+      "ok": true
+    },
+    {
+      "name": "johnson_k7_d3_witness",
+      "ok": true
+    },
+    {
+      "name": "johnson_k8_d3_no_witness",
+      "ok": true
+    }
+  ]
+}

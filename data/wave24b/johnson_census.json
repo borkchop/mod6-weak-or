@@ -1,0 +1,26 @@
+[
+  {
+    "n": 8,
+    "d": 3,
+    "out": "NO_WITNESS n=8 N=28 d=3 orbits=8 graphs=12346 timeout=0\n",
+    "err": "degree 1: orbits so far 1\ndegree 2: orbits so far 3\ndegree 3: orbits so far 8\nloaded 12346 unlabeled graphs on 8 vertices\nfeatures done t=0.03 norb=8\nexhaustive space 256 x 6561\n"
+  },
+  {
+    "n": 9,
+    "d": 3,
+    "out": "NO_WITNESS n=9 N=36 d=3 orbits=8 graphs=274668 timeout=0\n",
+    "err": "degree 1: orbits so far 1\ndegree 2: orbits so far 3\ndegree 3: orbits so far 8\nloaded 274668 unlabeled graphs on 9 vertices\nfeatures done t=1.21 norb=8\nexhaustive space 256 x 6561\n"
+  },
+  {
+    "n": 7,
+    "d": 3,
+    "out": "WITNESS n=7 N=21 d=3 orbits=8\nc2 1 1 1 1 1 1 1 1\nc3 0 2 2 1 1 1 1 1\nRECHECK bad=0\n",
+    "err": "degree 1: orbits so far 1\ndegree 2: orbits so far 3\ndegree 3: orbits so far 8\nloaded 1044 unlabeled graphs on 7 vertices\nfeatures done t=0.00 norb=8\nexhaustive space 256 x 6561\n"
+  },
+  {
+    "n": 8,
+    "d": 2,
+    "out": "NO_WITNESS n=8 N=28 d=2 orbits=3 graphs=12346 timeout=0\n",
+    "err": "degree 1: orbits so far 1\ndegree 2: orbits so far 3\nloaded 12346 unlabeled graphs on 8 vertices\nfeatures done t=0.01 norb=3\nexhaustive space 8 x 27\n"
+  }
+]

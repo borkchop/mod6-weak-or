@@ -1,0 +1,20 @@
+{
+  "phases": [
+    {
+      "bip47_d3": {
+        "status": "UNKNOWN",
+        "iters": 11,
+        "constraints": 4210
+      }
+    },
+    {
+      "cyc28_d3": {
+        "status": "UNKNOWN",
+        "iters": 10,
+        "constraints": 4162
+      }
+    }
+  ],
+  "captures": [],
+  "elapsed": 166.50675296783447
+}

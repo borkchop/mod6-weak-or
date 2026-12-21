@@ -1,0 +1,21 @@
+{
+  "linear5_fail": -1,
+  "linear6_fail": 6,
+  "two_block10": 1,
+  "cubic27_fail": -1,
+  "cubic28_fail": 28,
+  "quartic36_fail": -1,
+  "quartic37_fail": 37,
+  "Z27": 33550336,
+  "dim27": 397594,
+  "Z36": 31961192704,
+  "dim36": 40999516,
+  "deg6_T_linear5": 2,
+  "deg6_T_cubic27": 6,
+  "deg6_T_quartic36": 8,
+  "lemma_fail": 0,
+  "bbr_ok": 1,
+  "random_rows": 22,
+  "random_hard": 0,
+  "base_crushed": false
+}

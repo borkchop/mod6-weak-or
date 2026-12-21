@@ -1,0 +1,48 @@
+WAVE32C_SEARCH_START
+PHASE hermitian_unital
+hermitian N=28 blocks=63 group=12096 time=20.74
+hermitian_d3_monomial_orbits M=5
+  orbit 0 size 28 deg 1
+  orbit 1 size 378 deg 2
+  orbit 2 size 252 deg 3
+  orbit 3 size 2016 deg 3
+  orbit 4 size 1008 deg 3
+enumerating subset orbit representatives
+subset_orbit_reps 24030 time=33.79
+hermitian_invariant_d3 checked=7775 hits=0 best_orbit_bad=1 timeout=0 time=33.87
+best_q 0 0 0 0 0
+best_F 1 0 0 0 0
+best_badmask 7
+HERMITIAN_INVARIANT_UNSAT
+PHASE ag_pullbacks
+pullback_iso_deg 23 zero_sum_deg 23 origin_iso 1 origin_zero 1
+affine_hermitian_points 27
+affine_sumx0_deg 17 curve_on_sum_deg 23
+PHASE nonabelian_groups
+S3wrS4_plus4 UNKNOWN
+D6x2_plus4 UNKNOWN
+SL23_order 24
+SL23_reg_plus4 |G|=24 M=172
+SL23_reg_plus4 random_samples=4000 hits=0
+SL23_reg_plus4 NO_HIT_SAMPLE
+A4_order 12
+A4xZ2_reg_plus4 |G|=24 M=187
+A4xZ2_reg_plus4 random_samples=4000 hits=0
+A4xZ2_reg_plus4 NO_HIT_SAMPLE
+PHASE matching_vectors
+mv_nonabelian_m=4 size=8 added=4 valid=1
+mv_nonabelian_m=5 size=8 added=3 valid=1
+mv_nonabelian_m=6 size=9 added=3 valid=1
+mv_nonabelian_m=7 size=10 added=3 valid=1
+mv_nonabelian_m=8 size=12 added=4 valid=1
+mv_nonabelian_m=9 size=12 added=3 valid=1
+mv_nonabelian_m=10 size=12 added=2 valid=1
+MV_C_BARRIER still 1/2 unless a growing family appears
+PHASE d4_n37_wreath
+d4_n37_blocksym checked=1679616 hits=0 timeout=0
+D4_N37_BLOCKSYM UNSAT
+PHASE higher_degree_gates
+D5_N54 UNKNOWN
+D6_N67 UNKNOWN
+D7_N78 UNKNOWN
+WAVE32C_SEARCH_END time=125.81

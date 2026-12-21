@@ -1,0 +1,10 @@
+CURVES_SEARCH_START
+hermitian_affine_counts F4=8 F9=27 F16=64
+suzuki_F8_affine_points 64
+norm_trace_F8_affine_points 32
+N27 Tr(sum x)=0 degF2=17 N(sum x)=0 degF2=17 Tr(sum y) degF3=1 q0=0 f0=0
+N27_trace_pair DEGREE_TOO_HIGH
+N8_F4 sumx_deg=2 sumy_deg=6
+F16_first16_sumx_nonzero_deg 2
+N37_FULLCUBE_SKIPPED 2^37 too large; pullback degrees on prefixes already exceed 4
+CURVES_SEARCH_END time=37.68

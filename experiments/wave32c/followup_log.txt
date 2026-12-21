@@ -1,0 +1,10 @@
+FOLLOWUP_START
+hermitian_stab 432 group 12096 time=20.77
+hermitian_stab_M_d3 21
+hermitian_stab_samples=6000 hits=0 time=23.46
+HERMITIAN_STAB NO_HIT_SAMPLE
+norm_trace_points 32
+norm_trace_first16_sumx_deg 2
+d4_n37_sparse_samples=200 lowweight_survivors=0
+D4_N37_SPARSE UNKNOWN
+FOLLOWUP_END time=23.47

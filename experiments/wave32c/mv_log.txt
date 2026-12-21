@@ -1,0 +1,23 @@
+MV_SEARCH_START
+s3_translate_copies=1 m=6 size=6 valid=1
+s3_translate_copies=2 m=12 size=6 valid=1
+s3_translate_copies=3 m=18 size=6 valid=1
+s3_trace_m=6 size=16 valid=1 tries=20000
+s3_trace_m=7 size=16 valid=1 tries=20000
+s3_trace_m=8 size=15 valid=1 tries=20000
+s3_trace_m=9 size=19 valid=1 tries=20000
+s3_trace_m=10 size=18 valid=1 tries=20000
+s3_trace_m=11 size=18 valid=1 tries=20000
+s3_trace_m=12 size=17 valid=1 tries=20000
+sl23_encode_m=6 size=20 valid=1
+sl23_encode_m=7 size=17 valid=1
+sl23_encode_m=8 size=21 valid=1
+sl23_encode_m=9 size=18 valid=1
+sl23_encode_m=10 size=17 valid=1
+mv_hermitian_points 28
+standing_m6_record_on_main 116; open_pr_claim 124; this_wave_no_c_gt_half
+shell_C(16,5)=4368 half_envelope=43.3
+shell_C(24,5)=42504 half_envelope=78.8
+shell_C(32,5)=201376 half_envelope=125.4
+shell_C(48,5)=1712304 half_envelope=253.6
+MV_SEARCH_END time=0.07

@@ -1,0 +1,15 @@
+attack	d	N	status	detail
+hermitian_invariant	3	28	UNSAT	7775 invariant pairs; 24030 subset-orbit certificate
+hermitian_stabilizer_sample	3	28	NO_HIT_SAMPLE	6000 samples; M=21
+S3_wr_S4_sample	3	28	NO_HIT_SAMPLE	8000 samples; |G|=31104; M=59
+D6_regular_sample	3	28	NO_HIT_SAMPLE	8000 samples; |G|=1152; M=78
+SL23_regular_sample	3	28	NO_HIT_SAMPLE	8000 samples; |G|=24; M=172
+A4xZ2_regular_sample	3	28	NO_HIT_SAMPLE	8000 samples; |G|=24; M=187
+hermitian_trace_pullback	3	27	DEGREE	Tr(sum x)=0 has F2 degree 17
+d4_n37_blocksym	4	37	UNSAT	restricted block-symmetric family
+d4_n37_sparse	4	37	UNKNOWN	200 sparse samples; no full-cube certificate
+d5_n54	5	54	UNKNOWN	not searched
+d6_n67	6	67	UNKNOWN	not searched
+d7_n78	7	78	UNKNOWN	not searched
+mv_nonabelian	-	-	NO_C_BREAK	finite sizes <= 21 for m<=12
+target_witness	-	-	NONE	no bad=0 capture past the standing ceilings

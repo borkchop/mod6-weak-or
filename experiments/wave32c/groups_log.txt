@@ -1,0 +1,14 @@
+S3wrS4_reg24 |G|=31104 M=59 time=4.58
+S3wrS4_reg24 samples=8000 hits=0 time=8.63
+S3wrS4_reg24 NO_HIT_SAMPLE
+D6x2_reg24 |G|=1152 M=78 time=8.85
+D6x2_reg24 samples=8000 hits=0 time=10.34
+D6x2_reg24 NO_HIT_SAMPLE
+SL23_regular24 |G|=24 M=172 time=10.35
+SL23_regular24 samples=8000 hits=0 time=11.36
+SL23_regular24 NO_HIT_SAMPLE
+A4xZ2_regular24 |G|=24 M=187 time=11.36
+A4xZ2_regular24 samples=8000 hits=0 time=12.37
+A4xZ2_regular24 NO_HIT_SAMPLE
+GL22_iso_S3 covered_by_S3wrS4_reg24
+GROUPS_SEARCH_END time=12.37

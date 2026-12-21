@@ -1,0 +1,89 @@
+EXH_TERN d=1 best_first=3 need_gt2=5
+EXH_TERN d=2 best_first=3 need_gt2=7
+EXH_TERN d=3 best_first=7 need_gt2=9
+EXH_TERN d=4 best_first=8 need_gt2=11
+EXH_TERN d=5 best_first=9 need_gt2=13
+EXH_TERN d=6 best_first=9 need_gt2=15
+EXH_TERN d=7 best_first=9 need_gt2=17
+EXH_TERN d=8 best_first=9 need_gt2=19
+EXH_TERN d=9 best_first=19 need_gt2=21
+EXH_TERN d=10 best_first=20 need_gt2=23
+EXH_TERN d=11 best_first=21 need_gt2=25
+EXH_TERN d=12 best_first=22 need_gt2=27
+EXH_TERN d=13 best_first=23 need_gt2=29
+EXH_TERN d=14 best_first=24 need_gt2=31
+EXH_TERN d=15 best_first=25 need_gt2=33
+EXH_JOINT d2=0 d3=0 best_first=1
+EXH_JOINT d2=1 d3=0 best_first=2
+EXH_JOINT d2=2 d3=0 best_first=3
+EXH_JOINT d2=3 d3=0 best_first=4
+EXH_JOINT d2=4 d3=0 best_first=5
+EXH_JOINT d2=5 d3=0 best_first=6
+EXH_JOINT d2=0 d3=1 best_first=3
+EXH_JOINT d2=1 d3=1 best_first=6
+EXH_JOINT d2=2 d3=1 best_first=9
+EXH_JOINT d2=3 d3=1 best_first=12
+EXH_JOINT d2=4 d3=1 best_first=15
+EXH_JOINT d2=5 d3=1 best_first=18
+EXH_JOINT d2=0 d3=2 best_first=3
+EXH_JOINT d2=1 d3=2 best_first=6
+EXH_JOINT d2=2 d3=2 best_first=9
+EXH_JOINT d2=3 d3=2 best_first=12
+EXH_JOINT d2=4 d3=2 best_first=15
+EXH_JOINT d2=5 d3=2 best_first=18
+EXH_JOINT d2=0 d3=3 best_first=7
+EXH_JOINT d2=1 d3=3 best_first=14
+EXH_JOINT d2=2 d3=3 best_first=19
+EXH_JOINT d2=3 d3=3 best_first=28
+EXH_JOINT d2=4 d3=3 best_first=29
+EXH_JOINT d2=5 d3=3 best_first=38
+EXH_JOINT d2=0 d3=4 best_first=8
+EXH_JOINT d2=1 d3=4 best_first=16
+EXH_JOINT d2=2 d3=4 best_first=23
+EXH_JOINT d2=3 d3=4 best_first=32
+EXH_JOINT d2=4 d3=4 best_first=37
+EXH_JOINT d2=5 d3=4 best_first=46
+EXH_JOINT d2=0 d3=5 best_first=9
+EXH_JOINT d2=1 d3=5 best_first=18
+EXH_JOINT d2=2 d3=5 best_first=27
+EXH_JOINT d2=3 d3=5 best_first=36
+EXH_JOINT d2=4 d3=5 best_first=45
+EXH_JOINT d2=5 d3=5 best_first=54
+EXH_JOINT d2=0 d3=6 best_first=9
+EXH_JOINT d2=1 d3=6 best_first=18
+EXH_JOINT d2=2 d3=6 best_first=27
+EXH_JOINT d2=3 d3=6 best_first=36
+EXH_JOINT d2=4 d3=6 best_first=45
+EXH_JOINT d2=5 d3=6 best_first=54
+EXH_JOINT d2=0 d3=7 best_first=9
+EXH_JOINT d2=1 d3=7 best_first=18
+EXH_JOINT d2=2 d3=7 best_first=27
+EXH_JOINT d2=3 d3=7 best_first=36
+EXH_JOINT d2=4 d3=7 best_first=45
+EXH_JOINT d2=5 d3=7 best_first=54
+EXH_JOINT d2=0 d3=8 best_first=9
+EXH_JOINT d2=1 d3=8 best_first=18
+EXH_JOINT d2=2 d3=8 best_first=27
+EXH_JOINT d2=3 d3=8 best_first=36
+EXH_JOINT d2=4 d3=8 best_first=45
+EXH_JOINT d2=5 d3=8 best_first=54
+EXH_JOINT d2=0 d3=9 best_first=19
+EXH_JOINT d2=1 d3=9 best_first=38
+EXH_JOINT d2=2 d3=9 best_first=49
+EXH_JOINT d2=3 d3=9 best_first=76
+EXH_JOINT d2=4 d3=9 best_first=76
+EXH_JOINT d2=5 d3=9 best_first=98
+ALT b=1 d=3 start=1 first=7 need_gt2=9
+ALT b=1 d=3 start=2 first=7 need_gt2=9
+ALT b=2 d=9 start=1 first=19 need_gt2=21
+ALT b=2 d=9 start=2 first=19 need_gt2=21
+ALT b=3 d=27 start=1 first=55 need_gt2=57
+ALT b=3 d=27 start=2 first=55 need_gt2=57
+ALT b=4 d=81 start=1 first=163 need_gt2=165
+ALT b=4 d=81 start=2 first=163 need_gt2=165
+ALT b=5 d=243 start=1 first=487 need_gt2=489
+ALT b=5 d=243 start=2 first=487 need_gt2=489
+ALT b=6 d=729 start=1 first=1459 need_gt2=1461
+ALT b=6 d=729 start=2 first=1459 need_gt2=1461
+ALT b=7 d=2187 start=1 first=4375 need_gt2=4377
+ALT b=7 d=2187 start=2 first=4375 need_gt2=4377

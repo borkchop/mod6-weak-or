@@ -105,4 +105,5 @@ import Mod6WeakOR.TraceCubicGate
 import Mod6WeakOR.MatchingVectorsZ6
 import Mod6WeakOR.Wave24fTB
 import Mod6WeakOR.Wave24gFlatCeiling
+import Mod6WeakOR.FlatWeakORCeiling
 import Mod6WeakOR.Axioms

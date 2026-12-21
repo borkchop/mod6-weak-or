@@ -99,6 +99,8 @@ import Mod6WeakOR.QuadraticExtension
 import Mod6WeakOR.TraceCubicGate
 import Mod6WeakOR.Wave24fTB
 import Mod6WeakOR.Wave24gFlatCeiling
+import Mod6WeakOR.MatchingVectorsZ6
+import Mod6WeakOR.FlatWeakORCeiling
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -1266,3 +1268,20 @@ rank-1 bound `N ≤ 8`. -/
 #print axioms Mod6Statements.Wave24g.flatCeiling_two
 #print axioms Mod6Statements.Wave24g.flatCeiling_three
 #print axioms Mod6Statements.Wave24g.flatCeiling_four
+
+-- Z/6Z matching-vector records
+#print axioms Mod6Statements.MatchingVectorsZ6.exists_mv_m6_M116
+#print axioms Mod6Statements.MatchingVectorsZ6.exists_mv_m16_M6188
+
+-- Flat-weight universal weak-OR ceiling
+#print axioms Mod6Statements.FlatWeakORCeiling.weakOR_mul_le
+#print axioms Mod6Statements.FlatWeakORCeiling.rhs_lt_A_mul_design
+#print axioms Mod6Statements.FlatWeakORCeiling.rhs_lt_designCeiling
+#print axioms Mod6Statements.FlatWeakORCeiling.weakOR_lt_design
+#print axioms Mod6Statements.FlatWeakORCeiling.weakOR_le_div
+#print axioms Mod6Statements.FlatWeakORCeiling.weakOR_d2_le_fourteen
+#print axioms Mod6Statements.FlatWeakORCeiling.weakOR_d3_le_thirtysix
+#print axioms Mod6Statements.FlatWeakORCeiling.weakOR_d4_le_ninetyone
+#print axioms Mod6Statements.FlatWeakORCeiling.weakOR_d6_le_521
+#print axioms Mod6Statements.FlatWeakORCeiling.weakOR_d7_le_1206
+#print axioms Mod6Statements.FlatWeakORCeiling.weakOR_d8_le_2743

@@ -19,6 +19,13 @@ the degree of representing the OR function by polynomials modulo 6.
 That degree lies between `Omega(log n)` (Tardos and Barrington, 1998) and
 `O(sqrt n)` (Barrington, Beigel and Rudich, 1994). Closing this gap is open.
 
+Wave 22B tested a Fourier / Gowers / equidistribution attack on that
+`Omega(log n)` bound. The checked conclusion is that the attack does not
+improve it. The record pairs `(e1+e4, F3)` for `N <= 14` and
+`(e1+e4+e5, F3)` for `N <= 17`, the slice-sum certificates, and the
+comparison with the 1998 envelope are in
+[`experiments/wave22b_fourier_gowers/`](experiments/wave22b_fourier_gowers/README.md).
+
 ## Main results
 
 All theorems below are in the namespace `Mod6Statements`.

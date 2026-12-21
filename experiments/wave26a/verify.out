@@ -1,0 +1,41 @@
+=== TB pairing full cubes ===
+  VERIFIED TB N=2 d=2 (dq=2 dF=2) points=3
+  TAMPER_REJECTED TB N=2 pair-coeff 5->4
+  VERIFIED TB N=3 d=2 (dq=2 dF=2) points=7
+  TAMPER_REJECTED TB N=3 pair-coeff 5->4
+  VERIFIED TB N=4 d=2 (dq=2 dF=2) points=15
+  TAMPER_REJECTED TB N=4 pair-coeff 5->4
+  VERIFIED TB N=5 d=2 (dq=2 dF=2) points=31
+  TAMPER_REJECTED TB N=5 pair-coeff 5->4
+  VERIFIED TB N=6 d=2 (dq=2 dF=2) points=63
+  TAMPER_REJECTED TB N=6 pair-coeff 5->4
+  VERIFIED TB N=7 d=2 (dq=2 dF=2) points=127
+  TAMPER_REJECTED TB N=7 pair-coeff 5->4
+  VERIFIED TB N=8 d=2 (dq=2 dF=2) points=255
+  TAMPER_REJECTED TB N=8 pair-coeff 5->4
+  VERIFIED TB N=9 d=2 (dq=2 dF=2) points=511
+  TAMPER_REJECTED TB N=9 pair-coeff 5->4
+  VERIFIED TB N=10 d=2 (dq=2 dF=2) points=1023
+  TAMPER_REJECTED TB N=10 pair-coeff 5->4
+=== TB N=11 must fail ===
+  VERIFIED TB N=11 has a nonempty zero
+  TAMPER_REJECTED TB N=11 claimed-success rejected
+=== matching N=10 ===
+  VERIFIED matching p=5 N=10 full cube
+  TAMPER_REJECTED matching F correction dropped
+=== symmetric d=3 N=27 full cube ===
+  VERIFIED seed27 N=27 full cube 134217727 nonempty inputs
+  TAMPER_REJECTED seed27 e2 coeff 2->1
+  VERIFIED seed27 N=28 all-ones is a common zero
+=== square combiner identity on Z/6 x Z/6 ===
+  VERIFIED C(u,v)=u^2+5v^2+uv vanishes only at (0,0)
+  TAMPER_REJECTED square combiner 5->4
+=== nested TB+square N=20 ===
+  VERIFIED nested N=20 d=4 dq=4 dF=4 points=1048575
+  TAMPER_REJECTED nested combiner 5->4
+=== Boolean pair-tree N=20 ===
+  VERIFIED pair-tree N=20 d=4 dq=4 dF=4
+  TAMPER_REJECTED pair-tree outer pair terms dropped
+SUMMARY VERIFIED 16
+SUMMARY TAMPER_REJECTED 15/15
+SUMMARY FAIL 0

@@ -1,0 +1,54 @@
+=== k=2 multilinear combiners by alphabet ===
+  alpha={0,1} ML_HIT a,b,c=1,1,0
+  alpha={0,2} ML_HIT a,b,c=1,1,0
+  alpha={0,1,2} ML_HIT a,b,c=1,1,0
+  alpha={0,3} ML_HIT a,b,c=1,1,1
+  alpha={0,1,3} ML_HIT a,b,c=1,1,1
+  alpha={0,2,3} ML_HIT a,b,c=1,1,1
+  alpha={0,1,2,3} ML_HIT a,b,c=1,1,1
+  alpha={0,4} ML_HIT a,b,c=1,1,0
+  alpha={0,1,4} ML_HIT a,b,c=1,1,0
+  alpha={0,2,4} ML_NONE
+  alpha={0,1,2,4} ML_NONE
+  alpha={0,3,4} ML_HIT a,b,c=1,1,3
+  alpha={0,1,3,4} ML_HIT a,b,c=1,1,3
+  alpha={0,2,3,4} ML_NONE
+  alpha={0,1,2,3,4} ML_NONE
+  alpha={0,5} ML_HIT a,b,c=1,1,0
+  alpha={0,1,5} ML_HIT a,b,c=1,1,1
+  alpha={0,2,5} ML_HIT a,b,c=1,1,0
+  alpha={0,1,2,5} ML_HIT a,b,c=1,1,1
+  alpha={0,3,5} ML_HIT a,b,c=1,1,1
+  alpha={0,1,3,5} ML_HIT a,b,c=1,1,1
+  alpha={0,2,3,5} ML_HIT a,b,c=1,1,1
+  alpha={0,1,2,3,5} ML_HIT a,b,c=1,1,1
+  alpha={0,4,5} ML_HIT a,b,c=1,1,0
+  alpha={0,1,4,5} ML_HIT a,b,c=1,1,3
+  alpha={0,2,4,5} ML_NONE
+  alpha={0,1,2,4,5} ML_NONE
+  alpha={0,3,4,5} ML_HIT a,b,c=1,1,3
+  alpha={0,1,3,4,5} ML_HIT a,b,c=1,1,3
+  alpha={0,2,3,4,5} ML_NONE
+  alpha={0,1,2,3,4,5} ML_NONE
+K2_ML_VIABLE 23/31 nonempty alphabets
+=== k=2 full alphabet ===
+  FULL_ML NONE
+  FULL_SQ HIT cf=0,0,1,1,5
+  STORED_SQ_IDENTITY OK
+=== k=3 substitution-degree<=4 exhaustive ===
+  k3_low full checked=10077696 hit=0 time=0.21s
+  k3_low no5 checked=10077696 hit=0 time=0.20s
+  k3_low no4 checked=10077696 hit=0 time=0.26s
+  k3_low 0123 checked=10077696 hit=0 time=0.24s
+  k3_low odds checked=10077696 hit=0 time=0.32s
+  k3_low units checked=1570 hit=1 time=0.00s cf=331110000
+  k3_low 0125 checked=62216 hit=1 time=0.00s cf=110002100
+  k3_low 01345 checked=10077696 hit=0 time=0.26s
+  k3_low 01245 checked=10077696 hit=0 time=0.27s
+=== k=3 unrestricted monomials local search, full alphabet ===
+  local hit=1 defects=0 subst_deg=8
+  cf 1*(0,0,2) 1*(0,2,0) 3*(0,2,2) 1*(1,1,1) 1*(2,0,0) 3*(2,0,2) 3*(2,2,0)
+=== k=4,5 symmetric local/exhaustive 5-coeff ===
+  k=4 checked=7776 hits=0 best_defects=29 params=0,0,1,1,3
+  k=5 checked=7776 hits=0 best_defects=251 params=0,0,1,1,3
+SUMMARY FAIL 0

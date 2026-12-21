@@ -1,0 +1,28 @@
+=== symmetric d=4 seed ===
+  seed q=e1+e2+e3+e4 F=e2+e3+e4 bad36=0 bad37=1
+=== two-block sanity at N=36 ===
+  N=36 part 1+35 hit=1 q_tried=255
+  SANITY_N36_HIT
+=== two-block d=4 N=37 ===
+  part 1+36 NM=8 q_tried=255 hit=0 time=0.12s
+  part 2+35 NM=11 q_tried=2047 hit=0 time=0.15s
+  part 3+34 NM=13 q_tried=8191 hit=0 time=1.30s
+  part 4+33 NM=14 q_tried=16383 hit=0 time=3.02s
+  part 5+32 NM=14 q_tried=16383 hit=0 time=3.37s
+  part 6+31 NM=14 q_tried=16383 hit=0 time=3.41s
+  part 7+30 NM=14 q_tried=16383 hit=0 time=3.61s
+  part 8+29 NM=14 q_tried=16383 hit=0 time=3.85s
+  part 9+28 NM=14 q_tried=16383 hit=0 time=0.40s
+  part 10+27 NM=14 q_tried=16383 hit=0 time=0.36s
+  part 11+26 NM=14 q_tried=16383 hit=0 time=1.02s
+  part 12+25 NM=14 q_tried=16383 hit=0 time=1.04s
+  part 13+24 NM=14 q_tried=16383 hit=0 time=1.08s
+  part 14+23 NM=14 q_tried=16383 hit=0 time=1.13s
+  part 15+22 NM=14 q_tried=16383 hit=0 time=1.12s
+  part 16+21 NM=14 q_tried=16383 hit=0 time=1.13s
+  part 17+20 NM=14 q_tried=16383 hit=0 time=1.13s
+  part 18+19 NM=14 q_tried=16383 hit=0 time=0.28s
+=== nested d=4 pads of N=20 composition ===
+  see compose/verify for N=20 d=4 nested witnesses below the N=36 record
+CAPTURES 0
+ELAPSED 27.64

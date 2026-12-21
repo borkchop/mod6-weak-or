@@ -1,0 +1,55 @@
+=== TB residue alphabets ===
+  N=1 bad=0 alphabet_mask=0x3
+  N=2 bad=0 alphabet_mask=0x3
+  N=3 bad=0 alphabet_mask=0x7
+  N=4 bad=0 alphabet_mask=0x7
+  N=5 bad=0 alphabet_mask=0xf
+  N=6 bad=0 alphabet_mask=0xf
+  N=7 bad=0 alphabet_mask=0x1f
+  N=8 bad=0 alphabet_mask=0x1f
+  N=9 bad=0 alphabet_mask=0x3f
+  N=10 bad=0 alphabet_mask=0x3f
+  N=11 bad=243 alphabet_mask=0x3f
+  N=12 bad=729 alphabet_mask=0x3f
+=== multilinear substitution of TB into TB ===
+  outerTB k=2 bad_residue_tuples=1 first=22
+  outerTB k=3 bad_residue_tuples=35 first=510
+  outerTB k=4 bad_residue_tuples=239 first=5100
+  outerTB k=5 bad_residue_tuples=1295 first=51000
+=== Boolean pair gadgets + outer TB ===
+  k=2 N=4 bad=0 nonbool=0 d=4 recordN=36 beats=no
+  k=3 N=6 bad=0 nonbool=0 d=4 recordN=36 beats=no
+  k=4 N=8 bad=0 nonbool=0 d=4 recordN=36 beats=no
+  k=5 N=10 bad=0 nonbool=0 d=4 recordN=36 beats=no
+  k=6 N=12 bad=0 nonbool=0 d=4 recordN=36 beats=no
+  k=7 N=14 bad=0 nonbool=0 d=4 recordN=36 beats=no
+  k=8 N=16 bad=0 nonbool=0 d=4 recordN=36 beats=no
+  k=9 N=18 bad=0 nonbool=0 d=4 recordN=36 beats=no
+  k=10 N=20 bad=0 nonbool=0 d=4 recordN=36 beats=no
+=== square-combiner nested TB, full cube when N<=20 ===
+  level=0 N=10 bad=0 d=2
+  level=1 N=20 bad=0 d=4 recordN=36 beats=no
+=== iterated square-combiner degrees via sparse polynomials ===
+  iter level=0 N=10 terms=15 deg=2
+  iter level=1 N=20 terms=435 deg=4 recordN=36 beats=no
+  iter level=2 N=40 terms=50281 deg=8 recordN=84 beats=no
+=== alternating mod-2 / mod-3 block trees ===
+  blocks=2 size=2 N=4 bad=0 d=1
+  blocks=2 size=3 N=6 bad=1 d=1
+  blocks=2 size=4 N=8 bad=28 d=1
+  blocks=2 size=5 N=10 bad=210 d=1
+  blocks=3 size=2 N=6 bad=1 d=1
+  blocks=3 size=3 N=9 bad=84 d=1
+  blocks=3 size=4 N=12 bad=925 d=1
+  blocks=3 size=5 N=15 bad=5460 d=1
+  blocks=4 size=2 N=8 bad=28 d=1
+  blocks=4 size=3 N=12 bad=925 d=1
+  blocks=4 size=4 N=16 bad=9828 d=1
+  blocks=5 size=2 N=10 bad=210 d=1
+  blocks=5 size=3 N=15 bad=5460 d=1
+  blocks=6 size=2 N=12 bad=925 d=1
+=== linear N=5 square-combine iterate, N=10 and N=20 ===
+  lin5 level=0 N=5 bad=0 d=1 recordN=5 beats=no
+  lin5 level=1 N=10 bad=0 d=2 recordN=10 beats=no
+  lin5 level=2 N=20 bad=0 d=4 recordN=36 beats=no
+ELAPSED 0.39

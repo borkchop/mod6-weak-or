@@ -1,0 +1,27 @@
+=== sanity seed27 on N=27 ===
+  seed27 zero=0 checked=134217727 degq=3 degF=3
+=== structured d=3 N=28 families ===
+  path a=0 b=0 c=0 zero=127 checked=127 dq=3 dF=3 nq=81 nF=81
+  star a=0 b=0 c=0 zero=126 checked=126 dq=3 dF=3 nq=81 nF=81
+  alt_matching a=0 b=0 c=0 zero=29 checked=29 dq=3 dF=3 nq=55 nF=55
+  tb_plus_cubic a=0 b=0 c=0 zero=15 checked=15 dq=3 dF=3 nq=70 nF=70
+  nested_tb_link a=0 b=0 c=0 zero=1055 checked=1055 dq=3 dF=3 nq=54 nF=54
+  circulant a=1 b=1 c=1 zero=27 checked=27 dq=3 dF=3 nq=84 nF=84
+  circulant a=1 b=2 c=1 zero=5 checked=5 dq=3 dF=3 nq=84 nF=84
+  circulant a=1 b=3 c=1 zero=7 checked=7 dq=3 dF=3 nq=84 nF=84
+  circulant a=2 b=3 c=1 zero=7 checked=7 dq=3 dF=3 nq=84 nF=84
+  circulant a=3 b=5 c=1 zero=11 checked=11 dq=3 dF=3 nq=84 nF=84
+  circulant a=1 b=1 c=0 zero=1 checked=1 dq=3 dF=3 nq=56 nF=56
+  circulant a=4 b=7 c=1 zero=19 checked=19 dq=3 dF=3 nq=84 nF=84
+=== circulant sweep d=3 N=28 ===
+  circulant tried=338 best_checked_before_zero=63 captures_so_far=0
+=== random sparse d=3 N=28 ===
+  random tried=400 best_checked_before_zero=45
+=== d=4 nested pad N=24 full cube ===
+  naive_pad N=24 bad=3044427 first=1049600
+  nested_pad_sq N=24 bad=0 first=0
+  nested_pad_sq N=24 degree dq=6 dF=8 d=8 record_d4=36 beats=no
+=== d=4 N=20 nested already known; compare records ===
+  record d=3 N=27; d=4 N=36; d=6 N=66; d=8 N=84
+CAPTURES 0
+ELAPSED 2.60

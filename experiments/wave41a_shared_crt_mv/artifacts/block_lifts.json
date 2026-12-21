@@ -1,0 +1,118 @@
+{
+  "note": "Two-block and three-block products are matching families when the tuple detector is nonzero off the zero tuple. Their shared ranks sit near quadratic or cubic monomial counts, so at equal dimension a single degree-1 slice is larger.",
+  "rows": [
+    {
+      "M": 36,
+      "bad": 0,
+      "m_shared": 10,
+      "n": 8,
+      "r": 2,
+      "rank2": 8,
+      "rank3": 10,
+      "single_slice_C_n_5": 56,
+      "sizes": [
+        4,
+        4
+      ],
+      "weights": [
+        2,
+        2
+      ]
+    },
+    {
+      "M": 100,
+      "bad": 0,
+      "m_shared": 24,
+      "n": 10,
+      "r": 2,
+      "rank2": 24,
+      "rank3": 18,
+      "single_slice_C_n_5": 252,
+      "sizes": [
+        5,
+        5
+      ],
+      "weights": [
+        2,
+        2
+      ]
+    },
+    {
+      "M": 225,
+      "bad": 0,
+      "m_shared": 28,
+      "n": 12,
+      "r": 2,
+      "rank2": 24,
+      "rank3": 28,
+      "single_slice_C_n_5": 792,
+      "sizes": [
+        6,
+        6
+      ],
+      "weights": [
+        2,
+        2
+      ]
+    },
+    {
+      "M": 100,
+      "bad": 0,
+      "m_shared": 24,
+      "n": 10,
+      "r": 2,
+      "rank2": 24,
+      "rank3": 18,
+      "single_slice_C_n_5": 252,
+      "sizes": [
+        5,
+        5
+      ],
+      "weights": [
+        3,
+        2
+      ]
+    },
+    {
+      "M": 216,
+      "bad": 0,
+      "m_shared": 23,
+      "n": 12,
+      "r": 3,
+      "rank2": 14,
+      "rank3": 23,
+      "single_slice_C_n_5": 792,
+      "sizes": [
+        4,
+        4,
+        4
+      ],
+      "weights": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "M": 1000,
+      "bad": 0,
+      "m_shared": 44,
+      "n": 15,
+      "r": 3,
+      "rank2": 44,
+      "rank3": 43,
+      "single_slice_C_n_5": 3003,
+      "sizes": [
+        5,
+        5,
+        5
+      ],
+      "weights": [
+        2,
+        2,
+        2
+      ]
+    }
+  ],
+  "seconds": 2.936
+}

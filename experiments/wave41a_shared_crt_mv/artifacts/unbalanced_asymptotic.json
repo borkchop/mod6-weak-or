@@ -1,0 +1,190 @@
+{
+  "best_seed_limit": 0.4969512195121951,
+  "c_half_wall": 0.5,
+  "c_ratio_m_versus_2m_at_L_1e6": 0.9999986638786593,
+  "concat_over_shared_dimension_factor": 2,
+  "normalization": "M = exp(c (log m)^2 / log log m), natural logs",
+  "note": "Balanced lifts dominate the unbalanced scan on this grid. The pure ternary seed of degree 81 has lambda=163/82<2 and c_limit<1/2. Shared packing versus concatenation changes dimension by a factor at most 2 and does not change c.",
+  "rows": [
+    {
+      "L": 1000.0,
+      "c_eff_balanced": 0.29954354736539074,
+      "c_eff_unbalanced_scan": 0.29954354736539074,
+      "c_limit": 0.25,
+      "lambda": 1.0,
+      "seed": "BBR",
+      "unbalanced_beats_balanced": false
+    },
+    {
+      "L": 10000.0,
+      "c_eff_balanced": 0.25788453062283245,
+      "c_eff_unbalanced_scan": 0.25788453062283245,
+      "c_limit": 0.25,
+      "lambda": 1.0,
+      "seed": "BBR",
+      "unbalanced_beats_balanced": false
+    },
+    {
+      "L": 100000.0,
+      "c_eff_balanced": 0.21427141231235425,
+      "c_eff_unbalanced_scan": 0.21427141231235425,
+      "c_limit": 0.25,
+      "lambda": 1.0,
+      "seed": "BBR",
+      "unbalanced_beats_balanced": false
+    },
+    {
+      "L": 1000000.0,
+      "c_eff_balanced": 0.2274236783393525,
+      "c_eff_unbalanced_scan": 0.2274236783393525,
+      "c_limit": 0.25,
+      "lambda": 1.0,
+      "seed": "BBR",
+      "unbalanced_beats_balanced": false
+    },
+    {
+      "L": 1000.0,
+      "c_eff_balanced": 0.4120728808186083,
+      "c_eff_unbalanced_scan": 0.4120728808186083,
+      "c_limit": 0.375,
+      "lambda": 1.5,
+      "seed": "BL_exact3",
+      "unbalanced_beats_balanced": false
+    },
+    {
+      "L": 10000.0,
+      "c_eff_balanced": 0.4463456066823556,
+      "c_eff_unbalanced_scan": 0.4463456066823556,
+      "c_limit": 0.375,
+      "lambda": 1.5,
+      "seed": "BL_exact3",
+      "unbalanced_beats_balanced": false
+    },
+    {
+      "L": 100000.0,
+      "c_eff_balanced": 0.437650567863632,
+      "c_eff_unbalanced_scan": 0.437650567863632,
+      "c_limit": 0.375,
+      "lambda": 1.5,
+      "seed": "BL_exact3",
+      "unbalanced_beats_balanced": false
+    },
+    {
+      "L": 1000000.0,
+      "c_eff_balanced": 0.39030296735329256,
+      "c_eff_unbalanced_scan": 0.39030296735329256,
+      "c_limit": 0.375,
+      "lambda": 1.5,
+      "seed": "BL_exact3",
+      "unbalanced_beats_balanced": false
+    },
+    {
+      "L": 1000.0,
+      "c_eff_balanced": 0.4880997947443565,
+      "c_eff_unbalanced_scan": 0.4880997947443565,
+      "c_limit": 0.475,
+      "lambda": 1.9,
+      "seed": "pure_F3_deg9",
+      "unbalanced_beats_balanced": false
+    },
+    {
+      "L": 10000.0,
+      "c_eff_balanced": 0.39764526728660193,
+      "c_eff_unbalanced_scan": 0.39764526728660193,
+      "c_limit": 0.475,
+      "lambda": 1.9,
+      "seed": "pure_F3_deg9",
+      "unbalanced_beats_balanced": false
+    },
+    {
+      "L": 100000.0,
+      "c_eff_balanced": 0.34799828295692736,
+      "c_eff_unbalanced_scan": 0.34799828295692736,
+      "c_limit": 0.475,
+      "lambda": 1.9,
+      "seed": "pure_F3_deg9",
+      "unbalanced_beats_balanced": false
+    },
+    {
+      "L": 1000000.0,
+      "c_eff_balanced": 0.39141360633450173,
+      "c_eff_unbalanced_scan": 0.39141360633450173,
+      "c_limit": 0.475,
+      "lambda": 1.9,
+      "seed": "pure_F3_deg9",
+      "unbalanced_beats_balanced": false
+    },
+    {
+      "L": 1000.0,
+      "c_eff_balanced": 0.5279695253310793,
+      "c_eff_unbalanced_scan": 0.5279695253310793,
+      "c_limit": 0.49107142857142855,
+      "lambda": 1.9642857142857142,
+      "seed": "pure_F3_deg27",
+      "unbalanced_beats_balanced": false
+    },
+    {
+      "L": 10000.0,
+      "c_eff_balanced": 0.44351820355821087,
+      "c_eff_unbalanced_scan": 0.44351820355821087,
+      "c_limit": 0.49107142857142855,
+      "lambda": 1.9642857142857142,
+      "seed": "pure_F3_deg27",
+      "unbalanced_beats_balanced": false
+    },
+    {
+      "L": 100000.0,
+      "c_eff_balanced": 0.359408478209468,
+      "c_eff_unbalanced_scan": 0.359408478209468,
+      "c_limit": 0.49107142857142855,
+      "lambda": 1.9642857142857142,
+      "seed": "pure_F3_deg27",
+      "unbalanced_beats_balanced": false
+    },
+    {
+      "L": 1000000.0,
+      "c_eff_balanced": 0.38355725747493613,
+      "c_eff_unbalanced_scan": 0.38355725747493613,
+      "c_limit": 0.49107142857142855,
+      "lambda": 1.9642857142857142,
+      "seed": "pure_F3_deg27",
+      "unbalanced_beats_balanced": false
+    },
+    {
+      "L": 1000.0,
+      "c_eff_balanced": 0.5421990729898619,
+      "c_eff_unbalanced_scan": 0.5421990729898619,
+      "c_limit": 0.4969512195121951,
+      "lambda": 1.9878048780487805,
+      "seed": "pure_F3_deg81",
+      "unbalanced_beats_balanced": false
+    },
+    {
+      "L": 10000.0,
+      "c_eff_balanced": 0.45974822711892144,
+      "c_eff_unbalanced_scan": 0.45974822711892144,
+      "c_limit": 0.4969512195121951,
+      "lambda": 1.9878048780487805,
+      "seed": "pure_F3_deg81",
+      "unbalanced_beats_balanced": false
+    },
+    {
+      "L": 100000.0,
+      "c_eff_balanced": 0.37671999615852186,
+      "c_eff_unbalanced_scan": 0.37671999615852186,
+      "c_limit": 0.4969512195121951,
+      "lambda": 1.9878048780487805,
+      "seed": "pure_F3_deg81",
+      "unbalanced_beats_balanced": false
+    },
+    {
+      "L": 1000000.0,
+      "c_eff_balanced": 0.3802732018732693,
+      "c_eff_unbalanced_scan": 0.3802732018732693,
+      "c_limit": 0.4969512195121951,
+      "lambda": 1.9878048780487805,
+      "seed": "pure_F3_deg81",
+      "unbalanced_beats_balanced": false
+    }
+  ]
+}

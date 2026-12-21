@@ -1,0 +1,51 @@
+{
+  "bad": 0,
+  "cross_3_4_mod6": 0,
+  "identity_holds": true,
+  "rows": [
+    {
+      "a2": 0,
+      "a3": 0,
+      "both_zero": true,
+      "crt": 0,
+      "ok": true
+    },
+    {
+      "a2": 0,
+      "a3": 1,
+      "both_zero": false,
+      "crt": 4,
+      "ok": true
+    },
+    {
+      "a2": 0,
+      "a3": 2,
+      "both_zero": false,
+      "crt": 2,
+      "ok": true
+    },
+    {
+      "a2": 1,
+      "a3": 0,
+      "both_zero": false,
+      "crt": 3,
+      "ok": true
+    },
+    {
+      "a2": 1,
+      "a3": 1,
+      "both_zero": false,
+      "crt": 1,
+      "ok": true
+    },
+    {
+      "a2": 1,
+      "a3": 2,
+      "both_zero": false,
+      "crt": 5,
+      "ok": true
+    }
+  ],
+  "scale_3_3_mod6": 3,
+  "scale_4_4_mod6": 4
+}

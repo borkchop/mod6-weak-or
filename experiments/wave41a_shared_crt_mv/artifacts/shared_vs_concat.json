@@ -1,0 +1,197 @@
+{
+  "construction": "degree-1 covering g2(s)=s mod 2, g3(s)=s mod 3 on J(n,5)",
+  "note": "Shared packing uses m=max(rank2,rank3). Concatenation uses rank2+rank3. The ratio is at most 2, so the leading constant c is unchanged.",
+  "rows": [
+    {
+      "M": 252,
+      "m_concat": 20,
+      "m_shared": 10,
+      "n": 10,
+      "rank2": 10,
+      "rank3": 10,
+      "saved": 10,
+      "w": 5
+    },
+    {
+      "M": 462,
+      "m_concat": 20,
+      "m_shared": 10,
+      "n": 11,
+      "rank2": 10,
+      "rank3": 10,
+      "saved": 10,
+      "w": 5
+    },
+    {
+      "M": 792,
+      "m_concat": 24,
+      "m_shared": 12,
+      "n": 12,
+      "rank2": 12,
+      "rank3": 12,
+      "saved": 12,
+      "w": 5
+    },
+    {
+      "M": 1287,
+      "m_concat": 25,
+      "m_shared": 13,
+      "n": 13,
+      "rank2": 12,
+      "rank3": 13,
+      "saved": 12,
+      "w": 5
+    },
+    {
+      "M": 2002,
+      "m_concat": 27,
+      "m_shared": 14,
+      "n": 14,
+      "rank2": 14,
+      "rank3": 13,
+      "saved": 13,
+      "w": 5
+    },
+    {
+      "M": 3003,
+      "m_concat": 29,
+      "m_shared": 15,
+      "n": 15,
+      "rank2": 14,
+      "rank3": 15,
+      "saved": 14,
+      "w": 5
+    },
+    {
+      "M": 4368,
+      "m_concat": 32,
+      "m_shared": 16,
+      "n": 16,
+      "rank2": 16,
+      "rank3": 16,
+      "saved": 16,
+      "w": 5
+    },
+    {
+      "M": 6188,
+      "m_concat": 32,
+      "m_shared": 16,
+      "n": 17,
+      "rank2": 16,
+      "rank3": 16,
+      "saved": 16,
+      "w": 5
+    },
+    {
+      "M": 8568,
+      "m_concat": 36,
+      "m_shared": 18,
+      "n": 18,
+      "rank2": 18,
+      "rank3": 18,
+      "saved": 18,
+      "w": 5
+    },
+    {
+      "M": 11628,
+      "m_concat": 37,
+      "m_shared": 19,
+      "n": 19,
+      "rank2": 18,
+      "rank3": 19,
+      "saved": 18,
+      "w": 5
+    },
+    {
+      "M": 15504,
+      "m_concat": 39,
+      "m_shared": 20,
+      "n": 20,
+      "rank2": 20,
+      "rank3": 19,
+      "saved": 19,
+      "w": 5
+    },
+    {
+      "M": 20349,
+      "m_concat": 41,
+      "m_shared": 21,
+      "n": 21,
+      "rank2": 20,
+      "rank3": 21,
+      "saved": 20,
+      "w": 5
+    },
+    {
+      "M": 26334,
+      "m_concat": 44,
+      "m_shared": 22,
+      "n": 22,
+      "rank2": 22,
+      "rank3": 22,
+      "saved": 22,
+      "w": 5
+    },
+    {
+      "M": 33649,
+      "m_concat": 44,
+      "m_shared": 22,
+      "n": 23,
+      "rank2": 22,
+      "rank3": 22,
+      "saved": 22,
+      "w": 5
+    },
+    {
+      "M": 42504,
+      "m_concat": 48,
+      "m_shared": 24,
+      "n": 24,
+      "rank2": 24,
+      "rank3": 24,
+      "saved": 24,
+      "w": 5
+    },
+    {
+      "M": 53130,
+      "m_concat": 49,
+      "m_shared": 25,
+      "n": 25,
+      "rank2": 24,
+      "rank3": 25,
+      "saved": 24,
+      "w": 5
+    },
+    {
+      "M": 65780,
+      "m_concat": 51,
+      "m_shared": 26,
+      "n": 26,
+      "rank2": 26,
+      "rank3": 25,
+      "saved": 25,
+      "w": 5
+    },
+    {
+      "M": 80730,
+      "m_concat": 53,
+      "m_shared": 27,
+      "n": 27,
+      "rank2": 26,
+      "rank3": 27,
+      "saved": 26,
+      "w": 5
+    },
+    {
+      "M": 98280,
+      "m_concat": 56,
+      "m_shared": 28,
+      "n": 28,
+      "rank2": 28,
+      "rank3": 28,
+      "saved": 28,
+      "w": 5
+    }
+  ],
+  "seconds": 12.915
+}

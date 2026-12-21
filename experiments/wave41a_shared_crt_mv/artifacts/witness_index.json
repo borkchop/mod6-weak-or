@@ -1,0 +1,67 @@
+{
+  "witnesses": [
+    {
+      "M": 462,
+      "kind": "deg1_slice",
+      "m": 10,
+      "m_concat": 20,
+      "m_shared": 10,
+      "n": 11,
+      "name": "slice_n11_w5_shared",
+      "rank2": 10,
+      "rank3": 10,
+      "shared": true,
+      "w": 5
+    },
+    {
+      "M": 462,
+      "kind": "deg1_slice",
+      "m": 20,
+      "m_concat": 20,
+      "m_shared": 10,
+      "n": 11,
+      "name": "slice_n11_w5_concat",
+      "rank2": 10,
+      "rank3": 10,
+      "shared": false,
+      "w": 5
+    },
+    {
+      "M": 792,
+      "kind": "deg1_slice",
+      "m": 12,
+      "m_concat": 24,
+      "m_shared": 12,
+      "n": 12,
+      "name": "slice_n12_w5_shared",
+      "rank2": 12,
+      "rank3": 12,
+      "shared": true,
+      "w": 5
+    },
+    {
+      "M": 6188,
+      "kind": "deg1_slice",
+      "m": 16,
+      "m_concat": 32,
+      "m_shared": 16,
+      "n": 17,
+      "name": "slice_n17_w5_shared",
+      "rank2": 16,
+      "rank3": 16,
+      "shared": true,
+      "w": 5
+    },
+    {
+      "M": 163,
+      "W": 4,
+      "kind": "bivariate_multislice",
+      "m": 10,
+      "n": 8,
+      "name": "multislice_n8_W4_shared",
+      "rank2": 10,
+      "rank3": 9,
+      "shared": true
+    }
+  ]
+}

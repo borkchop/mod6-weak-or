@@ -1,0 +1,52 @@
+OK track1 lowcube_N14 o=7 k_dep=7
+OK track1 gl_cubic_N12 o=6 k_dep=6
+OK track1 gl_cubic_N16 o=8 k_dep=-1
+OK track1 e123_N12 o=3 k_dep=3
+OK track1 e123_N14 o=3 k_dep=3
+OK track1 e123_N16 o=4 k_dep=4
+OK track1 e123_N18 o=4 k_dep=4
+OK track1 e123_N20 o=5 k_dep=5
+OK track1 trace7_N12 o=6 k_dep=6
+OK track1 trace7_N15 o=7 k_dep=7
+OK track1 trace7_N16 o=8 k_dep=-1
+OK track1 elliptic_r6 o=6 k_dep=6
+OK track1 elliptic_r8 o=8 k_dep=-1
+OK track1 dickson_r6 o=6 k_dep=6
+OK track1 dickson_r8 o=8 k_dep=-1
+OK track1 rand_cubic_N12 o=6 k_dep=6
+OK track1 rand_quart_N12 o=6 k_dep=6
+OK track1 rand_cubic_N14 o=7 k_dep=7
+OK track1 rand_quart_N14 o=7 k_dep=7
+OK track1 rand_cubic_N16 o=8 k_dep=8
+OK track1 rand_quart_N16 o=8 k_dep=-1
+OK track2 e2_4_xor_e2_4 o_xor=4
+OK track2 e2_5_xor_e2_5 o_xor=6
+OK track2 e2_6_xor_e2_6 o_xor=6
+OK track2 e2_4_xor_e2_8 o_xor=6
+OK track2 e2_7_xor_e2_7 o_xor=7
+OK track2 e2_8_xor_e2_8 o_xor=8
+OK track2 e2_6_xor_e2_10 o_xor=8
+OK track2 parity_4_xor_parity_4 o_xor=4
+OK track2 parity_6_xor_parity_6 o_xor=6
+OK track2 parity_8_xor_parity_8 o_xor=8
+OK track2 randq_4_xor_randq_4 o_xor=4
+OK track2 randq_6_xor_randq_6 o_xor=7
+OK track2 randq_7_xor_randq_7 o_xor=8
+OK track2 randq_8_xor_randq_8 o_xor=9
+OK track2 e3_5_xor_e3_5 o_xor=5
+OK track2 e123_5_xor_e123_5 o_xor=6
+OK track2 e3_6_xor_e3_6 o_xor=6
+OK track2 e123_6_xor_e123_6 o_xor=6
+OK track2 e3_7_xor_e3_7 o_xor=8
+OK track2 e123_7_xor_e123_7 o_xor=8
+OK track2 e3_8_xor_e3_8 o_xor=10
+OK track2 e123_8_xor_e123_8 o_xor=10
+OK track2 e3_6_xor_e3_8 o_xor=8
+OK track2 e123_6_xor_e123_8 o_xor=8
+OK track2 randc_5_xor_randc_5 o_xor=6
+OK track2 randc_6_xor_randc_6 o_xor=6
+OK track2 randc_7_xor_randc_7 o_xor=7
+TAMPER_REJECTED
+BBR_SANITY_OK e123_N23 o<=5<=6
+B_SUM_GATE_OK
+VERIFIED 48/48

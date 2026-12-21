@@ -1,0 +1,39 @@
+WAVE43E_ENGINE
+GATE_A linear N=5 weakOR=1
+ROW linear5 n=5 d=1 oZ=2 maxdim=3 uk=2 ucount=35 usize=16 oU=2 dropc=35 drops=16 oDrop=2 hasse=5 bestW=32 twofiber=16 forces=0
+  |Z|=16 2d=2 best_v=3 dimRM=16
+GATE_A linear N=7 weight-mod3 partner=0 (allowed N=6d+1=7)
+ROW linear7 n=7 d=1 oZ=3 maxdim=3 uk=2 ucount=651 usize=64 oU=3 dropc=651 drops=64 oDrop=3 hasse=-1 bestW=128 twofiber=64 forces=1
+  |Z|=64 2d=2 best_v=3 dimRM=29
+GATE_B n10=1 n27=1 n36=1 n66=1
+ROW two_block10 n=10 d=2 oZ=4 maxdim=3 uk=2 ucount=10795 usize=256 oU=4 dropc=108715 drops=1024 oDrop=10 hasse=55 bestW=1024 twofiber=256 forces=0
+  |Z|=256 2d=4 best_v=3 dimRM=386
+ROW two_block10_k3 n=10 d=2 oZ=4 maxdim=3 uk=3 ucount=97155 usize=256 oU=4 dropc=-1 drops=-1 oDrop=-1 hasse=55 bestW=1024 twofiber=256 forces=0
+  |Z|=256 2d=4 best_v=3 dimRM=386
+cubic12 weakOR=1
+ROW e123_n12 n=12 d=3 oZ=3 maxdim=2 uk=2 ucount=79035 usize=992 oU=3 dropc=-1 drops=-1 oDrop=-1 hasse=276 bestW=4096 twofiber=992 forces=0
+  |Z|=992 2d=6 best_v=4095 dimRM=2510
+ROW e123_n8 n=8 d=3 oZ=2 maxdim=4 uk=2 ucount=455 usize=72 oU=2 dropc=10795 drops=256 oDrop=8 hasse=38 bestW=256 twofiber=72 forces=0
+  |Z|=72 2d=6 best_v=255 dimRM=247
+ROW e123_n8_k3 n=8 d=3 oZ=2 maxdim=4 uk=3 ucount=345 usize=72 oU=2 dropc=-1 drops=-1 oDrop=-1 hasse=38 bestW=256 twofiber=72 forces=0
+  |Z|=72 2d=6 best_v=255 dimRM=247
+quartic12 weakOR=1
+ROW e1234_n12 n=12 d=4 oZ=4 maxdim=2 uk=2 ucount=1086085 usize=3004 oU=4 dropc=-1 drops=-1 oDrop=-1 hasse=298 bestW=3104 twofiber=2508 forces=0
+  |Z|=3004 2d=8 best_v=1 dimRM=3797
+ROW rand_d3_n8_s1 n=8 d=3 oZ=4 maxdim=4 uk=2 ucount=1449 usize=132 oU=4 dropc=10795 drops=256 oDrop=8 hasse=-1 bestW=160 twofiber=84 forces=0
+  |Z|=132 2d=6 best_v=71 dimRM=247
+ROW rand_d3_n8_s1_k3 n=8 d=3 oZ=4 maxdim=4 uk=3 ucount=850 usize=132 oU=4 dropc=-1 drops=-1 oDrop=-1 hasse=-1 bestW=160 twofiber=84 forces=0
+  |Z|=132 2d=6 best_v=71 dimRM=247
+ROW rand_d3_n10_s2 n=10 d=3 oZ=5 maxdim=3 uk=2 ucount=23731 usize=528 oU=5 dropc=174251 drops=1024 oDrop=10 hasse=-1 bestW=576 twofiber=304 forces=0
+  |Z|=528 2d=6 best_v=12 dimRM=848
+ROW rand_d4_n10_s3 n=10 d=4 oZ=5 maxdim=3 uk=2 ucount=23755 usize=528 oU=5 dropc=174251 drops=1024 oDrop=10 hasse=-1 bestW=592 twofiber=312 forces=0
+  |Z|=528 2d=8 best_v=1013 dimRM=1013
+ROW rand_d3_n12_s4 n=12 d=3 oZ=6 maxdim=2 uk=2 ucount=365467 usize=2080 oU=6 dropc=-1 drops=-1 oDrop=-1 hasse=-1 bestW=2176 twofiber=1120 forces=0
+  |Z|=2080 2d=6 best_v=48 dimRM=2510
+ROW rand_d4_n12_s5 n=12 d=4 oZ=6 maxdim=2 uk=2 ucount=348651 usize=2048 oU=6 dropc=-1 drops=-1 oDrop=-1 hasse=-1 bestW=2208 twofiber=1104 forces=0
+  |Z|=2048 2d=8 best_v=1654 dimRM=3797
+ROW rand_d4_n12_s7 n=12 d=4 oZ=6 maxdim=2 uk=2 ucount=348907 usize=2048 oU=6 dropc=-1 drops=-1 oDrop=-1 hasse=-1 bestW=2192 twofiber=1096 forces=0
+  |Z|=2048 2d=8 best_v=2235 dimRM=3797
+UNION_1FLATS_EQUALS_Z two_block10 z=256 u1=256 diff=0 count=255
+DERIV two_block10 bestW=1024 v=3 twofiber_zeros=256
+ENGINE_DONE

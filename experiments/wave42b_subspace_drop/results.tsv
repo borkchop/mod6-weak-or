@@ -1,0 +1,37 @@
+family	N	d	ct_dim	extracted_dim	intrinsic_deg	repr_deg	origin_deg	drop_vs_2d	count_lhs	count_rhs	separated
+linear	5	1	4	4	4	2	2	0	16	16	1
+two-block	10	2	4	8	8	4	4	0	256	386	1
+cubic-shadow	8	3	2	4	4	2	2	4	16	37	1
+cubic-shadow	10	3	2	4	4	2	2	4	16	56	1
+cubic-shadow	12	3	3	5	5	3	3	3	32	299	1
+cubic27-trial0	27	3	5	12	12	6	6	0	4096	397594	1
+cubic27-trial1	27	3	5	12	12	4	4	2	4096	20854	1
+cubic27-trial2	27	3	5	12	12	5	5	1	4096	101584	1
+cubic27-trial3	27	3	5	12	12	5	5	1	4096	101584	1
+cubic27-ct-slice	27	3	5	5	5	3	3	3	32	3304	1
+quartic36-trial0	36	4	4	5	5	2	2	6	32	667	1
+quartic36-trial1	36	4	4	5	5	2	2	6	32	667	1
+quartic36-trial2	36	4	4	5	5	2	2	6	32	667	1
+quartic36-trial3	36	4	4	5	5	2	2	6	32	667	1
+quartic36-trial4	36	4	4	5	5	2	2	6	32	667	1
+quartic36-trial5	36	4	4	5	5	2	2	6	32	667	1
+quartic36-trial6	36	4	4	5	5	2	2	6	32	667	1
+quartic36-trial7	36	4	4	5	5	2	2	6	32	667	1
+random-cubic	8	3	2	3			2		8	37	
+random-cubic	8	3	2	4			4		16	163	
+random-cubic	8	3	2	3			2		8	37	
+random-cubic	8	3	2	4			3		16	93	
+random-cubic	8	3	2	4			2		16	37	
+random-cubic	8	3	2	4			2		16	37	
+random-cubic	10	3	2	4			2		16	56	
+random-cubic	10	3	2	4			2		16	56	
+random-cubic	10	3	2	4			2		16	56	
+random-cubic	10	3	2	4			2		16	56	
+random-cubic	10	3	2	4			2		16	56	
+random-cubic	10	3	2	4			2		16	56	
+random-cubic	12	3	3	5			3		32	299	
+random-cubic	12	3	3	5			3		32	299	
+random-cubic	12	3	3	5			3		32	299	
+random-cubic	12	3	3	4			2		16	79	
+random-cubic	12	3	3	4			2		16	79	
+random-cubic	12	3	3	5			3		32	299	

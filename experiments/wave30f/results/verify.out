@@ -1,0 +1,9 @@
+VERIFIED results/cal_d2_N10.txt N=10 d=2 qdeg=2 Fdeg=2 bad=0
+TAMPER_REJECTED results/cal_d2_N10.txt reason=common zero
+VERIFIED results/cal_d3_N27.txt N=27 d=3 qdeg=3 Fdeg=3 bad=0
+TAMPER_REJECTED results/cal_d3_N27.txt reason=common zero
+BBR_SANITY_OK
+VERIFIED 2/2
+TAMPER_REJECTED 2/2
+FAIL 0
+VERIFIED

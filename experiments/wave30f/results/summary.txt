@@ -1,0 +1,21 @@
+NO_CAPTURE
+
+Calibration
+- d=2 N=10 matching partner: solver SAT, verifier VERIFIED
+- d=3 N=27 symmetric partner F=2*e2+e3: solver SAT, verifier VERIFIED
+
+Completed target scans before the stop order
+- All 26 nonzero symmetric degree-3 partners at N=28: UNSAT
+- F27 norm form at N=28, zeros=9922424: UNSAT
+- Product of three linear forms at N=28: CUBE_OBSTRUCTION
+- Trace powers on F81 at N=28: UNSAT or CUBE_OBSTRUCTION
+- Block sums 4x7 and 7x4 at N=28: UNSAT or CUBE_OBSTRUCTION
+- One-bit extensions of the N=27 symmetric partner: UNSAT
+- Sampled two-block partners at N=28: UNSAT or CUBE_OBSTRUCTION
+- Symmetric degree-4 partners at N=37: 0 pairs
+- Best F81 norm form at N=37, zeros=1695825924: six independent 28-coordinate restrictions were UNSAT for degree-4 q
+
+Verifier
+VERIFIED 2/2
+TAMPER_REJECTED 2/2
+BBR_SANITY_OK

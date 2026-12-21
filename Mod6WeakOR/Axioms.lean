@@ -97,6 +97,7 @@ import Mod6WeakOR.EnlargedSeparatorN28
 import Mod6WeakOR.QuadraticRestriction
 import Mod6WeakOR.QuadraticExtension
 import Mod6WeakOR.TraceCubicGate
+import Mod6WeakOR.Wave24fTB
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -1245,3 +1246,12 @@ rank-1 bound `N ≤ 8`. -/
 #print axioms Mod6Statements.trace7m8_originDegree_gt_three
 #print axioms Mod6Statements.trace7m8_certificate
 #print axioms Mod6Statements.trace3m8_origin_ge_two
+
+-- Wave 24F universal design ceilings versus Tardos-Barrington
+#print axioms Mod6Statements.Wave24f.tb_sum_eq
+#print axioms Mod6Statements.Wave24f.tbThreshold_eq_paper
+#print axioms Mod6Statements.Wave24f.designCeiling_lt_tbThreshold
+#print axioms Mod6Statements.Wave24f.weakOR_design_ceiling
+#print axioms Mod6Statements.Wave24f.weakOR_lt_tbThreshold
+#print axioms Mod6Statements.Wave24f.universal_dual
+#print axioms Mod6Statements.Wave24f.quadratic_partner_ceiling

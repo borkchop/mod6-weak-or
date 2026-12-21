@@ -1,0 +1,25 @@
+{
+  "ceilings": [
+    {"d": 1, "tb_threshold": 6, "tb_nmax": 5, "design_ceiling": 5},
+    {"d": 2, "tb_threshold": 21, "tb_nmax": 20, "design_ceiling": 18},
+    {"d": 3, "tb_threshold": 60, "tb_nmax": 59, "design_ceiling": 51},
+    {"d": 4, "tb_threshold": 155, "tb_nmax": 154, "design_ceiling": 132},
+    {"d": 5, "tb_threshold": 378, "tb_nmax": 377, "design_ceiling": 325},
+    {"d": 6, "tb_threshold": 889, "tb_nmax": 888, "design_ceiling": 774},
+    {"d": 7, "tb_threshold": 2040, "tb_nmax": 2039, "design_ceiling": 1799},
+    {"d": 8, "tb_threshold": 4599, "tb_nmax": 4598, "design_ceiling": 4104}
+  ],
+  "quadratic_d2_ceiling": 14,
+  "symmetric": [
+    {"d": 3, "N": 27, "a2": [1, 1, 1], "a3": [0, 1, 2], "ok": true, "fail_w": -1},
+    {"d": 3, "N": 28, "a2": [1, 1, 1], "a3": [0, 1, 2], "ok": false, "fail_w": 28},
+    {"d": 4, "N": 36, "a2": [1, 1, 1, 1], "a3": [0, 1, 1, 1], "ok": true, "fail_w": -1},
+    {"d": 4, "N": 37, "a2": [1, 1, 1, 1], "a3": [0, 1, 1, 1], "ok": false, "fail_w": 37}
+  ],
+  "notes": {
+    "d2_nonsymmetric_lower": 10,
+    "d3_lower": 27,
+    "d4_lower": 36,
+    "omega_log_broken": false
+  }
+}

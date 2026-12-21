@@ -1,0 +1,16 @@
+search D=3 N=28 mode=circulant seconds=85.0 seed=52
+[circulant_d3_N28] it=4 best=17180 t=0.28
+[circulant_d3_N28] it=5 best=17172 t=0.34
+[circulant_d3_N28] it=7 best=17120 t=0.45
+[circulant_d3_N28] it=13 best=17027 t=0.78
+[circulant_d3_N28] it=15 best=17006 t=0.89
+[circulant_d3_N28] it=18 best=16907 t=1.06
+[circulant_d3_N28] it=32 best=16798 t=1.84
+[circulant_d3_N28] it=40 best=16771 t=2.28
+[circulant_d3_N28] it=47 best=16333 t=2.68
+[circulant_d3_N28] it=52 best=16220 t=2.97
+[circulant_d3_N28] it=100 best=16191 t=5.84
+[circulant_d3_N28] it=137 best=16178 t=7.95
+[circulant_d3_N28] it=965 best=15972 t=53.23
+[circulant_d3_N28] final exact bad=44755066
+NOT_FOUND bad=44755066 circulant_d3_N28 exact=44755066 out=runs/d3_n28_circulant.txt

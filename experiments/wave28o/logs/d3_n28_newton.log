@@ -1,0 +1,42 @@
+search D=3 N=28 mode=newton seconds=85.0 seed=51
+newton window=7 support=616
+[newton] initial_score=17509 support=616
+[newton] it=2 best_sample_bad=17464 t=0.07
+[newton] it=3 best_sample_bad=17352 t=0.10
+[newton] it=6 best_sample_bad=17330 t=0.21
+[newton] it=13 best_sample_bad=17243 t=0.45
+[newton] it=17 best_sample_bad=17216 t=0.59
+[newton] it=18 best_sample_bad=17160 t=0.62
+[newton] it=20 best_sample_bad=17115 t=0.69
+[newton] it=27 best_sample_bad=17105 t=0.93
+[newton] it=33 best_sample_bad=17072 t=1.14
+[newton] it=37 best_sample_bad=17044 t=1.27
+[newton] it=59 best_sample_bad=16970 t=2.03
+[newton] it=110 best_sample_bad=16961 t=3.80
+[newton] it=125 best_sample_bad=16947 t=4.32
+[newton] it=133 best_sample_bad=16937 t=4.59
+[newton] it=143 best_sample_bad=16919 t=4.96
+[newton] it=375 best_sample_bad=16904 t=13.04
+[newton] it=411 best_sample_bad=16896 t=14.28
+[newton] it=414 best_sample_bad=16876 t=14.38
+[newton] it=497 best_sample_bad=16857 t=17.27
+[newton] it=501 best_sample_bad=16809 t=17.40
+[newton] it=529 best_sample_bad=16798 t=18.37
+[newton] it=536 best_sample_bad=16778 t=18.62
+[newton] it=583 best_sample_bad=16776 t=20.24
+[newton] it=617 best_sample_bad=16763 t=21.41
+[newton] it=733 best_sample_bad=16750 t=25.42
+[newton] it=818 best_sample_bad=16743 t=28.38
+[newton] it=894 best_sample_bad=16712 t=31.05
+[newton] it=1024 cur=16732 best=16712 t=35.59
+[newton] it=1424 best_sample_bad=16703 t=49.48
+[newton] it=1431 best_sample_bad=16684 t=49.73
+[newton] it=1434 best_sample_bad=16629 t=49.83
+[newton] it=1579 best_sample_bad=16610 t=54.93
+[newton] it=1582 best_sample_bad=16600 t=55.03
+[newton] it=2048 cur=16610 best=16600 t=71.26
+[newton] it=2261 best_sample_bad=16560 t=78.72
+[newton] it=2293 best_sample_bad=16554 t=79.83
+[newton] it=2340 best_sample_bad=16475 t=81.49
+[newton] final exact bad=44740491 first=4  newton best_sample_or_exact=16475 iters=2441 acc=238
+NOT_FOUND bad=44740491 newton best_sample_or_exact=16475 iters=2441 acc=238 out=runs/d3_n28_newton.txt

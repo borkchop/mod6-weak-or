@@ -1,0 +1,117 @@
+search D=3 N=28 mode=sparse seconds=85.0 seed=53
+sparse support=616
+[sparse] initial_score=14008 support=616
+[sparse] it=1 best_sample_bad=13965 t=0.03
+[sparse] it=3 best_sample_bad=13937 t=0.09
+[sparse] it=4 best_sample_bad=13906 t=0.12
+[sparse] it=5 best_sample_bad=13867 t=0.15
+[sparse] it=7 best_sample_bad=13804 t=0.21
+[sparse] it=8 best_sample_bad=13799 t=0.24
+[sparse] it=11 best_sample_bad=13786 t=0.33
+[sparse] it=12 best_sample_bad=13721 t=0.35
+[sparse] it=13 best_sample_bad=13701 t=0.38
+[sparse] it=15 best_sample_bad=13654 t=0.44
+[sparse] it=19 best_sample_bad=13623 t=0.55
+[sparse] it=22 best_sample_bad=13609 t=0.63
+[sparse] it=30 best_sample_bad=13600 t=0.85
+[sparse] it=32 best_sample_bad=13571 t=0.90
+[sparse] it=33 best_sample_bad=13550 t=0.93
+[sparse] it=36 best_sample_bad=13523 t=1.01
+[sparse] it=39 best_sample_bad=13480 t=1.10
+[sparse] it=71 best_sample_bad=13416 t=1.99
+[sparse] it=94 best_sample_bad=13415 t=2.64
+[sparse] it=126 best_sample_bad=13377 t=3.56
+[sparse] it=127 best_sample_bad=13375 t=3.59
+[sparse] it=143 best_sample_bad=13343 t=4.05
+[sparse] it=189 best_sample_bad=13299 t=5.34
+[sparse] it=200 best_sample_bad=13278 t=5.65
+[sparse] it=255 best_sample_bad=13250 t=7.23
+[sparse] it=374 best_sample_bad=13231 t=10.65
+[sparse] final exact bad=44735376 first=15  sparse best_sample_or_exact=13231 iters=422 acc=72
+[sparse] initial_score=13269 support=616
+[sparse] it=2 best_sample_bad=13254 t=0.06
+[sparse] it=3 best_sample_bad=13172 t=0.09
+[sparse] it=4 best_sample_bad=13132 t=0.12
+[sparse] it=6 best_sample_bad=13123 t=0.18
+[sparse] it=9 best_sample_bad=13115 t=0.27
+[sparse] it=13 best_sample_bad=13022 t=0.39
+[sparse] it=14 best_sample_bad=12999 t=0.42
+[sparse] it=26 best_sample_bad=12960 t=0.79
+[sparse] it=30 best_sample_bad=12898 t=0.91
+[sparse] it=33 best_sample_bad=12816 t=1.00
+[sparse] it=37 best_sample_bad=12812 t=1.13
+[sparse] it=47 best_sample_bad=12802 t=1.43
+[sparse] it=54 best_sample_bad=12683 t=1.64
+[sparse] it=57 best_sample_bad=12668 t=1.73
+[sparse] it=80 best_sample_bad=12657 t=2.42
+[sparse] it=140 best_sample_bad=12608 t=4.24
+[sparse] it=150 best_sample_bad=12553 t=4.53
+[sparse] it=190 best_sample_bad=12508 t=5.73
+[sparse] it=213 best_sample_bad=12486 t=6.42
+[sparse] it=318 best_sample_bad=12481 t=9.56
+[sparse] it=325 best_sample_bad=12478 t=9.77
+[sparse] it=351 best_sample_bad=12434 t=10.55
+[sparse] it=363 best_sample_bad=12413 t=10.91
+[sparse] it=374 best_sample_bad=12388 t=11.24
+[sparse] final exact bad=44730283 first=13  sparse best_sample_or_exact=12388 iters=399 acc=62
+[sparse] initial_score=13949 support=616
+[sparse] it=2 best_sample_bad=13937 t=0.06
+[sparse] it=3 best_sample_bad=13866 t=0.09
+[sparse] it=4 best_sample_bad=13859 t=0.12
+[sparse] it=11 best_sample_bad=13810 t=0.32
+[sparse] it=13 best_sample_bad=13766 t=0.37
+[sparse] it=18 best_sample_bad=13759 t=0.51
+[sparse] it=19 best_sample_bad=13739 t=0.54
+[sparse] it=25 best_sample_bad=13726 t=0.71
+[sparse] it=30 best_sample_bad=13696 t=0.84
+[sparse] it=44 best_sample_bad=13586 t=1.23
+[sparse] it=52 best_sample_bad=13576 t=1.45
+[sparse] it=53 best_sample_bad=13568 t=1.48
+[sparse] it=77 best_sample_bad=13544 t=2.15
+[sparse] it=84 best_sample_bad=13543 t=2.35
+[sparse] it=93 best_sample_bad=13526 t=2.61
+[sparse] it=95 best_sample_bad=13459 t=2.67
+[sparse] it=103 best_sample_bad=13442 t=2.89
+[sparse] it=113 best_sample_bad=13424 t=3.17
+[sparse] it=115 best_sample_bad=13394 t=3.23
+[sparse] it=134 best_sample_bad=13385 t=3.77
+[sparse] it=137 best_sample_bad=13338 t=3.85
+[sparse] it=156 best_sample_bad=13306 t=4.39
+[sparse] it=174 best_sample_bad=13301 t=4.90
+[sparse] it=238 best_sample_bad=13300 t=6.71
+[sparse] it=350 best_sample_bad=13262 t=9.86
+[sparse] it=364 best_sample_bad=13244 t=10.25
+[sparse] it=389 best_sample_bad=13229 t=10.95
+[sparse] it=392 best_sample_bad=13218 t=11.04
+[sparse] it=394 best_sample_bad=13216 t=11.09
+[sparse] it=404 best_sample_bad=13145 t=11.37
+[sparse] final exact bad=44737306 first=15  sparse best_sample_or_exact=13145 iters=427 acc=77
+[sparse] initial_score=13499 support=616
+[sparse] it=2 best_sample_bad=13389 t=0.06
+[sparse] it=4 best_sample_bad=13308 t=0.11
+[sparse] it=5 best_sample_bad=13263 t=0.14
+[sparse] it=7 best_sample_bad=13207 t=0.20
+[sparse] it=8 best_sample_bad=13123 t=0.23
+[sparse] it=14 best_sample_bad=13062 t=0.40
+[sparse] it=23 best_sample_bad=13049 t=0.67
+[sparse] it=42 best_sample_bad=13024 t=1.22
+[sparse] it=65 best_sample_bad=13015 t=1.89
+[sparse] it=79 best_sample_bad=12994 t=2.29
+[sparse] it=105 best_sample_bad=12980 t=3.05
+[sparse] it=109 best_sample_bad=12966 t=3.17
+[sparse] it=117 best_sample_bad=12961 t=3.40
+[sparse] it=128 best_sample_bad=12926 t=3.71
+[sparse] it=160 best_sample_bad=12910 t=4.63
+[sparse] it=165 best_sample_bad=12868 t=4.78
+[sparse] it=173 best_sample_bad=12858 t=5.01
+[sparse] it=176 best_sample_bad=12856 t=5.10
+[sparse] it=183 best_sample_bad=12816 t=5.30
+[sparse] it=228 best_sample_bad=12815 t=6.58
+[sparse] it=229 best_sample_bad=12814 t=6.61
+[sparse] it=231 best_sample_bad=12717 t=6.67
+[sparse] it=234 best_sample_bad=12692 t=6.75
+[sparse] it=239 best_sample_bad=12691 t=6.89
+[sparse] it=240 best_sample_bad=12663 t=6.92
+[sparse] it=254 best_sample_bad=12642 t=7.32
+[sparse] final exact bad=44751325 first=6  sparse best_sample_or_exact=12642 iters=420 acc=70
+NOT_FOUND bad=44730283 sparse best_sample_or_exact=12388 iters=399 acc=62 restarts=4 out=runs/d3_n28_sparse.txt

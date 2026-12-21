@@ -1,0 +1,9 @@
+search D=3 N=28 mode=cegar seconds=85.0 seed=54
+cegar active zeros=11999 cols=3682
+[cegar_extend] CEGAR fail round=1 drops=1906 t=7.77
+[cegar_extend] CEGAR fail round=2 drops=2431 t=15.40
+[cegar_extend] CEGAR fail round=3 drops=2441 t=23.12
+[cegar_extend] CEGAR fail round=4 drops=2486 t=30.77
+[cegar_extend] CEGAR fail round=5 drops=2486 t=38.42
+[cegar_extend] CEGAR fail round=6 drops=2457 t=46.09
+KILLED at 18-minute wall-clock cap; no witness

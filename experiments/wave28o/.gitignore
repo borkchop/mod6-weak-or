@@ -1,0 +1,4 @@
+engine
+verify
+*.o
+runs/*smoke*

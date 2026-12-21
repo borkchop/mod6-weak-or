@@ -1,0 +1,14 @@
+{
+  "completed_rows": [
+    {"N": 10, "K": 2, "rank_eq": 0, "p_rand": 0.1787109375, "pivots": 183, "samples": 1024, "exhaustive": true},
+    {"N": 10, "K": 2, "rank_eq": 1, "p_rand": 0.03515625, "pivots": 36, "samples": 1024, "exhaustive": true, "o": 3, "rankE": 56, "M": 56, "arank": 5.0},
+    {"N": 12, "K": 3, "rank_eq": 0, "p_rand": 0.25439453125, "pivots": 1042, "samples": 4096, "exhaustive": true, "o": 4},
+    {"N": 12, "K": 3, "rank_eq": 1, "p_rand": 0.738525390625, "pivots": 3025, "samples": 4096, "exhaustive": true},
+    {"N": 16, "K": 4, "rank_eq": 0, "p_rand": 0.45703125, "pivots": 117, "samples": 256, "exhaustive": false}
+  ],
+  "incomplete": [
+    {"N": 16, "K": 4, "rank_eq": 1, "reason": "remeasure timed out at wrap-up"}
+  ],
+  "kill_lt_0_10": 1,
+  "worst_p": 0.03515625
+}

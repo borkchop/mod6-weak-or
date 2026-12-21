@@ -1,0 +1,87 @@
+{
+  "verdict_attack1": "KILL_GATE_1_HIT_P_LT_0_10",
+  "verdict_attack2": "NO_DEGREE3_BEATS_E123",
+  "attack1_champion": {
+    "name": "hill1b_N10_K2_rankE",
+    "N": 10,
+    "K": 2,
+    "deg": 3,
+    "o": 3,
+    "dH": 7,
+    "rankE": 56,
+    "M": 56,
+    "arank": 5.0,
+    "zeros": 528,
+    "samples": 1024,
+    "pivots": 36,
+    "p_rand": 0.03515625,
+    "exhaustive": true,
+    "p_lt_0_10": true,
+    "p_lt_0_01": false,
+    "p_eq_0": false,
+    "qbits": "prand_champion_N10.bits",
+    "sep": "prand_champion_N10.sep",
+    "gate": "prand_champion_N10.gate",
+    "dual": "prand_champion_N10_dual.json"
+  },
+  "attack1_secondary": [
+    {
+      "name": "hill1b_N12_K3",
+      "N": 12,
+      "K": 3,
+      "o": 4,
+      "dH": 8,
+      "rankE": 299,
+      "M": 299,
+      "arank": 6.0,
+      "samples": 4096,
+      "pivots": 1042,
+      "p_rand": 0.25439453125,
+      "exhaustive": true,
+      "qbits": "qbits/hill1b_N12_K3_r0.bits",
+      "dual": "hill1b_N12_K3_r0_dual.json"
+    },
+    {
+      "name": "family_e123sparse_N16_K4",
+      "N": 16,
+      "K": 4,
+      "o": 5,
+      "dH": 11,
+      "rankE": 2517,
+      "M": 2517,
+      "arank": 2.0227,
+      "samples": 256,
+      "pivots": 117,
+      "p_rand": 0.45703125,
+      "exhaustive": false,
+      "qbits": "attack1_worst.bits"
+    }
+  ],
+  "attack2_e123": {
+    "12": {"o": 3, "dH": 9},
+    "14": {"o": 3, "dH": 11},
+    "16": {"o": 4, "dH": 12},
+    "18": {"o": 4, "dH": 14},
+    "20": {"o": 5, "dH": null}
+  },
+  "attack2_min_o": {
+    "12": 3,
+    "14": 3,
+    "16": 4,
+    "18": 4,
+    "20": 5
+  },
+  "attack2_max_dH": {
+    "12": 9,
+    "14": 11,
+    "16": 12,
+    "18": 14,
+    "20": 15
+  },
+  "beaters": [],
+  "notes": [
+    "Search stopped at the 18-minute cap. Attack 2 family scan through N=20 finished; hill-climb origin finished N=12,14,16,18 from e123 and N=12 from rand.",
+    "N=20 dH=15 is the identity value N-o, not a separately stored gate.",
+    "Rows with o=-1 in the Attack 2 log reached the interpolator cap without a separator, so they do not beat e123."
+  ]
+}

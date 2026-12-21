@@ -1,0 +1,24 @@
+VERIFIED dual parity N=5: K* >= 2
+VERIFIED dual palindrome N=10: K* >= 4
+VERIFIED dual e1+e2+e3 N=12: K* >= 3
+VERIFIED dual e1+e2+e3 N=27: K* >= 6
+VERIFIED dual e1+e2+e3 N=28: K* >= 7
+VERIFIED exact K*(parity N=5) = 2 (recorded 2)
+VERIFIED exact K*(palindrome N=10) = 4 (recorded 4)
+VERIFIED exact K*(e1+e2+e3 N=12) = 3 (recorded 3)
+VERIFIED exact K*(x0 N=6) = 5 (recorded 5)
+VERIFIED exact K*(Z(e1+e2+e3), N=13) = 3 (recorded floor(N/4) = 3)
+VERIFIED exact K*(Z(e1+e2+e3), N=16) = 4 (recorded floor(N/4) = 4)
+VERIFIED exact K*(Z(e1+e2+e3), N=20) = 5 (recorded floor(N/4) = 5)
+VERIFIED exact K*(Z(e1+e2+e3), N=24) = 6 (recorded floor(N/4) = 6)
+VERIFIED exact K*(Z(e1+e2+e3), N=26) = 6 (recorded floor(N/4) = 6)
+VERIFIED exact K*(Z(e1+e2+e3), N=27) = 6 (recorded floor(N/4) = 6)
+VERIFIED exact K*(Z(e1+e2+e3), N=28) = 7 (recorded floor(N/4) = 7)
+TAMPER_REJECTED claim one degree too many
+TAMPER_REJECTED block of weight 3 leaves Z
+TAMPER_REJECTED palindrome block breaks pair parity
+TAMPER_REJECTED parity cert on wrong q
+TAMPER_REJECTED wrong exact value N=10
+TAMPER_REJECTED wrong exact value N=28
+SUMMARY VERIFIED 16/16
+SUMMARY TAMPER_REJECTED 6/6

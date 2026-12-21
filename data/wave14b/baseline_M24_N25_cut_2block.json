@@ -1,0 +1,12 @@
+{
+  "id": "baseline_M24_N25_cut_2block",
+  "M": 24,
+  "N": 25,
+  "family": "cut",
+  "symmetry": "2-block",
+  "sizes": [2, 23],
+  "params": {"a": [0, 1], "win": [16, 8], "cr": [8]},
+  "bad_lattice_states": 0,
+  "bad_inputs": 0,
+  "source": "prior_verified"
+}

@@ -1,0 +1,14 @@
+{
+  "exhaustive_3block_cut_M6_N8": {
+    "method": "full enumeration of 6^9 assignments on every partition of 8 into 3 positive parts",
+    "assignments_per_partition": 10077696,
+    "results": [
+      {"sizes": [1, 1, 6], "best_bad_lattice_states": 1, "witness_a_win_cr": [0, 1, 1, 0, 0, 1, 1, 2, 3]},
+      {"sizes": [1, 2, 5], "best_bad_lattice_states": 1, "witness_a_win_cr": [0, 0, 0, 0, 1, 1, 1, 1, 0]},
+      {"sizes": [1, 3, 4], "best_bad_lattice_states": 1, "witness_a_win_cr": [0, 0, 1, 0, 0, 1, 1, 1, 1]},
+      {"sizes": [2, 2, 4], "best_bad_lattice_states": 1, "witness_a_win_cr": [0, 0, 0, 1, 1, 3, 0, 1, 1]},
+      {"sizes": [2, 3, 3], "best_bad_lattice_states": 1, "witness_a_win_cr": [1, 0, 0, 1, 1, 1, 0, 0, 1]}
+    ],
+    "conclusion": "no 3-block cut at M=6, N=8 reaches bad_lattice=0; the minimum is exactly 1"
+  }
+}

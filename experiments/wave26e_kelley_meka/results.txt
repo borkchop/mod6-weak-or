@@ -1,0 +1,61 @@
+XOR_F3 k=2 degree=2 expected=2
+XOR_F3 k=3 degree=3 expected=3
+XOR_F3 k=4 degree=4 expected=4
+XOR_F3 k=5 degree=5 expected=5
+XOR_IDENTITY fail=0
+COMPOSITION N=4 degF=2 deg_Fxor=4 bound=4 ok=1
+COMPOSITION4 N=3 degF=2 deg_Fxor4=8 bound=8 ok=1
+RAND N=8 d_req=2 dq=2 |Z|=128 min=64 dens_ok=1 |4Z|=256 full=1
+RAND N=8 d_req=3 dq=3 |Z|=104 min=32 dens_ok=1 |4Z|=256 full=1
+RAND N=10 d_req=2 dq=2 |Z|=512 min=256 dens_ok=1 |4Z|=1024 full=1
+RAND N=10 d_req=3 dq=3 |Z|=560 min=128 dens_ok=1 |4Z|=1024 full=1
+RAND N=12 d_req=2 dq=2 |Z|=2048 min=1024 dens_ok=1 |4Z|=4096 full=1
+RAND N=12 d_req=3 dq=3 |Z|=1976 min=512 dens_ok=1 |4Z|=4096 full=1
+RANDSET N=8 |A|=64 |4A|=256 full=1
+RANDSET N=10 |A|=256 |4A|=1024 full=1
+RANDSET N=12 |A|=1024 |4A|=4096 full=1
+ARITHMETIC Sanders-scale vs counting engine
+  envelope uses C=8 in codim <= C d^4, an optimistic stand-in for O(d^4)
+  N=65536 d=floor_log2=16 d^4=65536 dimV_if_C=8=-458752 counting_k_ub=517.0 lift_would_contradict=0
+  N=262144 d=floor_log2=18 d^4=104976 dimV_if_C=8=-577664 counting_k_ub=653.2 lift_would_contradict=0
+  N=1048576 d=floor_log2=20 d^4=160000 dimV_if_C=8=-231424 counting_k_ub=805.4 lift_would_contradict=0
+  N=16777216 d=floor_log2=24 d^4=331776 dimV_if_C=8=14123008 counting_k_ub=1157.6 lift_would_contradict=1
+  N=268435456 d=floor_log2=28 d^4=614656 dimV_if_C=8=263518208 counting_k_ub=1573.8 lift_would_contradict=1
+ARITHMETIC d=ceil(N^{1/4}) makes codimension O(d^4) comparable to N
+  N=64 ceil_N^{1/4}=3 logN=6.0
+  N=256 ceil_N^{1/4}=4 logN=8.0
+  N=1024 ceil_N^{1/4}=6 logN=10.0
+  N=4096 ceil_N^{1/4}=8 logN=12.0
+  N=65536 ceil_N^{1/4}=16 logN=16.0
+  N=1048576 ceil_N^{1/4}=32 logN=20.0
+PAIR tb_quad N=5 dq=2 dF=2 d=2 cz=1 weakOR=1 |Z|=16 dens_ge_2^{N-dq}=1 |2Z|=31 |4Z|=32 Z_closed=0 4Z_closed=1 |4Z\Z|=16 Fzeros_Z=1 Fzeros_4Z=10 Fzeros_4Z\Z=9 maxsub_Z=2/1 maxsub_4Z=5/1 xor_pairs=240 xor_Fzero=72 xor_lands_Z=120 bogo_spec=1 bogo_|V|=32 bogo_dim=5 bogo_in_4Z=1 bogo_in_Z=0 bogo_Fzeros=9 counting_k_cap=4
+  LIFT_CHECK four_escapes_Z=1 F_vanishes_on_4Z_minus_Z=1 Fxor_vanishes=1 bogo_F_vanishes=1 counting_blocks_full_space=1
+PAIR tb_quad N=6 dq=2 dF=2 d=2 cz=1 weakOR=1 |Z|=28 dens_ge_2^{N-dq}=1 |2Z|=64 |4Z|=64 Z_closed=0 4Z_closed=1 |4Z\Z|=36 Fzeros_Z=1 Fzeros_4Z=28 Fzeros_4Z\Z=27 maxsub_Z=2/1 maxsub_4Z=6/1 xor_pairs=756 xor_Fzero=324 xor_lands_Z=324 bogo_spec=1 bogo_|V|=64 bogo_dim=6 bogo_in_4Z=1 bogo_in_Z=0 bogo_Fzeros=27 counting_k_cap=5
+  LIFT_CHECK four_escapes_Z=1 F_vanishes_on_4Z_minus_Z=1 Fxor_vanishes=1 bogo_F_vanishes=1 counting_blocks_full_space=1
+PAIR tb_quad N=8 dq=2 dF=2 d=2 cz=1 weakOR=1 |Z|=136 dens_ge_2^{N-dq}=1 |2Z|=256 |4Z|=256 Z_closed=0 4Z_closed=1 |4Z\Z|=120 Fzeros_Z=1 Fzeros_4Z=109 Fzeros_4Z\Z=108 maxsub_Z=4/1 maxsub_4Z=8/1 xor_pairs=18360 xor_Fzero=7776 xor_lands_Z=9720 bogo_spec=1 bogo_|V|=256 bogo_dim=8 bogo_in_4Z=1 bogo_in_Z=0 bogo_Fzeros=108 counting_k_cap=7
+  LIFT_CHECK four_escapes_Z=1 F_vanishes_on_4Z_minus_Z=1 Fxor_vanishes=1 bogo_F_vanishes=1 counting_blocks_full_space=1
+PAIR tb_quad N=9 dq=2 dF=2 d=2 cz=1 weakOR=1 |Z|=256 dens_ge_2^{N-dq}=1 |2Z|=511 |4Z|=512 Z_closed=0 4Z_closed=1 |4Z\Z|=256 Fzeros_Z=1 Fzeros_4Z=163 Fzeros_4Z\Z=162 maxsub_Z=4/1 maxsub_4Z=9/1 xor_pairs=65280 xor_Fzero=20736 xor_lands_Z=32640 bogo_spec=1 bogo_|V|=512 bogo_dim=9 bogo_in_4Z=1 bogo_in_Z=0 bogo_Fzeros=162 counting_k_cap=8
+  LIFT_CHECK four_escapes_Z=1 F_vanishes_on_4Z_minus_Z=1 Fxor_vanishes=1 bogo_F_vanishes=1 counting_blocks_full_space=1
+PAIR tb_quad N=10 dq=2 dF=2 d=2 cz=1 weakOR=1 |Z|=496 dens_ge_2^{N-dq}=1 |2Z|=1024 |4Z|=1024 Z_closed=0 4Z_closed=1 |4Z\Z|=528 Fzeros_Z=1 Fzeros_4Z=271 Fzeros_4Z\Z=270 maxsub_Z=4/1 maxsub_4Z=10/1 xor_pairs=245520 xor_Fzero=64800 xor_lands_Z=118800 bogo_spec=1 bogo_|V|=1024 bogo_dim=10 bogo_in_4Z=1 bogo_in_Z=0 bogo_Fzeros=270 counting_k_cap=8
+  LIFT_CHECK four_escapes_Z=1 F_vanishes_on_4Z_minus_Z=1 Fxor_vanishes=1 bogo_F_vanishes=1 counting_blocks_full_space=1
+PAIR parity_wt3 N=5 dq=1 dF=2 d=2 cz=1 weakOR=1 |Z|=16 dens_ge_2^{N-dq}=1 |2Z|=16 |4Z|=16 Z_closed=1 4Z_closed=1 |4Z\Z|=0 Fzeros_Z=1 Fzeros_4Z=1 Fzeros_4Z\Z=0 maxsub_Z=4/1 maxsub_4Z=4/1 xor_pairs=240 xor_Fzero=0 xor_lands_Z=240 bogo_spec=2 bogo_|V|=16 bogo_dim=4 bogo_in_4Z=1 bogo_in_Z=1 bogo_Fzeros=0 counting_k_cap=4
+  LIFT_CHECK four_escapes_Z=0 F_vanishes_on_4Z_minus_Z=0 Fxor_vanishes=0 bogo_F_vanishes=0 counting_blocks_full_space=1
+PAIR parity_wt3 N=8 dq=1 dF=2 d=2 cz=29 weakOR=0 |Z|=128 dens_ge_2^{N-dq}=1 |2Z|=128 |4Z|=128 Z_closed=1 4Z_closed=1 |4Z\Z|=0 Fzeros_Z=29 Fzeros_4Z=29 Fzeros_4Z\Z=0 maxsub_Z=7/1 maxsub_4Z=7/1 xor_pairs=16256 xor_Fzero=3584 xor_lands_Z=16256 bogo_spec=2 bogo_|V|=128 bogo_dim=7 bogo_in_4Z=1 bogo_in_Z=1 bogo_Fzeros=28 counting_k_cap=7
+PAIR parity_wt3 N=10 dq=1 dF=2 d=2 cz=211 weakOR=0 |Z|=512 dens_ge_2^{N-dq}=1 |2Z|=512 |4Z|=512 Z_closed=1 4Z_closed=1 |4Z\Z|=0 Fzeros_Z=211 Fzeros_4Z=211 Fzeros_4Z\Z=0 maxsub_Z=9/1 maxsub_4Z=9/1 xor_pairs=261632 xor_Fzero=107520 xor_lands_Z=261632 bogo_spec=2 bogo_|V|=512 bogo_dim=9 bogo_in_4Z=1 bogo_in_Z=1 bogo_Fzeros=210 counting_k_cap=8
+PAIR parity_wt3 N=12 dq=1 dF=2 d=2 cz=926 weakOR=0 |Z|=2048 dens_ge_2^{N-dq}=1 |2Z|=2048 |4Z|=2048 Z_closed=1 4Z_closed=1 |4Z\Z|=0 Fzeros_Z=926 Fzeros_4Z=926 Fzeros_4Z\Z=0 maxsub_Z=-1/0 maxsub_4Z=-1/0 xor_pairs=4192256 xor_Fzero=1894400 xor_lands_Z=4192256 bogo_spec=2 bogo_|V|=2048 bogo_dim=11 bogo_in_4Z=1 bogo_in_Z=1 bogo_Fzeros=925 counting_k_cap=9
+PAIR wt4_wt3 N=8 dq=3 dF=2 d=3 cz=1 weakOR=1 |Z|=72 dens_ge_2^{N-dq}=1 |2Z|=128 |4Z|=128 Z_closed=0 4Z_closed=1 |4Z\Z|=56 Fzeros_Z=1 Fzeros_4Z=29 Fzeros_4Z\Z=28 maxsub_Z=4/1 maxsub_4Z=7/1 xor_pairs=5112 xor_Fzero=1120 xor_lands_Z=2872 bogo_spec=2 bogo_|V|=128 bogo_dim=7 bogo_in_4Z=1 bogo_in_Z=0 bogo_Fzeros=28 counting_k_cap=7
+  LIFT_CHECK four_escapes_Z=1 F_vanishes_on_4Z_minus_Z=1 Fxor_vanishes=1 bogo_F_vanishes=1 counting_blocks_full_space=1
+PAIR wt4_wt3 N=10 dq=3 dF=2 d=3 cz=1 weakOR=1 |Z|=256 dens_ge_2^{N-dq}=1 |2Z|=511 |4Z|=512 Z_closed=0 4Z_closed=1 |4Z\Z|=256 Fzeros_Z=1 Fzeros_4Z=211 Fzeros_4Z\Z=210 maxsub_Z=4/1 maxsub_4Z=9/1 xor_pairs=65280 xor_Fzero=26880 xor_lands_Z=32640 bogo_spec=2 bogo_|V|=512 bogo_dim=9 bogo_in_4Z=1 bogo_in_Z=0 bogo_Fzeros=210 counting_k_cap=8
+  LIFT_CHECK four_escapes_Z=1 F_vanishes_on_4Z_minus_Z=1 Fxor_vanishes=1 bogo_F_vanishes=1 counting_blocks_full_space=1
+PAIR wt4_wt3 N=12 dq=3 dF=2 d=3 cz=2 weakOR=0 |Z|=992 dens_ge_2^{N-dq}=1 |2Z|=2048 |4Z|=2048 Z_closed=0 4Z_closed=1 |4Z\Z|=1056 Fzeros_Z=2 Fzeros_4Z=926 Fzeros_4Z\Z=924 maxsub_Z=-1/0 maxsub_4Z=-1/0 xor_pairs=983072 xor_Fzero=444512 xor_lands_Z=476192 bogo_spec=2 bogo_|V|=2048 bogo_dim=11 bogo_in_4Z=1 bogo_in_Z=0 bogo_Fzeros=925 counting_k_cap=9
+PAIR wt4_wt3 N=14 dq=3 dF=2 d=3 cz=92 weakOR=0 |Z|=4096 dens_ge_2^{N-dq}=1 |2Z|=8191 |4Z|=8192 Z_closed=0 4Z_closed=1 |4Z\Z|=4096 Fzeros_Z=92 Fzeros_4Z=3095 Fzeros_4Z\Z=3003 maxsub_Z=-1/0 maxsub_4Z=-1/0 xor_pairs=16773120 xor_Fzero=6336512 xor_lands_Z=8386560 bogo_spec=2 bogo_|V|=8192 bogo_dim=13 bogo_in_4Z=1 bogo_in_Z=0 bogo_Fzeros=3094 counting_k_cap=10
+PAIR bbr_a2_b1 N=8 dq=3 dF=2 d=3 cz=1 weakOR=1 |Z|=72 dens_ge_2^{N-dq}=1 |2Z|=128 |4Z|=128 Z_closed=0 4Z_closed=1 |4Z\Z|=56 Fzeros_Z=1 Fzeros_4Z=29 Fzeros_4Z\Z=28 maxsub_Z=4/1 maxsub_4Z=7/1 xor_pairs=5112 xor_Fzero=1120 xor_lands_Z=2872 bogo_spec=2 bogo_|V|=128 bogo_dim=7 bogo_in_4Z=1 bogo_in_Z=0 bogo_Fzeros=28 counting_k_cap=7
+  LIFT_CHECK four_escapes_Z=1 F_vanishes_on_4Z_minus_Z=1 Fxor_vanishes=1 bogo_F_vanishes=1 counting_blocks_full_space=1
+PAIR bbr_a2_b1 N=10 dq=3 dF=2 d=3 cz=1 weakOR=1 |Z|=256 dens_ge_2^{N-dq}=1 |2Z|=511 |4Z|=512 Z_closed=0 4Z_closed=1 |4Z\Z|=256 Fzeros_Z=1 Fzeros_4Z=211 Fzeros_4Z\Z=210 maxsub_Z=4/1 maxsub_4Z=9/1 xor_pairs=65280 xor_Fzero=26880 xor_lands_Z=32640 bogo_spec=2 bogo_|V|=512 bogo_dim=9 bogo_in_4Z=1 bogo_in_Z=0 bogo_Fzeros=210 counting_k_cap=8
+  LIFT_CHECK four_escapes_Z=1 F_vanishes_on_4Z_minus_Z=1 Fxor_vanishes=1 bogo_F_vanishes=1 counting_blocks_full_space=1
+PAIR bbr_a3_b1 N=12 dq=7 dF=2 d=7 cz=1 weakOR=1 |Z|=496 dens_ge_2^{N-dq}=1 |2Z|=1981 |4Z|=2048 Z_closed=0 4Z_closed=1 |4Z\Z|=1552 Fzeros_Z=1 Fzeros_4Z=926 Fzeros_4Z\Z=925 maxsub_Z=-1/0 maxsub_4Z=-1/0 xor_pairs=245520 xor_Fzero=110880 xor_lands_Z=35640 bogo_spec=26 bogo_|V|=1 bogo_dim=0 bogo_in_4Z=1 bogo_in_Z=1 bogo_Fzeros=0 counting_k_cap=9
+  LIFT_CHECK four_escapes_Z=1 F_vanishes_on_4Z_minus_Z=1 Fxor_vanishes=1 bogo_F_vanishes=0 counting_blocks_full_space=1
+PAIR bbr_a3_b1 N=16 dq=7 dF=2 d=7 cz=1 weakOR=1 |Z|=12872 dens_ge_2^{N-dq}=1 |2Z|=32768 |4Z|=32768 Z_closed=0 4Z_closed=1 |4Z\Z|=19896 Fzeros_Z=1 Fzeros_4Z=9829 Fzeros_4Z\Z=9828 maxsub_Z=-1/0 maxsub_4Z=-1/0 xor_pairs=165675512 xor_Fzero=50450400 xor_lands_Z=63127352 bogo_spec=2 bogo_|V|=32768 bogo_dim=15 bogo_in_4Z=1 bogo_in_Z=0 bogo_Fzeros=9828 counting_k_cap=11
+  LIFT_CHECK four_escapes_Z=1 F_vanishes_on_4Z_minus_Z=1 Fxor_vanishes=1 bogo_F_vanishes=1 counting_blocks_full_space=1
+SUMMARY weak_pairs=12 lift_fails_on=11
+CONVERSE tb_N10 dF=2 kcap=8 even_hyperplane_dim=9 even_Fzeros=131 full_Fzeros=271

@@ -1,0 +1,31 @@
+q = sum e_j, J=[1, 4], N=14: o3(Z(q))=2 separator=True dual=True -> VERIFIED
+  q: s3 EXACT 1 (o3=2, ceil(o3/2)=1; lower from ceil(o3/2)); symmetric F deg 1 VERIFIED; rigid tamper 2/2 TAMPER_REJECTED; single-coefficient edits rejected 28/28 (survivors are themselves valid witnesses: the sign condition is not rigid)
+ shift weight 1 (q(a)=1): o3(Z(Q_a))=11 [VERIFIED]
+  Q_a w=1: s3 >= 6 (certified via o3); no symmetric witness searched/found up to degree 7 (family capped at 3^11); nonsymmetric search skipped (N too large)
+ shift weight 2 (q(a)=0): o3(Z(Q_a))=8 [VERIFIED]
+  Q_a w=2: s3 >= 4 (certified via o3); no symmetric witness searched/found up to degree 5 (family capped at 3^11); nonsymmetric search skipped (N too large)
+ shift weight 3 (q(a)=1): o3(Z(Q_a))=5 [VERIFIED]
+  Q_a w=3: s3 EXACT 3 (o3=5, ceil(o3/2)=3; lower from ceil(o3/2)); symmetric F deg 3 VERIFIED; rigid tamper 2/2 TAMPER_REJECTED; single-coefficient edits rejected 218/218 (survivors are themselves valid witnesses: the sign condition is not rigid)
+ shift weight 4 (q(a)=1): o3(Z(Q_a))=11 [VERIFIED]
+  Q_a w=4: s3 >= 6 (certified via o3); no symmetric witness searched/found up to degree 7 (family capped at 3^11); nonsymmetric search skipped (N too large)
+ shift weight 5 (q(a)=0): o3(Z(Q_a))=8 [VERIFIED]
+  Q_a w=5: s3 >= 4 (certified via o3); no symmetric witness searched/found up to degree 5 (family capped at 3^11); nonsymmetric search skipped (N too large)
+ shift weight 6 (q(a)=1): o3(Z(Q_a))=5 [VERIFIED]
+  Q_a w=6: s3 >= 3 (certified via o3); no symmetric witness searched/found up to degree 4 (family capped at 3^11); nonsymmetric search skipped (N too large)
+ shift weight 7 (q(a)=0): o3(Z(Q_a))=8 [VERIFIED]
+  Q_a w=7: s3 >= 4 (certified via o3); no symmetric witness searched/found up to degree 5 (family capped at 3^11); nonsymmetric search skipped (N too large)
+ shift weight 8 (q(a)=0): o3(Z(Q_a))=8 [VERIFIED]
+  Q_a w=8: s3 >= 4 (certified via o3); no symmetric witness searched/found up to degree 5 (family capped at 3^11); nonsymmetric search skipped (N too large)
+ shift weight 9 (q(a)=1): o3(Z(Q_a))=5 [VERIFIED]
+  Q_a w=9: s3 >= 3 (certified via o3); no symmetric witness searched/found up to degree 4 (family capped at 3^11); nonsymmetric search skipped (N too large)
+ shift weight 10 (q(a)=0): o3(Z(Q_a))=8 [VERIFIED]
+  Q_a w=10: s3 >= 4 (certified via o3); no symmetric witness searched/found up to degree 5 (family capped at 3^11); nonsymmetric search skipped (N too large)
+ shift weight 11 (q(a)=1): o3(Z(Q_a))=11 [VERIFIED]
+  Q_a w=11: s3 >= 6 (certified via o3); no symmetric witness searched/found up to degree 7 (family capped at 3^11); nonsymmetric search skipped (N too large)
+ shift weight 12 (q(a)=1): o3(Z(Q_a))=5 [VERIFIED]
+  Q_a w=12: s3 >= 3 (certified via o3); no symmetric witness searched/found up to degree 4 (family capped at 3^11); nonsymmetric search skipped (N too large)
+ shift weight 13 (q(a)=0): o3(Z(Q_a))=8 [VERIFIED]
+  Q_a w=13: s3 >= 4 (certified via o3); no symmetric witness searched/found up to degree 5 (family capped at 3^11); nonsymmetric search skipped (N too large)
+ shift weight 14 (q(a)=1): o3(Z(Q_a))=11 [VERIFIED]
+  Q_a w=14: s3 >= 6 (certified via o3); no symmetric witness searched/found up to degree 7 (family capped at 3^11); nonsymmetric search skipped (N too large)
+SUMMARY N=14 J=[1, 4] o3=2 s3(q)=1 min_(q(a)=1) o3(Z(Q_a))=5 (2K+1=5) min_all o3(Z(Q_a))=5 min_all s3(Z(Q_a))>=3 derivative certificates ALL VERIFIED

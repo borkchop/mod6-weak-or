@@ -1,0 +1,219 @@
+[
+  {
+    "family": "sym",
+    "d": 5,
+    "N": 12,
+    "seed": 0,
+    "K": 2,
+    "o": 3,
+    "lines": [
+      "M 79 rankE 78 rankG 54 delta 24 ker 1 sep 0 trapped 1",
+      "KER 0 P0 0 deg 2 supp 78"
+    ]
+  },
+  {
+    "family": "sym",
+    "d": 5,
+    "N": 14,
+    "seed": 0,
+    "K": 2,
+    "o": 4,
+    "lines": [
+      "M 106 rankE 105 rankG 1 delta 104 ker 1 sep 0 trapped 1",
+      "KER 0 P0 0 deg 2 supp 105"
+    ]
+  },
+  {
+    "family": "sym",
+    "d": 5,
+    "N": 14,
+    "seed": 0,
+    "K": 3,
+    "o": 4,
+    "lines": [
+      "M 470 rankE 456 rankG 274 delta 182 ker 14 sep 0 trapped 1"
+    ]
+  },
+  {
+    "family": "sym",
+    "d": 5,
+    "N": 16,
+    "seed": 0,
+    "K": 3,
+    "o": 4,
+    "lines": [
+      "M 697 rankE 682 rankG 137 delta 545 ker 15 sep 0 trapped 1"
+    ]
+  },
+  {
+    "family": "lowcube",
+    "d": 3,
+    "N": 12,
+    "seed": 9012,
+    "K": 6,
+    "o": 7,
+    "lines": [
+      "M 2510 rankE 2070 rankG 2070 delta 0 ker 440 sep 0 trapped 1"
+    ]
+  },
+  {
+    "family": "gl",
+    "d": 3,
+    "N": 12,
+    "seed": 12012,
+    "K": 2,
+    "o": 5,
+    "lines": [
+      "M 79 rankE 76 rankG 75 delta 1 ker 3 sep 0 trapped 1",
+      "KER 0 P0 0 deg 2 supp 4",
+      "KER 1 P0 0 deg 2 supp 3",
+      "KER 2 P0 0 deg 2 supp 3"
+    ]
+  },
+  {
+    "family": "gl",
+    "d": 3,
+    "N": 12,
+    "seed": 12012,
+    "K": 3,
+    "o": 5,
+    "lines": [
+      "M 299 rankE 268 rankG 267 delta 1 ker 31 sep 0 trapped 1"
+    ]
+  },
+  {
+    "family": "gl",
+    "d": 3,
+    "N": 12,
+    "seed": 12012,
+    "K": 4,
+    "o": 5,
+    "lines": [
+      "M 794 rankE 646 rankG 646 delta 0 ker 148 sep 0 trapped 1"
+    ]
+  },
+  {
+    "family": "gl",
+    "d": 3,
+    "N": 14,
+    "seed": 12014,
+    "K": 4,
+    "o": 6,
+    "lines": [
+      "M 1471 rankE 1436 rankG 1436 delta 0 ker 35 sep 0 trapped 1"
+    ]
+  },
+  {
+    "family": "gl",
+    "d": 3,
+    "N": 14,
+    "seed": 12014,
+    "K": 5,
+    "o": 6,
+    "lines": [
+      "M 3473 rankE 3168 rankG 3168 delta 0 ker 305 sep 0 trapped 1"
+    ]
+  },
+  {
+    "family": "lowcube",
+    "d": 3,
+    "N": 14,
+    "seed": 9014,
+    "K": 6,
+    "o": 8,
+    "lines": [
+      "M 6476 rankE 6412 rankG 6412 delta 0 ker 64 sep 0 trapped 1"
+    ]
+  },
+  {
+    "family": "gl",
+    "d": 3,
+    "N": 16,
+    "seed": 12016,
+    "K": 4,
+    "o": 7,
+    "lines": [
+      "M 2517 rankE 2482 rankG 2480 delta 2 ker 35 sep 0 trapped 1"
+    ]
+  },
+  {
+    "family": "gl",
+    "d": 5,
+    "N": 12,
+    "seed": 20012,
+    "K": 2,
+    "o": 6,
+    "lines": [
+      "M 79 rankE 76 rankG 75 delta 1 ker 3 sep 0 trapped 1",
+      "KER 0 P0 0 deg 2 supp 4",
+      "KER 1 P0 0 deg 2 supp 3",
+      "KER 2 P0 0 deg 2 supp 3"
+    ]
+  },
+  {
+    "family": "gl",
+    "d": 5,
+    "N": 12,
+    "seed": 20012,
+    "K": 3,
+    "o": 6,
+    "lines": [
+      "M 299 rankE 268 rankG 268 delta 0 ker 31 sep 0 trapped 1"
+    ]
+  },
+  {
+    "family": "gl",
+    "d": 5,
+    "N": 12,
+    "seed": 20012,
+    "K": 4,
+    "o": 6,
+    "lines": [
+      "M 794 rankE 646 rankG 646 delta 0 ker 148 sep 0 trapped 1"
+    ]
+  },
+  {
+    "family": "gl",
+    "d": 5,
+    "N": 12,
+    "seed": 20012,
+    "K": 5,
+    "o": 6,
+    "lines": [
+      "M 1586 rankE 1150 rankG 1150 delta 0 ker 436 sep 0 trapped 1"
+    ]
+  },
+  {
+    "family": "gl",
+    "d": 5,
+    "N": 14,
+    "seed": 20014,
+    "K": 5,
+    "o": 7,
+    "lines": [
+      "M 3473 rankE 3347 rankG 3347 delta 0 ker 126 sep 0 trapped 1"
+    ]
+  },
+  {
+    "family": "gl",
+    "d": 5,
+    "N": 14,
+    "seed": 20014,
+    "K": 6,
+    "o": 7,
+    "lines": [
+      "M 6476 rankE 5632 rankG 5632 delta 0 ker 844 sep 0 trapped 1"
+    ]
+  },
+  {
+    "family": "gl",
+    "d": 5,
+    "N": 16,
+    "seed": 20016,
+    "K": 4,
+    "o": 8,
+    "lines": [
+      "M 2517 rankE 2482 rankG 2482 delta 0 ker 35 sep 0 trapped 1"
+    ]
+  }
+]

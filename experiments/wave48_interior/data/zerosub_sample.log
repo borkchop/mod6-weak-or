@@ -1,0 +1,22 @@
+== d=1
+N=3: tested 150 of 2083  zero-subspace dim 2: 150  none: 0
+N=4: tested 150 of 1028  zero-subspace dim 2: 130  none: 20
+N=5: tested 150 of 502  zero-subspace dim 2: 135  none: 15
+N=6: tested 89 of 89  zero-subspace dim 2: 50  none: 39
+== d=2
+N=4: tested 150 of 618  zero-subspace dim 3: 150  none: 0
+N=5: tested 150 of 4402  zero-subspace dim 3: 68  none: 82
+N=6: tested 150 of 3582  zero-subspace dim 3: 125  none: 25
+N=7: tested 150 of 2223  zero-subspace dim 3: 103  none: 47
+N=8: tested 150 of 1114  zero-subspace dim 3: 67  none: 83
+N=9: tested 144 of 144  zero-subspace dim 3: 55  none: 89
+== d=3
+N=5: tested 116 of 116  zero-subspace dim 4: 116  none: 0
+N=6: tested 150 of 3134  zero-subspace dim 4: 29  none: 121
+N=7: tested 150 of 3360  zero-subspace dim 4: 79  none: 71
+N=8: tested 150 of 7937  zero-subspace dim 4: 86  none: 64
+N=9: tested 150 of 3988  zero-subspace dim 4: 106  none: 44
+N=10: tested 150 of 3562  zero-subspace dim 4: 75  none: 75
+N=11: tested 150 of 1256  zero-subspace dim 4: 72  none: 78
+
+[exited with code 124]

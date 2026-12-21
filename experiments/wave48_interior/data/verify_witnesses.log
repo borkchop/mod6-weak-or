@@ -1,0 +1,14 @@
+witnesses/sat_10_2_2.json: N=10 d=2 s=2 pair_ok=True tamper_accepted=[]
+witnesses/sat_4_0_2.json: N=4 d=0 s=2 pair_ok=True tamper_accepted=[]
+witnesses/sat_5_1_1.json: N=5 d=1 s=1 pair_ok=True tamper_accepted=[]
+witnesses/sat_6_1_2.json: N=6 d=1 s=2 pair_ok=True tamper_accepted=[]
+witnesses/sat_7_1_2.json: N=7 d=1 s=2 pair_ok=True tamper_accepted=[]
+witnesses/sat_8_2_1.json: N=8 d=2 s=1 pair_ok=True tamper_accepted=[]
+witnesses/squares_d0.json: N=4 d=0 s=2 pair_ok=True tamper_accepted=[]
+witnesses/squares_d1.json: N=7 d=1 s=2 pair_ok=True tamper_accepted=[]
+witnesses/squares_d2.json: N=10 d=2 s=2 pair_ok=True tamper_accepted=[]
+witnesses/squares_d3.json: N=13 d=3 s=2 pair_ok=True tamper_accepted=[]
+witnesses/squares_d4.json: N=16 d=4 s=2 pair_ok=True tamper_accepted=[]
+witnesses/squares_d5.json: N=19 d=5 s=2 pair_ok=True tamper_accepted=[]
+VERIFIED
+TAMPER_REJECTED

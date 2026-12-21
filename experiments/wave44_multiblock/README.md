@@ -40,10 +40,11 @@ itself unusually high.
 
 ## Three blocks at d = 6, N = 67
 
-`level_d6_k3_N67.log`: 373 of 374 three-block shapes are UNSAT and none is SAT.
-(4, 10, 53) was decided UNSAT by a detached CaDiCaL run in about 2.1 hours.
-(4, 5, 58) is still undecided; the annealer reaches 1 conflict on it but no
-solution. A third block adds nothing among the decided shapes.
+`level_d6_k3_N67.log`: all 374 three-block shapes are UNSAT; none is SAT.
+The last two were decided by detached CaDiCaL runs: (4, 10, 53) in about 2.1 hours
+and (4, 5, 58) in about 3.5 hours (58,487 variables, 151,756 clauses). The annealer
+had reached 1 conflict on (4, 5, 58) but no solution. A third block adds nothing
+at d = 6: N = 67 is excluded for every three-block shape.
 
 ## Verification
 

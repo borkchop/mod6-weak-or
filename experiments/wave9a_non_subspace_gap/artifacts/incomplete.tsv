@@ -1,0 +1,6 @@
+name	status	detail
+proto_rand_N14	LOWER_BOUND_ONLY	partial search reached dim 6; exhaustion did not finish
+origin_degree	NOT_COMPUTED	no Wave 9A separator or dual certificates were produced
+polar_rank	NOT_COMPUTED	derivative polar rank and bias analytic rank were not measured
+official_families	NOT_COMPUTED	Wave 8B random/GL/lowcube/trace rows at N=12,14,16 and all N=20 rows were not run
+dim_max_coord	NOT_COMPUTED	coordinate-subcube maxima were not measured

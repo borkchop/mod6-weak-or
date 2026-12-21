@@ -1,0 +1,9 @@
+name	family	N	seed	dim_max	status	basis	zeros	note
+e123_N8	e123	8	0	4	EXACT	15,54,92,240	72	exhaustive prototype search
+e123_N10	e123	10	0	4	EXACT	15,54,92,240	256	exhaustive prototype search
+e123_N12	e123	12	0	5	EXACT	15,54,92,240,3840	992	exhaustive prototype search
+dickson_N8	dickson	8	0	4	EXACT	1,4,16,64	136	exhaustive prototype search
+dickson_N10	dickson	10	0	5	EXACT	1,4,16,64,256	528	exhaustive prototype search
+dickson_N12	dickson	12	0	6	EXACT	3901,3182,2561,585,1007,2427	2080	exhaustive prototype search
+bent_N12	bent_cubic	12	0	6	EXACT	3890,3196,180,3048,2004,1658	2080	exhaustive prototype search
+proto_rand_N12	proto_rand	12	1	5	EXACT	278,921,2951,3022,1073	2040	prototype xorshift cubic, not the Wave 8B seed

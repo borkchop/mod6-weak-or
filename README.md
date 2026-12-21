@@ -8,6 +8,10 @@ Authors: Daniel M. Borkhus
 
 The paper is in [`paper/mod6_weak_or.pdf`](paper/mod6_weak_or.pdf), with source [`paper/mod6_weak_or.tex`](paper/mod6_weak_or.tex).
 
+## Matching-vector captures
+
+Verified `Z/6Z` matching-vector families, the square-orbit sizes for `m = 6..14`, and the CRT tensor-product lift are recorded in [`CAPTURES.md`](CAPTURES.md). The Lean proofs are under `Mod6WeakOR/MatchingVector/`.
+
 ## Setting
 
 A weak-OR pair consists of a polynomial `q` over `Z/2` of degree at most `d`

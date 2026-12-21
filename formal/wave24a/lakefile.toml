@@ -1,0 +1,5 @@
+name = "wave24a"
+defaultTargets = ["Wave24aMV"]
+
+[[lean_lib]]
+name = "Wave24aMV"

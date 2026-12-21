@@ -1,0 +1,13 @@
+WITNESS d=6 blocks=(4,62) N=66
+SLICE a=0 is the symmetric face; mixed cover length 62.
+q(0,b)=011111100111111001111110011111100111111001111110011111100111111
+F(0,b)=022112121022112121022112121022112121022112121022112121022112121
+q(0,.) first zero 7; F(0,.) first zero 9
+a=0 common zeros on [1,62]: []
+PAD: F zeros for a=1..n1
+  a=1 Fzeros=[]
+  a=2 Fzeros=[]
+  a=3 Fzeros=[]
+  a=4 Fzeros=[]
+MECHANISM: F is a ternary detector of the small block. When a>=1, F(a,b) != 0 for every b in [0,62], so the padded rectangle is covered by F alone. The +4 variables are exactly the largest small-block width for which this detector stays nonzero at degree 6.
+SAME F at a=5 zeros (outside the witness block): [3, 12, 21, 30, 39, 48, 57]

@@ -1,0 +1,33 @@
+SYM d=1 W=5 N/d^2=5.0000
+SYM d=2 W=8 N/d^2=2.0000
+SYM d=3 W=27 N/d^2=3.0000
+SYM d=4 W=36 N/d^2=2.2500
+SYM d=5 W=53 N/d^2=2.1200
+SYM d=6 W=62 N/d^2=1.7222
+SYM d=7 W=71 N/d^2=1.4490
+SYM d=8 W=80 N/d^2=1.2500
+SYM d=9 W=151 N/d^2=1.8642
+SYM d=10 W=184 N/d^2=1.8400
+SYMMAX d=1 W=5 expect=5
+SYMMAX d=2 W=8 expect=8
+SYMMAX d=3 W=27 expect=27
+SYMMAX d=4 W=36 expect=36
+SYMMAX d=5 W=53 expect=53
+SYMMAX d=6 W=62 expect=62
+SYMMAX d=7 W=71 expect=71
+SYMMAX d=8 W=80 expect=80
+SYMMAX d=9 W=151 expect=151
+SYMMAX d=10 W=184 expect=184
+SYMMAX_OK
+MECH d=6 (4,62) a=0 covers [1,62]; F_nonzero_on_pad=1
+HIT d6_4_62.json d=6 blocks=[4, 62] N=66 N/d^2=1.8333
+HIT d8_6_80.json d=8 blocks=[6, 80] N=86 N/d^2=1.3438
+HIT d8_7_80.json d=8 blocks=[7, 80] N=87 N/d^2=1.3594
+HIT d8_8_80.json d=8 blocks=[8, 80] N=88 N/d^2=1.3750
+HIT d9_1_151.json d=9 blocks=[1, 151] N=152 N/d^2=1.8765
+HIT d9_2_151.json d=9 blocks=[2, 151] N=153 N/d^2=1.8889
+HIT d9_3_150.json d=9 blocks=[3, 150] N=153 N/d^2=1.8889
+HIT wave33b_twoblock_d6.json d=6 blocks=[4, 62] N=66 N/d^2=1.8333
+CHECKED 8/8
+VERIFIED
+TAMPER_REJECTED

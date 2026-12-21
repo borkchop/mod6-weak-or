@@ -1,0 +1,16 @@
+RETRY cadical d=6 t=180 blocks=1 4 62
+SAT d=6 N=67 status=UNSAT M=44 P=630
+RETRY cadical d=6 t=180 blocks=2 4 61
+SAT d=6 N=67 status=UNKNOWN M=59 P=930
+RETRY cadical d=6 t=180 blocks=4 4 59
+SAT d=6 N=67 status=UNKNOWN M=75 P=1500
+RETRY cadical d=6 t=180 blocks=1 1 4 61
+SAT d=6 N=67 status=UNKNOWN M=79 P=1240
+RETRY cadical d=7 t=180 blocks=2 6 70
+SAT d=7 N=78 status=UNKNOWN M=83 P=1491
+RETRY cadical d=8 t=180 blocks=1 8 80
+SAT d=8 N=89 status=UNKNOWN M=80 P=1458
+RETRY cadical d=8 t=180 blocks=2 8 79
+SAT d=8 N=89 status=UNKNOWN M=108 P=2160
+RETRY cadical d=8 t=180 blocks=1 1 8 79
+SAT d=8 N=89 status=UNKNOWN M=144 P=2880

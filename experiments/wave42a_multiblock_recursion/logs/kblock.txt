@@ -1,0 +1,8 @@
+SAT d=6 N=67 status=UNSAT M=44 P=630
+SAT d=7 N=78 status=UNSAT M=62 P=1008
+SAT d=8 N=89 status=UNSAT M=79 P=1312
+SAT d=8 N=88 status=SAT M=124 P=2025
+RECHECK bad=0
+SAT d=9 N=154 status=UNSAT M=50 P=912
+SAT d=4 N=37 status=UNSAT M=15 P=144
+SAT d=10 N=185 status=UNSAT M=39 P=736

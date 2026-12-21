@@ -28,11 +28,58 @@ For pure ternary runs, W3(d3) = d3 + 3^b when 3^b ≤ d3 < 2·3^b, and W3(d3) = 
 
 - **The DGY block variant holds.** The family is a product of Johnson schemes with block weights (n_i), and its size matches C(h, N) to leading order. So c = λ_eff/4 for any infinite block family with D2 ≈ D3.
 - **Seeds give no gain.** Two-block maxima at the seeds (1, 9), (2, 9) and (3, 9) equal 1D: 37, 48 and 75. At (1, 9), every split at N = 38..40 is UNSAT.
-- **Lift test on the d = 6 two-block gain (66 vs 62, so N + 1 = 67).**
+- **Lift test, first witness: the d = 6 two-block gain (66 vs 62, so N + 1 = 67).**
   - The ternary lift to (d2, d3) = (6, 20) carries the gain: (14, 188) is SAT, N + 1 = 203 = 3·67 + 2, and 1D gives 188.
   - The binary lift to (13, 6) does **not** carry it. The exact two-block maximum over all splits is 129 = 125 + 4, where 1D gives 125. The gain stays additive, and λ₂ falls from 1.367 to 1.327.
+- **Lift test, second witness: the d = 7 two-block gain (77 vs 71, from shape (6, 71)).**
+  - The ternary lift carries it: at (7, 23), the box (20, 215) is SAT, where 1D gives 215.
+  - The binary lift does not: at (15, 7), the exact two-block maximum over all splits is 149 = 143 + 6, where 1D gives 143. The gain stays +6 instead of doubling.
 - **Consequence.** Rebalancing a λ-optimal seed (small d2) needs unboundedly many binary doublings, and those reduce any block gain to O(1). λ_eff then tends to the 1D λ. A finite block gain at such a seed (for example +3 at (1, 9), seed λ₂ = 2.05) would be a finite bump, not c > 1/2.
 
 ## Checker
 
 `scripts/verify_lambda_pair.py` evaluates `math.comb` directly on [1, W], computes λ as an exact fraction, and runs single-coefficient tamper tests. It accepts the degree-9 seed control (λ = 19/10) and rejects a false W = 19 claim. No λ > 2 candidate has existed to check.
+
+## Lane 3: design-restricted (non-symmetric family) Grolmusz step, up-front check
+
+Setup: 𝓕 is a family of w-subsets of [h] whose pairwise intersections lie in
+L. The polynomial is P(z) = g(w − |z|), with g = CRT(g2, g3) of binomial
+degrees (d2, d3). The pair only needs to be nonzero on S = w − L, together
+with g(0) = 0.
+
+**Exact exponent.** Suppose |𝓕| = h^{k(1+o(1))} with h = D^a and w = Θ(D²).
+Then log|𝓕| ≈ k(a − 2) ln D, and DGY gives
+
+    c = κ (a − 2)/(a − 1)^2,  maximized at a = 3:  c = κ/4,  with κ = k / ((d2+1)(d3+1)).
+
+The density loss relative to C(h, w) is already inside k: k = w for all
+w-sets, and k ≤ |L| < w for a restricted family (Ray-Chaudhuri–Wilson).
+
+- **Threshold for c > 1/2:** κ > 2.
+- **Progress against the symmetric construction at equal degree:** ρ_design = k/(W_sym(d2, d3) + 1). Since κ_sym = λ_sym ≤ 55/28 in the checked box, c > 1/2 needs ρ_design > 2/λ_sym ≈ 1.02.
+
+**Arithmetic-progression L gives no gain (proof).** Deza–Erdős–Frankl says that
+exponent |L| needs a divisibility chain. If L is an arithmetic progression
+with difference e, then e | (w − l_max), so S = e·[m₀, m₀ + s − 1] is a dilated
+run. Composition with s ↦ es preserves binomial degree (`hasBinDeg_comp_mul`),
+and so does translation. The run lies between two common zeros of the pair,
+so s ≤ W_sym. Hence k ≤ |L| ≤ W_sym. Packings ("all intersections < s")
+are the case e = 1.
+
+**The remaining loophole: multi-scale chains.** Take gaps g₁ | g₂ | … with
+small gaps at low intersections. Each segment of S lies in g_i·ℤ, and the
+Deza–Erdős–Frankl bound would allow k = Σ(segment lengths). Example at degree
+(1, 1), where the common zeros are 6ℤ: S = {5, 10, 15, 20, 25, 26, 27, 28, 29}
+avoids 6ℤ and gives |L| = 9, against W_sym = 5.
+
+Explicit constructions reach only the single-scale exponent. A forbidden
+mixed intersection (for example 5a + b with b < 4) forces the scales to use
+disjoint pools, so |𝓕| ~ h^{5 − 4α} ≤ h^5. Whether any chain family attains
+h^{|L|} with h = poly(w) is the classical Deza–Erdős–Frankl / Füredi (1983)
+exponent question.
+
+`chain_exponent.py` decides max |𝓕| exactly for small h, but this cannot
+settle the question. For L = {0, 1, 3} with w = 5, the counts are 1, 3, 7, 14
+and 16 at h = 6..10. At h = 9 that already exceeds the Deza–Erdős–Frankl
+value of 10.8, because the bound holds only for h > h₀(w). The decisive step
+is theory or a structured construction, not brute force.

@@ -97,6 +97,7 @@ import Mod6WeakOR.EnlargedSeparatorN28
 import Mod6WeakOR.QuadraticRestriction
 import Mod6WeakOR.QuadraticExtension
 import Mod6WeakOR.TraceCubicGate
+import Mod6WeakOR.GlobalAlgebraic
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -1245,3 +1246,10 @@ rank-1 bound `N ≤ 8`. -/
 #print axioms Mod6Statements.trace7m8_originDegree_gt_three
 #print axioms Mod6Statements.trace7m8_certificate
 #print axioms Mod6Statements.trace3m8_origin_ge_two
+
+-- Wave 24C global algebraic obstructions
+#print axioms Mod6Statements.GlobalAlgebraic.weakOR_and_common_zero
+#print axioms Mod6Statements.GlobalAlgebraic.originSep_forbids_nonzero_flat
+#print axioms Mod6Statements.GlobalAlgebraic.weakOR_forbids_nonzero_flat
+#print axioms Mod6Statements.GlobalAlgebraic.weakOR_covers_singletons
+#print axioms Mod6Statements.GlobalAlgebraic.originSep_degree_ge_coord_subcube

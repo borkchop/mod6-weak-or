@@ -1,0 +1,53 @@
+pair	d1_sum	N	5	d	1
+Z	16	density	0.5
+F2_equals_OR_on_Z	16	of	16
+F2_equals_OR_on_cube	22	of	32	fraction	0.6875
+cube_disagreement	10
+two_to_N_minus_d	16
+hybrid	k	0	D	1	rankV	1	rankF2V	1	rankJoin	2	join_le_D_of_k_plus_2d	16
+hybrid	k	1	D	6	rankV	6	rankF2V	6	rankJoin	7	join_le_D_of_k_plus_2d	26
+hybrid	k	2	D	16	rankV	16	rankF2V	15	rankJoin	16	join_le_D_of_k_plus_2d	31
+hybrid	k	3	D	26	rankV	16	rankF2V	15	rankJoin	16	join_le_D_of_k_plus_2d	32
+pair	d2_matching	N	10	d	2
+Z	496	density	0.484375
+F2_equals_OR_on_Z	496	of	496
+F2_equals_OR_on_cube	754	of	1024	fraction	0.736328
+cube_disagreement	270
+two_to_N_minus_d	256
+hybrid	k	0	D	1	rankV	1	rankF2V	1	rankJoin	2	join_le_D_of_k_plus_2d	386
+hybrid	k	1	D	11	rankV	11	rankF2V	11	rankJoin	12	join_le_D_of_k_plus_2d	638
+hybrid	k	2	D	56	rankV	56	rankF2V	56	rankJoin	57	join_le_D_of_k_plus_2d	848
+hybrid	k	3	D	176	rankV	176	rankF2V	176	rankJoin	177	join_le_D_of_k_plus_2d	968
+hybrid	k	4	D	386	rankV	386	rankF2V	385	rankJoin	386	join_le_D_of_k_plus_2d	1013
+hybrid	k	5	D	638	rankV	496	rankF2V	495	rankJoin	496	join_le_D_of_k_plus_2d	1023
+pair	d3_e123	N	12	d	3
+Z	992	density	0.242188
+F2_equals_OR_on_Z	992	of	992
+F2_equals_OR_on_cube	3006	of	4096	fraction	0.733887
+cube_disagreement	1090
+two_to_N_minus_d	512
+hybrid	k	0	D	1	rankV	1	rankF2V	1	rankJoin	2	join_le_D_of_k_plus_2d	2510
+hybrid	k	1	D	13	rankV	13	rankF2V	13	rankJoin	14	join_le_D_of_k_plus_2d	3302
+hybrid	k	2	D	79	rankV	79	rankF2V	79	rankJoin	80	join_le_D_of_k_plus_2d	3797
+hybrid	k	3	D	299	rankV	288	rankF2V	287	rankJoin	288	join_le_D_of_k_plus_2d	4017
+hybrid	k	4	D	794	rankV	717	rankF2V	716	rankJoin	717	join_le_D_of_k_plus_2d	4083
+hybrid	k	5	D	1586	rankV	992	rankF2V	991	rankJoin	992	join_le_D_of_k_plus_2d	4095
+hybrid	k	6	D	2510	rankV	992	rankF2V	991	rankJoin	992	join_le_D_of_k_plus_2d	4096
+hybrid	k	7	D	3302	rankV	992	rankF2V	991	rankJoin	992	join_le_D_of_k_plus_2d	4096
+pair	d3_e123	N	16	d	3
+Z	16512	density	0.251953
+F2_equals_OR_on_Z	16512	of	16512
+F2_equals_OR_on_cube	41584	of	65536	fraction	0.634521
+cube_disagreement	23952
+two_to_N_minus_d	8192
+hybrid	k	0	D	1	rankV	1	rankF2V	1	rankJoin	2	join_le_D_of_k_plus_2d	14893
+hybrid	k	1	D	17	rankV	17	rankF2V	17	rankJoin	18	join_le_D_of_k_plus_2d	26333
+hybrid	k	2	D	137	rankV	137	rankF2V	137	rankJoin	138	join_le_D_of_k_plus_2d	39203
+hybrid	k	3	D	697	rankV	697	rankF2V	697	rankJoin	698	join_le_D_of_k_plus_2d	50643
+hybrid	k	4	D	2517	rankV	2502	rankF2V	2501	rankJoin	2502	join_le_D_of_k_plus_2d	58651
+rs_note	MAJ_OR_constant_error_degree_Omega_sqrtN
+density_floor	N	5	d	1	2^{-d}	0.5	sqrtN	2.23607
+density_floor	N	10	d	2	2^{-d}	0.25	sqrtN	3.16228
+density_floor	N	27	d	3	2^{-d}	0.125	sqrtN	5.19615
+density_floor	N	36	d	4	2^{-d}	0.0625	sqrtN	6
+density_floor	N	66	d	6	2^{-d}	0.015625	sqrtN	8.12404

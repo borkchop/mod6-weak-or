@@ -1,0 +1,5 @@
+PROBE N=16 d=4 K=2 nQ=2516 nP=137
+sym_e1e4_with_1+2e1+e2: INVALID (violations=16) degq=4 degP=2 viol=16
+F3_oracle_given_e1e4: ok=0 zeros=37383 rank=136 defect=16
+F2_oracle_given_symsep: ok=0 supp=21844 rank=2516 defect=16
+F3_oracle_given_e1e2e3: ok=0 zeros=16511 rank=136 defect=1820 degq=3

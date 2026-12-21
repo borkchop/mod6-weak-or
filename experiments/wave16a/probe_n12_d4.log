@@ -1,0 +1,7 @@
+PROBE N=12 d=4 K=2 nQ=793 nP=79
+sym_e1e4_with_1+2e1+e2: VALID (ok) degq=4 degP=2 viol=0
+F3_oracle_given_e1e4: ok=1 zeros=2211 rank=78 defect=0
+  recovered P deg=2 viol=0 P(0)=1
+F2_oracle_given_symsep: ok=1 supp=1365 rank=782 defect=0
+  recovered q deg=4 viol=0 q(0)=0
+F3_oracle_given_e1e2e3: ok=0 zeros=991 rank=78 defect=1 degq=3

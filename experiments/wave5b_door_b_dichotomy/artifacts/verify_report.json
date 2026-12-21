@@ -1,0 +1,9 @@
+{
+  "verified_scaling": 28,
+  "tamper_events": 56,
+  "audit": {
+    "S_a_size": 72,
+    "Z_Da_outside": 72,
+    "iter_size": 72
+  }
+}

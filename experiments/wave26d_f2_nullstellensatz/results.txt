@@ -1,0 +1,80 @@
+WAVE26D_SCAN begin
+WITNESS matchingQ N=10 weakOR=1 z=496
+WITNESS twoblock N=10 weakOR=1 z=256
+WITNESS e123 N=27 weakOR=1 z=33550336
+ROW name=matching10 N=10 d=2 z=496 sub=4 subex=-2 blk=4 blkex=4 sun=4 odeg=4 qimg=0 ct=4 tbk=2
+ROW name=twoblock10 N=10 d=2 z=256 sub=8 subex=-2 blk=4 blkex=4 sun=4 odeg=4 qimg=0 ct=4 tbk=2
+ROW name=e2_10 N=10 d=2 z=528 sub=5 subex=-2 blk=3 blkex=3 sun=10 odeg=4 qimg=1 ct=4 tbk=2
+ROW name=e3_10 N=10 d=3 z=784 sub=9 subex=-2 blk=5 blkex=5 sun=10 odeg=7 qimg=1 ct=2 tbk=2
+ROW name=e123_10 N=10 d=3 z=256 sub=4 subex=4 blk=2 blkex=2 sun=2 odeg=2 qimg=0 ct=2 tbk=2
+ROW name=e123_12 N=12 d=3 z=992 sub=5 subex=-1 blk=3 blkex=3 sun=3 odeg=3 qimg=0 ct=3 tbk=2
+ROW name=e123_16 N=16 d=3 z=16512 sub=8 subex=-1 blk=4 blkex=-1 sun=4 odeg=-1 qimg=0 ct=4 tbk=2
+ROW name=rand_N8_d2_s0 N=8 d=2 z=128 sub=4 subex=4 blk=4 blkex=4 sun=6 odeg=4 qimg=1 ct=3 tbk=2
+ROW name=rand_N8_d2_s1 N=8 d=2 z=136 sub=4 subex=4 blk=4 blkex=4 sun=6 odeg=4 qimg=1 ct=3 tbk=2
+ROW name=rand_N8_d2_s2 N=8 d=2 z=128 sub=4 subex=4 blk=4 blkex=4 sun=6 odeg=4 qimg=0 ct=3 tbk=2
+ROW name=rand_N8_d2_s3 N=8 d=2 z=144 sub=5 subex=5 blk=4 blkex=4 sun=6 odeg=4 qimg=0 ct=3 tbk=2
+ROW name=rand_N8_d2_s4 N=8 d=2 z=128 sub=4 subex=4 blk=4 blkex=4 sun=6 odeg=4 qimg=1 ct=3 tbk=2
+ROW name=rand_N8_d2_s5 N=8 d=2 z=112 sub=4 subex=4 blk=3 blkex=3 sun=5 odeg=4 qimg=1 ct=3 tbk=2
+ROW name=rand_N8_d3_s0 N=8 d=3 z=120 sub=4 subex=4 blk=3 blkex=3 sun=6 odeg=4 qimg=0 ct=2 tbk=1
+ROW name=rand_N8_d3_s1 N=8 d=3 z=128 sub=4 subex=4 blk=3 blkex=3 sun=6 odeg=4 qimg=0 ct=2 tbk=1
+ROW name=rand_N8_d3_s2 N=8 d=3 z=132 sub=4 subex=4 blk=3 blkex=3 sun=6 odeg=4 qimg=1 ct=2 tbk=1
+ROW name=rand_N8_d3_s3 N=8 d=3 z=132 sub=4 subex=4 blk=3 blkex=3 sun=6 odeg=4 qimg=1 ct=2 tbk=1
+ROW name=rand_N8_d3_s4 N=8 d=3 z=144 sub=4 subex=4 blk=4 blkex=4 sun=6 odeg=4 qimg=2 ct=2 tbk=1
+ROW name=rand_N8_d3_s5 N=8 d=3 z=116 sub=4 subex=4 blk=4 blkex=4 sun=5 odeg=4 qimg=1 ct=2 tbk=1
+ROW name=rand_N9_d2_s0 N=9 d=2 z=256 sub=5 subex=-2 blk=4 blkex=4 sun=6 odeg=4 qimg=1 ct=4 tbk=2
+ROW name=rand_N9_d2_s1 N=9 d=2 z=240 sub=4 subex=4 blk=4 blkex=4 sun=7 odeg=5 qimg=0 ct=4 tbk=2
+ROW name=rand_N9_d2_s2 N=9 d=2 z=272 sub=5 subex=-2 blk=5 blkex=5 sun=7 odeg=5 qimg=2 ct=4 tbk=2
+ROW name=rand_N9_d2_s3 N=9 d=2 z=240 sub=4 subex=4 blk=4 blkex=4 sun=6 odeg=5 qimg=1 ct=4 tbk=2
+ROW name=rand_N9_d2_s4 N=9 d=2 z=272 sub=5 subex=-2 blk=5 blkex=5 sun=8 odeg=5 qimg=2 ct=4 tbk=2
+ROW name=rand_N9_d2_s5 N=9 d=2 z=256 sub=4 subex=4 blk=4 blkex=4 sun=7 odeg=5 qimg=2 ct=4 tbk=2
+ROW name=rand_N9_d3_s0 N=9 d=3 z=256 sub=4 subex=4 blk=4 blkex=4 sun=6 odeg=4 qimg=1 ct=2 tbk=1
+ROW name=rand_N9_d3_s1 N=9 d=3 z=272 sub=4 subex=4 blk=4 blkex=4 sun=7 odeg=5 qimg=2 ct=2 tbk=1
+ROW name=rand_N9_d3_s2 N=9 d=3 z=252 sub=4 subex=4 blk=3 blkex=3 sun=7 odeg=4 qimg=0 ct=2 tbk=1
+ROW name=rand_N9_d3_s3 N=9 d=3 z=228 sub=4 subex=4 blk=3 blkex=3 sun=6 odeg=4 qimg=0 ct=2 tbk=1
+ROW name=rand_N9_d3_s4 N=9 d=3 z=260 sub=4 subex=4 blk=4 blkex=4 sun=7 odeg=5 qimg=0 ct=2 tbk=1
+ROW name=rand_N9_d3_s5 N=9 d=3 z=256 sub=4 subex=4 blk=4 blkex=4 sun=7 odeg=4 qimg=0 ct=2 tbk=1
+ROW name=rand_N10_d2_s0 N=10 d=2 z=512 sub=5 subex=-2 blk=5 blkex=5 sun=8 odeg=5 qimg=1 ct=4 tbk=2
+ROW name=rand_N10_d2_s1 N=10 d=2 z=512 sub=5 subex=-2 blk=4 blkex=4 sun=7 odeg=5 qimg=1 ct=4 tbk=2
+ROW name=rand_N10_d2_s2 N=10 d=2 z=512 sub=5 subex=-2 blk=5 blkex=5 sun=8 odeg=5 qimg=1 ct=4 tbk=2
+ROW name=rand_N10_d2_s3 N=10 d=2 z=528 sub=5 subex=-2 blk=5 blkex=5 sun=8 odeg=5 qimg=2 ct=4 tbk=2
+ROW name=rand_N10_d2_s4 N=10 d=2 z=512 sub=5 subex=-2 blk=4 blkex=4 sun=7 odeg=5 qimg=0 ct=4 tbk=2
+ROW name=rand_N10_d2_s5 N=10 d=2 z=528 sub=5 subex=-2 blk=5 blkex=5 sun=7 odeg=5 qimg=1 ct=4 tbk=2
+ROW name=rand_N10_d2_s6 N=10 d=2 z=496 sub=4 subex=-2 blk=4 blkex=4 sun=7 odeg=5 qimg=0 ct=4 tbk=2
+ROW name=rand_N10_d2_s7 N=10 d=2 z=512 sub=5 subex=-2 blk=4 blkex=4 sun=8 odeg=5 qimg=0 ct=4 tbk=2
+ROW name=rand_N10_d3_s0 N=10 d=3 z=504 sub=5 subex=5 blk=4 blkex=4 sun=6 odeg=5 qimg=0 ct=2 tbk=2
+ROW name=rand_N10_d3_s1 N=10 d=3 z=520 sub=4 subex=-2 blk=4 blkex=4 sun=8 odeg=5 qimg=1 ct=2 tbk=2
+ROW name=rand_N10_d3_s2 N=10 d=3 z=536 sub=4 subex=-2 blk=4 blkex=4 sun=7 odeg=5 qimg=1 ct=2 tbk=2
+ROW name=rand_N10_d3_s3 N=10 d=3 z=504 sub=5 subex=5 blk=4 blkex=4 sun=8 odeg=5 qimg=1 ct=2 tbk=2
+ROW name=rand_N10_d3_s4 N=10 d=3 z=496 sub=4 subex=4 blk=4 blkex=4 sun=8 odeg=5 qimg=1 ct=2 tbk=2
+ROW name=rand_N10_d3_s5 N=10 d=3 z=512 sub=4 subex=-2 blk=4 blkex=4 sun=9 odeg=5 qimg=1 ct=2 tbk=2
+ROW name=rand_N10_d3_s6 N=10 d=3 z=520 sub=4 subex=-2 blk=4 blkex=4 sun=8 odeg=5 qimg=2 ct=2 tbk=2
+ROW name=rand_N10_d3_s7 N=10 d=3 z=472 sub=5 subex=5 blk=4 blkex=4 sun=6 odeg=5 qimg=1 ct=2 tbk=2
+ROW name=rand_N12_d2_s0 N=12 d=2 z=2016 sub=5 subex=-1 blk=5 blkex=5 sun=9 odeg=6 qimg=1 ct=5 tbk=3
+ROW name=rand_N12_d2_s1 N=12 d=2 z=2048 sub=6 subex=-1 blk=6 blkex=6 sun=10 odeg=6 qimg=2 ct=5 tbk=3
+ROW name=rand_N12_d2_s2 N=12 d=2 z=2048 sub=6 subex=-1 blk=5 blkex=5 sun=9 odeg=6 qimg=0 ct=5 tbk=3
+ROW name=rand_N12_d2_s3 N=12 d=2 z=2048 sub=6 subex=-1 blk=6 blkex=6 sun=9 odeg=6 qimg=1 ct=5 tbk=3
+ROW name=rand_N12_d3_s0 N=12 d=3 z=2064 sub=5 subex=-1 blk=4 blkex=4 sun=8 odeg=6 qimg=0 ct=3 tbk=2
+ROW name=rand_N12_d3_s1 N=12 d=3 z=1984 sub=4 subex=-1 blk=4 blkex=4 sun=9 odeg=6 qimg=0 ct=3 tbk=2
+ROW name=rand_N12_d3_s2 N=12 d=3 z=2072 sub=4 subex=-1 blk=5 blkex=5 sun=8 odeg=6 qimg=1 ct=3 tbk=2
+ROW name=rand_N12_d3_s3 N=12 d=3 z=2016 sub=4 subex=-1 blk=4 blkex=4 sun=9 odeg=6 qimg=1 ct=3 tbk=2
+ROW name=rand_N12_d4_s0 N=12 d=4 z=2076 sub=4 subex=-1 blk=4 blkex=4 sun=9 odeg=6 qimg=1 ct=2 tbk=1
+ROW name=rand_N12_d4_s1 N=12 d=4 z=1976 sub=4 subex=-1 blk=4 blkex=4 sun=9 odeg=6 qimg=0 ct=2 tbk=1
+ROW name=rand_N12_d4_s2 N=12 d=4 z=2036 sub=4 subex=-1 blk=4 blkex=4 sun=9 odeg=6 qimg=1 ct=2 tbk=1
+ROW name=rand_N12_d4_s3 N=12 d=4 z=2056 sub=4 subex=-1 blk=5 blkex=5 sun=10 odeg=6 qimg=3 ct=2 tbk=1
+ROW name=rand_N14_d3 N=14 d=3 z=8176 sub=5 subex=-1 blk=5 blkex=-1 sun=10 odeg=-1 qimg=1 ct=3 tbk=2
+ROW name=rand_N14_d4 N=14 d=4 z=8088 sub=4 subex=-1 blk=4 blkex=-1 sun=10 odeg=-1 qimg=2 ct=2 tbk=2
+ROW name=rand_N16_d3 N=16 d=3 z=32576 sub=5 subex=-1 blk=5 blkex=-1 sun=13 odeg=-1 qimg=0 ct=4 tbk=2
+ROW name=rand_N16_d4 N=16 d=4 z=32832 sub=4 subex=-1 blk=4 blkex=-1 sun=12 odeg=-1 qimg=0 ct=3 tbk=2
+SYM27 z=33550336 sub_lb_sample=12 blk_lb=6 sun_sample=2 coord_prefix=0 ct=5 tbk=3
+SCALE_TABLE
+SCALE d=2 N=8 ct_dim=3 tb_k=2 count_need_m=8 two_d=4
+SCALE d=3 N=24 ct_dim=5 tb_k=3 count_need_m=18 two_d=6
+SCALE d=4 N=64 ct_dim=6 tb_k=4 count_need_m=33 two_d=8
+SCALE d=5 N=160 ct_dim=7 tb_k=5 count_need_m=52 two_d=10
+SCALE d=6 N=384 ct_dim=8 tb_k=6 count_need_m=74 two_d=12
+SCALE d=7 N=896 ct_dim=9 tb_k=7 count_need_m=101 two_d=14
+SCALE d=8 N=2048 ct_dim=10 tb_k=8 count_need_m=132 two_d=16
+SCALE d=9 N=4608 ct_dim=11 tb_k=9 count_need_m=167 two_d=18
+SCALE d=10 N=10240 ct_dim=12 tb_k=10 count_need_m=206 two_d=20
+ELAPSED 67.671
+WAVE26D_SCAN end

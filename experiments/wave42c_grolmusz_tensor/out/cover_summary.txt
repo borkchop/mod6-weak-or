@@ -1,0 +1,3 @@
+best_lambda 1.99863
+lambda_gt_2 0
+exhaustive_lambda 1.75

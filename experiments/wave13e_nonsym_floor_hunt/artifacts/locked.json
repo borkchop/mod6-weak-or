@@ -1,0 +1,65 @@
+{
+  "verdict": "NO_CAPTURE",
+  "hunt_evals": 2269,
+  "hunt_captures": 0,
+  "census": {
+    "d3_N12": {"evals": 383, "nonsym": 376, "min_o": 3, "min_nonsym_o": 3, "floor": 3, "beats": 0, "e123_one_flips": 298, "e123_one_flips_all_o": 3},
+    "d4_N12": {"evals": 1349, "nonsym": 1341, "min_o": 2, "min_nonsym_o": 3, "floor": 2, "beats": 0},
+    "d3_N14": {"evals": 537, "nonsym": 530, "min_o": 3, "min_nonsym_o": 4, "floor": 3, "beats": 0}
+  },
+  "n16_screens": [
+    {"name": "e123", "d": 3, "o": 4, "floor": 4},
+    {"name": "e14", "d": 4, "o": 4, "floor": 4},
+    {"name": "e145", "d": 5, "o": 2, "floor": 2},
+    {"name": "e2", "d": 2, "o": 10, "o_sym": 10},
+    {"name": "e123_drop_x0x1x2", "d": 3, "ole_le_3": 0},
+    {"name": "e123_drop_x0", "d": 3, "ole_le_3": 0},
+    {"name": "e123_drop_x0x1", "d": 3, "ole_le_3": 0},
+    {"name": "e123_8+8", "d": 3, "o": 10, "ole_le_3": 0},
+    {"name": "e123_6+10", "d": 3, "o": 8, "ole_le_3": 0},
+    {"name": "e123_4+12", "d": 3, "o": 7, "ole_le_3": 0},
+    {"name": "e14_drop_x0", "d": 4, "ole_le_3": 0},
+    {"name": "e14_drop_x0x1x2x3", "d": 4, "ole_le_3": 0},
+    {"name": "e14_8+8", "d": 4, "ole_le_3": 0},
+    {"name": "e145_drop_x0", "d": 5, "ole_le_1": 0},
+    {"name": "e2_8+e2_8", "d": 2, "ole_le_5": 0}
+  ],
+  "probe_n12_blocks": [
+    {"name": "e123_6+6", "o": 6},
+    {"name": "e123_5+7", "o": 6},
+    {"name": "e123_4+8", "o": 6},
+    {"name": "e123_4+4+4", "o": 6}
+  ],
+  "muse_checks": {"o_sym_26": 13, "o_sym_53": 20, "o_sym_80": 26},
+  "e2_gap": {"N": 10, "o": 4, "o_sym": 9},
+  "block_rows": [
+    {"N": 20, "sizes": [10, 10], "name": "e123_blocks", "d": 3, "o_block": 10, "floor_N4": 5, "o_sym_e2": 11},
+    {"N": 20, "sizes": [10, 10], "name": "e3_blocks", "d": 3, "o_block": 20, "floor_N4": 5, "o_sym_e2": 11},
+    {"N": 20, "sizes": [10, 10], "name": "e14_blocks", "d": 4, "o_block": 10, "floor_N4": 5, "o_sym_e2": 11},
+    {"N": 20, "sizes": [10, 10], "name": "e145_blocks", "d": 5, "o_block": 10, "floor_N4": 5, "o_sym_e2": 11},
+    {"N": 20, "sizes": [10, 10], "name": "e2_blocks", "d": 2, "o_block": 18, "floor_N4": 5, "o_sym_e2": 11},
+    {"N": 20, "sizes": [6, 6, 8], "name": "e123_blocks", "d": 3, "o_block": 10, "floor_N4": 5, "o_sym_e2": 11},
+    {"N": 20, "sizes": [6, 6, 8], "name": "e2_blocks", "d": 2, "o_block": 10, "floor_N4": 5, "o_sym_e2": 11},
+    {"N": 24, "sizes": [12, 12], "name": "e123_blocks", "d": 3, "o_block": 14, "floor_N4": 6, "o_sym_e2": 12},
+    {"N": 24, "sizes": [12, 12], "name": "e2_blocks", "d": 2, "o_block": 19, "floor_N4": 6, "o_sym_e2": 12},
+    {"N": 24, "sizes": [8, 8, 8], "name": "e123_blocks", "d": 3, "o_block": 12, "floor_N4": 6, "o_sym_e2": 12},
+    {"N": 24, "sizes": [8, 8, 8], "name": "e2_blocks", "d": 2, "o_block": 12, "floor_N4": 6, "o_sym_e2": 12},
+    {"N": 28, "sizes": [14, 14], "name": "e123_blocks", "d": 3, "o_block": 14, "floor_N4": 7, "o_sym_e2": 13},
+    {"N": 28, "sizes": [14, 14], "name": "e2_blocks", "d": 2, "o_block": 20, "floor_N4": 7, "o_sym_e2": 13},
+    {"N": 32, "sizes": [16, 16], "name": "e123_blocks", "d": 3, "o_block": 20, "floor_N4": 8, "o_sym_e2": 14},
+    {"N": 32, "sizes": [16, 16], "name": "e2_blocks", "d": 2, "o_block": 21, "floor_N4": 8, "o_sym_e2": 14},
+    {"N": 40, "sizes": [20, 20], "name": "e123_blocks", "d": 3, "o_block": 22, "floor_N4": 10, "o_sym_e2": 16},
+    {"N": 40, "sizes": [20, 20], "name": "e2_blocks", "d": 2, "o_block": 23, "floor_N4": 10, "o_sym_e2": 16},
+    {"N": 48, "sizes": [24, 24], "name": "e123_blocks", "d": 3, "o_block": 30, "floor_N4": 12, "o_sym_e2": 18},
+    {"N": 48, "sizes": [24, 24], "name": "e2_blocks", "d": 2, "o_block": 25, "floor_N4": 12, "o_sym_e2": 18},
+    {"N": 64, "sizes": [32, 32], "name": "e123_blocks", "d": 3, "o_block": 34, "floor_N4": 16, "o_sym_e2": 22},
+    {"N": 64, "sizes": [32, 32], "name": "e3_blocks", "d": 3, "o_block": 42, "floor_N4": 16, "o_sym_e2": 22},
+    {"N": 64, "sizes": [32, 32], "name": "e14_blocks", "d": 4, "o_block": 32, "floor_N4": 16, "o_sym_e2": 22}
+  ],
+  "incomplete": [
+    "N=18 and N=20 unrestricted census",
+    "4-block lattices",
+    "N=64 2-block e145 and e2",
+    "3-block lattices past the printed N=20..32 rows"
+  ]
+}

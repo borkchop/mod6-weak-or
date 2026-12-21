@@ -1,0 +1,316 @@
+{
+  "verdict": "no_omega_log",
+  "alpha_lt_2": false,
+  "pairs": [
+    {
+      "name": "degree1_parity_residue_n5",
+      "N": 5,
+      "d": 1,
+      "deg_q": 1,
+      "deg_F": 1,
+      "weak_or": true,
+      "product_is_delta": true,
+      "walsh_flat_err": 0.0,
+      "Zq": 16,
+      "ZF": 11,
+      "degF2_a": 1,
+      "degF3_a": 5,
+      "degF2_b": 5,
+      "degF3_b": 2,
+      "degF3_delta": 5,
+      "degF2_delta": 5,
+      "mixed_F3_lower": 3,
+      "mixed_F2_lower": 4,
+      "fourier_a": {
+        "sparsity": 2,
+        "l1": 1.0,
+        "linf": 0.5
+      },
+      "fourier_b": {
+        "sparsity": 32,
+        "l1": 2.5,
+        "linf": 0.34375
+      },
+      "integer_lift_not_boolean": true,
+      "mixed_F3_holds": true,
+      "mixed_F2_holds": true,
+      "degF3_b_le_2d": true
+    },
+    {
+      "name": "two_block_n10_d2",
+      "N": 10,
+      "d": 2,
+      "deg_q": 2,
+      "deg_F": 2,
+      "weak_or": true,
+      "product_is_delta": true,
+      "walsh_flat_err": 0.0,
+      "Zq": 256,
+      "ZF": 121,
+      "degF2_a": 2,
+      "degF3_a": 10,
+      "degF2_b": 10,
+      "degF3_b": 4,
+      "degF3_delta": 10,
+      "degF2_delta": 10,
+      "mixed_F3_lower": 6,
+      "mixed_F2_lower": 8,
+      "fourier_a": {
+        "sparsity": 4,
+        "l1": 1.0,
+        "linf": 0.25
+      },
+      "fourier_b": {
+        "sparsity": 1024,
+        "l1": 6.25,
+        "linf": 0.1181640625
+      },
+      "integer_lift_not_boolean": true,
+      "mixed_F3_holds": true,
+      "mixed_F2_holds": true,
+      "degF3_b_le_2d": true
+    },
+    {
+      "name": "bbr_wt4_residue_n11",
+      "N": 11,
+      "d": 3,
+      "deg_q": 3,
+      "deg_F": 1,
+      "weak_or": true,
+      "product_is_delta": true,
+      "walsh_flat_err": 0.0,
+      "Zq": 496,
+      "ZF": 683,
+      "degF2_a": 3,
+      "degF3_a": 11,
+      "degF2_b": 11,
+      "degF3_b": 2,
+      "degF3_delta": 11,
+      "degF2_delta": 11,
+      "mixed_F3_lower": 5,
+      "mixed_F2_lower": 8,
+      "fourier_a": {
+        "sparsity": 2048,
+        "l1": 16.46875,
+        "linf": 0.2421875
+      },
+      "fourier_b": {
+        "sparsity": 2048,
+        "l1": 14.40625,
+        "linf": 0.33349609375
+      },
+      "integer_lift_not_boolean": true,
+      "mixed_F3_holds": true,
+      "mixed_F2_holds": true,
+      "degF3_b_le_2d": true
+    },
+    {
+      "name": "bbr_wt4_mod9_n16",
+      "N": 16,
+      "d": 8,
+      "deg_q": 3,
+      "deg_F": 8,
+      "weak_or": true,
+      "product_is_delta": true,
+      "walsh_flat_err": 0.0,
+      "Zq": 16512,
+      "ZF": 11441,
+      "degF2_a": 3,
+      "degF3_a": 14,
+      "degF2_b": 16,
+      "degF3_b": 8,
+      "degF3_delta": 16,
+      "degF2_delta": 16,
+      "mixed_F3_lower": 0,
+      "mixed_F2_lower": 8,
+      "fourier_a": {
+        "sparsity": 32768,
+        "l1": 64.5,
+        "linf": 0.251953125
+      },
+      "fourier_b": {
+        "sparsity": 65536,
+        "l1": 57.103118896484375,
+        "linf": 0.1745758056640625
+      },
+      "integer_lift_not_boolean": false,
+      "mixed_F3_holds": true,
+      "mixed_F2_holds": true,
+      "degF3_b_le_2d": true
+    },
+    {
+      "name": "wt4_residue_n8",
+      "N": 8,
+      "d": 3,
+      "deg_q": 3,
+      "deg_F": 1,
+      "weak_or": true,
+      "product_is_delta": true,
+      "walsh_flat_err": 0.0,
+      "Zq": 72,
+      "ZF": 85,
+      "degF2_a": 3,
+      "degF3_a": 6,
+      "degF2_b": 8,
+      "degF3_b": 2,
+      "degF3_delta": 8,
+      "degF2_delta": 8,
+      "mixed_F3_lower": 2,
+      "mixed_F2_lower": 5,
+      "fourier_a": {
+        "sparsity": 128,
+        "l1": 4.5,
+        "linf": 0.28125
+      },
+      "fourier_b": {
+        "sparsity": 256,
+        "l1": 5.8515625,
+        "linf": 0.33203125
+      },
+      "integer_lift_not_boolean": true,
+      "mixed_F3_holds": true,
+      "mixed_F2_holds": true,
+      "degF3_b_le_2d": true
+    }
+  ],
+  "degree1_gate": {
+    "linear_partner_n5": true,
+    "linear_partner_n6": false,
+    "linear_partner_n7": false,
+    "gate_bound_6d_plus_1": 7,
+    "sharp_bound_4d_plus_1": 5
+  },
+  "random_q_gate": [
+    {
+      "N": 8,
+      "d": 2,
+      "seed": 1,
+      "Zq": 120,
+      "degF2_a": 2,
+      "degF3_a": 8,
+      "mixed_necessary_without_partner": true,
+      "random_F_is_partner": false,
+      "product_is_delta": false,
+      "walsh_flat_err": 42.0
+    },
+    {
+      "N": 10,
+      "d": 3,
+      "seed": 2,
+      "Zq": 520,
+      "degF2_a": 3,
+      "degF3_a": 10,
+      "mixed_necessary_without_partner": true,
+      "random_F_is_partner": false,
+      "product_is_delta": false,
+      "walsh_flat_err": 182.0
+    },
+    {
+      "N": 12,
+      "d": 3,
+      "seed": 3,
+      "Zq": 2048,
+      "degF2_a": 3,
+      "degF3_a": 12,
+      "mixed_necessary_without_partner": true,
+      "random_F_is_partner": false,
+      "product_is_delta": false,
+      "walsh_flat_err": 697.0
+    },
+    {
+      "N": 12,
+      "d": 4,
+      "seed": 4,
+      "Zq": 2084,
+      "degF2_a": 4,
+      "degF3_a": 12,
+      "mixed_necessary_without_partner": true,
+      "random_F_is_partner": false,
+      "product_is_delta": false,
+      "walsh_flat_err": 710.0
+    }
+  ],
+  "restrictions_two_block": [
+    {
+      "k": 0,
+      "m": 10,
+      "weak_or": true,
+      "product_is_delta": true,
+      "degF3_a": 10
+    },
+    {
+      "k": 1,
+      "m": 9,
+      "weak_or": true,
+      "product_is_delta": true,
+      "degF3_a": 9
+    },
+    {
+      "k": 2,
+      "m": 8,
+      "weak_or": true,
+      "product_is_delta": true,
+      "degF3_a": 8
+    },
+    {
+      "k": 3,
+      "m": 7,
+      "weak_or": true,
+      "product_is_delta": true,
+      "degF3_a": 7
+    }
+  ],
+  "approx_degree_delta": [
+    {
+      "N": 4,
+      "eps": 0.3333333333333333,
+      "approx_degree": 2,
+      "residual": 0.33333333333333354
+    },
+    {
+      "N": 5,
+      "eps": 0.3333333333333333,
+      "approx_degree": 2,
+      "residual": 0.33333333333333354
+    },
+    {
+      "N": 6,
+      "eps": 0.3333333333333333,
+      "approx_degree": 2,
+      "residual": 0.33333333333333354
+    },
+    {
+      "N": 8,
+      "eps": 0.3333333333333333,
+      "approx_degree": 2,
+      "residual": 0.3333333333333338
+    }
+  ],
+  "delta_hamming_close_to_zero": [
+    {
+      "N": 5,
+      "agree_with_zero": 31,
+      "points": 32
+    },
+    {
+      "N": 8,
+      "agree_with_zero": 255,
+      "points": 256
+    },
+    {
+      "N": 10,
+      "agree_with_zero": 1023,
+      "points": 1024
+    },
+    {
+      "N": 16,
+      "agree_with_zero": 65535,
+      "points": 65536
+    }
+  ],
+  "notes": {
+    "boolean_lift": "P = 1 - F^2 over F_3 lifts to {0,1}; the integer 1-F^2 equals -3 when F=2.",
+    "mixed_degree": "Weak-OR implies deg_F3(1-q) >= N-2d and deg_F2(1_{F=0}) >= N-deg(q). Mixed degrees on the witnesses are typically N, so the inequality does not upper-bound N by a function of d.",
+    "approximation": "delta is Hamming-close to 0, so Razborov-Smolensky agreement or correlation does not preserve the origin constraint."
+  }
+}

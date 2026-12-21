@@ -1,0 +1,10 @@
+OK data/wave43b/ternary_rankmin_r7.txt m=93 M=2187 c_sqrt=1.15047 m_over_log2M_sq=0.755525
+OK data/wave43b/ternary_rankmin_r8.txt m=122 M=6561 c_sqrt=1.14797 m_over_log2M_sq=0.758825
+OK data/wave43b/ternary_r5.txt m=17 M=243 c_sqrt=1.92205 m_over_log2M_sq=0.270689
+OK data/wave43b/boolean_xor_h8.txt m=46 M=256 c_sqrt=1.17954 m_over_log2M_sq=0.71875
+OK data/wave43b/mixed_a4_b3.txt m=70 M=432 c_sqrt=1.04641 m_over_log2M_sq=0.913265
+VERIFIED 5/5
+VERIFIED
+TAMPER_REJECTED 5/5
+TAMPER_REJECTED
+ASYMPTOTIC_C_GT_HALF no

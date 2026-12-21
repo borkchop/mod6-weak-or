@@ -1,0 +1,75 @@
+WAVE43B kernel search
+COVER Wtarget=1 gotW=1 degree=1 values=0,1
+COVER Wtarget=2 gotW=2 degree=1 values=0,1,2
+COVER Wtarget=3 gotW=3 degree=1 values=0,1,2,3
+COVER Wtarget=4 gotW=4 degree=1 values=0,1,2,3,4
+COVER Wtarget=5 gotW=5 degree=1 values=0,1,2,3,4,5
+COVER Wtarget=6 gotW=6 degree=2 values=0,2,5,3,2,2,3
+COVER Wtarget=7 gotW=7 degree=2 values=0,2,5,3,2,2,3,5
+COVER Wtarget=8 gotW=8 degree=2 values=0,2,5,3,2,2,3,5,2
+COVER Wtarget=9 gotW=9 degree=3 values=0,1,3,1,2,1,5,3,2,3
+COVER Wtarget=10 gotW=10 degree=3 values=0,1,3,1,2,1,5,3,2,3,1
+COVER Wtarget=11 gotW=11 degree=3 values=0,1,3,1,2,1,5,3,2,3,1,3
+COVER Wtarget=12 gotW=12 degree=3 values=0,1,3,1,2,1,5,3,2,3,1,3,4
+COVER Wtarget=13 gotW=13 degree=3 values=0,1,3,1,2,1,5,3,2,3,1,3,4,5
+COVER Wtarget=14 gotW=14 degree=3 values=0,1,3,1,2,1,5,3,2,3,1,3,4,5,1
+COVER Wtarget=15 gotW=15 degree=3 values=0,1,3,1,2,1,5,3,2,3,1,3,4,5,1,5
+COVER Wtarget=16 gotW=16 degree=3 values=0,3,3,1,4,1,5,5,2,3,3,3,4,1,1,5,2
+PAIR_COVER W=8 d2=1 d3=3
+FAMILY boolean_xor_h2 matching_kernel=yes M=4 rank2=2 rank3=3 m=5 mono=3 c_sqrt=0.894427 m_over_log2M_sq=1.25 standing=-1
+FAMILY boolean_xor_h3 matching_kernel=yes M=8 rank2=2 rank3=3 m=5 mono=4 c_sqrt=1.34164 m_over_log2M_sq=0.555556 standing=-1
+FAMILY boolean_xor_h4 matching_kernel=yes M=16 rank2=2 rank3=5 m=7 mono=5 c_sqrt=1.51186 m_over_log2M_sq=0.4375 standing=-1
+FAMILY boolean_xor_h5 matching_kernel=yes M=32 rank2=2 rank3=6 m=8 mono=6 c_sqrt=1.76777 m_over_log2M_sq=0.32 standing=-1
+FAMILY boolean_xor_h6 matching_kernel=yes M=64 rank2=8 rank3=15 m=23 mono=22 c_sqrt=1.25109 m_over_log2M_sq=0.638889 standing=33925
+FAMILY boolean_xor_h7 matching_kernel=yes M=128 rank2=8 rank3=29 m=37 mono=29 c_sqrt=1.15079 m_over_log2M_sq=0.755102 standing=-1
+FAMILY boolean_xor_h8 matching_kernel=yes M=256 rank2=10 rank3=36 m=46 mono=37 c_sqrt=1.17954 m_over_log2M_sq=0.71875 standing=-1
+FAMILY boolean_xor_h9 matching_kernel=yes M=512 rank2=20 rank3=84 m=104 mono=130 c_sqrt=0.882523 m_over_log2M_sq=1.28395 standing=-1
+FAMILY boolean_xor_h10 matching_kernel=yes M=1024 rank2=20 rank3=176 m=196 mono=176 c_sqrt=0.714286 m_over_log2M_sq=1.96 standing=-1
+FAMILY boolean_xor_h11 matching_kernel=yes M=2048 rank2=24 rank3=221 m=245 mono=232 c_sqrt=0.702764 m_over_log2M_sq=2.02479 standing=-1
+FAMILY johnson_h6_w3 matching_kernel=yes M=20 rank2=6 rank3=9 m=15 mono=22 c_sqrt=1.11592 m_over_log2M_sq=0.803038 standing=-1
+FAMILY johnson_h7_w3 matching_kernel=yes M=35 rank2=6 rank3=19 m=25 mono=29 c_sqrt=1.02586 m_over_log2M_sq=0.950226 standing=-1
+FAMILY johnson_h8_w4 matching_kernel=yes M=70 rank2=6 rank3=21 m=27 mono=37 c_sqrt=1.17958 m_over_log2M_sq=0.718695 standing=-1
+FAMILY johnson_h9_w4 matching_kernel=yes M=126 rank2=8 rank3=36 m=44 mono=46 c_sqrt=1.05186 m_over_log2M_sq=0.903817 standing=-1
+FAMILY johnson_h10_w5 matching_kernel=yes M=252 rank2=10 rank3=86 m=96 mono=176 c_sqrt=0.814178 m_over_log2M_sq=1.50856 standing=-1
+FAMILY johnson_h11_w5 matching_kernel=yes M=462 rank2=10 rank3=165 m=175 mono=232 c_sqrt=0.669129 m_over_log2M_sq=2.23347 standing=-1
+FAMILY johnson_h12_w6 matching_kernel=yes M=924 rank2=10 rank3=166 m=176 mono=299 c_sqrt=0.742604 m_over_log2M_sq=1.81337 standing=-1
+FAMILY even_quot_h4 matching_kernel=yes M=8 rank2=0 rank3=5 m=5 mono=5 c_sqrt=1.34164 m_over_log2M_sq=0.555556 standing=-1
+FAMILY even_quot_h5 matching_kernel=yes M=16 rank2=0 rank3=6 m=6 mono=6 c_sqrt=1.63299 m_over_log2M_sq=0.375 standing=124
+FAMILY even_quot_h6 matching_kernel=yes M=32 rank2=6 rank3=15 m=21 mono=22 c_sqrt=1.09109 m_over_log2M_sq=0.84 standing=21679
+FAMILY even_quot_h7 matching_kernel=yes M=64 rank2=8 rank3=29 m=37 mono=29 c_sqrt=0.986394 m_over_log2M_sq=1.02778 standing=-1
+FAMILY even_quot_h8 matching_kernel=yes M=128 rank2=8 rank3=36 m=44 mono=37 c_sqrt=1.05529 m_over_log2M_sq=0.897959 standing=-1
+FAMILY even_quot_h9 matching_kernel=yes M=256 rank2=10 rank3=84 m=94 mono=130 c_sqrt=0.825137 m_over_log2M_sq=1.46875 standing=-1
+FAMILY even_quot_h10 matching_kernel=yes M=512 rank2=10 rank3=176 m=186 mono=176 c_sqrt=0.659912 m_over_log2M_sq=2.2963 standing=-1
+FAMILY even_quot_h11 matching_kernel=yes M=1024 rank2=12 rank3=221 m=233 mono=232 c_sqrt=0.655122 m_over_log2M_sq=2.33 standing=-1
+FAMILY ternary_r2 matching_kernel=yes M=9 rank2=4 rank3=4 m=8 mono=9 c_sqrt=1.12074 m_over_log2M_sq=0.796145 standing=-1
+FAMILY ternary_r3 matching_kernel=yes M=27 rank2=6 rank3=5 m=11 mono=27 c_sqrt=1.43365 m_over_log2M_sq=0.486533 standing=-1
+FAMILY ternary_r4 matching_kernel=yes M=81 rank2=8 rank3=6 m=14 mono=81 c_sqrt=1.6944 m_over_log2M_sq=0.348313 standing=-1
+FAMILY ternary_r5 matching_kernel=yes M=243 rank2=10 rank3=7 m=17 mono=243 c_sqrt=1.92205 m_over_log2M_sq=0.270689 standing=8244
+FAMILY ternary_r6 matching_kernel=yes M=729 rank2=60 rank3=35 m=95 mono=729 c_sqrt=0.975682 m_over_log2M_sq=1.05047 standing=-1
+FAMILY ternary_r7 matching_kernel=yes M=2187 rank2=84 rank3=43 m=127 mono=2187 c_sqrt=0.984499 m_over_log2M_sq=1.03174 standing=-1
+FAMILY mixed_a2_b1 matching_kernel=yes M=12 rank2=4 rank3=5 m=9 mono=12 c_sqrt=1.19499 m_over_log2M_sq=0.700283 standing=-1
+FAMILY mixed_a2_b2 matching_kernel=yes M=36 rank2=6 rank3=6 m=12 mono=36 c_sqrt=1.49243 m_over_log2M_sq=0.448965 standing=-1
+FAMILY mixed_a2_b3 matching_kernel=yes M=108 rank2=8 rank3=7 m=15 mono=108 c_sqrt=1.7441 m_over_log2M_sq=0.328742 standing=-1
+FAMILY mixed_a2_b4 matching_kernel=yes M=324 rank2=44 rank3=32 m=76 mono=324 c_sqrt=0.956646 m_over_log2M_sq=1.09269 standing=-1
+FAMILY mixed_a3_b1 matching_kernel=yes M=24 rank2=4 rank3=6 m=10 mono=24 c_sqrt=1.44989 m_over_log2M_sq=0.475695 standing=-1
+FAMILY mixed_a3_b2 matching_kernel=yes M=72 rank2=6 rank3=7 m=13 mono=72 c_sqrt=1.71123 m_over_log2M_sq=0.341494 standing=-1
+FAMILY mixed_a3_b3 matching_kernel=yes M=216 rank2=28 rank3=32 m=60 mono=216 c_sqrt=1.00115 m_over_log2M_sq=0.997701 standing=-1
+FAMILY mixed_a3_b4 matching_kernel=yes M=648 rank2=44 rank3=40 m=84 mono=648 c_sqrt=1.01906 m_over_log2M_sq=0.962941 standing=-1
+FAMILY mixed_a4_b1 matching_kernel=yes M=48 rank2=4 rank3=7 m=11 mono=48 c_sqrt=1.68393 m_over_log2M_sq=0.352657 standing=-1
+FAMILY mixed_a4_b2 matching_kernel=yes M=144 rank2=18 rank3=31 m=49 mono=144 c_sqrt=1.02428 m_over_log2M_sq=0.953162 standing=-1
+FAMILY mixed_a4_b3 matching_kernel=yes M=432 rank2=30 rank3=40 m=70 mono=432 c_sqrt=1.04641 m_over_log2M_sq=0.913265 standing=-1
+FAMILY mixed_a4_b4 matching_kernel=yes M=1296 rank2=46 rank3=49 m=95 mono=1296 c_sqrt=1.06085 m_over_log2M_sq=0.888577 standing=-1
+FAMILY mixed_a5_b1 matching_kernel=yes M=96 rank2=10 rank3=25 m=35 mono=96 c_sqrt=1.11306 m_over_log2M_sq=0.807163 standing=-1
+FAMILY mixed_a5_b2 matching_kernel=yes M=288 rank2=18 rank3=39 m=57 mono=288 c_sqrt=1.08213 m_over_log2M_sq=0.853962 standing=-1
+FAMILY mixed_a5_b3 matching_kernel=yes M=864 rank2=30 rank3=49 m=79 mono=864 c_sqrt=1.09751 m_over_log2M_sq=0.8302 standing=-1
+FAMILY mixed_a6_b1 matching_kernel=yes M=192 rank2=12 rank3=36 m=48 mono=192 c_sqrt=1.0948 m_over_log2M_sq=0.834323 standing=-1
+FAMILY mixed_a6_b2 matching_kernel=yes M=576 rank2=20 rank3=48 m=68 mono=576 c_sqrt=1.11202 m_over_log2M_sq=0.808681 standing=-1
+FAMILY mixed_a6_b3 matching_kernel=yes M=1728 rank2=92 rank3=206 m=298 mono=1728 c_sqrt=0.623014 m_over_log2M_sq=2.57635 standing=-1
+FAMILY asym_crt_a2_b1 matching_kernel=yes M=12 rank2=2 rank3=12 m=14 mono=8 c_sqrt=0.958122 m_over_log2M_sq=1.08933 standing=-1
+FAMILY nonsym_a2_b1 matching_kernel=yes M=12 rank2=4 rank3=9 m=13 mono=6 c_sqrt=0.99429 m_over_log2M_sq=1.01152 standing=-1
+FAMILY asym_crt_a2_b2 matching_kernel=yes M=36 rank2=2 rank3=36 m=38 mono=14 c_sqrt=0.838673 m_over_log2M_sq=1.42172 standing=-1
+FAMILY nonsym_a2_b2 matching_kernel=yes M=36 rank2=16 rank3=33 m=49 mono=12 c_sqrt=0.738561 m_over_log2M_sq=1.83327 standing=-1
+FAMILY asym_crt_a2_b3 matching_kernel=yes M=108 rank2=2 rank3=108 m=110 mono=32 c_sqrt=0.644053 m_over_log2M_sq=2.41077 standing=-1
+FAMILY nonsym_a2_b3 matching_kernel=yes M=108 rank2=52 rank3=78 m=130 mono=30 c_sqrt=0.592443 m_over_log2M_sq=2.8491 standing=-1
+FAMILY asym_crt_a3_b1 matching_kernel=yes M=24 rank2=2 rank3=21 m=23 mono=12 c_sqrt=0.956031 m_over_log2M_sq=1.0941 standing=33925
+FAMILY nonsym_a3_b1 matching_kernel=

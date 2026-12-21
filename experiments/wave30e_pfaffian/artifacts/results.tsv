@@ -1,0 +1,24 @@
+family	d	N	status	bad	note
+seed_sym	3	27	WITNESS	0	e1+e2+e3 / 2e2+e3
+seed_sym	3	28	SEED_FAILS	1	symmetric d=3 dies at weight 28
+seed_sym	4	36	WITNESS	0	e1+e2+e3+e4 / e2+e3+e4
+seed_sym	4	37	SEED_FAILS	1	symmetric d=4 dies at weight 37
+seed_sym	5	53	WITNESS	0	sum e_i / e1+e3+2e4+e5
+seed_sym	5	54	SEED_FAILS	1	symmetric d=5 dies at weight 54
+lin_pf_f2	3	28	OBSTRUCTION	0	rank=15 kernel_dim=13
+lin_pf_f2	4	37	OBSTRUCTION	0	rank=28 kernel_dim=9
+lin_pf_f2	5	54	OBSTRUCTION	0	rank=45 kernel_dim=9
+lin_det_f2	3	28	OBSTRUCTION	0	rank=9 kernel_dim=19
+lin_det_f2	4	37	OBSTRUCTION	0	rank=16 kernel_dim=21
+lin_det_f2	5	54	OBSTRUCTION	0	rank=25 kernel_dim=29
+sum2_pf_n28	3	28	NO_CAPTURE	33061380	best symmetric partner, 4 trials
+pf_xor_sym	3	28	NO_CAPTURE	27866892	best symmetric partner
+twoblock_pf_sym	3	28	NO_CAPTURE	30152415	best symmetric partner
+lin_times_pf4_n28	3	28	NO_CAPTURE	49201739	best symmetric partner
+sum2_pf_d4	4	28	NO_CAPTURE	20533218	full cube, best symmetric partner
+sum2_pf_d4	4	37	NO_CAPTURE	117994	sample only, not a full-cube certificate
+sum2_pf_d5	5	20	NO_CAPTURE	86296	full cube, best symmetric partner
+sum2_pf_d5	5	54	NO_CAPTURE	1	coupled trials not fully scanned
+cegar_sum2_pf	3	18	NO_CAPTURE	43887	non-symmetric CEGAR
+cegar_sum2_pf	3	28	NO_CAPTURE	38325439	one CEGAR trial
+rev_pf_f3	3	28	NO_CAPTURE	1	F2 interpolant inconsistent

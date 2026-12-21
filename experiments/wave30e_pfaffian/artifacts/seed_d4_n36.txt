@@ -1,0 +1,5 @@
+kind symmetric
+d 4
+N 36
+q_sym 1 1 1 1
+F_sym 0 1 1 1

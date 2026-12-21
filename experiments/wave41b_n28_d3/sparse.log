@@ -1,0 +1,19 @@
+OpenMP threads=4
+SPARSE_Q disjoint9 triples=9 t=0.00
+SPARSE_Q disjoint9_lin triples=9 t=2.59
+SPARSE_Q circ_1_3 triples=28 t=5.12
+SPARSE_Q circ_1_3_lin triples=28 t=8.03
+SPARSE_Q circ_1_4 triples=28 t=10.79
+SPARSE_Q circ_1_4_lin triples=28 t=13.32
+SPARSE_Q z7z4_rows triples=28 t=15.87
+SPARSE_Q z7z4_rows_lin triples=28 t=18.59
+SPARSE_Q block14_circ triples=28 t=21.16
+SPARSE_Q block14_circ_lin triples=28 t=23.73
+SPARSE_Q ag33_sts27 triples=117 t=26.22
+SPARSE_Q ag33_sts27_lin triples=117 t=28.76
+SPARSE_Q ag33_plus_apex triples=144 t=31.35
+SPARSE_Q ag33_plus_apex_lin triples=144 t=33.80
+EXT27_DONE t=247.679436
+SPARSE_DONE t=247.679568
+TESTED 35 UNSAT 21 CUBE 14 CAPTURES 0 t=247.68
+VERDICT NO_CAPTURE

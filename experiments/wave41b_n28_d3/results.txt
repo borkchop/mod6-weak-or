@@ -1,0 +1,32 @@
+Wave 41B results
+================
+
+Verdict: NO_CAPTURE
+No degree-3 weak-OR pair on N=28 was found. Lean was not added.
+
+Calibration
+-----------
+N=27 F-first recovered a partner of the symmetric F=2 e2+e3 with bad=0.
+The known symmetric pair also has bad=0.
+N=28 symmetric F is UNSAT for every degree-3 q.
+Independent verifier: VERIFIED, TAMPER_REJECTED.
+
+Two-block F, unrestricted q
+---------------------------
+14+14: tested 2457 / 19682, sat=0, unsat=2455, unknown=2
+27+1:  tested 290 / 19682, sat=0, unsat=290, unknown=0
+13+15 and 12+16 were not reached before the campaign deadline.
+The two unknown 14+14 rows are incomplete CEGAR runs, not witnesses.
+
+Four-block 7+7+7+7
+------------------
+tested 780, unsat=780, sat=0
+The 3^8 key-type grid was only partly scanned.
+
+Sparse hypergraph q and 27+1 extensions
+---------------------------------------
+Structured q families checked: disjoint 9 triples, circulants, Z7 x Z4 rows,
+14+14 block circulants, AG(3,3) Steiner triples, apex extensions.
+F-first hypergraph seeds and 27+1 extensions: tested 35, unsat=21, cube=14, sat=0.
+
+The standing degree-3 record remains N=27.

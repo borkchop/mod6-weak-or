@@ -1,0 +1,4 @@
+name cw-union
+m 21
+M 21679
+recipe cw [5,4,5,5,4] [18,2,1,5,0]

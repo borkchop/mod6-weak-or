@@ -1,0 +1,148 @@
+{
+  "modulus": 12,
+  "verified_upper_bounds": {
+    "12": 34,
+    "13": 57,
+    "14": 124
+  },
+  "new_records": [],
+  "puncture": {
+    "N12_s34_1_and_2": 0,
+    "N13_s57_1_and_2": 0,
+    "N14_s124_1_and_2": 0
+  },
+  "glue_exhaustive_no_solution": [
+    {
+      "N": 12,
+      "base_s": 34,
+      "drop": 2,
+      "add": 1,
+      "seen": 561,
+      "result": "none"
+    },
+    {
+      "N": 12,
+      "base_s": 34,
+      "drop": 3,
+      "add": 1,
+      "seen": 5984,
+      "result": "none"
+    },
+    {
+      "N": 13,
+      "base_s": 57,
+      "drop": 2,
+      "add": 1,
+      "seen": 1596,
+      "result": "none"
+    },
+    {
+      "N": 13,
+      "base_s": 57,
+      "drop": 3,
+      "add": 1,
+      "seen": 29260,
+      "result": "none"
+    },
+    {
+      "N": 14,
+      "base_s": 124,
+      "drop": 2,
+      "add": 1,
+      "seen": 7626,
+      "result": "none"
+    }
+  ],
+  "sa": {
+    "N12_s33_random_systematic": {
+      "best_bad": 27,
+      "rank": 11,
+      "iters": 13028420
+    },
+    "N12_s33_from_identity_puncture": {
+      "best_bad": 1,
+      "rank": 11
+    },
+    "N12_s33_from_simplex_puncture": {
+      "best_bad": 6,
+      "rank": 12,
+      "columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        640,
+        768,
+        896,
+        1152,
+        1280,
+        1408,
+        1536,
+        1664,
+        1792,
+        1920,
+        2048,
+        2176,
+        2304,
+        2432,
+        2560,
+        2688,
+        2816,
+        2944,
+        3072,
+        3200,
+        3328,
+        3456,
+        3584,
+        3712,
+        3840,
+        3968
+      ]
+    },
+    "N12_s33_repair1_of_bad6": {
+      "best_bad": 1,
+      "rank": 11,
+      "note": "1-column exhaustive repair returned a rank-11 matrix with a single weight-0 word"
+    },
+    "N12_s26_random": {
+      "best_bad": 1,
+      "rank": 12,
+      "columns": [
+        1,
+        2917,
+        1243,
+        1372,
+        1,
+        80,
+        1,
+        1,
+        3852,
+        1437,
+        1,
+        1,
+        1,
+        1,
+        1171,
+        1,
+        270,
+        3541,
+        3786,
+        1,
+        7,
+        3789,
+        18,
+        1,
+        3722,
+        2169
+      ],
+      "bad_weight": 12
+    }
+  },
+  "partial_sat": {
+    "N12_s26_bad1_cpsat": "k=4 and k=5, five free-column sets, 8s each, no feasible repair",
+    "N12_puncture_cadical_k4": "one free set of 4 columns on the first puncture returned no model in 1.43s"
+  }
+}

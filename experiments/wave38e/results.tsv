@@ -1,0 +1,8 @@
+family	degree	N	shapes	result
+2block	3	28	14	UNSAT
+3block	3	28	65	UNSAT
+4block	3	28	169	UNSAT
+2block	4	37	18	UNSAT
+3block	4	37	114	UNSAT
+group_census	3	28	0	STOPPED
+WITNESS_CAPTURED	-	-	-	no

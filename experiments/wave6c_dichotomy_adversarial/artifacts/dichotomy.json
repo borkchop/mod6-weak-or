@@ -1,0 +1,3490 @@
+[
+  {
+    "family": "e2",
+    "degree": 2,
+    "N": 12,
+    "anf_degree": 2,
+    "origin": 6,
+    "origin_kmax": 8,
+    "bias_num": 64,
+    "bias_den": 4096,
+    "bias": 0.015625,
+    "arank": 6.0,
+    "maxder_num": 0,
+    "maxder_bias": 0.0,
+    "maxder_arank": null,
+    "zeros": 2016,
+    "grams": {
+      "1": {
+        "M": 13,
+        "rankE": 13,
+        "rankG": 13,
+        "Delta": 0,
+        "sep": 0
+      },
+      "2": {
+        "M": 79,
+        "rankE": 79,
+        "rankG": 14,
+        "Delta": 65,
+        "sep": 0
+      },
+      "3": {
+        "M": 299,
+        "rankE": 299,
+        "rankG": 287,
+        "Delta": 12,
+        "sep": 0
+      },
+      "4": {
+        "M": 794,
+        "rankE": 794,
+        "rankG": 287,
+        "Delta": 507,
+        "sep": 0
+      },
+      "5": {
+        "M": 1586,
+        "rankE": 1586,
+        "rankG": 1574,
+        "Delta": 12,
+        "sep": 0
+      },
+      "6": {
+        "M": 2510,
+        "rankE": 1871,
+        "rankG": 1727,
+        "Delta": 144,
+        "sep": 1
+      }
+    },
+    "separator": "sep_e2_12.f3"
+  },
+  {
+    "family": "dickson",
+    "degree": 2,
+    "N": 12,
+    "anf_degree": 2,
+    "origin": 6,
+    "origin_kmax": 8,
+    "bias_num": 64,
+    "bias_den": 4096,
+    "bias": 0.015625,
+    "arank": 6.0,
+    "maxder_num": 0,
+    "maxder_bias": 0.0,
+    "maxder_arank": null,
+    "zeros": 2080,
+    "grams": {
+      "1": {
+        "M": 13,
+        "rankE": 13,
+        "rankG": 6,
+        "Delta": 7,
+        "sep": 0
+      },
+      "2": {
+        "M": 79,
+        "rankE": 79,
+        "rankG": 54,
+        "Delta": 25,
+        "sep": 0
+      },
+      "3": {
+        "M": 299,
+        "rankE": 299,
+        "rankG": 184,
+        "Delta": 115,
+        "sep": 0
+      },
+      "4": {
+        "M": 794,
+        "rankE": 794,
+        "rankG": 569,
+        "Delta": 225,
+        "sep": 0
+      },
+      "5": {
+        "M": 1586,
+        "rankE": 1586,
+        "rankG": 1315,
+        "Delta": 271,
+        "sep": 0
+      },
+      "6": {
+        "M": 2510,
+        "rankE": 2079,
+        "rankG": 2079,
+        "Delta": 0,
+        "sep": 1
+      }
+    },
+    "separator": "sep_dickson_12.f3"
+  },
+  {
+    "family": "elliptic",
+    "degree": 2,
+    "N": 12,
+    "anf_degree": 2,
+    "origin": 6,
+    "origin_kmax": 8,
+    "bias_num": 64,
+    "bias_den": 4096,
+    "bias": 0.015625,
+    "arank": 6.0,
+    "maxder_num": 0,
+    "maxder_bias": 0.0,
+    "maxder_arank": null,
+    "zeros": 2016,
+    "grams": {
+      "1": {
+        "M": 13,
+        "rankE": 13,
+        "rankG": 9,
+        "Delta": 4,
+        "sep": 0
+      },
+      "2": {
+        "M": 79,
+        "rankE": 79,
+        "rankG": 49,
+        "Delta": 30,
+        "sep": 0
+      },
+      "3": {
+        "M": 299,
+        "rankE": 299,
+        "rankG": 197,
+        "Delta": 102,
+        "sep": 0
+      },
+      "4": {
+        "M": 794,
+        "rankE": 794,
+        "rankG": 563,
+        "Delta": 231,
+        "sep": 0
+      },
+      "5": {
+        "M": 1586,
+        "rankE": 1586,
+        "rankG": 1343,
+        "Delta": 243,
+        "sep": 0
+      },
+      "6": {
+        "M": 2510,
+        "rankE": 2015,
+        "rankG": 2015,
+        "Delta": 0,
+        "sep": 1
+      }
+    },
+    "separator": "sep_elliptic_12.f3"
+  },
+  {
+    "family": "bent_quad",
+    "degree": 2,
+    "N": 12,
+    "anf_degree": 2,
+    "origin": 6,
+    "origin_kmax": 8,
+    "bias_num": 64,
+    "bias_den": 4096,
+    "bias": 0.015625,
+    "arank": 6.0,
+    "maxder_num": 0,
+    "maxder_bias": 0.0,
+    "maxder_arank": null,
+    "zeros": 2080,
+    "grams": {
+      "1": {
+        "M": 13,
+        "rankE": 13,
+        "rankG": 6,
+        "Delta": 7,
+        "sep": 0
+      },
+      "2": {
+        "M": 79,
+        "rankE": 79,
+        "rankG": 54,
+        "Delta": 25,
+        "sep": 0
+      },
+      "3": {
+        "M": 299,
+        "rankE": 299,
+        "rankG": 184,
+        "Delta": 115,
+        "sep": 0
+      },
+      "4": {
+        "M": 794,
+        "rankE": 794,
+        "rankG": 569,
+        "Delta": 225,
+        "sep": 0
+      },
+      "5": {
+        "M": 1586,
+        "rankE": 1586,
+        "rankG": 1315,
+        "Delta": 271,
+        "sep": 0
+      },
+      "6": {
+        "M": 2510,
+        "rankE": 2079,
+        "rankG": 2079,
+        "Delta": 0,
+        "sep": 1
+      }
+    },
+    "separator": "sep_bent_quad_12.f3"
+  },
+  {
+    "family": "rand_quad",
+    "degree": 2,
+    "N": 12,
+    "anf_degree": 2,
+    "origin": 6,
+    "origin_kmax": 8,
+    "bias_num": 0,
+    "bias_den": 4096,
+    "bias": 0.0,
+    "arank": null,
+    "maxder_num": 4096,
+    "maxder_bias": 1.0,
+    "maxder_arank": -0.0,
+    "zeros": 2048,
+    "grams": {
+      "1": {
+        "M": 13,
+        "rankE": 13,
+        "rankG": 12,
+        "Delta": 1,
+        "sep": 0
+      },
+      "2": {
+        "M": 79,
+        "rankE": 79,
+        "rankG": 79,
+        "Delta": 0,
+        "sep": 0
+      },
+      "3": {
+        "M": 299,
+        "rankE": 299,
+        "rankG": 298,
+        "Delta": 1,
+        "sep": 0
+      },
+      "4": {
+        "M": 794,
+        "rankE": 794,
+        "rankG": 794,
+        "Delta": 0,
+        "sep": 0
+      },
+      "5": {
+        "M": 1586,
+        "rankE": 1586,
+        "rankG": 1585,
+        "Delta": 1,
+        "sep": 0
+      },
+      "6": {
+        "M": 2510,
+        "rankE": 2047,
+        "rankG": 2047,
+        "Delta": 0,
+        "sep": 1
+      }
+    },
+    "separator": "sep_rand_quad_12.f3"
+  },
+  {
+    "family": "e123",
+    "degree": 3,
+    "N": 12,
+    "anf_degree": 3,
+    "origin": 3,
+    "origin_kmax": 8,
+    "bias_num": 2112,
+    "bias_den": 4096,
+    "bias": 0.515625,
+    "arank": 0.9556058806415466,
+    "maxder_num": 4096,
+    "maxder_bias": 1.0,
+    "maxder_arank": -0.0,
+    "zeros": 992,
+    "grams": {
+      "1": {
+        "M": 13,
+        "rankE": 13,
+        "rankG": 1,
+        "Delta": 12,
+        "sep": 0
+      },
+      "2": {
+        "M": 79,
+        "rankE": 79,
+        "rankG": 55,
+        "Delta": 24,
+        "sep": 0
+      },
+      "3": {
+        "M": 299,
+        "rankE": 287,
+        "rankG": 131,
+        "Delta": 156,
+        "sep": 1
+      },
+      "4": {
+        "M": 794,
+        "rankE": 716,
+        "rankG": 572,
+        "Delta": 144,
+        "sep": 1
+      },
+      "5": {
+        "M": 1586,
+        "rankE": 991,
+        "rankG": 991,
+        "Delta": 0,
+        "sep": 1
+      },
+      "6": {
+        "M": 2510,
+        "rankE": 991,
+        "rankG": 991,
+        "Delta": 0,
+        "sep": 1
+      }
+    },
+    "separator": "sep_e123_12.f3"
+  },
+  {
+    "family": "block_bbr",
+    "degree": 3,
+    "N": 12,
+    "anf_degree": 3,
+    "origin": 8,
+    "origin_kmax": 8,
+    "bias_num": 1296,
+    "bias_den": 4096,
+    "bias": 0.31640625,
+    "arank": 1.6601499971153753,
+    "maxder_num": 2048,
+    "maxder_bias": 0.5,
+    "maxder_arank": 1.0,
+    "zeros": 2696,
+    "grams": {
+      "1": {
+        "M": 13,
+        "rankE": 13,
+        "rankG": 13,
+        "Delta": 0,
+        "sep": 0
+      },
+      "2": {
+        "M": 79,
+        "rankE": 79,
+        "rankG": 79,
+        "Delta": 0,
+        "sep": 0
+      },
+      "3": {
+        "M": 299,
+        "rankE": 299,
+        "rankG": 298,
+        "Delta": 1,
+        "sep": 0
+      },
+      "4": {
+        "M": 794,
+        "rankE": 794,
+        "rankG": 793,
+        "Delta": 1,
+        "sep": 0
+      },
+      "5": {
+        "M": 1586,
+        "rankE": 1532,
+        "rankG": 1531,
+        "Delta": 1,
+        "sep": 0
+      },
+      "6": {
+        "M": 2510,
+        "rankE": 2237,
+        "rankG": 2236,
+        "Delta": 1,
+        "sep": 0
+      }
+    }
+  },
+  {
+    "family": "trace_cubic",
+    "degree": 3,
+    "N": 12,
+    "anf_degree": 3,
+    "origin": 6,
+    "origin_kmax": 8,
+    "bias_num": 48,
+    "bias_den": 4096,
+    "bias": 0.01171875,
+    "arank": 6.415037499278844,
+    "maxder_num": 256,
+    "maxder_bias": 0.0625,
+    "maxder_arank": 4.0,
+    "zeros": 2024,
+    "grams": {
+      "1": {
+        "M": 13,
+        "rankE": 13,
+        "rankG": 12,
+        "Delta": 1,
+        "sep": 0
+      },
+      "2": {
+        "M": 79,
+        "rankE": 79,
+        "rankG": 78,
+        "Delta": 1,
+        "sep": 0
+      },
+      "3": {
+        "M": 299,
+        "rankE": 299,
+        "rankG": 299,
+        "Delta": 0,
+        "sep": 0
+      },
+      "4": {
+        "M": 794,
+        "rankE": 794,
+        "rankG": 793,
+        "Delta": 1,
+        "sep": 0
+      },
+      "5": {
+        "M": 1586,
+        "rankE": 1586,
+        "rankG": 1586,
+        "Delta": 0,
+        "sep": 0
+      },
+      "6": {
+        "M": 2510,
+        "rankE": 2023,
+        "rankG": 2023,
+        "Delta": 0,
+        "sep": 1
+      }
+    },
+    "separator": "sep_trace_cubic_12.f3"
+  },
+  {
+    "family": "bent_plus_cubic",
+    "degree": 3,
+    "N": 12,
+    "anf_degree": 3,
+    "origin": 6,
+    "origin_kmax": 8,
+    "bias_num": 64,
+    "bias_den": 4096,
+    "bias": 0.015625,
+    "arank": 6.0,
+    "maxder_num": 0,
+    "maxder_bias": 0.0,
+    "maxder_arank": null,
+    "zeros": 2080,
+    "grams": {
+      "1": {
+        "M": 13,
+        "rankE": 13,
+        "rankG": 6,
+        "Delta": 7,
+        "sep": 0
+      },
+      "2": {
+        "M": 79,
+        "rankE": 79,
+        "rankG": 58,
+        "Delta": 21,
+        "sep": 0
+      },
+      "3": {
+        "M": 299,
+        "rankE": 299,
+        "rankG": 224,
+        "Delta": 75,
+        "sep": 0
+      },
+      "4": {
+        "M": 794,
+        "rankE": 794,
+        "rankG": 679,
+        "Delta": 115,
+        "sep": 0
+      },
+      "5": {
+        "M": 1586,
+        "rankE": 1586,
+        "rankG": 1510,
+        "Delta": 76,
+        "sep": 0
+      },
+      "6": {
+        "M": 2510,
+        "rankE": 2079,
+        "rankG": 2079,
+        "Delta": 0,
+        "sep": 1
+      }
+    },
+    "separator": "sep_bent_plus_cubic_12.f3"
+  },
+  {
+    "family": "lowcube",
+    "degree": 3,
+    "N": 12,
+    "anf_degree": 3,
+    "origin": 6,
+    "origin_kmax": 8,
+    "bias_num": 32,
+    "bias_den": 4096,
+    "bias": 0.0078125,
+    "arank": 7.0,
+    "maxder_num": 256,
+    "maxder_bias": 0.0625,
+    "maxder_arank": 4.0,
+    "zeros": 2064,
+    "grams": {
+      "1": {
+        "M": 13,
+        "rankE": 13,
+        "rankG": 13,
+        "Delta": 0,
+        "sep": 0
+      },
+      "2": {
+        "M": 79,
+        "rankE": 79,
+        "rankG": 79,
+        "Delta": 0,
+        "sep": 0
+      },
+      "3": {
+        "M": 299,
+        "rankE": 299,
+        "rankG": 298,
+        "Delta": 1,
+        "sep": 0
+      },
+      "4": {
+        "M": 794,
+        "rankE": 794,
+        "rankG": 794,
+        "Delta": 0,
+        "sep": 0
+      },
+      "5": {
+        "M": 1586,
+        "rankE": 1586,
+        "rankG": 1586,
+        "Delta": 0,
+        "sep": 0
+      },
+      "6": {
+        "M": 2510,
+        "rankE": 2063,
+        "rankG": 2063,
+        "Delta": 0,
+        "sep": 1
+      }
+    },
+    "separator": "sep_lowcube_12.f3"
+  },
+  {
+    "family": "gl_cubic",
+    "degree": 3,
+    "N": 12,
+    "anf_degree": 3,
+    "origin": 6,
+    "origin_kmax": 8,
+    "bias_num": 32,
+    "bias_den": 4096,
+    "bias": 0.0078125,
+    "arank": 7.0,
+    "maxder_num": 256,
+    "maxder_bias": 0.0625,
+    "maxder_arank": 4.0,
+    "zeros": 2032,
+    "grams": {
+      "1": {
+        "M": 13,
+        "rankE": 13,
+        "rankG": 13,
+        "Delta": 0,
+        "sep": 0
+      },
+      "2": {
+        "M": 79,
+        "rankE": 79,
+        "rankG": 79,
+        "Delta": 0,
+        "sep": 0
+      },
+      "3": {
+        "M": 299,
+        "rankE": 299,
+        "rankG": 299,
+        "Delta": 0,
+        "sep": 0
+      },
+      "4": {
+        "M": 794,
+        "rankE": 794,
+        "rankG": 794,
+        "Delta": 0,
+        "sep": 0
+      },
+      "5": {
+        "M": 1586,
+        "rankE": 1586,
+        "rankG": 1585,
+        "Delta": 1,
+        "sep": 0
+      },
+      "6": {
+        "M": 2510,
+        "rankE": 2031,
+        "rankG": 2031,
+        "Delta": 0,
+        "sep": 1
+      }
+    },
+    "separator": "sep_gl_cubic_12.f3"
+  },
+  {
+    "family": "rand_cubic",
+    "degree": 3,
+    "N": 12,
+    "anf_degree": 3,
+    "origin": 6,
+    "origin_kmax": 8,
+    "bias_num": 32,
+    "bias_den": 4096,
+    "bias": 0.0078125,
+    "arank": 7.0,
+    "maxder_num": 256,
+    "maxder_bias": 0.0625,
+    "maxder_arank": 4.0,
+    "zeros": 2064,
+    "grams": {
+      "1": {
+        "M": 13,
+        "rankE": 13,
+        "rankG": 13,
+        "Delta": 0,
+        "sep": 0
+      },
+      "2": {
+        "M": 79,
+        "rankE": 79,
+        "rankG": 78,
+        "Delta": 1,
+        "sep": 0
+      },
+      "3": {
+        "M": 299,
+        "rankE": 299,
+        "rankG": 299,
+        "Delta": 0,
+        "sep": 0
+      },
+      "4": {
+        "M": 794,
+        "rankE": 794,
+        "rankG": 794,
+        "Delta": 0,
+        "sep": 0
+      },
+      "5": {
+        "M": 1586,
+        "rankE": 1586,
+        "rankG": 1586,
+        "Delta": 0,
+        "sep": 0
+      },
+      "6": {
+        "M": 2510,
+        "rankE": 2063,
+        "rankG": 2063,
+        "Delta": 0,
+        "sep": 1
+      }
+    },
+    "separator": "sep_rand_cubic_12.f3"
+  },
+  {
+    "family": "e1234",
+    "degree": 4,
+    "N": 12,
+    "anf_degree": 4,
+    "origin": 4,
+    "origin_kmax": 8,
+    "bias_num": 1912,
+    "bias_den": 4096,
+    "bias": 0.466796875,
+    "arank": 1.0991331920192515,
+    "maxder_num": 2112,
+    "maxder_bias": 0.515625,
+    "maxder_arank": 0.9556058806415466,
+    "zeros": 3004,
+    "grams": {
+      "1": {
+        "M": 13,
+        "rankE": 13,
+        "rankG": 0,
+        "Delta": 13,
+        "sep": 0
+      },
+      "2": {
+        "M": 79,
+        "rankE": 79,
+        "rankG": 0,
+        "Delta": 79,
+        "sep": 0
+      },
+      "3": {
+        "M": 299,
+        "rankE": 299,
+        "rankG": 273,
+        "Delta": 26,
+        "sep": 0
+      },
+      "4": {
+        "M": 794,
+        "rankE": 793,
+        "rankG": 297,
+        "Delta": 496,
+        "sep": 1
+      },
+      "5": {
+        "M": 1586,
+        "rankE": 1573,
+        "rankG": 1560,
+        "Delta": 13,
+        "sep": 1
+      },
+      "6": {
+        "M": 2510,
+        "rankE": 2431,
+        "rankG": 2287,
+        "Delta": 144,
+        "sep": 1
+      }
+    },
+    "separator": "sep_e1234_12.f3"
+  },
+  {
+    "family": "trace_quartic",
+    "degree": 4,
+    "N": 12,
+    "anf_degree": 4,
+    "origin": 6,
+    "origin_kmax": 8,
+    "bias_num": 224,
+    "bias_den": 4096,
+    "bias": 0.0546875,
+    "arank": 4.192645077942396,
+    "maxder_num": 448,
+    "maxder_bias": 0.109375,
+    "maxder_arank": 3.192645077942396,
+    "zeros": 1936,
+    "grams": {
+      "1": {
+        "M": 13,
+        "rankE": 13,
+        "rankG": 12,
+        "Delta": 1,
+        "sep": 0
+      },
+      "2": {
+        "M": 79,
+        "rankE": 79,
+        "rankG": 79,
+        "Delta": 0,
+        "sep": 0
+      },
+      "3": {
+        "M": 299,
+        "rankE": 299,
+        "rankG": 299,
+        "Delta": 0,
+        "sep": 0
+      },
+      "4": {
+        "M": 794,
+        "rankE": 794,
+        "rankG": 794,
+        "Delta": 0,
+        "sep": 0
+      },
+      "5": {
+        "M": 1586,
+        "rankE": 1586,
+        "rankG": 1586,
+        "Delta": 0,
+        "sep": 0
+      },
+      "6": {
+        "M": 2510,
+        "rankE": 1935,
+        "rankG": 1935,
+        "Delta": 0,
+        "sep": 1
+      }
+    },
+    "separator": "sep_trace_quartic_12.f3"
+  },
+  {
+    "family": "rand_quartic",
+    "degree": 4,
+    "N": 12,
+    "anf_degree": 4,
+    "origin": 6,
+    "origin_kmax": 8,
+    "bias_num": 40,
+    "bias_den": 4096,
+    "bias": 0.009765625,
+    "arank": 6.678071905112637,
+    "maxder_num": 352,
+    "maxder_bias": 0.0859375,
+    "maxder_arank": 3.5405683813627027,
+    "zeros": 2068,
+    "grams": {
+      "1": {
+        "M": 13,
+        "rankE": 13,
+        "rankG": 13,
+        "Delta": 0,
+        "sep": 0
+      },
+      "2": {
+        "M": 79,
+        "rankE": 79,
+        "rankG": 78,
+        "Delta": 1,
+        "sep": 0
+      },
+      "3": {
+        "M": 299,
+        "rankE": 299,
+        "rankG": 298,
+        "Delta": 1,
+        "sep": 0
+      },
+      "4": {
+        "M": 794,
+        "rankE": 794,
+        "rankG": 794,
+        "Delta": 0,
+        "sep": 0
+      },
+      "5": {
+        "M": 1586,
+        "rankE": 1586,
+        "rankG": 1584,
+        "Delta": 2,
+        "sep": 0
+      },
+      "6": {
+        "M": 2510,
+        "rankE": 2067,
+        "rankG": 2067,
+        "Delta": 0,
+        "sep": 1
+      }
+    },
+    "separator": "sep_rand_quartic_12.f3"
+  },
+  {
+    "family": "lowrank_r1",
+    "degree": 3,
+    "N": 12,
+    "anf_degree": 3,
+    "origin": 9,
+    "origin_kmax": 8,
+    "bias_num": 2304,
+    "bias_den": 4096,
+    "bias": 0.5625,
+    "arank": 0.8300749985576876,
+    "maxder_num": 4096,
+    "maxder_bias": 1.0,
+    "maxder_arank": -0.0,
+    "zeros": 3200,
+    "grams": {
+      "1": {
+        "M": 13,
+        "rankE": 13,
+        "rankG": 13,
+        "Delta": 0,
+        "sep": 0
+      },
+      "2": {
+        "M": 79,
+        "rankE": 79,
+        "rankG": 79,
+        "Delta": 0,
+        "sep": 0
+      },
+      "3": {
+        "M": 299,
+        "rankE": 299,
+        "rankG": 299,
+        "Delta": 0,
+        "sep": 0
+      },
+      "4": {
+        "M": 794,
+        "rankE": 788,
+        "rankG": 784,
+        "Delta": 4,
+        "sep": 0
+      },
+      "5": {
+        "M": 1586,
+        "rankE": 1535,
+        "rankG": 1526,
+        "Delta": 9,
+        "sep": 0
+      },
+      "6": {
+        "M": 2510,
+        "rankE": 2318,
+        "rankG": 2309,
+        "Delta": 9,
+        "sep": 0
+      }
+    }
+  },
+  {
+    "family": "lowrank_r2",
+    "degree": 3,
+    "N": 12,
+    "anf_degree": 3,
+    "origin": 9,
+    "origin_kmax": 8,
+    "bias_num": 1280,
+    "bias_den": 4096,
+    "bias": 0.3125,
+    "arank": 1.6780719051126376,
+    "maxder_num": 4096,
+    "maxder_bias": 1.0,
+    "maxder_arank": -0.0,
+    "zeros": 2688,
+    "grams": {
+      "1": {
+        "M": 13,
+        "rankE": 13,
+        "rankG": 8,
+        "Delta": 5,
+        "sep": 0
+      },
+      "2": {
+        "M": 79,
+        "rankE": 79,
+        "rankG": 65,
+        "Delta": 14,
+        "sep": 0
+      },
+      "3": {
+        "M": 299,
+        "rankE": 299,
+        "rankG": 279,
+        "Delta": 20,
+        "sep": 0
+      },
+      "4": {
+        "M": 794,
+        "rankE": 787,
+        "rankG": 768,
+        "Delta": 19,
+        "sep": 0
+      },
+      "5": {
+        "M": 1586,
+        "rankE": 1506,
+        "rankG": 1491,
+        "Delta": 15,
+        "sep": 0
+      },
+      "6": {
+        "M": 2510,
+        "rankE": 2181,
+        "rankG": 2171,
+        "Delta": 10,
+        "sep": 0
+      }
+    }
+  },
+  {
+    "family": "lowrank_r3",
+    "degree": 3,
+    "N": 12,
+    "anf_degree": 3,
+    "origin": 9,
+    "origin_kmax": 8,
+    "bias_num": 640,
+    "bias_den": 4096,
+    "bias": 0.15625,
+    "arank": 2.678071905112638,
+    "maxder_num": 4096,
+    "maxder_bias": 1.0,
+    "maxder_arank": -0.0,
+    "zeros": 2368,
+    "grams": {
+      "1": {
+        "M": 13,
+        "rankE": 13,
+        "rankG": 13,
+        "Delta": 0,
+        "sep": 0
+      },
+      "2": {
+        "M": 79,
+        "rankE": 79,
+        "rankG": 79,
+        "Delta": 0,
+        "sep": 0
+      },
+      "3": {
+        "M": 299,
+        "rankE": 299,
+        "rankG": 296,
+        "Delta": 3,
+        "sep": 0
+      },
+      "4": {
+        "M": 794,
+        "rankE": 794,
+        "rankG": 789,
+        "Delta": 5,
+        "sep": 0
+      },
+      "5": {
+        "M": 1586,
+        "rankE": 1499,
+        "rankG": 1496,
+        "Delta": 3,
+        "sep": 0
+      },
+      "6": {
+        "M": 2510,
+        "rankE": 2079,
+        "rankG": 2079,
+        "Delta": 0,
+        "sep": 0
+      }
+    }
+  },
+  {
+    "family": "lowrank_r4",
+    "degree": 3,
+    "N": 12,
+    "anf_degree": 3,
+    "origin": 8,
+    "origin_kmax": 8,
+    "bias_num": 768,
+    "bias_den": 4096,
+    "bias": 0.1875,
+    "arank": 2.415037499278844,
+    "maxder_num": 4096,
+    "maxder_bias": 1.0,
+    "maxder_arank": -0.0,
+    "zeros": 2432,
+    "grams": {
+      "1": {
+        "M": 13,
+        "rankE": 13,
+        "rankG": 12,
+        "Delta": 1,
+        "sep": 0
+      },
+      "2": {
+        "M": 79,
+        "rankE": 79,
+        "rankG": 79,
+        "Delta": 0,
+        "sep": 0
+      },
+      "3": {
+        "M": 299,
+        "rankE": 299,
+        "rankG": 299,
+        "Delta": 0,
+        "sep": 0
+      },
+      "4": {
+        "M": 794,
+        "rankE": 794,
+        "rankG": 793,
+        "Delta": 1,
+        "sep": 0
+      },
+      "5": {
+        "M": 1586,
+        "rankE": 1545,
+        "rankG": 1543,
+        "Delta": 2,
+        "sep": 0
+      },
+      "6": {
+        "M": 2510,
+        "rankE": 2188,
+        "rankG": 2186,
+        "Delta": 2,
+        "sep": 0
+      }
+    }
+  },
+  {
+    "family": "lowrank_r5",
+    "degree": 3,
+    "N": 12,
+    "anf_degree": 3,
+    "origin": 8,
+    "origin_kmax": 8,
+    "bias_num": 608,
+    "bias_den": 4096,
+    "bias": 0.1484375,
+    "arank": 2.7520724865564143,
+    "maxder_num": 4096,
+    "maxder_bias": 1.0,
+    "maxder_arank": -0.0,
+    "zeros": 2352,
+    "grams": {
+      "1": {
+        "M": 13,
+        "rankE": 13,
+        "rankG": 13,
+        "Delta": 0,
+        "sep": 0
+      },
+      "2": {
+        "M": 79,
+        "rankE": 79,
+        "rankG": 79,
+        "Delta": 0,
+        "sep": 0
+      },
+      "3": {
+        "M": 299,
+        "rankE": 299,
+        "rankG": 299,
+        "Delta": 0,
+        "sep": 0
+      },
+      "4": {
+        "M": 794,
+        "rankE": 794,
+        "rankG": 794,
+        "Delta": 0,
+        "sep": 0
+      },
+      "5": {
+        "M": 1586,
+        "rankE": 1582,
+        "rankG": 1582,
+        "Delta": 0,
+        "sep": 0
+      },
+      "6": {
+        "M": 2510,
+        "rankE": 2192,
+        "rankG": 2191,
+        "Delta": 1,
+        "sep": 0
+      }
+    }
+  },
+  {
+    "family": "e2",
+    "degree": 2,
+    "N": 14,
+    "anf_degree": 2,
+    "origin": 8,
+    "origin_kmax": 8,
+    "bias_num": 128,
+    "bias_den": 16384,
+    "bias": 0.0078125,
+    "arank": 7.0,
+    "maxder_num": 0,
+    "maxder_bias": 0.0,
+    "maxder_arank": null,
+    "zeros": 8128,
+    "grams": {
+      "1": {
+        "M": 15,
+        "rankE": 15,
+        "rankG": 2,
+        "Delta": 13,
+        "sep": 0
+      },
+      "2": {
+        "M": 106,
+        "rankE": 106,
+        "rankG": 92,
+        "Delta": 14,
+        "sep": 0
+      },
+      "3": {
+        "M": 470,
+        "rankE": 470,
+        "rankG": 120,
+        "Delta": 350,
+        "sep": 0
+      },
+      "4": {
+        "M": 1471,
+        "rankE": 1471,
+        "rankG": 1381,
+        "Delta": 90,
+        "sep": 0
+      },
+      "5": {
+        "M": 3473,
+        "rankE": 3473,
+        "rankG": 1381,
+        "Delta": 2092,
+        "sep": 0
+      },
+      "6": {
+        "M": 6476,
+        "rankE": 6475,
+        "rankG": 6385,
+        "Delta": 90,
+        "sep": 0
+      }
+    }
+  },
+  {
+    "family": "dickson",
+    "degree": 2,
+    "N": 14,
+    "anf_degree": 2,
+    "origin": 7,
+    "origin_kmax": 8,
+    "bias_num": 128,
+    "bias_den": 16384,
+    "bias": 0.0078125,
+    "arank": 7.0,
+    "maxder_num": 0,
+    "maxder_bias": 0.0,
+    "maxder_arank": null,
+    "zeros": 8256,
+    "grams": {
+      "1": {
+        "M": 15,
+        "rankE": 15,
+        "rankG": 8,
+        "Delta": 7,
+        "sep": 0
+      },
+      "2": {
+        "M": 106,
+        "rankE": 106,
+        "rankG": 64,
+        "Delta": 42,
+        "sep": 0
+      },
+      "3": {
+        "M": 470,
+        "rankE": 470,
+        "rankG": 330,
+        "Delta": 140,
+        "sep": 0
+      },
+      "4": {
+        "M": 1471,
+        "rankE": 1471,
+        "rankG": 960,
+        "Delta": 511,
+        "sep": 0
+      },
+      "5": {
+        "M": 3473,
+        "rankE": 3473,
+        "rankG": 2493,
+        "Delta": 980,
+        "sep": 0
+      },
+      "6": {
+        "M": 6476,
+        "rankE": 6476,
+        "rankG": 5447,
+        "Delta": 1029,
+        "sep": 0
+      }
+    }
+  },
+  {
+    "family": "elliptic",
+    "degree": 2,
+    "N": 14,
+    "anf_degree": 2,
+    "origin": 7,
+    "origin_kmax": 8,
+    "bias_num": 128,
+    "bias_den": 16384,
+    "bias": 0.0078125,
+    "arank": 7.0,
+    "maxder_num": 0,
+    "maxder_bias": 0.0,
+    "maxder_arank": null,
+    "zeros": 8128,
+    "grams": {
+      "1": {
+        "M": 15,
+        "rankE": 15,
+        "rankG": 6,
+        "Delta": 9,
+        "sep": 0
+      },
+      "2": {
+        "M": 106,
+        "rankE": 106,
+        "rankG": 68,
+        "Delta": 38,
+        "sep": 0
+      },
+      "3": {
+        "M": 470,
+        "rankE": 470,
+        "rankG": 321,
+        "Delta": 149,
+        "sep": 0
+      },
+      "4": {
+        "M": 1471,
+        "rankE": 1471,
+        "rankG": 996,
+        "Delta": 475,
+        "sep": 0
+      },
+      "5": {
+        "M": 3473,
+        "rankE": 3473,
+        "rankG": 2494,
+        "Delta": 979,
+        "sep": 0
+      },
+      "6": {
+        "M": 6476,
+        "rankE": 6476,
+        "rankG": 5518,
+        "Delta": 958,
+        "sep": 0
+      }
+    }
+  },
+  {
+    "family": "bent_quad",
+    "degree": 2,
+    "N": 14,
+    "anf_degree": 2,
+    "origin": 7,
+    "origin_kmax": 8,
+    "bias_num": 128,
+    "bias_den": 16384,
+    "bias": 0.0078125,
+    "arank": 7.0,
+    "maxder_num": 0,
+    "maxder_bias": 0.0,
+    "maxder_arank": null,
+    "zeros": 8256,
+    "grams": {
+      "1": {
+        "M": 15,
+        "rankE": 15,
+        "rankG": 8,
+        "Delta": 7,
+        "sep": 0
+      },
+      "2": {
+        "M": 106,
+        "rankE": 106,
+        "rankG": 64,
+        "Delta": 42,
+        "sep": 0
+      },
+      "3": {
+        "M": 470,
+        "rankE": 470,
+        "rankG": 330,
+        "Delta": 140,
+        "sep": 0
+      },
+      "4": {
+        "M": 1471,
+        "rankE": 1471,
+        "rankG": 960,
+        "Delta": 511,
+        "sep": 0
+      },
+      "5": {
+        "M": 3473,
+        "rankE": 3473,
+        "rankG": 2493,
+        "Delta": 980,
+        "sep": 0
+      },
+      "6": {
+        "M": 6476,
+        "rankE": 6476,
+        "rankG": 5447,
+        "Delta": 1029,
+        "sep": 0
+      }
+    }
+  },
+  {
+    "family": "rand_quad",
+    "degree": 2,
+    "N": 14,
+    "anf_degree": 2,
+    "origin": 7,
+    "origin_kmax": 8,
+    "bias_num": 0,
+    "bias_den": 16384,
+    "bias": 0.0,
+    "arank": null,
+    "maxder_num": 16384,
+    "maxder_bias": 1.0,
+    "maxder_arank": -0.0,
+    "zeros": 8192,
+    "grams": {
+      "1": {
+        "M": 15,
+        "rankE": 15,
+        "rankG": 14,
+        "Delta": 1,
+        "sep": 0
+      },
+      "2": {
+        "M": 106,
+        "rankE": 106,
+        "rankG": 106,
+        "Delta": 0,
+        "sep": 0
+      },
+      "3": {
+        "M": 470,
+        "rankE": 470,
+        "rankG": 470,
+        "Delta": 0,
+        "sep": 0
+      },
+      "4": {
+        "M": 1471,
+        "rankE": 1471,
+        "rankG": 1469,
+        "Delta": 2,
+        "sep": 0
+      },
+      "5": {
+        "M": 3473,
+        "rankE": 3473,
+        "rankG": 3472,
+        "Delta": 1,
+        "sep": 0
+      },
+      "6": {
+        "M": 6476,
+        "rankE": 6476,
+        "rankG": 6476,
+        "Delta": 0,
+        "sep": 0
+      }
+    }
+  },
+  {
+    "family": "e123",
+    "degree": 3,
+    "N": 14,
+    "anf_degree": 3,
+    "origin": 3,
+    "origin_kmax": 8,
+    "bias_num": 8192,
+    "bias_den": 16384,
+    "bias": 0.5,
+    "arank": 1.0,
+    "maxder_num": 8192,
+    "maxder_bias": 0.5,
+    "maxder_arank": 1.0,
+    "zeros": 4096,
+    "grams": {
+      "1": {
+        "M": 15,
+        "rankE": 15,
+        "rankG": 15,
+        "Delta": 0,
+        "sep": 0
+      },
+      "2": {
+        "M": 106,
+        "rankE": 106,
+        "rankG": 105,
+        "Delta": 1,
+        "sep": 0
+      },
+      "3": {
+        "M": 470,
+        "rankE": 469,
+        "rankG": 378,
+        "Delta": 91,
+        "sep": 1
+      },
+      "4": {
+        "M": 1471,
+        "rankE": 1456,
+        "rankG": 1365,
+        "Delta": 91,
+        "sep": 1
+      },
+      "5": {
+        "M": 3473,
+        "rankE": 3094,
+        "rankG": 3093,
+        "Delta": 1,
+        "sep": 1
+      },
+      "6": {
+        "M": 6476,
+        "rankE": 4095,
+        "rankG": 4095,
+        "Delta": 0,
+        "sep": 1
+      }
+    },
+    "separator": "sep_e123_14.f3"
+  },
+  {
+    "family": "block_bbr",
+    "degree": 3,
+    "N": 14,
+    "anf_degree": 3,
+    "origin": 9,
+    "origin_kmax": 8,
+    "bias_num": 0,
+    "bias_den": 16384,
+    "bias": 0.0,
+    "arank": null,
+    "maxder_num": 16384,
+    "maxder_bias": 1.0,
+    "maxder_arank": -0.0,
+    "zeros": 8192,
+    "grams": {
+      "1": {
+        "M": 15,
+        "rankE": 15,
+        "rankG": 15,
+        "Delta": 0,
+        "sep": 0
+      },
+      "2": {
+        "M": 106,
+        "rankE": 106,
+        "rankG": 106,
+        "Delta": 0,
+        "sep": 0
+      },
+      "3": {
+        "M": 470,
+        "rankE": 470,
+        "rankG": 469,
+        "Delta": 1,
+        "sep": 0
+      },
+      "4": {
+        "M": 1471,
+        "rankE": 1471,
+        "rankG": 1471,
+        "Delta": 0,
+        "sep": 0
+      },
+      "5": {
+        "M": 3473,
+        "rankE": 3392,
+        "rankG": 3391,
+        "Delta": 1,
+        "sep": 0
+      },
+      "6": {
+        "M": 6476,
+        "rankE": 5774,
+        "rankG": 5773,
+        "Delta": 1,
+        "sep": 0
+      }
+    }
+  },
+  {
+    "family": "trace_cubic",
+    "degree": 3,
+    "N": 14,
+    "anf_degree": 3,
+    "origin": 7,
+    "origin_kmax": 8,
+    "bias_num": 0,
+    "bias_den": 16384,
+    "bias": 0.0,
+    "arank": null,
+    "maxder_num": 512,
+    "maxder_bias": 0.03125,
+    "maxder_arank": 5.0,
+    "zeros": 8192,
+    "grams": {
+      "1": {
+        "M": 15,
+        "rankE": 15,
+        "rankG": 15,
+        "Delta": 0,
+        "sep": 0
+      },
+      "2": {
+        "M": 106,
+        "rankE": 106,
+        "rankG": 106,
+        "Delta": 0,
+        "sep": 0
+      },
+      "3": {
+        "M": 470,
+        "rankE": 470,
+        "rankG": 470,
+        "Delta": 0,
+        "sep": 0
+      },
+      "4": {
+        "M": 1471,
+        "rankE": 1471,
+        "rankG": 1469,
+        "Delta": 2,
+        "sep": 0
+      },
+      "5": {
+        "M": 3473,
+        "rankE": 3473,
+        "rankG": 3472,
+        "Delta": 1,
+        "sep": 0
+      },
+      "6": {
+        "M": 6476,
+        "rankE": 6476,
+        "rankG": 6476,
+        "Delta": 0,
+        "sep": 0
+      }
+    }
+  },
+  {
+    "family": "bent_plus_cubic",
+    "degree": 3,
+    "N": 14,
+    "anf_degree": 3,
+    "origin": 7,
+    "origin_kmax": 8,
+    "bias_num": 128,
+    "bias_den": 16384,
+    "bias": 0.0078125,
+    "arank": 7.0,
+    "maxder_num": 0,
+    "maxder_bias": 0.0,
+    "maxder_arank": null,
+    "zeros": 8256,
+    "grams": {
+      "1": {
+        "M": 15,
+        "rankE": 15,
+        "rankG": 8,
+        "Delta": 7,
+        "sep": 0
+      },
+      "2": {
+        "M": 106,
+        "rankE": 106,
+        "rankG": 70,
+        "Delta": 36,
+        "sep": 0
+      },
+      "3": {
+        "M": 470,
+        "rankE": 470,
+        "rankG": 373,
+        "Delta": 97,
+        "sep": 0
+      },
+      "4": {
+        "M": 1471,
+        "rankE": 1471,
+        "rankG": 1158,
+        "Delta": 313,
+        "sep": 0
+      },
+      "5": {
+        "M": 3473,
+        "rankE": 3473,
+        "rankG": 2957,
+        "Delta": 516,
+        "sep": 0
+      },
+      "6": {
+        "M": 6476,
+        "rankE": 6476,
+        "rankG": 6155,
+        "Delta": 321,
+        "sep": 0
+      }
+    }
+  },
+  {
+    "family": "lowcube",
+    "degree": 3,
+    "N": 14,
+    "anf_degree": 3,
+    "origin": 7,
+    "origin_kmax": 8,
+    "bias_num": 288,
+    "bias_den": 16384,
+    "bias": 0.017578125,
+    "arank": 5.830074998557688,
+    "maxder_num": 512,
+    "maxder_bias": 0.03125,
+    "maxder_arank": 5.0,
+    "zeros": 8048,
+    "grams": {
+      "1": {
+        "M": 15,
+        "rankE": 15,
+        "rankG": 15,
+        "Delta": 0,
+        "sep": 0
+      },
+      "2": {
+        "M": 106,
+        "rankE": 106,
+        "rankG": 106,
+        "Delta": 0,
+        "sep": 0
+      },
+      "3": {
+        "M": 470,
+        "rankE": 470,
+        "rankG": 469,
+        "Delta": 1,
+        "sep": 0
+      },
+      "4": {
+        "M": 1471,
+        "rankE": 1471,
+        "rankG": 1471,
+        "Delta": 0,
+        "sep": 0
+      },
+      "5": {
+        "M": 3473,
+        "rankE": 3473,
+        "rankG": 3472,
+        "Delta": 1,
+        "sep": 0
+      },
+      "6": {
+        "M": 6476,
+        "rankE": 6476,
+        "rankG": 6476,
+        "Delta": 0,
+        "sep": 0
+      }
+    }
+  },
+  {
+    "family": "gl_cubic",
+    "degree": 3,
+    "N": 14,
+    "anf_degree": 3,
+    "origin": 7,
+    "origin_kmax": 8,
+    "bias_num": 192,
+    "bias_den": 16384,
+    "bias": 0.01171875,
+    "arank": 6.415037499278844,
+    "maxder_num": 512,
+    "maxder_bias": 0.03125,
+    "maxder_arank": 5.0,
+    "zeros": 8288,
+    "grams": {
+      "1": {
+        "M": 15,
+        "rankE": 15,
+        "rankG": 15,
+        "Delta": 0,
+        "sep": 0
+      },
+      "2": {
+        "M": 106,
+        "rankE": 106,
+        "rankG": 106,
+        "Delta": 0,
+        "sep": 0
+      },
+      "3": {
+        "M": 470,
+        "rankE": 470,
+        "rankG": 469,
+        "Delta": 1,
+        "sep": 0
+      },
+      "4": {
+        "M": 1471,
+        "rankE": 1471,
+        "rankG": 1471,
+        "Delta": 0,
+        "sep": 0
+      },
+      "5": {
+        "M": 3473,
+        "rankE": 3473,
+        "rankG": 3472,
+        "Delta": 1,
+        "sep": 0
+      },
+      "6": {
+        "M": 6476,
+        "rankE": 6476,
+        "rankG": 6476,
+        "Delta": 0,
+        "sep": 0
+      }
+    }
+  },
+  {
+    "family": "rand_cubic",
+    "degree": 3,
+    "N": 14,
+    "anf_degree": 3,
+    "origin": 7,
+    "origin_kmax": 8,
+    "bias_num": 0,
+    "bias_den": 16384,
+    "bias": 0.0,
+    "arank": null,
+    "maxder_num": 1024,
+    "maxder_bias": 0.0625,
+    "maxder_arank": 4.0,
+    "zeros": 8192,
+    "grams": {
+      "1": {
+        "M": 15,
+        "rankE": 15,
+        "rankG": 15,
+        "Delta": 0,
+        "sep": 0
+      },
+      "2": {
+        "M": 106,
+        "rankE": 106,
+        "rankG": 106,
+        "Delta": 0,
+        "sep": 0
+      },
+      "3": {
+        "M": 470,
+        "rankE": 470,
+        "rankG": 470,
+        "Delta": 0,
+        "sep": 0
+      },
+      "4": {
+        "M": 1471,
+        "rankE": 1471,
+        "rankG": 1470,
+        "Delta": 1,
+        "sep": 0
+      },
+      "5": {
+        "M": 3473,
+        "rankE": 3473,
+        "rankG": 3472,
+        "Delta": 1,
+        "sep": 0
+      },
+      "6": {
+        "M": 6476,
+        "rankE": 6476,
+        "rankG": 6475,
+        "Delta": 1,
+        "sep": 0
+      }
+    }
+  },
+  {
+    "family": "e1234",
+    "degree": 4,
+    "N": 14,
+    "anf_degree": 4,
+    "origin": 5,
+    "origin_kmax": 8,
+    "bias_num": 6528,
+    "bias_den": 16384,
+    "bias": 0.3984375,
+    "arank": 1.3275746580285044,
+    "maxder_num": 8320,
+    "maxder_bias": 0.5078125,
+    "maxder_arank": 0.9776321869715455,
+    "zeros": 11456,
+    "grams": {
+      "1": {
+        "M": 15,
+        "rankE": 15,
+        "rankG": 15,
+        "Delta": 0,
+        "sep": 0
+      },
+      "2": {
+        "M": 106,
+        "rankE": 106,
+        "rankG": 15,
+        "Delta": 91,
+        "sep": 0
+      },
+      "3": {
+        "M": 470,
+        "rankE": 470,
+        "rankG": 15,
+        "Delta": 455,
+        "sep": 0
+      },
+      "4": {
+        "M": 1471,
+        "rankE": 1471,
+        "rankG": 1275,
+        "Delta": 196,
+        "sep": 0
+      },
+      "5": {
+        "M": 3473,
+        "rankE": 3472,
+        "rankG": 1455,
+        "Delta": 2017,
+        "sep": 1
+      },
+      "6": {
+        "M": 6476,
+        "rankE": 6384,
+        "rankG": 6279,
+        "Delta": 105,
+        "sep": 1
+      }
+    },
+    "separator": "sep_e1234_14.f3"
+  },
+  {
+    "family": "trace_quartic",
+    "degree": 4,
+    "N": 14,
+    "anf_degree": 4,
+    "origin": 7,
+    "origin_kmax": 8,
+    "bias_num": 256,
+    "bias_den": 16384,
+    "bias": 0.015625,
+    "arank": 6.0,
+    "maxder_num": 768,
+    "maxder_bias": 0.046875,
+    "maxder_arank": 4.415037499278844,
+    "zeros": 8320,
+    "grams": {
+      "1": {
+        "M": 15,
+        "rankE": 15,
+        "rankG": 15,
+        "Delta": 0,
+        "sep": 0
+      },
+      "2": {
+        "M": 106,
+        "rankE": 106,
+        "rankG": 105,
+        "Delta": 1,
+        "sep": 0
+      },
+      "3": {
+        "M": 470,
+        "rankE": 470,
+        "rankG": 470,
+        "Delta": 0,
+        "sep": 0
+      },
+      "4": {
+        "M": 1471,
+        "rankE": 1471,
+        "rankG": 1471,
+        "Delta": 0,
+        "sep": 0
+      },
+      "5": {
+        "M": 3473,
+        "rankE": 3473,
+        "rankG": 3473,
+        "Delta": 0,
+        "sep": 0
+      },
+      "6": {
+        "M": 6476,
+        "rankE": 6476,
+        "rankG": 6476,
+        "Delta": 0,
+        "sep": 0
+      }
+    }
+  },
+  {
+    "family": "rand_quartic",
+    "degree": 4,
+    "N": 14,
+    "anf_degree": 4,
+    "origin": 7,
+    "origin_kmax": 8,
+    "bias_num": 96,
+    "bias_den": 16384,
+    "bias": 0.005859375,
+    "arank": 7.415037499278844,
+    "maxder_num": 704,
+    "maxder_bias": 0.04296875,
+    "maxder_arank": 4.540568381362703,
+    "zeros": 8144,
+    "grams": {
+      "1": {
+        "M": 15,
+        "rankE": 15,
+        "rankG": 15,
+        "Delta": 0,
+        "sep": 0
+      },
+      "2": {
+        "M": 106,
+        "rankE": 106,
+        "rankG": 106,
+        "Delta": 0,
+        "sep": 0
+      },
+      "3": {
+        "M": 470,
+        "rankE": 470,
+        "rankG": 470,
+        "Delta": 0,
+        "sep": 0
+      },
+      "4": {
+        "M": 1471,
+        "rankE": 1471,
+        "rankG": 1471,
+        "Delta": 0,
+        "sep": 0
+      },
+      "5": {
+        "M": 3473,
+        "rankE": 3473,
+        "rankG": 3473,
+        "Delta": 0,
+        "sep": 0
+      },
+      "6": {
+        "M": 6476,
+        "rankE": 6476,
+        "rankG": 6476,
+        "Delta": 0,
+        "sep": 0
+      }
+    }
+  },
+  {
+    "family": "lowrank_r1",
+    "degree": 3,
+    "N": 14,
+    "anf_degree": 3,
+    "origin": 9,
+    "origin_kmax": 8,
+    "bias_num": 8192,
+    "bias_den": 16384,
+    "bias": 0.5,
+    "arank": 1.0,
+    "maxder_num": 16384,
+    "maxder_bias": 1.0,
+    "maxder_arank": -0.0,
+    "zeros": 12288,
+    "grams": {
+      "1": {
+        "M": 15,
+        "rankE": 15,
+        "rankG": 9,
+        "Delta": 6,
+        "sep": 0
+      },
+      "2": {
+        "M": 106,
+        "rankE": 106,
+        "rankG": 84,
+        "Delta": 22,
+        "sep": 0
+      },
+      "3": {
+        "M": 470,
+        "rankE": 470,
+        "rankG": 421,
+        "Delta": 49,
+        "sep": 0
+      },
+      "4": {
+        "M": 1471,
+        "rankE": 1461,
+        "rankG": 1378,
+        "Delta": 83,
+        "sep": 0
+      },
+      "5": {
+        "M": 3473,
+        "rankE": 3378,
+        "rankG": 3267,
+        "Delta": 111,
+        "sep": 0
+      },
+      "6": {
+        "M": 6476,
+        "rankE": 6060,
+        "rankG": 5949,
+        "Delta": 111,
+        "sep": 0
+      }
+    }
+  },
+  {
+    "family": "lowrank_r2",
+    "degree": 3,
+    "N": 14,
+    "anf_degree": 3,
+    "origin": 9,
+    "origin_kmax": 8,
+    "bias_num": 5120,
+    "bias_den": 16384,
+    "bias": 0.3125,
+    "arank": 1.6780719051126376,
+    "maxder_num": 16384,
+    "maxder_bias": 1.0,
+    "maxder_arank": -0.0,
+    "zeros": 10752,
+    "grams": {
+      "1": {
+        "M": 15,
+        "rankE": 15,
+        "rankG": 10,
+        "Delta": 5,
+        "sep": 0
+      },
+      "2": {
+        "M": 106,
+        "rankE": 106,
+        "rankG": 91,
+        "Delta": 15,
+        "sep": 0
+      },
+      "3": {
+        "M": 470,
+        "rankE": 470,
+        "rankG": 445,
+        "Delta": 25,
+        "sep": 0
+      },
+      "4": {
+        "M": 1471,
+        "rankE": 1462,
+        "rankG": 1433,
+        "Delta": 29,
+        "sep": 0
+      },
+      "5": {
+        "M": 3473,
+        "rankE": 3367,
+        "rankG": 3342,
+        "Delta": 25,
+        "sep": 0
+      },
+      "6": {
+        "M": 6476,
+        "rankE": 5950,
+        "rankG": 5935,
+        "Delta": 15,
+        "sep": 0
+      }
+    }
+  },
+  {
+    "family": "lowrank_r3",
+    "degree": 3,
+    "N": 14,
+    "anf_degree": 3,
+    "origin": 9,
+    "origin_kmax": 8,
+    "bias_num": 3840,
+    "bias_den": 16384,
+    "bias": 0.234375,
+    "arank": 2.0931094043914813,
+    "maxder_num": 16384,
+    "maxder_bias": 1.0,
+    "maxder_arank": -0.0,
+    "zeros": 10112,
+    "grams": {
+      "1": {
+        "M": 15,
+        "rankE": 15,
+        "rankG": 15,
+        "Delta": 0,
+        "sep": 0
+      },
+      "2": {
+        "M": 106,
+        "rankE": 106,
+        "rankG": 105,
+        "Delta": 1,
+        "sep": 0
+      },
+      "3": {
+        "M": 470,
+        "rankE": 470,
+        "rankG": 464,
+        "Delta": 6,
+        "sep": 0
+      },
+      "4": {
+        "M": 1471,
+        "rankE": 1471,
+        "rankG": 1451,
+        "Delta": 20,
+        "sep": 0
+      },
+      "5": {
+        "M": 3473,
+        "rankE": 3404,
+        "rankG": 3369,
+        "Delta": 35,
+        "sep": 0
+      },
+      "6": {
+        "M": 6476,
+        "rankE": 5981,
+        "rankG": 5942,
+        "Delta": 39,
+        "sep": 0
+      }
+    }
+  },
+  {
+    "family": "lowrank_r4",
+    "degree": 3,
+    "N": 14,
+    "anf_degree": 3,
+    "origin": 9,
+    "origin_kmax": 8,
+    "bias_num": 2560,
+    "bias_den": 16384,
+    "bias": 0.15625,
+    "arank": 2.678071905112638,
+    "maxder_num": 16384,
+    "maxder_bias": 1.0,
+    "maxder_arank": -0.0,
+    "zeros": 9472,
+    "grams": {
+      "1": {
+        "M": 15,
+        "rankE": 15,
+        "rankG": 15,
+        "Delta": 0,
+        "sep": 0
+      },
+      "2": {
+        "M": 106,
+        "rankE": 106,
+        "rankG": 106,
+        "Delta": 0,
+        "sep": 0
+      },
+      "3": {
+        "M": 470,
+        "rankE": 470,
+        "rankG": 466,
+        "Delta": 4,
+        "sep": 0
+      },
+      "4": {
+        "M": 1471,
+        "rankE": 1471,
+        "rankG": 1461,
+        "Delta": 10,
+        "sep": 0
+      },
+      "5": {
+        "M": 3473,
+        "rankE": 3417,
+        "rankG": 3403,
+        "Delta": 14,
+        "sep": 0
+      },
+      "6": {
+        "M": 6476,
+        "rankE": 5996,
+        "rankG": 5982,
+        "Delta": 14,
+        "sep": 0
+      }
+    }
+  },
+  {
+    "family": "lowrank_r5",
+    "degree": 3,
+    "N": 14,
+    "anf_degree": 3,
+    "origin": 9,
+    "origin_kmax": 8,
+    "bias_num": 1920,
+    "bias_den": 16384,
+    "bias": 0.1171875,
+    "arank": 3.0931094043914813,
+    "maxder_num": 16384,
+    "maxder_bias": 1.0,
+    "maxder_arank": -0.0,
+    "zeros": 9152,
+    "grams": {
+      "1": {
+        "M": 15,
+        "rankE": 15,
+        "rankG": 13,
+        "Delta": 2,
+        "sep": 0
+      },
+      "2": {
+        "M": 106,
+        "rankE": 106,
+        "rankG": 102,
+        "Delta": 4,
+        "sep": 0
+      },
+      "3": {
+        "M": 470,
+        "rankE": 470,
+        "rankG": 464,
+        "Delta": 6,
+        "sep": 0
+      },
+      "4": {
+        "M": 1471,
+        "rankE": 1471,
+        "rankG": 1467,
+        "Delta": 4,
+        "sep": 0
+      },
+      "5": {
+        "M": 3473,
+        "rankE": 3473,
+        "rankG": 3471,
+        "Delta": 2,
+        "sep": 0
+      },
+      "6": {
+        "M": 6476,
+        "rankE": 6134,
+        "rankG": 6134,
+        "Delta": 0,
+        "sep": 0
+      }
+    }
+  },
+  {
+    "family": "e2",
+    "degree": 2,
+    "N": 16,
+    "anf_degree": 2,
+    "origin": 9,
+    "origin_kmax": 8,
+    "bias_num": 256,
+    "bias_den": 65536,
+    "bias": 0.00390625,
+    "arank": 8.0,
+    "maxder_num": 0,
+    "maxder_bias": 0.0,
+    "maxder_arank": null,
+    "zeros": 32896,
+    "grams": {
+      "1": {
+        "M": 17,
+        "rankE": 17,
+        "rankG": 0,
+        "Delta": 17,
+        "sep": 0
+      },
+      "2": {
+        "M": 137,
+        "rankE": 137,
+        "rankG": 135,
+        "Delta": 2,
+        "sep": 0
+      },
+      "3": {
+        "M": 697,
+        "rankE": 697,
+        "rankG": 137,
+        "Delta": 560,
+        "sep": 0
+      },
+      "4": {
+        "M": 2517,
+        "rankE": 2517,
+        "rankG": 2516,
+        "Delta": 1,
+        "sep": 0
+      },
+      "5": {
+        "M": 6885,
+        "rankE": 6885,
+        "rankG": 2855,
+        "Delta": 4030,
+        "sep": 0
+      }
+    }
+  },
+  {
+    "family": "dickson",
+    "degree": 2,
+    "N": 16,
+    "anf_degree": 2,
+    "origin": 8,
+    "origin_kmax": 8,
+    "bias_num": 256,
+    "bias_den": 65536,
+    "bias": 0.00390625,
+    "arank": 8.0,
+    "maxder_num": 0,
+    "maxder_bias": 0.0,
+    "maxder_arank": null,
+    "zeros": 32896,
+    "grams": {
+      "1": {
+        "M": 17,
+        "rankE": 17,
+        "rankG": 9,
+        "Delta": 8,
+        "sep": 0
+      },
+      "2": {
+        "M": 137,
+        "rankE": 137,
+        "rankG": 81,
+        "Delta": 56,
+        "sep": 0
+      },
+      "3": {
+        "M": 697,
+        "rankE": 697,
+        "rankG": 450,
+        "Delta": 247,
+        "sep": 0
+      },
+      "4": {
+        "M": 2517,
+        "rankE": 2517,
+        "rankG": 1845,
+        "Delta": 672,
+        "sep": 0
+      }
+    }
+  },
+  {
+    "family": "elliptic",
+    "degree": 2,
+    "N": 16,
+    "anf_degree": 2,
+    "origin": 8,
+    "origin_kmax": 8,
+    "bias_num": 256,
+    "bias_den": 65536,
+    "bias": 0.00390625,
+    "arank": 8.0,
+    "maxder_num": 0,
+    "maxder_bias": 0.0,
+    "maxder_arank": null,
+    "zeros": 32640,
+    "grams": {
+      "1": {
+        "M": 17,
+        "rankE": 17,
+        "rankG": 11,
+        "Delta": 6,
+        "sep": 0
+      },
+      "2": {
+        "M": 137,
+        "rankE": 137,
+        "rankG": 73,
+        "Delta": 64,
+        "sep": 0
+      },
+      "3": {
+        "M": 697,
+        "rankE": 697,
+        "rankG": 457,
+        "Delta": 240,
+        "sep": 0
+      },
+      "4": {
+        "M": 2517,
+        "rankE": 2517,
+        "rankG": 1809,
+        "Delta": 708,
+        "sep": 0
+      }
+    }
+  },
+  {
+    "family": "e123",
+    "degree": 3,
+    "N": 16,
+    "anf_degree": 3,
+    "origin": 4,
+    "origin_kmax": 8,
+    "grams": {
+      "3": {
+        "M": 697,
+        "rankE": 697,
+        "rankG": 578,
+        "Delta": 119,
+        "sep": 0
+      },
+      "4": {
+        "M": 2517,
+        "rankE": 2501,
+        "rankG": 1121,
+        "Delta": 1380,
+        "sep": 1
+      },
+      "5": {
+        "M": 6885,
+        "rankE": 6749,
+        "rankG": 5369,
+        "Delta": 1380,
+        "sep": 1
+      }
+    },
+    "bias_num": 32512,
+    "bias_den": 65536,
+    "bias": 0.49609375,
+    "arank": 1.011315313227834,
+    "maxder_num": 65536,
+    "maxder_bias": 1.0,
+    "maxder_arank": -0.0,
+    "zeros": 16512,
+    "separator": "sep_e123_16.f3"
+  },
+  {
+    "family": "rand_cubic",
+    "degree": 3,
+    "N": 16,
+    "anf_degree": 3,
+    "origin": 8,
+    "origin_kmax": 8,
+    "grams": {
+      "3": {
+        "M": 697,
+        "rankE": 697,
+        "rankG": 697,
+        "Delta": 0,
+        "sep": 0
+      },
+      "4": {
+        "M": 2517,
+        "rankE": 2517,
+        "rankG": 2517,
+        "Delta": 0,
+        "sep": 0
+      },
+      "5": {
+        "M": 6885,
+        "rankE": 6885,
+        "rankG": 6884,
+        "Delta": 1,
+        "sep": 0
+      }
+    },
+    "bias_num": 64,
+    "bias_den": 65536,
+    "bias": 0.0009765625,
+    "arank": 10.0,
+    "maxder_num": 2048,
+    "maxder_bias": 0.03125,
+    "maxder_arank": 5.0,
+    "zeros": 32800,
+    "separator": "sep_rand_cubic_16.f3"
+  },
+  {
+    "family": "lowcube",
+    "degree": 3,
+    "N": 16,
+    "anf_degree": 3,
+    "origin": 9,
+    "origin_kmax": 8,
+    "grams": {
+      "3": {
+        "M": 697,
+        "rankE": 697,
+        "rankG": 696,
+        "Delta": 1,
+        "sep": 0
+      },
+      "4": {
+        "M": 2517,
+        "rankE": 2517,
+        "rankG": 2517,
+        "Delta": 0,
+        "sep": 0
+      },
+      "5": {
+        "M": 6885,
+        "rankE": 6885,
+        "rankG": 6883,
+        "Delta": 2,
+        "sep": 0
+      }
+    },
+    "bias_num": 1152,
+    "bias_den": 65536,
+    "bias": 0.017578125,
+    "arank": 5.830074998557688,
+    "maxder_num": 65536,
+    "maxder_bias": 1.0,
+    "maxder_arank": -0.0,
+    "zeros": 32192
+  },
+  {
+    "family": "block_bbr",
+    "degree": 3,
+    "N": 16,
+    "anf_degree": 3,
+    "origin": 9,
+    "origin_kmax": 8,
+    "grams": {
+      "3": {
+        "M": 697,
+        "rankE": 697,
+        "rankG": 697,
+        "Delta": 0,
+        "sep": 0
+      },
+      "4": {
+        "M": 2517,
+        "rankE": 2517,
+        "rankG": 2517,
+        "Delta": 0,
+        "sep": 0
+      },
+      "5": {
+        "M": 6885,
+        "rankE": 6885,
+        "rankG": 6885,
+        "Delta": 0,
+        "sep": 0
+      }
+    },
+    "bias_num": 0,
+    "bias_den": 65536,
+    "bias": 0.0,
+    "arank": null,
+    "maxder_num": 65536,
+    "maxder_bias": 1.0,
+    "maxder_arank": -0.0,
+    "zeros": 32768
+  },
+  {
+    "family": "lowrank_r1",
+    "degree": 3,
+    "N": 16,
+    "anf_degree": 3,
+    "origin": 9,
+    "origin_kmax": 8,
+    "grams": {
+      "3": {
+        "M": 697,
+        "rankE": 696,
+        "rankG": 665,
+        "Delta": 31,
+        "sep": 0
+      },
+      "4": {
+        "M": 2517,
+        "rankE": 2501,
+        "rankG": 2347,
+        "Delta": 154,
+        "sep": 0
+      },
+      "5": {
+        "M": 6885,
+        "rankE": 6769,
+        "rankG": 6320,
+        "Delta": 449,
+        "sep": 0
+      }
+    },
+    "bias_num": 40960,
+    "bias_den": 65536,
+    "bias": 0.625,
+    "arank": 0.6780719051126377,
+    "maxder_num": 65536,
+    "maxder_bias": 1.0,
+    "maxder_arank": -0.0,
+    "zeros": 53248
+  },
+  {
+    "family": "lowrank_r5",
+    "degree": 3,
+    "N": 16,
+    "anf_degree": 3,
+    "origin": 9,
+    "origin_kmax": 8,
+    "grams": {
+      "3": {
+        "M": 697,
+        "rankE": 697,
+        "rankG": 687,
+        "Delta": 10,
+        "sep": 0
+      },
+      "4": {
+        "M": 2517,
+        "rankE": 2517,
+        "rankG": 2503,
+        "Delta": 14,
+        "sep": 0
+      },
+      "5": {
+        "M": 6885,
+        "rankE": 6884,
+        "rankG": 6870,
+        "Delta": 14,
+        "sep": 0
+      }
+    },
+    "bias_num": 10752,
+    "bias_den": 65536,
+    "bias": 0.1640625,
+    "arank": 2.6076825772212398,
+    "maxder_num": 65536,
+    "maxder_bias": 1.0,
+    "maxder_arank": -0.0,
+    "zeros": 38144
+  },
+  {
+    "family": "bent_plus_cubic",
+    "degree": 3,
+    "N": 16,
+    "anf_degree": 3,
+    "origin": 8,
+    "origin_kmax": 8,
+    "grams": {
+      "3": {
+        "M": 697,
+        "rankE": 697,
+        "rankG": 510,
+        "Delta": 187,
+        "sep": 0
+      },
+      "4": {
+        "M": 2517,
+        "rankE": 2517,
+        "rankG": 2111,
+        "Delta": 406,
+        "sep": 0
+      },
+      "5": {
+        "M": 6885,
+        "rankE": 6885,
+        "rankG": 5606,
+        "Delta": 1279,
+        "sep": 0
+      }
+    },
+    "bias_num": 256,
+    "bias_den": 65536,
+    "bias": 0.00390625,
+    "arank": 8.0,
+    "maxder_num": 0,
+    "maxder_bias": 0.0,
+    "maxder_arank": null,
+    "zeros": 32896,
+    "separator": "sep_bent_plus_cubic_16.f3"
+  },
+  {
+    "family": "trace_cubic",
+    "degree": 3,
+    "N": 16,
+    "anf_degree": 3,
+    "origin": 8,
+    "origin_kmax": 8,
+    "grams": {
+      "3": {
+        "M": 697,
+        "rankE": 697,
+        "rankG": 696,
+        "Delta": 1,
+        "sep": 0
+      },
+      "4": {
+        "M": 2517,
+        "rankE": 2517,
+        "rankG": 2517,
+        "Delta": 0,
+        "sep": 0
+      },
+      "5": {
+        "M": 6885,
+        "rankE": 6885,
+        "rankG": 6884,
+        "Delta": 1,
+        "sep": 0
+      }
+    },
+    "bias_num": 0,
+    "bias_den": 65536,
+    "bias": 0.0,
+    "arank": null,
+    "maxder_num": 1024,
+    "maxder_bias": 0.015625,
+    "maxder_arank": 6.0,
+    "zeros": 32768,
+    "separator": "sep_trace_cubic_16.f3"
+  },
+  {
+    "family": "rand_quartic",
+    "degree": 4,
+    "N": 16,
+    "anf_degree": 4,
+    "origin": 8,
+    "origin_kmax": 8,
+    "grams": {
+      "3": {
+        "M": 697,
+        "rankE": 697,
+        "rankG": 697,
+        "Delta": 0,
+        "sep": 0
+      },
+      "4": {
+        "M": 2517,
+        "rankE": 2517,
+        "rankG": 2517,
+        "Delta": 0,
+        "sep": 0
+      },
+      "5": {
+        "M": 6885,
+        "rankE": 6885,
+        "rankG": 6884,
+        "Delta": 1,
+        "sep": 0
+      }
+    },
+    "bias_num": 384,
+    "bias_den": 65536,
+    "bias": 0.005859375,
+    "arank": 7.415037499278844,
+    "maxder_num": 1856,
+    "maxder_bias": 0.0283203125,
+    "maxder_arank": 5.142019004872428,
+    "zeros": 32960,
+    "separator": "sep_rand_quartic_16.f3"
+  },
+  {
+    "family": "e123",
+    "degree": 3,
+    "N": 18,
+    "anf_degree": 3,
+    "origin": 4,
+    "origin_kmax": 6,
+    "grams": {
+      "3": {
+        "M": 988,
+        "rankE": 988,
+        "rankG": 971,
+        "Delta": 17,
+        "sep": 0
+      },
+      "4": {
+        "M": 4048,
+        "rankE": 4047,
+        "rankG": 3912,
+        "Delta": 135,
+        "sep": 1
+      }
+    },
+    "bias_num": 131072,
+    "bias_den": 262144,
+    "bias": 0.5,
+    "arank": 1.0,
+    "maxder_num": 131072,
+    "maxder_bias": 0.5,
+    "maxder_arank": 1.0,
+    "zeros": 65536,
+    "separator": "sep_e123_18.f3"
+  },
+  {
+    "family": "rand_cubic",
+    "degree": 3,
+    "N": 18,
+    "anf_degree": 3,
+    "origin": 7,
+    "origin_kmax": 6,
+    "grams": {
+      "3": {
+        "M": 988,
+        "rankE": 988,
+        "rankG": 987,
+        "Delta": 1,
+        "sep": 0
+      },
+      "4": {
+        "M": 4048,
+        "rankE": 4048,
+        "rankG": 4048,
+        "Delta": 0,
+        "sep": 0
+      }
+    },
+    "bias_num": 192,
+    "bias_den": 262144,
+    "bias": 0.000732421875,
+    "arank": 10.415037499278844,
+    "maxder_num": 4096,
+    "maxder_bias": 0.015625,
+    "maxder_arank": 6.0,
+    "zeros": 131168
+  },
+  {
+    "family": "lowcube",
+    "degree": 3,
+    "N": 18,
+    "anf_degree": 3,
+    "origin": 7,
+    "origin_kmax": 6,
+    "grams": {
+      "3": {
+        "M": 988,
+        "rankE": 988,
+        "rankG": 988,
+        "Delta": 0,
+        "sep": 0
+      },
+      "4": {
+        "M": 4048,
+        "rankE": 4048,
+        "rankG": 4047,
+        "Delta": 1,
+        "sep": 0
+      }
+    },
+    "bias_num": 4608,
+    "bias_den": 262144,
+    "bias": 0.017578125,
+    "arank": 5.830074998557688,
+    "maxder_num": 262144,
+    "maxder_bias": 1.0,
+    "maxder_arank": -0.0,
+    "zeros": 128768
+  },
+  {
+    "family": "block_bbr",
+    "degree": 3,
+    "N": 18,
+    "anf_degree": 3,
+    "origin": 7,
+    "origin_kmax": 6,
+    "grams": {
+      "3": {
+        "M": 988,
+        "rankE": 988,
+        "rankG": 988,
+        "Delta": 0,
+        "sep": 0
+      },
+      "4": {
+        "M": 4048,
+        "rankE": 4048,
+        "rankG": 4048,
+        "Delta": 0,
+        "sep": 0
+      }
+    },
+    "bias_num": 46656,
+    "bias_den": 262144,
+    "bias": 0.177978515625,
+    "arank": 2.490224995673063,
+    "maxder_num": 131072,
+    "maxder_bias": 0.5,
+    "maxder_arank": 1.0,
+    "zeros": 154400
+  },
+  {
+    "family": "lowrank_r1",
+    "degree": 3,
+    "N": 18,
+    "anf_degree": 3,
+    "origin": 7,
+    "origin_kmax": 6,
+    "grams": {
+      "3": {
+        "M": 988,
+        "rankE": 987,
+        "rankG": 910,
+        "Delta": 77,
+        "sep": 0
+      },
+      "4": {
+        "M": 4048,
+        "rankE": 4030,
+        "rankG": 3745,
+        "Delta": 285,
+        "sep": 0
+      }
+    },
+    "bias_num": 163840,
+    "bias_den": 262144,
+    "bias": 0.625,
+    "arank": 0.6780719051126377,
+    "maxder_num": 262144,
+    "maxder_bias": 1.0,
+    "maxder_arank": -0.0,
+    "zeros": 212992
+  },
+  {
+    "family": "lowrank_r5",
+    "degree": 3,
+    "N": 18,
+    "anf_degree": 3,
+    "origin": 7,
+    "origin_kmax": 6,
+    "grams": {
+      "3": {
+        "M": 988,
+        "rankE": 988,
+        "rankG": 953,
+        "Delta": 35,
+        "sep": 0
+      },
+      "4": {
+        "M": 4048,
+        "rankE": 4048,
+        "rankG": 3964,
+        "Delta": 84,
+        "sep": 0
+      }
+    },
+    "bias_num": 16384,
+    "bias_den": 262144,
+    "bias": 0.0625,
+    "arank": 4.0,
+    "maxder_num": 262144,
+    "maxder_bias": 1.0,
+    "maxder_arank": -0.0,
+    "zeros": 139264
+  },
+  {
+    "family": "bent_plus_cubic",
+    "degree": 3,
+    "N": 18,
+    "anf_degree": 3,
+    "origin": 7,
+    "origin_kmax": 6,
+    "grams": {
+      "3": {
+        "M": 988,
+        "rankE": 988,
+        "rankG": 667,
+        "Delta": 321,
+        "sep": 0
+      },
+      "4": {
+        "M": 4048,
+        "rankE": 4048,
+        "rankG": 3122,
+        "Delta": 926,
+        "sep": 0
+      }
+    },
+    "bias_num": 512,
+    "bias_den": 262144,
+    "bias": 0.001953125,
+    "arank": 9.0,
+    "maxder_num": 0,
+    "maxder_bias": 0.0,
+    "maxder_arank": null,
+    "zeros": 131328
+  },
+  {
+    "family": "trace_cubic",
+    "degree": 3,
+    "N": 18,
+    "anf_degree": 3,
+    "origin": 7,
+    "origin_kmax": 6,
+    "grams": {
+      "3": {
+        "M": 988,
+        "rankE": 988,
+        "rankG": 987,
+        "Delta": 1,
+        "sep": 0
+      },
+      "4": {
+        "M": 4048,
+        "rankE": 4048,
+        "rankG": 4048,
+        "Delta": 0,
+        "sep": 0
+      }
+    },
+    "bias_num": 1728,
+    "bias_den": 262144,
+    "bias": 0.006591796875,
+    "arank": 7.245112497836532,
+    "maxder_num": 2048,
+    "maxder_bias": 0.0078125,
+    "maxder_arank": 7.0,
+    "zeros": 130208
+  },
+  {
+    "family": "e2",
+    "degree": 2,
+    "N": 18,
+    "anf_degree": 2,
+    "origin": 7,
+    "origin_kmax": 6,
+    "grams": {
+      "3": {
+        "M": 988,
+        "rankE": 988,
+        "rankG": 970,
+        "Delta": 18,
+        "sep": 0
+      },
+      "4": {
+        "M": 4048,
+        "rankE": 4048,
+        "rankG": 970,
+        "Delta": 3078,
+        "sep": 0
+      }
+    },
+    "bias_num": 512,
+    "bias_den": 262144,
+    "bias": 0.001953125,
+    "arank": 9.0,
+    "maxder_num": 0,
+    "maxder_bias": 0.0,
+    "maxder_arank": null,
+    "zeros": 131328
+  },
+  {
+    "family": "rand_quartic",
+    "degree": 4,
+    "N": 18,
+    "anf_degree": 4,
+    "origin": 7,
+    "origin_kmax": 6,
+    "grams": {
+      "3": {
+        "M": 988,
+        "rankE": 988,
+        "rankG": 988,
+        "Delta": 0,
+        "sep": 0
+      },
+      "4": {
+        "M": 4048,
+        "rankE": 4048,
+        "rankG": 4048,
+        "Delta": 0,
+        "sep": 0
+      }
+    },
+    "bias_num": 160,
+    "bias_den": 262144,
+    "bias": 0.0006103515625,
+    "arank": 10.678071905112638,
+    "maxder_num": 3584,
+    "maxder_bias": 0.013671875,
+    "maxder_arank": 6.192645077942396,
+    "zeros": 131152
+  },
+  {
+    "family": "e123",
+    "degree": 3,
+    "N": 20,
+    "anf_degree": 3,
+    "origin": null,
+    "origin_kmax": 6,
+    "grams": {
+      "3": {
+        "M": 1351,
+        "rankE": 1351,
+        "rankG": 381,
+        "Delta": 970,
+        "sep": 0
+      }
+    },
+    "bias_num": 525312,
+    "bias_den": 1048576,
+    "bias": 0.5009765625,
+    "arank": 0.997184984392946,
+    "maxder_num": 1048576,
+    "maxder_bias": 1.0,
+    "maxder_arank": -0.0,
+    "zeros": 261632
+  },
+  {
+    "family": "rand_cubic",
+    "degree": 3,
+    "N": 20,
+    "anf_degree": 3,
+    "origin": 7,
+    "origin_kmax": 6,
+    "grams": {
+      "3": {
+        "M": 1351,
+        "rankE": 1351,
+        "rankG": 1351,
+        "Delta": 0,
+        "sep": 0
+      }
+    },
+    "bias_num": 896,
+    "bias_den": 1048576,
+    "bias": 0.0008544921875,
+    "arank": 10.192645077942396,
+    "maxder_num": 8192,
+    "maxder_bias": 0.0078125,
+    "maxder_arank": 7.0,
+    "zeros": 523840
+  },
+  {
+    "family": "lowcube",
+    "degree": 3,
+    "N": 20,
+    "anf_degree": 3,
+    "origin": 7,
+    "origin_kmax": 6,
+    "grams": {
+      "3": {
+        "M": 1351,
+        "rankE": 1351,
+        "rankG": 1351,
+        "Delta": 0,
+        "sep": 0
+      }
+    },
+    "bias_num": 18432,
+    "bias_den": 1048576,
+    "bias": 0.017578125,
+    "arank": 5.830074998557688,
+    "maxder_num": 1048576,
+    "maxder_bias": 1.0,
+    "maxder_arank": -0.0,
+    "zeros": 515072
+  },
+  {
+    "family": "block_bbr",
+    "degree": 3,
+    "N": 20,
+    "anf_degree": 3,
+    "origin": 7,
+    "origin_kmax": 6,
+    "grams": {
+      "3": {
+        "M": 1351,
+        "rankE": 1351,
+        "rankG": 1351,
+        "Delta": 0,
+        "sep": 0
+      }
+    },
+    "bias_num": 0,
+    "bias_den": 1048576,
+    "bias": 0.0,
+    "arank": null,
+    "maxder_num": 1048576,
+    "maxder_bias": 1.0,
+    "maxder_arank": -0.0,
+    "zeros": 524288
+  },
+  {
+    "family": "lowrank_r1",
+    "degree": 3,
+    "N": 20,
+    "anf_degree": 3,
+    "origin": 7,
+    "origin_kmax": 6,
+    "grams": {
+      "3": {
+        "M": 1351,
+        "rankE": 1351,
+        "rankG": 1336,
+        "Delta": 15,
+        "sep": 0
+      }
+    },
+    "bias_num": 589824,
+    "bias_den": 1048576,
+    "bias": 0.5625,
+    "arank": 0.8300749985576876,
+    "maxder_num": 1048576,
+    "maxder_bias": 1.0,
+    "maxder_arank": -0.0,
+    "zeros": 819200
+  },
+  {
+    "family": "lowrank_r5",
+    "degree": 3,
+    "N": 20,
+    "anf_degree": 3,
+    "origin": 7,
+    "origin_kmax": 6,
+    "grams": {
+      "3": {
+        "M": 1351,
+        "rankE": 1351,
+        "rankG": 1259,
+        "Delta": 92,
+        "sep": 0
+      }
+    },
+    "bias_num": 131072,
+    "bias_den": 1048576,
+    "bias": 0.125,
+    "arank": 3.0,
+    "maxder_num": 1048576,
+    "maxder_bias": 1.0,
+    "maxder_arank": -0.0,
+    "zeros": 589824
+  },
+  {
+    "family": "bent_plus_cubic",
+    "degree": 3,
+    "N": 20,
+    "anf_degree": 3,
+    "origin": 7,
+    "origin_kmax": 6,
+    "grams": {
+      "3": {
+        "M": 1351,
+        "rankE": 1351,
+        "rankG": 936,
+        "Delta": 415,
+        "sep": 0
+      }
+    },
+    "bias_num": 1024,
+    "bias_den": 1048576,
+    "bias": 0.0009765625,
+    "arank": 10.0,
+    "maxder_num": 0,
+    "maxder_bias": 0.0,
+    "maxder_arank": null,
+    "zeros": 524800
+  },
+  {
+    "family": "trace_cubic",
+    "degree": 3,
+    "N": 20,
+    "anf_degree": 3,
+    "origin": 7,
+    "origin_kmax": 6,
+    "grams": {
+      "3": {
+        "M": 1351,
+        "rankE": 1351,
+        "rankG": 1351,
+        "Delta": 0,
+        "sep": 0
+      }
+    },
+    "bias_num": 0,
+    "bias_den": 1048576,
+    "bias": 0.0,
+    "arank": null,
+    "maxder_num": 4096,
+    "maxder_bias": 0.00390625,
+    "maxder_arank": 8.0,
+    "zeros": 524288
+  },
+  {
+    "family": "e2",
+    "degree": 2,
+    "N": 20,
+    "anf_degree": 2,
+    "origin": null,
+    "origin_kmax": 6,
+    "grams": {
+      "3": {
+        "M": 1351,
+        "rankE": 1351,
+        "rankG": 1351,
+        "Delta": 0,
+        "sep": 0
+      }
+    },
+    "bias_num": 1024,
+    "bias_den": 1048576,
+    "bias": 0.0009765625,
+    "arank": 10.0,
+    "maxder_num": 0,
+    "maxder_bias": 0.0,
+    "maxder_arank": null,
+    "zeros": 523776
+  },
+  {
+    "family": "rand_quartic",
+    "degree": 4,
+    "N": 20,
+    "anf_degree": 4,
+    "origin": 7,
+    "origin_kmax": 6,
+    "grams": {
+      "3": {
+        "M": 1351,
+        "rankE": 1351,
+        "rankG": 1349,
+        "Delta": 2,
+        "sep": 0
+      }
+    },
+    "bias_num": 1024,
+    "bias_den": 1048576,
+    "bias": 0.0009765625,
+    "arank": 10.0,
+    "maxder_num": 6912,
+    "maxder_bias": 0.006591796875,
+    "maxder_arank": 7.245112497836532,
+    "zeros": 523776
+  }
+]

@@ -100,5 +100,7 @@ python3 verify.py witness_d3n27_k2.json
 ```
 
 The degree-`3`, `N = 27` two-block witness in
-`witness_d3n27_k2.json` is a control, not a record. The independent
-verifier prints `bad=0`, `VERIFIED`, and `TAMPER_REJECTED`.
+`witness_d3n27_k2.json` is a control, not a record. After the
+wall-clock stop, `python3 verify.py` rechecks the locked controls
+and prints `VERIFIED X/X`, `TAMPER_REJECTED`, `BBR_SANITY_OK` and
+`B_SUM_GATE_OK`. See `LOCKED.md`.

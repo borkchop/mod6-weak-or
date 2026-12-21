@@ -312,8 +312,10 @@ ceilings `N = 27` at degree `3` and `N = 36` at degree `4`. Exhaustive
 and SAT searches find no weak-OR pair in the two-, three- and
 four-block families at `d = 3`, `N = 28`, and none in the two- and
 three-block families at `d = 4`, `N = 37`. Unrestricted and cyclic
-CEGAR timed out without a `bad = 0` witness. See
-[`experiments/wave28p/README.md`](experiments/wave28p/README.md).
+CEGAR timed out without a `bad = 0` witness. The locked verifier is
+`python3 experiments/wave28p/verify.py`. See
+[`experiments/wave28p/README.md`](experiments/wave28p/README.md) and
+[`experiments/wave28p/LOCKED.md`](experiments/wave28p/LOCKED.md).
 
 ### Proved — symmetric quartic ratio
 

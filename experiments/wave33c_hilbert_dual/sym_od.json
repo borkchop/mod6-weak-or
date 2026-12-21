@@ -1,0 +1,27 @@
+{
+  "rows":[
+    {"d":3,"N":8,"zeros":72,"od":2,"N_over_od_x100":400,"two_pow_d":8,"floor_N_over_4":2},
+    {"d":3,"N":9,"zeros":136,"od":2,"N_over_od_x100":450,"two_pow_d":8,"floor_N_over_4":2},
+    {"d":3,"N":10,"zeros":256,"od":2,"N_over_od_x100":500,"two_pow_d":8,"floor_N_over_4":2},
+    {"d":3,"N":11,"zeros":496,"od":2,"N_over_od_x100":550,"two_pow_d":8,"floor_N_over_4":2},
+    {"d":3,"N":12,"zeros":992,"od":3,"N_over_od_x100":400,"two_pow_d":8,"floor_N_over_4":3},
+    {"d":3,"N":13,"zeros":2016,"od":3,"N_over_od_x100":433,"two_pow_d":8,"floor_N_over_4":3},
+    {"d":3,"N":14,"zeros":4096,"od":3,"N_over_od_x100":466,"two_pow_d":8,"floor_N_over_4":3},
+    {"d":4,"N":8,"zeros":94,"od":4,"N_over_od_x100":200,"two_pow_d":16,"floor_N_over_4":2},
+    {"d":4,"N":9,"zeros":256,"od":4,"N_over_od_x100":225,"two_pow_d":16,"floor_N_over_4":2},
+    {"d":4,"N":10,"zeros":628,"od":4,"N_over_od_x100":250,"two_pow_d":16,"floor_N_over_4":2},
+    {"d":4,"N":11,"zeros":1420,"od":4,"N_over_od_x100":275,"two_pow_d":16,"floor_N_over_4":2},
+    {"d":4,"N":12,"zeros":3004,"od":4,"N_over_od_x100":300,"two_pow_d":16,"floor_N_over_4":3},
+    {"d":4,"N":13,"zeros":6008,"od":5,"N_over_od_x100":260,"two_pow_d":16,"floor_N_over_4":3},
+    {"d":5,"N":10,"zeros":256,"od":3,"N_over_od_x100":333,"two_pow_d":32,"floor_N_over_4":2},
+    {"d":5,"N":11,"zeros":628,"od":3,"N_over_od_x100":366,"two_pow_d":32,"floor_N_over_4":2},
+    {"d":5,"N":12,"zeros":1420,"od":3,"N_over_od_x100":400,"two_pow_d":32,"floor_N_over_4":3},
+    {"d":5,"N":13,"zeros":3004,"od":3,"N_over_od_x100":433,"two_pow_d":32,"floor_N_over_4":3},
+    {"d":2,"N":8,"zeros":136,"od":4,"N_over_od_x100":200,"two_pow_d":4,"floor_N_over_4":2},
+    {"d":2,"N":10,"zeros":496,"od":4,"N_over_od_x100":250,"two_pow_d":4,"floor_N_over_4":2},
+    {"d":2,"N":12,"zeros":2016,"od":5,"N_over_od_x100":240,"two_pow_d":4,"floor_N_over_4":3},
+    {"d":3,"N":15,"zeros":8256,"od":3,"N_over_od_x100":500,"two_pow_d":8,"floor_N_over_4":3},
+    {"d":4,"N":14,"zeros":11456,"od":5,"N_over_od_x100":280,"two_pow_d":16,"floor_N_over_4":3}
+  ],
+  "elapsed_sec":54.896
+}

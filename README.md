@@ -531,3 +531,15 @@ degree-`3` dual. `originDegree_le_arity` and
 `not_hard_shift_of_arity_lt` show that the hard-shift threshold is
 impossible once `2K+2` exceeds the arity. The exact tables, separators and
 duals are in [`experiments/trace_cubic_gate/README.md`](experiments/trace_cubic_gate/README.md).
+
+## Wave 33C: inductive dual branching
+
+The design descent replaces a separator `P` by `P(x) P(x+a)` and pays a
+factor `2` in separator degree. On `q = e_2` at `N = 8`, the `F_3` origin
+degree is `2`, and every direction with `q(a) ≠ 0` has derivative origin
+degree at least `4`. The same ratio `2` holds for parity on `N = 7`. A
+translate sum does not isolate the derivative, and a real dual for parity
+on `N = 8` splits with `L1` branching factor `2`. This descent therefore
+stays at branching factor `2`. The check is in
+[`experiments/wave33c_hilbert_dual/`](experiments/wave33c_hilbert_dual/README.md).
+It does not prove `N ≤ C · α^d` with `α < 2`.

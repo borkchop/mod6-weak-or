@@ -1,0 +1,14 @@
+{
+  "obstruction": "tight_derivative_doubling",
+  "e2_N8_origin_degree": 2,
+  "e2_N8_min_derivative_origin_degree": 4,
+  "e2_N8_ratio": 2,
+  "e2_N8_sum_isolates": 0,
+  "parity_N7_origin_degree": 3,
+  "parity_N7_min_derivative_origin_degree": 6,
+  "two_block_F_degree": 2,
+  "two_block_product_degree": 4,
+  "sym3_N12_origin_degree": 3,
+  "real_parity_N8_l1_branch": 2,
+  "alpha_lt_2_proved": false
+}

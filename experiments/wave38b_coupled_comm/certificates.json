@@ -1,0 +1,81 @@
+{
+  "linear5": {
+    "rankF2q": 2,
+    "rankF3P": 3,
+    "rankF3F": 2,
+    "rank_q_on_P0": 3,
+    "rankR_Z6": 2,
+    "fool_joint_11": 2,
+    "rectcover_q0": 2,
+    "signrank_upper_restricted": 3,
+    "disc_sample": 0.1875
+  },
+  "twoblock10": {
+    "rankF2q": 2,
+    "rankF3P": 3,
+    "rankF3F": 3,
+    "rank_q_on_P0": 5,
+    "rankR_Z6": 5,
+    "fool_joint_11": 5,
+    "rectcover_q0": 2,
+    "signrank_upper_restricted": 5,
+    "disc_sample": 0.5
+  },
+  "sym27": {
+    "rankF2q": 4,
+    "rankF3P": 7,
+    "rankF3F": 4,
+    "rank_q_on_P0": 11,
+    "rankR_Z6": 13
+  },
+  "sym36": {
+    "rankF2q": 5,
+    "rankF3P": 9,
+    "rankF3F": 5,
+    "rank_q_on_P0": 14,
+    "rankR_Z6": 19
+  },
+  "separator_degree": {
+    "d2": 4,
+    "d3": 6,
+    "d4": 8
+  },
+  "random_separators": 16,
+  "random_q": [
+    {"d": 2, "N": 8, "seed": 11, "sep": true, "zeros": 128, "rankF2": 5},
+    {"d": 2, "N": 8, "seed": 12, "sep": true, "zeros": 128, "rankF2": 5},
+    {"d": 2, "N": 9, "seed": 24, "sep": true, "zeros": 240, "rankF2": 6},
+    {"d": 2, "N": 9, "seed": 32, "sep": true, "zeros": 256, "rankF2": 6},
+    {"d": 3, "N": 8, "seed": 31, "sep": true, "zeros": 112, "rankF2": 8},
+    {"d": 3, "N": 8, "seed": 32, "sep": true, "zeros": 136, "rankF2": 9},
+    {"d": 3, "N": 9, "seed": 41, "sep": true, "zeros": 248, "rankF2": 11},
+    {"d": 3, "N": 9, "seed": 42, "sep": true, "zeros": 252, "rankF2": 10},
+    {"d": 3, "N": 10, "seed": 51, "sep": true, "zeros": 504, "rankF2": 12},
+    {"d": 3, "N": 10, "seed": 52, "sep": true, "zeros": 536, "rankF2": 12},
+    {"d": 4, "N": 8, "seed": 61, "sep": true, "zeros": 124, "rankF2": 14},
+    {"d": 4, "N": 8, "seed": 62, "sep": true, "zeros": 126, "rankF2": 13},
+    {"d": 4, "N": 9, "seed": 71, "sep": true, "zeros": 260, "rankF2": 16},
+    {"d": 4, "N": 9, "seed": 72, "sep": true, "zeros": 232, "rankF2": 16},
+    {"d": 4, "N": 10, "seed": 81, "sep": true, "zeros": 528, "rankF2": 21},
+    {"d": 4, "N": 10, "seed": 82, "sep": true, "zeros": 504, "rankF2": 22}
+  ],
+  "q_alone_pair": {
+    "seed_yes": 24,
+    "seed_no": 2,
+    "zeros": 240
+  },
+  "B_t": {
+    "1": 4.0,
+    "2": 9.481481481481481,
+    "3": 14.92992,
+    "4": 20.371997576325704,
+    "5": 25.81174791713197,
+    "6": 31.25038814277037
+  },
+  "flat_ceiling": {
+    "2": 14,
+    "3": 36,
+    "4": 91
+  },
+  "base_crushed": false
+}

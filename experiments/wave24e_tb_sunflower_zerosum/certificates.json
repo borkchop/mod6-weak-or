@@ -1,0 +1,31 @@
+{
+  "wave": "24E",
+  "verdict": "no_T3_improvement",
+  "T3": {"2": 21, "3": 60, "4": 155},
+  "tightness": {
+    "F3_d2_s1": 5,
+    "F3_d2_n5_exhaustive_polys": 14348907,
+    "F3_d2_n5_worst_min_zero": 5,
+    "F2_d2_s2": 4,
+    "F2_d2_n6_window3_failures": 229376,
+    "F2_d2_n6_window4_failures": 0,
+    "F3_d2_window6_failure_witness": true
+  },
+  "witnesses": {
+    "f3_d2_minzero5": "121210210121100",
+    "f2_d2_window3_fail": "000000100010001010000",
+    "f3_d2_window6_fail": "000102021202011100102210122211222100000011220101220122002010212001221221022200"
+  },
+  "weakOR_pairs": [
+    {"name": "tb5", "d": 2, "N": 5},
+    {"name": "e2_vs_e1", "d": 2, "N": [6, 7, 8]},
+    {"name": "e1+e3_vs_e2+2e3", "d": 3, "N": [6, 7, 8, 9]},
+    {"name": "e3_vs_e1+2e2+e3", "d": 3, "N": [6, 7]},
+    {"name": "e1+e4_vs_wt^2", "d": 4, "N": [6, 7, 8, 9, 10, 11, 12, 13, 14]}
+  ],
+  "rank": {
+    "full_rank_hits_in_engine_scan": 41,
+    "compressed_sum_equals_tb_sum_hits": 50
+  },
+  "zerosum_n8_e2_e1": {"mismatch": 120, "zero_sum_subsets": 84, "zero_sum_and_common_zero": 0}
+}

@@ -384,6 +384,18 @@ Every theorem should report exactly
 
 The sources contain no `sorry` or `native_decide`.
 
+## Wave 28I
+
+The ALWZ / Rao robust-sunflower attack on the degree-`d` monomial supports
+of a mod-6 weak-OR pair does not improve the Tardos–Barrington bound
+`Ω(log N)`. The complete family of degree-`d` monomials of `e_d` is spread,
+but every coordinate restriction of width at least `d` keeps degree `d`
+(`elemSymD_coordinate_degree_stays`). The `2^d` loss in the 1998 proof is
+the product over block assignments, not a sunflower factorial. The parity
+pair on five points, the matching pair on ten points, and the symmetric
+pair on twenty-seven points remain valid. See
+[Wave28iSunflower.md](Wave28iSunflower.md).
+
 ## License
 
 Apache License 2.0. See `LICENSE`.

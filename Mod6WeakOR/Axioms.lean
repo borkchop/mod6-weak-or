@@ -97,6 +97,7 @@ import Mod6WeakOR.EnlargedSeparatorN28
 import Mod6WeakOR.QuadraticRestriction
 import Mod6WeakOR.QuadraticExtension
 import Mod6WeakOR.TraceCubicGate
+import Mod6WeakOR.Wave28iSunflower
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -1245,3 +1246,17 @@ rank-1 bound `N ≤ 8`. -/
 #print axioms Mod6Statements.trace7m8_originDegree_gt_three
 #print axioms Mod6Statements.trace7m8_certificate
 #print axioms Mod6Statements.trace3m8_origin_ge_two
+
+-- Wave 28I: robust sunflowers do not collapse F2 monomial supports
+#print axioms Mod6Statements.elemSymD_restrictCoeff
+#print axioms Mod6Statements.elemSymD_coordinate_degree_stays
+#print axioms Mod6Statements.e1e2e3_restrictCoeff_three
+#print axioms Mod6Statements.e1e2e3_coordinate_degree_stays
+#print axioms Mod6Statements.completeUniform_link_spread
+#print axioms Mod6Statements.completeUniform_card_ge
+#print axioms Mod6Statements.pairXor_nonconstant
+#print axioms Mod6Statements.pairXor_restricted_nonconstant
+#print axioms Mod6Statements.wave28i_parity_N5
+#print axioms Mod6Statements.wave28i_matching_N10
+#print axioms Mod6Statements.wave28i_bbr_N27
+#print axioms Mod6Statements.wave28i_witnesses_survive

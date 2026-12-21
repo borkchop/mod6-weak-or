@@ -1,0 +1,14 @@
+OK seed_m6.txt m=6 M=124
+OK seed_m8.txt m=8 M=266
+OK seed_m12.txt m=12 M=1211
+OK seed_m16.txt m=16 M=6188
+OK seed_m17.txt m=17 M=8228
+OK seed_m18.txt m=18 M=9844
+OK seed_m20.txt m=20 M=19114
+OK best_m6 m=6 M=124
+OK best_m17 m=17 M=8234
+OK best_cover d2=3 d3=7 W=9
+OK bivar-lift-fixture m=7 M=9
+VERIFIED
+TAMPER_REJECTED
+CAPTURES 10

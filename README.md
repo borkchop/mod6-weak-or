@@ -310,6 +310,20 @@ while weight-2 shifts have polar rank `2` and derivative origin degree
 `2/14 = 1/7` is strictly below the ratio `2/10` of the minimal quartic on
 ten variables (`symQuartic_fourteen`).
 
+### Proved — flat-weight ceiling below the design ceiling
+
+For every weak-OR pair of degree `d ≥ 2`, `Wave28l.weakOR_flat_ceiling`
+gives `N ≤ flatCeiling d`, where `flatCeiling d` is the integer form of
+`Design.flat_weakOR` at equal degrees. The values begin
+`flatCeiling 2 = 14`, `flatCeiling 3 = 36`, `flatCeiling 4 = 91`.
+`Wave28l.flatCeiling_lt_designCeiling` shows that this ceiling is strictly
+smaller than `d · (2^{d+1} + 1)` for every `d ≥ 2`. The same ceiling still
+satisfies `2^d ≤ flatCeiling d`, so the bound remains exponential and does
+not improve the Tardos–Barrington scale from `Ω(log N)` to `ω(log N)`.
+The known witnesses sit below the new ceiling: the degree-2 pair on 10
+points and the degree-3 pair on 27 points. The degree-1 parity pair on 5
+points is the sharp linear case `N ≤ 4d+1`.
+
 ## Files
 
 * `Mod6WeakOR/Basic.lean`: definitions (`Poly`, `eval`, `WeakORPair`,
@@ -380,7 +394,7 @@ lake env lean Mod6WeakOR/Axioms.lean
 ```
 
 Every theorem should report exactly
-`[propext, Classical.choice, Quot.sound]`. There are 718 such checks.
+`[propext, Classical.choice, Quot.sound]`. There are 960 such checks.
 
 The sources contain no `sorry` or `native_decide`.
 

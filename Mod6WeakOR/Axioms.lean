@@ -97,6 +97,7 @@ import Mod6WeakOR.EnlargedSeparatorN28
 import Mod6WeakOR.QuadraticRestriction
 import Mod6WeakOR.QuadraticExtension
 import Mod6WeakOR.TraceCubicGate
+import Mod6WeakOR.Wave28lFlatCeiling
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -1245,3 +1246,10 @@ rank-1 bound `N ≤ 8`. -/
 #print axioms Mod6Statements.trace7m8_originDegree_gt_three
 #print axioms Mod6Statements.trace7m8_certificate
 #print axioms Mod6Statements.trace3m8_origin_ge_two
+
+-- Wave 28L flat-weight ceiling below the design ceiling
+#print axioms Mod6Statements.Wave28l.flatRhs_lt_coeff_mul_design
+#print axioms Mod6Statements.Wave28l.flatCeiling_lt_designCeiling
+#print axioms Mod6Statements.Wave28l.weakOR_flat_ceiling
+#print axioms Mod6Statements.Wave28l.weakOR_flat_lt_design
+#print axioms Mod6Statements.Wave28l.two_pow_le_flatCeiling

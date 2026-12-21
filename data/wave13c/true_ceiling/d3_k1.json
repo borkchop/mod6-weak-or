@@ -1,0 +1,8 @@
+ok d=3 K=1 N=1 mask=0 via=symmetric_P
+ok d=3 K=1 N=2 mask=1 via=symmetric_P
+ok d=3 K=1 N=3 mask=1 via=symmetric_P
+ok d=3 K=1 N=4 mask=2 via=symmetric_P
+ok d=3 K=1 N=5 mask=7 via=symmetric_P
+ok d=3 K=1 N=6 mask=7 via=symmetric_P
+ok d=3 K=1 N=7 mask=7 via=symmetric_P
+{"d": 3, "K": 1, "N_sym": 7, "fail_at": 8, "witness": {"N": 7, "mask": 7, "via": "symmetric_P", "zeros": [0, 4]}}

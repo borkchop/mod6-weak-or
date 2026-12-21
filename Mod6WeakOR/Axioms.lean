@@ -97,6 +97,7 @@ import Mod6WeakOR.EnlargedSeparatorN28
 import Mod6WeakOR.QuadraticRestriction
 import Mod6WeakOR.QuadraticExtension
 import Mod6WeakOR.TraceCubicGate
+import Mod6WeakOR.Wave25aPalindrome
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -1245,3 +1246,9 @@ rank-1 bound `N ≤ 8`. -/
 #print axioms Mod6Statements.trace7m8_originDegree_gt_three
 #print axioms Mod6Statements.trace7m8_certificate
 #print axioms Mod6Statements.trace3m8_origin_ge_two
+
+-- Wave 25A palindrome degree-2 pair
+#print axioms Mod6Statements.Wave25aPalindrome.palindrome_weakOR_ten
+#print axioms Mod6Statements.Wave25aPalindrome.palQ10_not_symmetric
+#print axioms Mod6Statements.Wave25aPalindrome.palindrome_not_weakOR_eleven
+#print axioms Mod6Statements.Wave25aPalindrome.palindrome_beats_symmetric_d2_ceiling

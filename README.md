@@ -513,3 +513,15 @@ degree-`3` dual. `originDegree_le_arity` and
 `not_hard_shift_of_arity_lt` show that the hard-shift threshold is
 impossible once `2K+2` exceeds the arity. The exact tables, separators and
 duals are in [`experiments/trace_cubic_gate/README.md`](experiments/trace_cubic_gate/README.md).
+
+## Wave 25A: palindrome pair and composition barrier
+
+`Wave25aPalindrome.palindrome_weakOR_ten` proves that the palindrome
+polynomial `∑ x_i + 5 ∑ x_i x_{N-1-i}` is a non-symmetric degree-`2`
+weak-OR pair at `N = 10`, beating the symmetric ceiling `8`.
+`palindrome_not_weakOR_eleven` exhibits the common zero `{0,…,5}` at
+`N = 11`. The defect `wt − (# complete pairs)` is at most `5` on the
+10-cube, which is why the construction stops there. Two-block searches
+find no degree-`3` pair at `N = 28` and no degree-`4` pair at `N = 37`.
+Recursive composition of the `N = 10` gadget does not lower the
+`Θ(√N)` degree. See [`experiments/wave25a/README.md`](experiments/wave25a/README.md).

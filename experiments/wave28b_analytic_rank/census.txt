@@ -1,0 +1,14 @@
+census N=6 d=2 count=2097088 min_o=2 max_o=5 rank>=4 count=2055424 min_o=2 rank<=2 count=41664 min_o=2 greedy_sub>=2 count=2097088 greedy_sub<2 count=0
+sample N=8 d=3 trials=300 min_o=4 max_o=4 highrank=300 min_o_high=4 lowsub=6 min_o_lowsub=4 small_sub_and_origin_le_log=0
+sample N=8 d=4 trials=300 min_o=4 max_o=4 highrank=300 min_o_high=4 lowsub=4 min_o_lowsub=4 small_sub_and_origin_le_log=0
+sample N=10 d=3 trials=150 min_o=5 max_o=5 highrank=150 min_o_high=5 lowsub=0 min_o_lowsub=-1 small_sub_and_origin_le_log=0
+sample N=10 d=4 trials=150 min_o=5 max_o=5 highrank=150 min_o_high=5 lowsub=0 min_o_lowsub=-1 small_sub_and_origin_le_log=0
+regularize name=e1e4 N=10 deg=4 best_h=1 deriv_bias_count=784 agree=240 agree_and_q0=72 origin=2 greedy_sub=3
+regularize name=e1e2e3 N=10 deg=3 best_h=3 deriv_bias_count=768 agree=768 agree_and_q0=128 origin=2 greedy_sub=4
+regularize name=dickson_quad N=10 deg=2 best_h=1 deriv_bias_count=512 agree=512 agree_and_q0=272 origin=5 greedy_sub=5
+regularize name=dickson_cubic N=10 deg=3 best_h=1 deriv_bias_count=768 agree=256 agree_and_q0=144 origin=5 greedy_sub=6
+regularize name=e1e4 N=12 deg=4 best_h=1 deriv_bias_count=3104 agree=992 agree_and_q0=660 origin=2 greedy_sub=4
+regularize name=e1e2e3 N=12 deg=3 best_h=4095 deriv_bias_count=4096 agree=4096 agree_and_q0=992 origin=3 greedy_sub=5
+regularize name=dickson_quad N=12 deg=2 best_h=1 deriv_bias_count=2048 agree=2048 agree_and_q0=1056 origin=6 greedy_sub=6
+regularize name=dickson_cubic N=12 deg=3 best_h=1 deriv_bias_count=3072 agree=1024 agree_and_q0=552 origin=6 greedy_sub=7
+CENSUS_DONE

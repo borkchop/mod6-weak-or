@@ -1,0 +1,61 @@
+witness name=matching_p5 N=10 deg_q=2 absZ=496 bias=-0.031250 U2=0.176777 U3=1.000000 quad_polar_rank=10 deriv_bias=0.000977 zero_sub_greedy=4 zero_sub_exact=4 origin_deg=4 origin_exact=1 Klog=4 eval_rank_Klog=386 M_Klog=386 eval_rank_o=386 M_o=386 classical_deg_drop=1 dfold_const=1 weakOR=1 deg_F=2 branch=A+B
+tb_probe name=matching_p5 N=10 d=2 cube_dim=2 vars_used=7
+witness name=bbr_e1e2 N=8 deg_q=2 absZ=136 bias=0.062500 U2=0.250000 U3=1.000000 quad_polar_rank=8 deriv_bias=0.003906 zero_sub_greedy=4 zero_sub_exact=4 origin_deg=4 origin_exact=1 Klog=3 eval_rank_Klog=86 M_Klog=93 eval_rank_o=136 M_o=163 classical_deg_drop=1 dfold_const=1 weakOR=0 deg_F=8 branch=A
+tb_probe name=bbr_e1e2 N=8 d=2 cube_dim=2 vars_used=7
+witness name=bbr_e1e2 N=10 deg_q=2 absZ=496 bias=-0.031250 U2=0.176777 U3=1.000000 quad_polar_rank=10 deriv_bias=0.000977 zero_sub_greedy=4 zero_sub_exact=4 origin_deg=4 origin_exact=1 Klog=4 eval_rank_Klog=386 M_Klog=386 eval_rank_o=386 M_o=386 classical_deg_drop=1 dfold_const=1 weakOR=0 deg_F=10 branch=A+B
+tb_probe name=bbr_e1e2 N=10 d=2 cube_dim=2 vars_used=7
+witness name=bbr_e1e2 N=12 deg_q=2 absZ=2016 bias=-0.015625 U2=0.125000 U3=1.000000 quad_polar_rank=12 deriv_bias=0.000244 zero_sub_greedy=5 zero_sub_exact=-1 origin_deg=5 origin_exact=1 Klog=4 eval_rank_Klog=794 M_Klog=794 eval_rank_o=1586 M_o=1586 classical_deg_drop=1 dfold_const=1 weakOR=0 deg_F=12 branch=A+B
+tb_probe name=bbr_e1e2 N=12 d=2 cube_dim=3 vars_used=12
+witness name=bbr_e1e2e3 N=8 deg_q=3 absZ=72 bias=-0.437500 U2=0.610235 U3=0.781175 quad_polar_rank=8 deriv_bias=0.316406 zero_sub_greedy=4 zero_sub_exact=4 origin_deg=2 origin_exact=1 Klog=3 eval_rank_Klog=58 M_Klog=93 eval_rank_o=30 M_o=37 classical_deg_drop=1 dfold_const=1 weakOR=1 deg_F=3 branch=A
+tb_probe name=bbr_e1e2e3 N=8 d=3 cube_dim=2 vars_used=8
+witness name=bbr_e1e2e3 N=10 deg_q=3 absZ=256 bias=-0.500000 U2=0.595183 U3=0.773710 quad_polar_rank=10 deriv_bias=0.250000 zero_sub_greedy=4 zero_sub_exact=4 origin_deg=2 origin_exact=1 Klog=4 eval_rank_Klog=256 M_Klog=386 eval_rank_o=56 M_o=56 classical_deg_drop=1 dfold_const=1 weakOR=1 deg_F=3 branch=A
+tb_probe name=bbr_e1e2e3 N=10 d=3 cube_dim=2 vars_used=10
+witness name=bbr_e1e2e3 N=12 deg_q=3 absZ=992 bias=-0.515625 U2=0.595617 U3=0.771762 quad_polar_rank=12 deriv_bias=0.265869 zero_sub_greedy=5 zero_sub_exact=-1 origin_deg=3 origin_exact=1 Klog=4 eval_rank_Klog=717 M_Klog=794 eval_rank_o=288 M_o=299 classical_deg_drop=1 dfold_const=1 weakOR=1 deg_F=3 branch=A
+tb_probe name=bbr_e1e2e3 N=12 d=3 cube_dim=2 vars_used=10
+witness name=bbr_e1e2e3 N=14 deg_q=3 absZ=4096 bias=-0.500000 U2=0.594640 U3=-1.000000 quad_polar_rank=14 deriv_bias=0.273438 zero_sub_greedy=6 zero_sub_exact=-1 origin_deg=3 origin_exact=1 Klog=4 eval_rank_Klog=1457 M_Klog=1471 eval_rank_o=470 M_o=470 classical_deg_drop=1 dfold_const=1 weakOR=1 deg_F=3 branch=A
+tb_probe name=bbr_e1e2e3 N=14 d=3 cube_dim=3 vars_used=14
+witness name=bbr_e1e4 N=8 deg_q=4 absZ=94 bias=-0.265625 U2=0.473741 U3=0.717116 quad_polar_rank=0 deriv_bias=0.183350 zero_sub_greedy=3 zero_sub_exact=3 origin_deg=2 origin_exact=1 Klog=3 eval_rank_Klog=66 M_Klog=93 eval_rank_o=37 M_o=37 classical_deg_drop=1 dfold_const=1 weakOR=0 deg_F=4 branch=A
+tb_probe name=bbr_e1e4 N=8 d=4 cube_dim=1 vars_used=5
+witness name=bbr_e1e4 N=10 deg_q=4 absZ=464 bias=-0.093750 U2=0.554550 U3=0.657885 quad_polar_rank=0 deriv_bias=0.299072 zero_sub_greedy=3 zero_sub_exact=3 origin_deg=2 origin_exact=1 Klog=4 eval_rank_Klog=342 M_Klog=386 eval_rank_o=56 M_o=56 classical_deg_drop=1 dfold_const=1 weakOR=0 deg_F=4 branch=neither
+tb_probe name=bbr_e1e4 N=10 d=4 cube_dim=2 vars_used=10
+witness name=bbr_e1e4 N=12 deg_q=4 absZ=2212 bias=0.080078 U2=0.475815 U3=0.607994 quad_polar_rank=0 deriv_bias=0.217899 zero_sub_greedy=4 zero_sub_exact=-1 origin_deg=2 origin_exact=1 Klog=4 eval_rank_Klog=729 M_Klog=794 eval_rank_o=79 M_o=79 classical_deg_drop=1 dfold_const=1 weakOR=0 deg_F=4 branch=A
+tb_probe name=bbr_e1e4 N=12 d=4 cube_dim=2 vars_used=12
+witness name=bbr_e1e4 N=14 deg_q=4 absZ=9544 bias=0.165039 U2=0.332571 U3=-1.000000 quad_polar_rank=0 deriv_bias=0.072052 zero_sub_greedy=4 zero_sub_exact=-1 origin_deg=2 origin_exact=1 Klog=4 eval_rank_Klog=1381 M_Klog=1471 eval_rank_o=106 M_o=106 classical_deg_drop=1 dfold_const=1 weakOR=0 deg_F=4 branch=neither
+tb_probe name=bbr_e1e4 N=14 d=4 cube_dim=2 vars_used=13
+witness name=parity N=10 deg_q=1 absZ=512 bias=0.000000 U2=1.000000 U3=1.000000 quad_polar_rank=0 deriv_bias=0.000000 zero_sub_greedy=9 zero_sub_exact=9 origin_deg=5 origin_exact=1 Klog=4 eval_rank_Klog=386 M_Klog=386 eval_rank_o=512 M_o=638 classical_deg_drop=1 dfold_const=1 weakOR=-1 deg_F=-1 branch=A+B
+tb_probe name=parity N=10 d=1 cube_dim=5 vars_used=10
+witness name=dickson_quad N=10 deg_q=2 absZ=528 bias=0.031250 U2=0.176777 U3=1.000000 quad_polar_rank=10 deriv_bias=0.000977 zero_sub_greedy=5 zero_sub_exact=5 origin_deg=5 origin_exact=1 Klog=4 eval_rank_Klog=386 M_Klog=386 eval_rank_o=528 M_o=638 classical_deg_drop=1 dfold_const=1 weakOR=-1 deg_F=-1 branch=A+B
+tb_probe name=dickson_quad N=10 d=2 cube_dim=3 vars_used=10
+witness name=dickson_quad N=12 deg_q=2 absZ=2080 bias=0.015625 U2=0.125000 U3=1.000000 quad_polar_rank=12 deriv_bias=0.000244 zero_sub_greedy=6 zero_sub_exact=-1 origin_deg=6 origin_exact=1 Klog=4 eval_rank_Klog=794 M_Klog=794 eval_rank_o=2080 M_o=2510 classical_deg_drop=1 dfold_const=1 weakOR=-1 deg_F=-1 branch=A+B
+tb_probe name=dickson_quad N=12 d=2 cube_dim=3 vars_used=12
+witness name=dickson_cubic N=10 deg_q=3 absZ=528 bias=0.031250 U2=0.370432 U3=0.608631 quad_polar_rank=0 deriv_bias=0.118164 zero_sub_greedy=6 zero_sub_exact=6 origin_deg=5 origin_exact=1 Klog=4 eval_rank_Klog=386 M_Klog=386 eval_rank_o=528 M_o=638 classical_deg_drop=1 dfold_const=1 weakOR=-1 deg_F=-1 branch=A+B
+tb_probe name=dickson_cubic N=10 d=3 cube_dim=2 vars_used=10
+witness name=dickson_cubic N=12 deg_q=3 absZ=2088 bias=0.019531 U2=0.294812 U3=0.542966 quad_polar_rank=0 deriv_bias=0.072647 zero_sub_greedy=7 zero_sub_exact=-1 origin_deg=6 origin_exact=1 Klog=4 eval_rank_Klog=794 M_Klog=794 eval_rank_o=2088 M_o=2510 classical_deg_drop=1 dfold_const=1 weakOR=-1 deg_F=-1 branch=A+B
+tb_probe name=dickson_cubic N=12 d=3 cube_dim=3 vars_used=12
+witness name=bent N=10 deg_q=2 absZ=528 bias=0.031250 U2=0.176777 U3=1.000000 quad_polar_rank=10 deriv_bias=0.000977 zero_sub_greedy=5 zero_sub_exact=5 origin_deg=5 origin_exact=1 Klog=4 eval_rank_Klog=386 M_Klog=386 eval_rank_o=528 M_o=638 classical_deg_drop=1 dfold_const=1 weakOR=-1 deg_F=-1 branch=A+B
+tb_probe name=bent N=10 d=2 cube_dim=3 vars_used=10
+witness name=bent N=12 deg_q=2 absZ=2080 bias=0.015625 U2=0.125000 U3=1.000000 quad_polar_rank=12 deriv_bias=0.000244 zero_sub_greedy=6 zero_sub_exact=-1 origin_deg=6 origin_exact=1 Klog=4 eval_rank_Klog=794 M_Klog=794 eval_rank_o=2080 M_o=2510 classical_deg_drop=1 dfold_const=1 weakOR=-1 deg_F=-1 branch=A+B
+tb_probe name=bent N=12 d=2 cube_dim=3 vars_used=12
+witness name=rand_cubic_s1 N=10 deg_q=3 absZ=480 bias=-0.062500 U2=0.230189 U3=0.529425 quad_polar_rank=8 deriv_bias=0.029053 zero_sub_greedy=3 zero_sub_exact=4 origin_deg=5 origin_exact=1 Klog=4 eval_rank_Klog=386 M_Klog=386 eval_rank_o=480 M_o=638 classical_deg_drop=1 dfold_const=1 weakOR=-1 deg_F=-1 branch=A+B
+tb_probe name=rand_cubic_s1 N=10 d=3 cube_dim=2 vars_used=10
+witness name=rand_cubic_s2 N=10 deg_q=3 absZ=504 bias=-0.015625 U2=0.236493 U3=0.529425 quad_polar_rank=10 deriv_bias=0.032715 zero_sub_greedy=3 zero_sub_exact=5 origin_deg=5 origin_exact=1 Klog=4 eval_rank_Klog=386 M_Klog=386 eval_rank_o=504 M_o=638 classical_deg_drop=1 dfold_const=1 weakOR=-1 deg_F=-1 branch=A+B
+tb_probe name=rand_cubic_s2 N=10 d=3 cube_dim=2 vars_used=10
+witness name=rand_cubic_s3 N=10 deg_q=3 absZ=528 bias=0.031250 U2=0.234743 U3=0.537563 quad_polar_rank=8 deriv_bias=0.030762 zero_sub_greedy=4 zero_sub_exact=5 origin_deg=5 origin_exact=1 Klog=4 eval_rank_Klog=386 M_Klog=386 eval_rank_o=528 M_o=638 classical_deg_drop=1 dfold_const=1 weakOR=-1 deg_F=-1 branch=A+B
+tb_probe name=rand_cubic_s3 N=10 d=3 cube_dim=2 vars_used=10
+witness name=rand_cubic_s7 N=10 deg_q=3 absZ=496 bias=-0.031250 U2=0.232954 U3=0.534412 quad_polar_rank=8 deriv_bias=0.030396 zero_sub_greedy=3 zero_sub_exact=4 origin_deg=5 origin_exact=1 Klog=4 eval_rank_Klog=386 M_Klog=386 eval_rank_o=496 M_o=638 classical_deg_drop=1 dfold_const=1 weakOR=-1 deg_F=-1 branch=A+B
+tb_probe name=rand_cubic_s7 N=10 d=3 cube_dim=2 vars_used=10
+witness name=rand_cubic_s11 N=10 deg_q=3 absZ=496 bias=-0.031250 U2=0.232043 U3=0.532786 quad_polar_rank=8 deriv_bias=0.029785 zero_sub_greedy=4 zero_sub_exact=4 origin_deg=5 origin_exact=1 Klog=4 eval_rank_Klog=386 M_Klog=386 eval_rank_o=496 M_o=638 classical_deg_drop=1 dfold_const=1 weakOR=-1 deg_F=-1 branch=A+B
+tb_probe name=rand_cubic_s11 N=10 d=3 cube_dim=2 vars_used=10
+witness name=rand_cubic_s1 N=12 deg_q=3 absZ=2008 bias=-0.019531 U2=0.164883 U3=0.451476 quad_polar_rank=10 deriv_bias=0.014633 zero_sub_greedy=4 zero_sub_exact=-1 origin_deg=6 origin_exact=1 Klog=4 eval_rank_Klog=794 M_Klog=794 eval_rank_o=2008 M_o=2510 classical_deg_drop=1 dfold_const=1 weakOR=-1 deg_F=-1 branch=A+B
+tb_probe name=rand_cubic_s1 N=12 d=3 cube_dim=3 vars_used=12
+witness name=rand_cubic_s2 N=12 deg_q=3 absZ=2072 bias=0.011719 U2=0.163346 U3=0.452451 quad_polar_rank=10 deriv_bias=0.014023 zero_sub_greedy=4 zero_sub_exact=-1 origin_deg=6 origin_exact=1 Klog=4 eval_rank_Klog=794 M_Klog=794 eval_rank_o=2072 M_o=2510 classical_deg_drop=1 dfold_const=1 weakOR=-1 deg_F=-1 branch=A+B
+tb_probe name=rand_cubic_s2 N=12 d=3 cube_dim=2 vars_used=10
+witness name=rand_cubic_s3 N=12 deg_q=3 absZ=2040 bias=-0.003906 U2=0.167149 U3=0.451148 quad_polar_rank=10 deriv_bias=0.015671 zero_sub_greedy=4 zero_sub_exact=-1 origin_deg=6 origin_exact=1 Klog=4 eval_rank_Klog=794 M_Klog=794 eval_rank_o=2040 M_o=2510 classical_deg_drop=1 dfold_const=1 weakOR=-1 deg_F=-1 branch=A+B
+tb_probe name=rand_cubic_s3 N=12 d=3 cube_dim=2 vars_used=10
+witness name=rand_quartic_s1 N=10 deg_q=4 absZ=516 bias=0.007812 U2=0.229245 U3=0.535534 quad_polar_rank=8 deriv_bias=0.034668 zero_sub_greedy=4 zero_sub_exact=4 origin_deg=5 origin_exact=1 Klog=4 eval_rank_Klog=386 M_Klog=386 eval_rank_o=516 M_o=638 classical_deg_drop=1 dfold_const=1 weakOR=-1 deg_F=-1 branch=A+B
+tb_probe name=rand_quartic_s1 N=10 d=4 cube_dim=2 vars_used=10
+witness name=rand_quartic_s4 N=10 deg_q=4 absZ=532 bias=0.039062 U2=0.231237 U3=0.535880 quad_polar_rank=8 deriv_bias=0.035553 zero_sub_greedy=3 zero_sub_exact=4 origin_deg=5 origin_exact=1 Klog=4 eval_rank_Klog=386 M_Klog=386 eval_rank_o=532 M_o=638 classical_deg_drop=1 dfold_const=1 weakOR=-1 deg_F=-1 branch=A+B
+tb_probe name=rand_quartic_s4 N=10 d=4 cube_dim=2 vars_used=10
+witness name=rand_quartic_s9 N=10 deg_q=4 absZ=492 bias=-0.039062 U2=0.229245 U3=0.536568 quad_polar_rank=8 deriv_bias=0.033997 zero_sub_greedy=3 zero_sub_exact=4 origin_deg=5 origin_exact=1 Klog=4 eval_rank_Klog=386 M_Klog=386 eval_rank_o=492 M_o=638 classical_deg_drop=1 dfold_const=1 weakOR=-1 deg_F=-1 branch=A+B
+tb_probe name=rand_quartic_s9 N=10 d=4 cube_dim=2 vars_used=10
+ENGINE_DONE

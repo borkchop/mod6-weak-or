@@ -1,0 +1,5 @@
+nonclassical N=8 k=4 nc_deg=4 depth=3 zeros_on_cube=1 weakOR=1 classical_first_derivative=0
+nonclassical N=12 k=4 nc_deg=4 depth=3 zeros_on_cube=1 weakOR=1 classical_first_derivative=0
+nonclassical N=16 k=5 nc_deg=5 depth=4 zeros_on_cube=1 weakOR=1 classical_first_derivative=0
+classical_OR_obstruction N=8 min_deg_classical_OR=8
+ENGINE_DONE

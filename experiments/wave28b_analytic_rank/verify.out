@@ -1,0 +1,18 @@
+OK matching_weakOR_N10
+OK matching_deg_q_2
+OK matching_deg_F_2
+OK matching_origin_deg_4
+OK e1e4_N10_origin_2
+OK e1e4_classical_derivative_drop
+OK e1e2e3_N10_weakOR
+OK e1e2e3_N10_origin_2
+OK dickson_quad_full_polar_rank
+OK dickson_quad_N10_origin_5
+OK dickson_cubic_N10_origin_5
+OK parity_N5_origin_2
+OK nonclassical_wt_over_16_weakOR_N12
+OK nonclassical_derivative_not_classical
+OK TAMPER_REJECTED
+OK engine_selftest
+VERIFIED
+TAMPER_REJECTED

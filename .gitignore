@@ -11,3 +11,5 @@ experiments/unrestricted_derivative_n28/cube_dual
 experiments/unrestricted_derivative_n28/even_product_sep
 experiments/unrestricted_derivative_n28/unrestricted_degree
 experiments/unrestricted_derivative_n28/__pycache__/
+experiments/wave30b_steiner/engine
+experiments/wave30b_steiner/verify

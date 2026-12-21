@@ -1,0 +1,10 @@
+SEARCH d=4 N=37 budget=150.0s
+FAMILY sqs32p blocks=1240
+FAMILY paley37q blocks=555
+FAMILY paley31q blocks=1214
+FAMILY pg25quad blocks=465
+FAMILY ag25quad blocks=306
+FAMILY circ4 blocks=37
+FAMILY two_paley blocks=1105
+FAMILY sqs_paley blocks=2381
+DONE d=4 N=37 found=0 trials=54 cegar_unsat=0 cegar_sat_sample=29 best_sample_bad=202

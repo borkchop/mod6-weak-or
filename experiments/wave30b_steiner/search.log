@@ -1,0 +1,11 @@
+SEARCH d=3 N=28 budget=70.0s
+FAMILY sts27apex blocks=183
+FAMILY pg32plus blocks=73
+FAMILY ag25plus blocks=339
+FAMILY paley31 blocks=904
+FAMILY paley29 blocks=364
+FAMILY pg25trip blocks=451
+FAMILY two_sts blocks=293
+FAMILY circ_13_2 blocks=28
+FAMILY circ_124 blocks=28
+DONE d=3 N=28 found=0 trials=208 cegar_unsat=72 cegar_sat_sample=0 best_sample_bad=289

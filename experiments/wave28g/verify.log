@@ -1,0 +1,24 @@
+WITNESS d3_v5_n10 OK UNLABELED v=5 d=3 N=10 graphs=34 bad=0 first_bad=0 types=7
+TAMPER d3_v5_n10 zero REJECTED UNLABELED v=5 d=3 N=10 graphs=34 bad=33 first_bad=8 types=7
+TAMPER d3_v5_n10 qflip REJECTED UNLABELED v=5 d=3 N=10 graphs=34 bad=6 first_bad=524 types=7
+WITNESS d3_v7_n21 OK UNLABELED v=7 d=3 N=21 graphs=1044 bad=0 first_bad=0 types=8
+TAMPER d3_v7_n21 zero REJECTED UNLABELED v=7 d=3 N=21 graphs=1044 bad=1043 first_bad=32 types=8
+TAMPER d3_v7_n21 qflip REJECTED UNLABELED v=7 d=3 N=21 graphs=1044 bad=155 first_bad=32 types=8
+WITNESS d4_v6_n15 OK UNLABELED v=6 d=4 N=15 graphs=156 bad=0 first_bad=0 types=17
+TAMPER d4_v6_n15 zero REJECTED UNLABELED v=6 d=4 N=15 graphs=156 bad=155 first_bad=16 types=17
+TAMPER d4_v6_n15 qflip REJECTED UNLABELED v=6 d=4 N=15 graphs=156 bad=28 first_bad=10520 types=17
+WITNESS d4_v7_n21 OK UNLABELED v=7 d=4 N=21 graphs=1044 bad=0 first_bad=0 types=18
+TAMPER d4_v7_n21 zero REJECTED UNLABELED v=7 d=4 N=21 graphs=1044 bad=1043 first_bad=32 types=18
+TAMPER d4_v7_n21 qflip REJECTED UNLABELED v=7 d=4 N=21 graphs=1044 bad=133 first_bad=672800 types=18
+WITNESS d4_v8_n28 OK UNLABELED v=8 d=4 N=28 graphs=12346 bad=0 first_bad=0 types=19
+TAMPER d4_v8_n28 zero REJECTED UNLABELED v=8 d=4 N=28 graphs=12346 bad=12345 first_bad=64 types=19
+TAMPER d4_v8_n28 qflip REJECTED UNLABELED v=8 d=4 N=28 graphs=12346 bad=451 first_bad=19009600 types=19
+WITNESS d4_v9_n36 OK UNLABELED v=9 d=4 N=36 graphs=274668 bad=0 first_bad=0 types=19
+TAMPER d4_v9_n36 zero REJECTED UNLABELED v=9 d=4 N=36 graphs=274668 bad=274667 first_bad=128 types=19
+TAMPER d4_v9_n36 qflip REJECTED UNLABELED v=9 d=4 N=36 graphs=274668 bad=33946 first_bad=128 types=19
+BBR_SEED_K7 UNLABELED v=7 d=3 N=21 graphs=1044 bad=0 first_bad=0 types=8
+BBR_SEED_K8 UNLABELED v=8 d=3 N=28 graphs=12346 bad=1 first_bad=268435455 types=8
+SEARCH_DONE v=8 d=3 N=28 types=8 graphs=12346 checked=1679616 found=0
+VERIFIED 6/6
+TAMPER_REJECTED 12/12
+BBR_SANITY_OK

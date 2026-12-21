@@ -1,0 +1,89 @@
+{
+  "wave": "28G",
+  "encoding": "S_v-invariant polynomials on the edges of K_v",
+  "completed": true,
+  "witnesses": [
+    {
+      "id": "d3_v5_n10",
+      "v": 5,
+      "d": 3,
+      "N": 10,
+      "qbits": 110,
+      "fcode": 1012,
+      "record": false,
+      "note": "Sanity witness below the standing d=3 record N=27."
+    },
+    {
+      "id": "d3_v7_n21",
+      "v": 7,
+      "d": 3,
+      "N": 21,
+      "qbits": 255,
+      "fcode": 3291,
+      "record": false,
+      "note": "Symmetric seed q=e1+e2+e3, F=2e2+e3 on K7 edges."
+    },
+    {
+      "id": "d4_v6_n15",
+      "v": 6,
+      "d": 4,
+      "N": 15,
+      "qbits": 32933,
+      "fcode": 9947356,
+      "record": false,
+      "note": "Sanity witness below the standing d=4 record N=36."
+    },
+    {
+      "id": "d4_v7_n21",
+      "v": 7,
+      "d": 4,
+      "N": 21,
+      "qbits": 255,
+      "fcode": 239987768,
+      "record": false,
+      "note": "Degree-4 invariant pair on K7; full cube checked."
+    },
+    {
+      "id": "d4_v8_n28",
+      "v": 8,
+      "d": 4,
+      "N": 28,
+      "qbits": 255,
+      "fcode": 581133988,
+      "record": false,
+      "note": "Degree-4 invariant pair on K8. Not a record: d=4 already reaches N=36."
+    },
+    {
+      "id": "d4_v9_n36",
+      "v": 9,
+      "d": 4,
+      "N": 36,
+      "qbits": 524287,
+      "fcode": 581130732,
+      "record": false,
+      "note": "Matches the standing d=4 record N=36 and does not beat it."
+    }
+  ],
+  "negative": [
+    {
+      "id": "d3_v8_n28_exhaustive",
+      "v": 8,
+      "d": 3,
+      "N": 28,
+      "types": 8,
+      "pairs_checked": 1679616,
+      "found": 0,
+      "note": "Every S_8-invariant degree-3 pair on K8 edges was checked. No weak-OR pair exists in this family."
+    }
+  ],
+  "incomplete": [
+    {
+      "id": "d4_v10_n45",
+      "v": 10,
+      "d": 4,
+      "N": 45,
+      "status": "TIMEOUT",
+      "note": "CEGAR stopped at the wall-clock cap. No witness and no UNSAT certificate."
+    }
+  ]
+}

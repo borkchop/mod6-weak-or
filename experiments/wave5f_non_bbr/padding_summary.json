@@ -1,0 +1,79 @@
+{
+  "symmetric_including_unpadded_max_N": 27,
+  "symmetric_additive_padding_max_N": 19,
+  "best_including_unpadded": {
+    "scheme": "b_core+OR_k",
+    "M": 27,
+    "k": 0,
+    "N": 27,
+    "q": [
+      1,
+      1,
+      1
+    ],
+    "b": [
+      0,
+      2,
+      1
+    ],
+    "ok": true,
+    "bad": []
+  },
+  "best_positive_pad": {
+    "scheme": "q_core OR OR_k",
+    "M": 18,
+    "k": 1,
+    "N": 19,
+    "q": [
+      1,
+      1,
+      0
+    ],
+    "b": [
+      0,
+      2,
+      1
+    ],
+    "ok": true,
+    "bad": []
+  },
+  "n_ok_schemes": 2390,
+  "n10_core_pad": {
+    "core_b_values": [
+      0,
+      1,
+      2
+    ],
+    "core_b_zeros": 84,
+    "pads": [
+      {
+        "k": 1,
+        "N": 11,
+        "uncovered": 298,
+        "example": {
+          "y": 2,
+          "z": 1
+        }
+      },
+      {
+        "k": 2,
+        "N": 12,
+        "uncovered": 894,
+        "example": {
+          "y": 2,
+          "z": 1
+        }
+      },
+      {
+        "k": 3,
+        "N": 13,
+        "uncovered": 2086,
+        "example": {
+          "y": 2,
+          "z": 1
+        }
+      }
+    ]
+  },
+  "note": "Any padding of a fully symmetric core by a symmetric OR block is a 2-block pair, so the exhaustive 2-block UNSAT at N>=28 already forbids N>=28 from this mechanism."
+}

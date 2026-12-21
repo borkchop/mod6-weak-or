@@ -1,0 +1,6 @@
+CIRCULANT tested 144 hits 0 best_viol >=20000
+UNUSED_BIT27 viol 1
+PERTURB symmetric-core 1-bit extension is 2-block (1,27) and is UNSAT
+BLOCK_CIRCULANT tested 6 hits 0 best_viol >=20000
+SPARSE iters 20 hits 0 best_viol >=20000
+HUNT_HITS 0

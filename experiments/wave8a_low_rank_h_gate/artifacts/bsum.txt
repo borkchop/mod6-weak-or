@@ -1,0 +1,9 @@
+BSUM N=8 explicit_deg=2 explicit_ok=1 exact_dH=2
+BSUM N=9 explicit_deg=2 explicit_ok=1 exact_dH=2
+BSUM N=10 explicit_deg=2 explicit_ok=1 exact_dH=2
+BSUM N=11 explicit_deg=2 explicit_ok=1 exact_dH=2
+BSUM N=12 explicit_deg=2 explicit_ok=1 exact_dH=2
+BSUM N=13 explicit_deg=2 explicit_ok=1 exact_dH=2
+BSUM N=14 explicit_deg=2 explicit_ok=1 exact_dH=2
+BSUM N=15 explicit_deg=2 explicit_ok=1 exact_dH=2
+BSUM N=16 explicit_deg=2 explicit_ok=1 exact_dH=2

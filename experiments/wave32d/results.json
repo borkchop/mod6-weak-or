@@ -1,0 +1,30 @@
+{
+  "wave": "32D",
+  "verdict": "NO_CAPTURE",
+  "target_witness": "none",
+  "captures": 0,
+  "bbr_exponent": 2,
+  "standing_ceilings": {"3": 27, "4": 36, "5": 53, "6": 66, "7": 77},
+  "finite_targets": {"3": 28, "4": 37, "5": 54, "6": 67, "7": 78},
+  "square_pair10_pair10": {"N": 20, "degree": 4, "bad": 0},
+  "square_d3_pair10": {
+    "N": 37,
+    "degree_at_least": 6,
+    "witness_monomial_F": 63,
+    "note": "semantic weak-OR, but degree 6 does not beat the d=4 ceiling 36"
+  },
+  "square_d3_d3": {
+    "N": 54,
+    "degree_at_least": 6,
+    "witness_monomial_q": 939524103,
+    "witness_monomial_F": 63,
+    "note": "semantic weak-OR of degree 6; standing d=6 ceiling is 66"
+  },
+  "n28_grid_d3_witness": {"r": 4, "c": 7, "a": 2, "b": 1, "mode": 0, "assignment": 195},
+  "s3_line_witness": {"a": 2, "b": 1, "mode": 0, "assignment": 15},
+  "mv_m6": {"m": 6, "M": 116},
+  "mv_tensor_T8_off_bad": 1544,
+  "unknown": [
+    "3D s=4 exhaustive cube; every line-sum mode was rejected by an explicit sample, and the surviving mode is ordinary total-weight BBR"
+  ]
+}

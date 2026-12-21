@@ -1,0 +1,34 @@
+VERIFIED BBR5 weak-OR on all 32 inputs
+VERIFIED BBR2 weak-OR on all 4 inputs
+VERIFIED matching-10 weak-OR on all 1024 inputs
+VERIFIED deg3 N=27 weak-OR on all 2^27 inputs
+VERIFIED BBR5 degrees (1,2)
+VERIFIED matching-10 degrees (2,2)
+VERIFIED N=27 degrees (3,3)
+VERIFIED base gadgets satisfy N > d^2
+conversion BBR5 degF2(F^2)=5 degF3(q)=5
+conversion match10 degF2(F^2)=10 degF3(q)=10
+VERIFIED BBR5 opposite-field conversion degree 5
+VERIFIED matching-10 opposite-field conversion degree 10
+VERIFIED converted BBR5/match10 do not satisfy N > D^2
+VERIFIED N=27 opposite-field conversion degree 27
+VERIFIED CRT-coupled BBR5 compose BBR5 has common zero
+  obstruction example mask=231
+VERIFIED CRT-coupled matching-10 into BBR5 has common zero
+VERIFIED CRT-coupled N=27 into BBR5 has common zero
+VERIFIED no Z/6 univariate Boolean conversion
+VERIFIED matching-10 F attains -1
+VERIFIED signed gadget still attains (q,F)=(1,0)
+TAMPER_REJECTED BBR5 F zeroed on a q-zero
+TAMPER_REJECTED matching-10 origin-neighbour zeroed
+TAMPER_REJECTED N=27 F zeroed on a q-zero
+TAMPER_REJECTED outer q-zero witness 3 after tamper
+TAMPER_REJECTED BBR5 nonzero constant term
+TAMPER_REJECTED zero function degree claimed 5
+TAMPER_REJECTED matching-10 F values 2 rewritten to 1
+TAMPER_REJECTED matching-10 F-zero witnesses erased
+SUMMARY VERIFIED 18
+SUMMARY TAMPER_REJECTED 8/8
+SUMMARY FAIL 0
+VERIFIED
+TAMPER_REJECTED

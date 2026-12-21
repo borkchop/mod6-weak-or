@@ -1,0 +1,19 @@
+TWOBLOCK d=4 N=37 profile=1,36 status=UNSAT m=8 nodes=110 prunes=221 sats=0 leaf_rejects=0
+TWOBLOCK d=4 N=37 profile=2,35 status=UNSAT m=11 nodes=428 prunes=857 sats=0 leaf_rejects=0
+TWOBLOCK d=4 N=37 profile=3,34 status=UNSAT m=13 nodes=556 prunes=1113 sats=0 leaf_rejects=0
+TWOBLOCK d=4 N=37 profile=4,33 status=UNSAT m=14 nodes=866 prunes=1733 sats=0 leaf_rejects=0
+TWOBLOCK d=4 N=37 profile=5,32 status=UNSAT m=14 nodes=1055 prunes=2111 sats=0 leaf_rejects=0
+TWOBLOCK d=4 N=37 profile=6,31 status=UNSAT m=14 nodes=253 prunes=507 sats=0 leaf_rejects=0
+TWOBLOCK d=4 N=37 profile=7,30 status=UNSAT m=14 nodes=362 prunes=725 sats=0 leaf_rejects=0
+TWOBLOCK d=4 N=37 profile=8,29 status=UNSAT m=14 nodes=601 prunes=1203 sats=0 leaf_rejects=0
+TWOBLOCK d=4 N=37 profile=9,28 status=UNSAT m=14 nodes=231 prunes=463 sats=0 leaf_rejects=0
+TWOBLOCK d=4 N=37 profile=10,27 status=UNSAT m=14 nodes=178 prunes=357 sats=0 leaf_rejects=0
+TWOBLOCK d=4 N=37 profile=11,26 status=UNSAT m=14 nodes=446 prunes=893 sats=0 leaf_rejects=0
+TWOBLOCK d=4 N=37 profile=12,25 status=UNSAT m=14 nodes=170 prunes=341 sats=0 leaf_rejects=0
+TWOBLOCK d=4 N=37 profile=13,24 status=UNSAT m=14 nodes=205 prunes=411 sats=0 leaf_rejects=0
+TWOBLOCK d=4 N=37 profile=14,23 status=UNSAT m=14 nodes=316 prunes=633 sats=0 leaf_rejects=0
+TWOBLOCK d=4 N=37 profile=15,22 status=UNSAT m=14 nodes=225 prunes=451 sats=0 leaf_rejects=0
+TWOBLOCK d=4 N=37 profile=16,21 status=UNSAT m=14 nodes=254 prunes=509 sats=0 leaf_rejects=0
+TWOBLOCK d=4 N=37 profile=17,20 status=UNSAT m=14 nodes=307 prunes=615 sats=0 leaf_rejects=0
+TWOBLOCK d=4 N=37 profile=18,19 status=UNSAT m=14 nodes=121 prunes=243 sats=0 leaf_rejects=0
+SUMMARY twoblock d=4 N=37 profiles=18 captures=0 bugs=0

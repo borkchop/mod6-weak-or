@@ -1,0 +1,2 @@
+APEX d=4 N=37 profile=36,1 status=UNSAT m=8 nodes=29 prunes=39 sats=0 leaf_rejects=0
+APEX d=5 N=54 profile=53,1 status=UNSAT m=10 nodes=27 prunes=31 sats=0 leaf_rejects=0

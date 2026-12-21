@@ -1,0 +1,42 @@
+{
+  "23": {
+    "degree": 5,
+    "expect_max": 5,
+    "coeff": [
+      1,
+      2,
+      1,
+      2,
+      1,
+      2
+    ]
+  },
+  "27": {
+    "degree": 6,
+    "expect_max": 6,
+    "coeff": [
+      1,
+      0,
+      2,
+      2,
+      0,
+      2,
+      1
+    ]
+  },
+  "28": {
+    "degree": 7,
+    "expect_max": 7,
+    "coeff": [
+      1,
+      2,
+      1,
+      2,
+      1,
+      1,
+      1,
+      2
+    ]
+  },
+  "28_no_deg6_symmetric": true
+}

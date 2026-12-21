@@ -1,0 +1,464 @@
+[
+  {
+    "name": "e123_N14",
+    "family": "e123",
+    "N": 14,
+    "Ks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "exact_o": true,
+    "source": "wave5b",
+    "known_o": 3,
+    "qlen": 16384
+  },
+  {
+    "name": "e123_N16",
+    "family": "e123",
+    "N": 16,
+    "Ks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "exact_o": true,
+    "source": "wave5b",
+    "known_o": 4,
+    "qlen": 65536
+  },
+  {
+    "name": "e123_N12",
+    "family": "e123",
+    "N": 12,
+    "Ks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "exact_o": true,
+    "source": "wave5b",
+    "known_o": 3,
+    "qlen": 4096
+  },
+  {
+    "name": "elliptic_r6",
+    "family": "elliptic",
+    "N": 12,
+    "Ks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "exact_o": true,
+    "source": "wave5b",
+    "qlen": 4096
+  },
+  {
+    "name": "dickson_r6",
+    "family": "dickson",
+    "N": 12,
+    "Ks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "exact_o": true,
+    "source": "wave5b-formula",
+    "qlen": 4096
+  },
+  {
+    "name": "trace7_N12",
+    "family": "trace",
+    "N": 12,
+    "Ks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "exact_o": true,
+    "source": "trace",
+    "qlen": 4096
+  },
+  {
+    "name": "trace7_N15",
+    "family": "trace",
+    "N": 15,
+    "Ks": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "exact_o": true,
+    "source": "trace",
+    "qlen": 32768
+  },
+  {
+    "name": "trace7_N16",
+    "family": "trace",
+    "N": 16,
+    "Ks": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "exact_o": true,
+    "source": "trace",
+    "qlen": 65536
+  },
+  {
+    "name": "elliptic_r8_pad15",
+    "family": "elliptic",
+    "N": 15,
+    "Ks": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "exact_o": true,
+    "source": "padded",
+    "qlen": 32768
+  },
+  {
+    "name": "dickson_r8_pad15",
+    "family": "dickson",
+    "N": 15,
+    "Ks": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "exact_o": true,
+    "source": "padded",
+    "qlen": 32768
+  },
+  {
+    "name": "lowcube_cubic_N12",
+    "family": "lowcube",
+    "N": 12,
+    "Ks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "exact_o": true,
+    "source": "wave5b",
+    "qlen": 4096
+  },
+  {
+    "name": "lowcube_cubic_N14",
+    "family": "lowcube",
+    "N": 14,
+    "Ks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "exact_o": true,
+    "source": "wave5b",
+    "qlen": 16384
+  },
+  {
+    "name": "gl_cubic_N12",
+    "family": "gltwist",
+    "N": 12,
+    "Ks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "exact_o": true,
+    "source": "wave5b",
+    "qlen": 4096
+  },
+  {
+    "name": "rand_cubic_N12_s1",
+    "family": "random",
+    "N": 12,
+    "Ks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "exact_o": true,
+    "source": "wave5b",
+    "qlen": 4096
+  },
+  {
+    "name": "rand_cubic_N14_s1",
+    "family": "random",
+    "N": 14,
+    "Ks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "exact_o": true,
+    "source": "wave5b",
+    "qlen": 16384
+  },
+  {
+    "name": "rand_cubic_N14_s1",
+    "family": "random",
+    "N": 14,
+    "Ks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "exact_o": true,
+    "source": "seed",
+    "qlen": 16384
+  },
+  {
+    "name": "rand_cubic_N16_s1",
+    "family": "random",
+    "N": 16,
+    "Ks": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "exact_o": true,
+    "source": "seed",
+    "qlen": 65536
+  },
+  {
+    "name": "rand_cubic_N14_s2",
+    "family": "random",
+    "N": 14,
+    "Ks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "exact_o": true,
+    "source": "seed",
+    "qlen": 16384
+  },
+  {
+    "name": "rand_cubic_N16_s2",
+    "family": "random",
+    "N": 16,
+    "Ks": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "exact_o": true,
+    "source": "seed",
+    "qlen": 65536
+  },
+  {
+    "name": "rand_cubic_N14_s3",
+    "family": "random",
+    "N": 14,
+    "Ks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "exact_o": true,
+    "source": "seed",
+    "qlen": 16384
+  },
+  {
+    "name": "rand_cubic_N16_s3",
+    "family": "random",
+    "N": 16,
+    "Ks": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "exact_o": true,
+    "source": "seed",
+    "qlen": 65536
+  },
+  {
+    "name": "lowcube_cubic_N16",
+    "family": "lowcube",
+    "N": 16,
+    "Ks": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "exact_o": true,
+    "source": "hillclimb",
+    "qlen": 65536
+  },
+  {
+    "name": "gl_cubic_N16",
+    "family": "gltwist",
+    "N": 16,
+    "Ks": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "exact_o": true,
+    "source": "gl",
+    "qlen": 65536
+  },
+  {
+    "name": "e123_N20",
+    "family": "e123",
+    "N": 20,
+    "Ks": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "exact_o": false,
+    "source": "generated",
+    "known_o": 5,
+    "qlen": 1048576
+  },
+  {
+    "name": "rand_cubic_N20_s1",
+    "family": "random",
+    "N": 20,
+    "Ks": [
+      1,
+      2,
+      3
+    ],
+    "exact_o": false,
+    "source": "seed",
+    "qlen": 1048576
+  },
+  {
+    "name": "rand_cubic_N24_r16",
+    "family": "random",
+    "N": 16,
+    "Ks": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "exact_o": true,
+    "source": "restrict16",
+    "qlen": 65536
+  },
+  {
+    "name": "lowcube_N24_r16",
+    "family": "lowcube",
+    "N": 16,
+    "Ks": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "exact_o": true,
+    "source": "restrict16",
+    "qlen": 65536
+  },
+  {
+    "name": "bsum_N9",
+    "family": "bsum",
+    "N": 9,
+    "Ks": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "exact_o": true,
+    "source": "bsum",
+    "qlen": 512
+  },
+  {
+    "name": "bsum_N12",
+    "family": "bsum",
+    "N": 12,
+    "Ks": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "exact_o": true,
+    "source": "bsum",
+    "qlen": 4096
+  },
+  {
+    "name": "bsum_N15",
+    "family": "bsum",
+    "N": 15,
+    "Ks": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "exact_o": true,
+    "source": "bsum",
+    "qlen": 32768
+  }
+]

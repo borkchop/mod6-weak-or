@@ -1,0 +1,100 @@
+EMBED e123 m=8 N=12 deg=3 o=-1 zeros=0
+EMBED e14 m=8 N=12 deg=4 o=-1 zeros=0
+EMBED e123 m=9 N=12 deg=3 o=-1 zeros=0
+EMBED e14 m=9 N=12 deg=4 o=-1 zeros=0
+EMBED e123 m=10 N=12 deg=3 o=4 zeros=1024
+EMBED e14 m=10 N=12 deg=4 o=4 zeros=1856
+EMBED e123 m=11 N=12 deg=3 o=3 zeros=992
+EMBED e14 m=11 N=12 deg=4 o=3 zeros=2048
+EMBED e123 m=12 N=12 deg=3 o=3 zeros=992
+EMBED e14 m=12 N=12 deg=4 o=2 zeros=2212
+EMBED e123 m=8 N=13 deg=3 o=-1 zeros=0
+EMBED e14 m=8 N=13 deg=4 o=-1 zeros=0
+EMBED e123 m=9 N=13 deg=3 o=-1 zeros=0
+EMBED e14 m=9 N=13 deg=4 o=-1 zeros=0
+EMBED e123 m=10 N=13 deg=3 o=-1 zeros=0
+EMBED e14 m=10 N=13 deg=4 o=-1 zeros=0
+EMBED e123 m=11 N=13 deg=3 o=4 zeros=1984
+EMBED e14 m=11 N=13 deg=4 o=4 zeros=4096
+EMBED e123 m=12 N=13 deg=3 o=4 zeros=1984
+EMBED e14 m=12 N=13 deg=4 o=3 zeros=4424
+EMBED e123 m=13 N=13 deg=3 o=3 zeros=2016
+EMBED e14 m=13 N=13 deg=4 o=2 zeros=4656
+EMBED e123 m=8 N=14 deg=3 o=-1 zeros=0
+EMBED e14 m=8 N=14 deg=4 o=-1 zeros=0
+EMBED e123 m=9 N=14 deg=3 o=-1 zeros=0
+EMBED e14 m=9 N=14 deg=4 o=-1 zeros=0
+EMBED e123 m=10 N=14 deg=3 o=-1 zeros=0
+EMBED e14 m=10 N=14 deg=4 o=-1 zeros=0
+EMBED e123 m=11 N=14 deg=3 o=-1 zeros=0
+EMBED e14 m=11 N=14 deg=4 o=-1 zeros=0
+EMBED e123 m=12 N=14 deg=3 o=-1 zeros=0
+EMBED e14 m=12 N=14 deg=4 o=4 zeros=8848
+EMBED e123 m=13 N=14 deg=3 o=4 zeros=4032
+EMBED e14 m=13 N=14 deg=4 o=3 zeros=9312
+EMBED e123 m=14 N=14 deg=3 o=3 zeros=4096
+EMBED e14 m=14 N=14 deg=4 o=2 zeros=9544
+EMBED e123 m=8 N=15 deg=3 o=-1 zeros=0
+EMBED e14 m=8 N=15 deg=4 o=-1 zeros=0
+EMBED e123 m=9 N=15 deg=3 o=-1 zeros=0
+EMBED e14 m=9 N=15 deg=4 o=-1 zeros=0
+EMBED e123 m=10 N=15 deg=3 o=-1 zeros=0
+EMBED e14 m=10 N=15 deg=4 o=-1 zeros=0
+EMBED e123 m=11 N=15 deg=3 o=-1 zeros=0
+EMBED e14 m=11 N=15 deg=4 o=-1 zeros=0
+EMBED e123 m=12 N=15 deg=3 o=-1 zeros=0
+EMBED e14 m=12 N=15 deg=4 o=-1 zeros=0
+EMBED e123 m=13 N=15 deg=3 o=-1 zeros=0
+EMBED e14 m=13 N=15 deg=4 o=4 zeros=18624
+EMBED e123 m=14 N=15 deg=3 o=4 zeros=8192
+EMBED e14 m=14 N=15 deg=4 o=3 zeros=19088
+EMBED e123 m=15 N=15 deg=3 o=3 zeros=8256
+EMBED e14 m=15 N=15 deg=4 o=3 zeros=19088
+EMBED e123 m=8 N=16 deg=3 o=-1 zeros=0
+EMBED e14 m=8 N=16 deg=4 o=-1 zeros=0
+EMBED e123 m=9 N=16 deg=3 o=-1 zeros=0
+EMBED e14 m=9 N=16 deg=4 o=-1 zeros=0
+EMBED e123 m=10 N=16 deg=3 o=-1 zeros=0
+EMBED e14 m=10 N=16 deg=4 o=-1 zeros=0
+EMBED e123 m=11 N=16 deg=3 o=-1 zeros=0
+EMBED e14 m=11 N=16 deg=4 o=-1 zeros=0
+EMBED e123 m=12 N=16 deg=3 o=-1 zeros=0
+EMBED e14 m=12 N=16 deg=4 o=-1 zeros=0
+EMBED e123 m=13 N=16 deg=3 o=-1 zeros=0
+EMBED e14 m=13 N=16 deg=4 o=-1 zeros=0
+EMBED e123 m=14 N=16 deg=3 o=-1 zeros=0
+EMBED e14 m=14 N=16 deg=4 o=4 zeros=38176
+EMBED e123 m=15 N=16 deg=3 o=4 zeros=16512
+EMBED e14 m=15 N=16 deg=4 o=4 zeros=38176
+EMBED e123 m=16 N=16 deg=3 o=4 zeros=16512
+EMBED e14 m=16 N=16 deg=4 o=4 zeros=37384
+GLUE_EXHAUST N=15 monomials=364
+GLUE_PROGRESS N=15 t=200/364 hits=0
+GLUE_EXHAUST N=16 monomials=819
+GLUE_PROGRESS N=16 t=200/819 hits=0
+GLUE_PROGRESS N=16 t=400/819 hits=0
+GLUE_PROGRESS N=16 t=600/819 hits=0
+GLUE_PROGRESS N=16 t=800/819 hits=0
+DUAL_SUM N=15 K=2 triedP=41411 smallS=309 solved=0
+DUAL_SUM N=12 K=2 triedP=26682 smallS=5253 solved=0
+DUAL_SUM N=16 K=2 triedP=45654 smallS=9 solved=0
+DUAL N=14 part=14 |S|=5460 deg=4 o<=2 ratio=1.7500 beat=0 conf=5
+DUAL N=14 part=1x13 |S|=5460 deg=4 o<=2 ratio=1.7500 beat=0 conf=116
+DUAL N=14 part=1x13 |S|=5460 deg=4 o<=2 ratio=1.7500 beat=0 conf=125
+DUAL N=14 part=1x13 |S|=5460 deg=4 o<=2 ratio=1.7500 beat=0 conf=134
+DUAL N=14 part=2x12 |S|=5460 deg=4 o<=2 ratio=1.7500 beat=0 conf=125
+DUAL N=14 part=3x11 |S|=5460 deg=4 o<=2 ratio=1.7500 beat=0 conf=125
+DUAL N=14 part=4x10 |S|=5460 deg=4 o<=2 ratio=1.7500 beat=0 conf=125
+DUAL N=14 part=5x9 |S|=5460 deg=4 o<=2 ratio=1.7500 beat=0 conf=125
+DUAL N=14 part=6x8 |S|=5460 deg=4 o<=2 ratio=1.7500 beat=0 conf=125
+DUAL N=14 part=7x7 |S|=5460 deg=4 o<=2 ratio=1.7500 beat=0 conf=125
+DUAL N=14 part=8x6 |S|=5460 deg=4 o<=2 ratio=1.7500 beat=0 conf=125
+DUAL N=14 part=9x5 |S|=5460 deg=4 o<=2 ratio=1.7500 beat=0 conf=125
+DUAL N=14 part=10x4 |S|=5460 deg=4 o<=2 ratio=1.7500 beat=0 conf=125
+DUAL N=14 part=11x3 |S|=5460 deg=4 o<=2 ratio=1.7500 beat=0 conf=125
+DUAL N=14 part=12x2 |S|=5460 deg=4 o<=2 ratio=1.7500 beat=0 conf=125
+DUAL N=14 part=13x1 |S|=5460 deg=4 o<=2 ratio=1.7500 beat=0 conf=98
+DUAL N=14 part=13x1 |S|=5460 deg=4 o<=2 ratio=1.7500 beat=0 conf=125
+DUAL N=14 part=13x1 |S|=5460 deg=4 o<=2 ratio=1.7500 beat=0 conf=152
+DUAL_SUM N=14 K=2 triedP=35168 smallS=1161 solved=18
+DONE mode=attack tested=9208 hits=0 rows=9208 wits=0 t=52.90

@@ -1,0 +1,4 @@
+HIT family=glued_e14 detail=pad_n0_12 N=12 deg=4 K<=2 Pdeg=2 zeros=2212
+HIT family=e1+e4 detail=sym N=12 deg=4 K<=2 Pdeg=2 zeros=2212
+BASE family=e1+e4 detail=sym N=12 deg=4 zeros=2212 o=2
+DONE mode=scan12 tested=2085 hits=2 rows=2085 wits=2 t=1.68

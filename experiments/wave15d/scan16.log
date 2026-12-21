@@ -1,0 +1,3 @@
+BASE family=e1+e4 detail=sym N=16 deg=4 zeros=37384 o=4
+BASE family=e1+e4 detail=sym N=16 deg=4 zeros=37384 o=4
+DONE mode=scan16 tested=739 hits=0 rows=739 wits=2 t=24.12

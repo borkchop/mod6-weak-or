@@ -1,0 +1,16 @@
+== data/certs_d2_r3_s0.verify.log
+dual certificates checked: 14172 {'P': 8130, 'E': 6042}
+VERIFIED
+TAMPER_REJECTED
+== data/certs_d2_r3_s1.verify.log
+dual certificates checked: 14172 {'P': 8131, 'E': 6041}
+VERIFIED
+TAMPER_REJECTED
+== data/certs_d3_r3_s0.verify.log
+dual certificates checked: 21756 {'P': 9970, 'E': 11786}
+VERIFIED
+TAMPER_REJECTED
+== data/certs_d3_r3_s1.verify.log
+dual certificates checked: 21757 {'P': 9963, 'E': 11794}
+VERIFIED
+TAMPER_REJECTED

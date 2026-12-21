@@ -1,0 +1,31 @@
+{
+  "base_crushed": false,
+  "random_sep_ok": 8,
+  "witnesses": {
+    "d1": {"N": 5, "d": 1, "Zq": 16, "Zf": 11, "Zboth": 1},
+    "n10": {"N": 10, "d": 2, "Zq": 256, "Zf": 121, "Zboth": 1},
+    "d3": {"N": 27, "d": 3, "Zq": 33550336, "Zf": 40186619, "Zboth": 1},
+    "d4": {"N": 36, "d": 4, "Zq": 31961192704, "Zf": 18145365694, "Zboth": 1},
+    "d6": {"N": 62, "d": 6, "a2": [1, 1, 1, 1, 1, 1], "a3": [1, 0, 1, 2, 1, 0], "Zq": 1167449707304206336, "Zf": 492050740667276512, "Zboth": 1},
+    "n66": {"N": 66, "d": 6, "Zq": 34650743239828733952, "Zf": 492050740667276512, "Zboth": 1}
+  },
+  "random": [
+    {"N": 8, "d": 2, "seed": 101, "Zq": 120, "Kstar": 4, "sep_live": true},
+    {"N": 8, "d": 2, "seed": 202, "Zq": 128, "Kstar": 4, "sep_live": true},
+    {"N": 9, "d": 2, "seed": 303, "Zq": 272, "Kstar": 5, "sep_live": false},
+    {"N": 9, "d": 3, "seed": 404, "Zq": 280, "Kstar": 5, "sep_live": true},
+    {"N": 10, "d": 2, "seed": 505, "Zq": 496, "Kstar": 5, "sep_live": false},
+    {"N": 10, "d": 3, "seed": 606, "Zq": 480, "Kstar": 5, "sep_live": true},
+    {"N": 9, "d": 3, "seed": 707, "Zq": 256, "Kstar": 4, "sep_live": true},
+    {"N": 10, "d": 2, "seed": 808, "Zq": 480, "Kstar": 5, "sep_live": false},
+    {"N": 8, "d": 3, "seed": 909, "Zq": 132, "Kstar": 4, "sep_live": true},
+    {"N": 10, "d": 3, "seed": 111, "Zq": 512, "Kstar": 5, "sep_live": true},
+    {"N": 9, "d": 2, "seed": 222, "Zq": 256, "Kstar": 5, "sep_live": false},
+    {"N": 10, "d": 3, "seed": 333, "Zq": 504, "Kstar": 5, "sep_live": true}
+  ],
+  "notes": {
+    "intersection_always_one": true,
+    "boolean_Zf_divisible_by_3": false,
+    "alpha_lt_2": false
+  }
+}

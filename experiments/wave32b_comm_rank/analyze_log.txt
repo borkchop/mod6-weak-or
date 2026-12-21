@@ -1,0 +1,23 @@
+ANALYZE_START
+SYM n8 d2 a2=[0, 1] a3=[1, 0]
+HADAMARD_OK n8
+SVD A_n8: exact~192 approx_rank_1/4=52 rel_residual_at_budget_37=0.3071 smax=132.765
+SVD B_n8: exact~200 approx_rank_1/4=129 rel_residual_at_budget_163=0.1407 smax=83.407
+SVD DISJ_n8: exact~256 approx_rank_1/4=45 rel_residual_at_budget_256=0.0000 smax=46.979
+DISC_PROXY A=0.3945 B=0.4234 DISJ=0.8592
+LOGRANK DISJ=8.000 A_F2=4.858 B_F3=5.209
+UDISJ_SINGLETON hadamard=1 rankD=8 rankA_F2=1 rankB_F3=8 rankB_F2=8 rankA_Q=1
+UNKNOWN no random n8 d2 pair in 400 trials
+N10_WEAKOR 1
+N10_HADAMARD 1
+SVD A_n10: exact~1024 approx_rank_1/4=698 rel_residual_at_budget_56=0.5012 smax=287.108
+SVD B_n10: exact~484 approx_rank_1/4=247 rel_residual_at_budget_386=0.1180 smax=147.918
+SVD DISJ_n10: exact~1024 approx_rank_1/4=135 rel_residual_at_budget_1024=0.0000 smax=122.992
+N10_QRANKS A=1024 B=484 DISJ=1024
+N10_CROSS A_F3=1024 B_F2=484 A_F2=36 B_F3=256
+SAME_FIELD_ARITH
+  d=2 first_N_with_2N_gt_R2R3=21
+  d=3 first_N_with_2N_gt_R2R3=33
+  d=4 first_N_with_2N_gt_R2R3=46
+  d=5 first_N_with_2N_gt_R2R3=59
+ANALYZE_OK

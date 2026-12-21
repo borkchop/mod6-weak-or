@@ -1,0 +1,102 @@
+{
+  "wave": "13A",
+  "branch": "wave13a/w2-graph-cut-top-strike",
+  "base": "08f772ab2feb0364dfe5addfb2e2bfa7e1a2b9f3",
+  "verdict": "KILL",
+  "verdict_reason": "w=2 cuts stay at N=M+1 on the completed exact searches (M=6 ceiling 7; M=12 2-block ceiling 13; M=24 2-block reaches 25). Beating BBR's O(sqrt N) degree with this family needs N>=2M, which was not achieved.",
+  "degree_convention": {
+    "q": "q(x)=1 iff Q(x) != 0 mod 2^k; deg over F2",
+    "F": "F(x)=1 iff Q(x) != 0 mod 3^r; weak-OR partner, zero at origin",
+    "P_mission": "P(x)=1 iff Q(x)==0 mod 3^r; equals 1-F on the cube, same nonconstant degree"
+  },
+  "witnesses": [
+    {
+      "id": "m6_n7_2block",
+      "family": "w2_cut",
+      "M": 6,
+      "N": 7,
+      "k": 1,
+      "r": 1,
+      "a": [0, 0, 1, 1, 1, 1, 1],
+      "b": [4, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2],
+      "blocks": {"sizes": [2, 5], "a": [0, 1], "win": [4, 2], "cross": [2]},
+      "claimed_bad": 0,
+      "claimed_deg_q": 1,
+      "claimed_deg_F": 4,
+      "claimed_deg_P": 4
+    },
+    {
+      "id": "m6_n7_lean_cut",
+      "family": "w2_cut",
+      "M": 6,
+      "N": 7,
+      "k": 1,
+      "r": 1,
+      "a": [0, 0, 1, 1, 1, 1, 1],
+      "b": [1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2],
+      "claimed_bad": 0,
+      "claimed_deg_q": 1,
+      "claimed_deg_F": 4,
+      "claimed_deg_P": 4
+    },
+    {
+      "id": "m12_n13_2block",
+      "family": "w2_cut",
+      "M": 12,
+      "N": 13,
+      "k": 2,
+      "r": 1,
+      "a": [0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+      "b": [1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2],
+      "blocks": {"sizes": [2, 11], "a": [0, 1], "win": [1, 2], "cross": [2]},
+      "claimed_bad": 0,
+      "claimed_deg_q": 3,
+      "claimed_deg_F": 4,
+      "claimed_deg_P": 4
+    },
+    {
+      "id": "m24_n25_2block",
+      "family": "w2_cut",
+      "M": 24,
+      "N": 25,
+      "k": 3,
+      "r": 1,
+      "blocks": {"sizes": [2, 23], "a": [0, 1], "win": [16, 8], "cross": [8]},
+      "claimed_bad": 0,
+      "claimed_deg_q": 7,
+      "claimed_deg_F": 4,
+      "claimed_deg_P": 4,
+      "verify": "block_lattice"
+    }
+  ],
+  "exact_ceilings": {
+    "M6_unrestricted_w2_cut": {
+      "max_N": 7,
+      "N8": "UNSAT",
+      "N9": "UNSAT",
+      "method": "complete CRT DFS over F3 quadratics and every even-vertex count; N=7 SAT witness",
+      "N8_nodes": 498195,
+      "N8_seconds": 15.441,
+      "N9_nodes": 573213,
+      "N9_seconds": 16.757,
+      "even_cross": "equivalent to w=2 cuts for even M, same ceiling"
+    },
+    "M6_2block": {"max_N": 7, "N8": "UNSAT", "method": "exhaustive 6^5 parameter scan"},
+    "M6_3block_N8": {"status": "UNSAT", "checked": 100776960, "seconds": 103.811},
+    "M12_2block": {"max_N": 13, "N14": "UNSAT", "method": "exhaustive 12^5 parameter scan"},
+    "M12_unrestricted_N14": {"status": "UNKNOWN", "note": "CP-SAT timeout; one-vertex extension of the N=13 2-block witness also UNKNOWN"},
+    "M24_2block": {
+      "N25": "SAT",
+      "N26": "PARTIAL",
+      "N26_infeasible_sizes": [[1, 25], [2, 24], [3, 23], [4, 22], [6, 20], [12, 14], [13, 13]],
+      "N26_unknown_sizes": [[5, 21], [7, 19], [8, 18], [9, 17], [10, 16], [11, 15]],
+      "note": "exhaustive C++ scan of N=26 exceeded the 3-minute command cap"
+    }
+  },
+  "scaling": {
+    "w2_degree_product_bound": "d*K < 2M",
+    "bbr_beat_threshold": "N >= 2M",
+    "achieved": {"M6": 7, "M12": 13, "M24": 25},
+    "two_M": {"M6": 12, "M12": 24, "M24": 48}
+  }
+}

@@ -1,0 +1,76 @@
+UNIVARIATE_AND_ADDITIVE
+PRIME d=0:(0,0) d=1:(1,2) d=2:(2,2) d=3:(3,6) d=4:(4,7) d=5:(5,8) d=6:(6,8)
+DEG d2=0 d3=0 W=0 lam=1.000000 p2=0 p3=0 max_min=0 best=(0,0) both_above_p3=0
+DEG d2=0 d3=1 W=2 lam=1.500000 p2=0 p3=2 max_min=1 best=(1,1) both_above_p3=0
+DEG d2=0 d3=2 W=2 lam=1.000000 p2=0 p3=2 max_min=2 best=(2,2) both_above_p3=0
+DEG d2=0 d3=3 W=6 lam=1.750000 p2=0 p3=6 max_min=3 best=(3,3) both_above_p3=0
+DEG d2=0 d3=4 W=7 lam=1.600000 p2=0 p3=7 max_min=4 best=(4,4) both_above_p3=0
+DEG d2=0 d3=5 W=8 lam=1.500000 p2=0 p3=8 max_min=5 best=(5,5) both_above_p3=0
+DEG d2=0 d3=6 W=8 lam=1.285714 p2=0 p3=8 max_min=6 best=(6,6) both_above_p3=0
+DEG d2=1 d3=0 W=1 lam=1.000000 p2=1 p3=0 max_min=0 best=(0,0) both_above_p3=0
+DEG d2=1 d3=1 W=5 lam=1.500000 p2=1 p3=2 max_min=2 best=(2,3) both_above_p3=0
+DEG d2=1 d3=2 W=5 lam=1.000000 p2=1 p3=2 max_min=2 best=(2,5) both_above_p3=0
+DEG d2=1 d3=3 W=13 lam=1.750000 p2=1 p3=6 max_min=4 best=(4,7) both_above_p3=0
+DEG d2=1 d3=4 W=15 lam=1.600000 p2=1 p3=7 max_min=5 best=(4,9) both_above_p3=0
+DEG d2=1 d3=5 W=17 lam=1.500000 p2=1 p3=8 max_min=6 best=(5,11) both_above_p3=0
+DEG d2=1 d3=6 W=17 lam=1.285714 p2=1 p3=8 max_min=7 best=(6,13) both_above_p3=0
+DEG d2=2 d3=0 W=2 lam=1.000000 p2=2 p3=0 max_min=0 best=(0,0) both_above_p3=0
+DEG d2=2 d3=1 W=8 lam=1.500000 p2=2 p3=2 max_min=2 best=(2,4) both_above_p3=0
+DEG d2=2 d3=2 W=8 lam=1.000000 p2=2 p3=2 max_min=2 best=(2,8) both_above_p3=0
+DEG d2=2 d3=3 W=18 lam=1.583333 p2=2 p3=6 max_min=4 best=(4,7) both_above_p3=0
+DEG d2=2 d3=4 W=22 lam=1.533333 p2=2 p3=7 max_min=6 best=(6,7) both_above_p3=0
+DEG d2=2 d3=5 W=26 lam=1.500000 p2=2 p3=8 max_min=6 best=(5,14) both_above_p3=0
+DEG d2=2 d3=6 W=26 lam=1.285714 p2=2 p3=8 max_min=8 best=(6,18) both_above_p3=0
+DEG d2=3 d3=0 W=3 lam=1.000000 p2=3 p3=0 max_min=0 best=(0,0) both_above_p3=0
+DEG d2=3 d3=1 W=11 lam=1.500000 p2=3 p3=2 max_min=2 best=(2,5) both_above_p3=0
+DEG d2=3 d3=2 W=11 lam=1.000000 p2=3 p3=2 max_min=2 best=(2,11) both_above_p3=0
+DEG d2=3 d3=3 W=27 lam=1.750000 p2=3 p3=6 max_min=5 best=(3,15) both_above_p3=0
+DEG d2=3 d3=4 W=31 lam=1.600000 p2=3 p3=7 max_min=7 best=(7,11) both_above_p3=0
+DEG d2=3 d3=5 W=35 lam=1.500000 p2=3 p3=8 max_min=7 best=(5,23) both_above_p3=0
+DEG d2=3 d3=6 W=35 lam=1.285714 p2=3 p3=8 max_min=8 best=(6,27) both_above_p3=0
+DEG d2=4 d3=0 W=4 lam=1.000000 p2=4 p3=0 max_min=0 best=(0,0) both_above_p3=0
+DEG d2=4 d3=1 W=14 lam=1.500000 p2=4 p3=2 max_min=2 best=(2,6) both_above_p3=0
+DEG d2=4 d3=2 W=14 lam=1.000000 p2=4 p3=2 max_min=2 best=(2,14) both_above_p3=0
+DEG d2=4 d3=3 W=28 lam=1.450000 p2=4 p3=6 max_min=6 best=(3,16) both_above_p3=0
+DEG d2=4 d3=4 W=36 lam=1.480000 p2=4 p3=7 max_min=7 best=(4,28) both_above_p3=0
+DEG d2=4 d3=5 W=44 lam=1.500000 p2=4 p3=8 max_min=8 best=(4,32) both_above_p3=0
+DEG d2=4 d3=6 W=44 lam=1.285714 p2=4 p3=8 max_min=8 best=(6,28) both_above_p3=0
+DEG d2=5 d3=0 W=5 lam=1.000000 p2=5 p3=0 max_min=0 best=(0,0) both_above_p3=0
+DEG d2=5 d3=1 W=17 lam=1.500000 p2=5 p3=2 max_min=2 best=(2,7) both_above_p3=0
+DEG d2=5 d3=2 W=17 lam=1.000000 p2=5 p3=2 max_min=2 best=(2,17) both_above_p3=0
+DEG d2=5 d3=3 W=37 lam=1.583333 p2=5 p3=6 max_min=6 best=(3,17) both_above_p3=0
+DEG d2=5 d3=4 W=45 lam=1.533333 p2=5 p3=7 max_min=7 best=(4,28) both_above_p3=0
+DEG d2=5 d3=5 W=53 lam=1.500000 p2=5 p3=8 max_min=8 best=(5,32) both_above_p3=0
+DEG d2=5 d3=6 W=53 lam=1.285714 p2=5 p3=8 max_min=8 best=(6,37) both_above_p3=0
+DEG d2=6 d3=0 W=6 lam=1.000000 p2=6 p3=0 max_min=0 best=(0,0) both_above_p3=0
+DEG d2=6 d3=1 W=20 lam=1.500000 p2=6 p3=2 max_min=2 best=(2,8) both_above_p3=0
+DEG d2=6 d3=2 W=20 lam=1.000000 p2=6 p3=2 max_min=2 best=(2,20) both_above_p3=0
+DEG d2=6 d3=3 W=46 lam=1.678571 p2=6 p3=6 max_min=6 best=(3,22) both_above_p3=0
+DEG d2=6 d3=4 W=54 lam=1.571429 p2=6 p3=7 max_min=7 best=(4,30) both_above_p3=0
+DEG d2=6 d3=5 W=62 lam=1.500000 p2=6 p3=8 max_min=8 best=(5,38) both_above_p3=0
+DEG d2=6 d3=6 W=62 lam=1.285714 p2=6 p3=8 max_min=8 best=(6,46) both_above_p3=0
+COLLISION_VIOLATIONS 0
+MAX_UNIV_LAMBDA 1.75
+LIFT_SWEEP
+LIFT a=1 b=1 A=2 B=3 d2=1 d3=2 W=5 p3=2 exhaustive=1
+LIFT a=1 b=2 A=2 B=9 d2=1 d3=8 W=17 p3=8 exhaustive=1
+LIFT a=1 b=3 A=2 B=27 d2=1 d3=26 W=-1 p3=-1 exhaustive=0
+LIFT a=1 b=4 A=2 B=81 d2=1 d3=80 W=-1 p3=-1 exhaustive=0
+LIFT a=2 b=1 A=4 B=3 d2=3 d3=2 W=11 p3=2 exhaustive=1
+LIFT a=2 b=2 A=4 B=9 d2=3 d3=8 W=35 p3=8 exhaustive=1
+LIFT a=2 b=3 A=4 B=27 d2=3 d3=26 W=-1 p3=-1 exhaustive=0
+LIFT a=2 b=4 A=4 B=81 d2=3 d3=80 W=-1 p3=-1 exhaustive=0
+LIFT a=3 b=1 A=8 B=3 d2=7 d3=2 W=23 p3=2 exhaustive=1
+LIFT a=3 b=2 A=8 B=9 d2=7 d3=8 W=71 p3=8 exhaustive=1
+LIFT a=3 b=3 A=8 B=27 d2=7 d3=26 W=-1 p3=-1 exhaustive=0
+LIFT a=3 b=4 A=8 B=81 d2=7 d3=80 W=-1 p3=-1 exhaustive=0
+LIFT a=4 b=1 A=16 B=3 d2=15 d3=2 W=47 p3=2 exhaustive=1
+LIFT a=4 b=2 A=16 B=9 d2=15 d3=8 W=-1 p3=-1 exhaustive=0
+LIFT a=4 b=3 A=16 B=27 d2=15 d3=26 W=-1 p3=-1 exhaustive=0
+LIFT a=4 b=4 A=16 B=81 d2=15 d3=80 W=-1 p3=-1 exhaustive=0
+LIFT a=5 b=1 A=32 B=3 d2=31 d3=2 W=-1 p3=-1 exhaustive=0
+LIFT a=5 b=2 A=32 B=9 d2=31 d3=8 W=-1 p3=-1 exhaustive=0
+LIFT a=5 b=3 A=32 B=27 d2=31 d3=26 W=-1 p3=-1 exhaustive=0
+LIFT a=5 b=4 A=32 B=81 d2=31 d3=80 W=-1 p3=-1 exhaustive=0
+NONADD d=2 checked=1679616 best_square=8 best_min=8 pair=(8,8) Wcap=8
+NONADD_WIT c2=001000101 c3=010121000 square=8

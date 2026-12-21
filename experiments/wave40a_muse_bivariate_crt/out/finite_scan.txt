@@ -1,0 +1,162 @@
+FINITE_SCAN additive shared-CRT and direct-sum, m<=32
+BEST_UNIV
+  m=1 M=1 univ
+  m=2 M=1 univ
+  m=3 M=2 univ
+  m=4 M=3 univ
+  m=5 M=6 univ
+  m=6 M=10 univ
+  m=7 M=20 univ
+  m=8 M=35 univ
+  m=9 M=70 univ
+  m=10 M=126 univ
+  m=11 M=252 univ
+  m=12 M=462 univ
+  m=13 M=792 univ
+  m=14 M=1287 univ
+  m=15 M=2002 univ
+  m=16 M=3003 univ
+  m=17 M=4368 univ
+  m=18 M=6188 univ
+  m=19 M=8568 univ
+  m=20 M=11628 univ
+  m=21 M=15504 univ
+  m=22 M=20349 univ
+  m=23 M=26334 univ
+  m=24 M=33649 univ
+  m=25 M=42504 univ
+  m=26 M=53130 univ
+  m=27 M=65780 univ
+  m=28 M=80730 univ
+  m=29 M=98280 univ
+  m=30 M=118755 univ
+  m=31 M=142506 univ
+  m=32 M=169911 univ
+BEST_ADD_SHARED
+  m=4 M=1 add d2=0 d3=1 nx=1 wx=0 ny=1 wy=1 dx=0 dy=0 m2=2 m3=4
+  m=5 M=2 add d2=0 d3=1 nx=2 wx=1 ny=1 wy=0 dx=1 dy=0 m2=2 m3=5
+  m=6 M=4 add d2=0 d3=1 nx=2 wx=1 ny=2 wy=1 dx=1 dy=1 m2=2 m3=6
+  m=7 M=6 add d2=0 d3=1 nx=3 wx=1 ny=2 wy=1 dx=1 dy=1 m2=2 m3=7
+  m=8 M=12 add d2=1 d3=1 nx=4 wx=2 ny=2 wy=1 dx=2 dy=1 m2=8 m3=8
+  m=9 M=20 add d2=1 d3=1 nx=5 wx=2 ny=2 wy=1 dx=2 dy=1 m2=9 m3=9
+  m=10 M=40 add d2=1 d3=1 nx=6 wx=3 ny=2 wy=1 dx=3 dy=1 m2=10 m3=10
+  m=11 M=70 add d2=1 d3=1 nx=7 wx=3 ny=2 wy=1 dx=3 dy=1 m2=11 m3=11
+  m=12 M=140 add d2=1 d3=1 nx=8 wx=4 ny=2 wy=1 dx=4 dy=1 m2=12 m3=12
+  m=13 M=252 add d2=1 d3=1 nx=9 wx=4 ny=2 wy=1 dx=4 dy=1 m2=13 m3=13
+  m=14 M=462 add d2=1 d3=1 nx=11 wx=5 ny=1 wy=0 dx=5 dy=0 m2=14 m3=14
+  m=15 M=792 add d2=1 d3=1 nx=12 wx=5 ny=1 wy=0 dx=5 dy=0 m2=15 m3=15
+  m=16 M=1287 add d2=1 d3=1 nx=13 wx=5 ny=1 wy=0 dx=5 dy=0 m2=16 m3=16
+  m=17 M=2002 add d2=1 d3=1 nx=14 wx=5 ny=1 wy=0 dx=5 dy=0 m2=17 m3=17
+  m=18 M=3003 add d2=1 d3=1 nx=15 wx=5 ny=1 wy=0 dx=5 dy=0 m2=18 m3=18
+  m=19 M=4368 add d2=1 d3=1 nx=16 wx=5 ny=1 wy=0 dx=5 dy=0 m2=19 m3=19
+  m=20 M=6188 add d2=1 d3=1 nx=17 wx=5 ny=1 wy=0 dx=5 dy=0 m2=20 m3=20
+  m=21 M=8568 add d2=1 d3=1 nx=18 wx=5 ny=1 wy=0 dx=5 dy=0 m2=21 m3=21
+  m=22 M=11628 add d2=1 d3=1 nx=19 wx=5 ny=1 wy=0 dx=5 dy=0 m2=22 m3=22
+  m=23 M=15504 add d2=1 d3=1 nx=20 wx=5 ny=1 wy=0 dx=5 dy=0 m2=23 m3=23
+  m=24 M=20349 add d2=1 d3=1 nx=21 wx=5 ny=1 wy=0 dx=5 dy=0 m2=24 m3=24
+  m=25 M=26334 add d2=1 d3=1 nx=22 wx=5 ny=1 wy=0 dx=5 dy=0 m2=25 m3=25
+  m=26 M=33649 add d2=1 d3=1 nx=23 wx=5 ny=1 wy=0 dx=5 dy=0 m2=26 m3=26
+  m=27 M=42504 add d2=1 d3=1 nx=24 wx=5 ny=1 wy=0 dx=5 dy=0 m2=27 m3=27
+  m=28 M=53130 add d2=1 d3=1 nx=25 wx=5 ny=1 wy=0 dx=5 dy=0 m2=28 m3=28
+  m=29 M=65780 add d2=1 d3=1 nx=26 wx=5 ny=1 wy=0 dx=5 dy=0 m2=29 m3=29
+  m=30 M=80730 add d2=1 d3=1 nx=27 wx=5 ny=1 wy=0 dx=5 dy=0 m2=30 m3=30
+  m=31 M=98280 add d2=1 d3=1 nx=28 wx=5 ny=1 wy=0 dx=5 dy=0 m2=31 m3=31
+  m=32 M=118755 add d2=1 d3=1 nx=29 wx=5 ny=1 wy=0 dx=5 dy=0 m2=32 m3=32
+BEST_ADD_BOTH
+  m=6 M=4 add d2=0 d3=1 nx=2 wx=1 ny=2 wy=1 dx=1 dy=1 m2=2 m3=6
+  m=7 M=6 add d2=0 d3=1 nx=3 wx=1 ny=2 wy=1 dx=1 dy=1 m2=2 m3=7
+  m=8 M=12 add d2=1 d3=1 nx=4 wx=2 ny=2 wy=1 dx=2 dy=1 m2=8 m3=8
+  m=9 M=20 add d2=1 d3=1 nx=5 wx=2 ny=2 wy=1 dx=2 dy=1 m2=9 m3=9
+  m=10 M=40 add d2=1 d3=1 nx=6 wx=3 ny=2 wy=1 dx=3 dy=1 m2=10 m3=10
+  m=11 M=70 add d2=1 d3=1 nx=7 wx=3 ny=2 wy=1 dx=3 dy=1 m2=11 m3=11
+  m=12 M=140 add d2=1 d3=1 nx=8 wx=4 ny=2 wy=1 dx=4 dy=1 m2=12 m3=12
+  m=13 M=252 add d2=1 d3=1 nx=9 wx=4 ny=2 wy=1 dx=4 dy=1 m2=13 m3=13
+  m=14 M=420 add d2=1 d3=1 nx=10 wx=4 ny=2 wy=1 dx=4 dy=1 m2=14 m3=14
+  m=15 M=660 add d2=1 d3=1 nx=11 wx=4 ny=2 wy=1 dx=4 dy=1 m2=15 m3=15
+  m=16 M=990 add d2=1 d3=1 nx=11 wx=4 ny=3 wy=1 dx=4 dy=1 m2=16 m3=16
+  m=17 M=1485 add d2=1 d3=1 nx=12 wx=4 ny=3 wy=1 dx=4 dy=1 m2=17 m3=17
+  m=18 M=2145 add d2=1 d3=1 nx=13 wx=4 ny=3 wy=1 dx=4 dy=1 m2=18 m3=18
+  m=19 M=3003 add d2=1 d3=1 nx=14 wx=4 ny=3 wy=1 dx=4 dy=1 m2=19 m3=19
+  m=20 M=4095 add d2=1 d3=1 nx=15 wx=4 ny=3 wy=1 dx=4 dy=1 m2=20 m3=20
+  m=21 M=5460 add d2=1 d3=1 nx=15 wx=4 ny=4 wy=1 dx=4 dy=1 m2=21 m3=21
+  m=22 M=7280 add d2=1 d3=1 nx=16 wx=4 ny=4 wy=1 dx=4 dy=1 m2=22 m3=22
+  m=23 M=9520 add d2=1 d3=1 nx=17 wx=4 ny=4 wy=1 dx=4 dy=1 m2=23 m3=23
+  m=24 M=12240 add d2=1 d3=1 nx=18 wx=4 ny=4 wy=1 dx=4 dy=1 m2=24 m3=24
+  m=25 M=15504 add d2=1 d3=1 nx=19 wx=4 ny=4 wy=1 dx=4 dy=1 m2=25 m3=25
+  m=26 M=19380 add d2=1 d3=1 nx=19 wx=4 ny=5 wy=1 dx=4 dy=1 m2=26 m3=26
+  m=27 M=24225 add d2=1 d3=1 nx=20 wx=4 ny=5 wy=1 dx=4 dy=1 m2=27 m3=27
+  m=28 M=29925 add d2=1 d3=1 nx=21 wx=4 ny=5 wy=1 dx=4 dy=1 m2=28 m3=28
+  m=29 M=36575 add d2=1 d3=1 nx=22 wx=4 ny=5 wy=1 dx=4 dy=1 m2=29 m3=29
+  m=30 M=44275 add d2=1 d3=1 nx=23 wx=4 ny=5 wy=1 dx=4 dy=1 m2=30 m3=30
+  m=31 M=53130 add d2=1 d3=1 nx=23 wx=4 ny=6 wy=1 dx=4 dy=1 m2=31 m3=31
+  m=32 M=63756 add d2=1 d3=1 nx=24 wx=4 ny=6 wy=1 dx=4 dy=1 m2=32 m3=32
+BEST_ADD_SUM
+  m=6 M=1 add d2=0 d3=1 nx=1 wx=0 ny=1 wy=1 dx=0 dy=0 m2=2 m3=4
+  m=7 M=2 add d2=0 d3=1 nx=2 wx=1 ny=1 wy=0 dx=1 dy=0 m2=2 m3=5
+  m=8 M=4 add d2=0 d3=1 nx=2 wx=1 ny=2 wy=1 dx=1 dy=1 m2=2 m3=6
+  m=9 M=6 add d2=0 d3=1 nx=3 wx=1 ny=2 wy=1 dx=1 dy=1 m2=2 m3=7
+  m=10 M=10 add d2=0 d3=1 nx=5 wx=2 ny=1 wy=0 dx=2 dy=0 m2=2 m3=8
+  m=11 M=15 add d2=0 d3=1 nx=6 wx=2 ny=1 wy=0 dx=2 dy=0 m2=2 m3=9
+  m=12 M=21 add d2=0 d3=1 nx=7 wx=2 ny=1 wy=0 dx=2 dy=0 m2=2 m3=10
+  m=13 M=28 add d2=0 d3=1 nx=8 wx=2 ny=1 wy=0 dx=2 dy=0 m2=2 m3=11
+  m=14 M=36 add d2=0 d3=1 nx=9 wx=2 ny=1 wy=0 dx=2 dy=0 m2=2 m3=12
+  m=15 M=45 add d2=0 d3=1 nx=10 wx=2 ny=1 wy=0 dx=2 dy=0 m2=2 m3=13
+  m=16 M=55 add d2=0 d3=1 nx=11 wx=2 ny=1 wy=0 dx=2 dy=0 m2=2 m3=14
+  m=17 M=66 add d2=0 d3=1 nx=12 wx=2 ny=1 wy=0 dx=2 dy=0 m2=2 m3=15
+  m=18 M=78 add d2=0 d3=1 nx=13 wx=2 ny=1 wy=0 dx=2 dy=0 m2=2 m3=16
+  m=19 M=91 add d2=0 d3=1 nx=14 wx=2 ny=1 wy=0 dx=2 dy=0 m2=2 m3=17
+  m=20 M=105 add d2=0 d3=1 nx=15 wx=2 ny=1 wy=0 dx=2 dy=0 m2=2 m3=18
+  m=21 M=120 add d2=0 d3=1 nx=16 wx=2 ny=1 wy=0 dx=2 dy=0 m2=2 m3=19
+  m=22 M=136 add d2=0 d3=1 nx=17 wx=2 ny=1 wy=0 dx=2 dy=0 m2=2 m3=20
+  m=23 M=153 add d2=0 d3=1 nx=18 wx=2 ny=1 wy=0 dx=2 dy=0 m2=2 m3=21
+  m=24 M=171 add d2=0 d3=1 nx=19 wx=2 ny=1 wy=0 dx=2 dy=0 m2=2 m3=22
+  m=25 M=190 add d2=0 d3=1 nx=20 wx=2 ny=1 wy=0 dx=2 dy=0 m2=2 m3=23
+  m=26 M=252 add d2=1 d3=1 nx=9 wx=4 ny=2 wy=1 dx=4 dy=1 m2=13 m3=13
+  m=27 M=231 add d2=0 d3=1 nx=22 wx=2 ny=1 wy=0 dx=2 dy=0 m2=2 m3=25
+  m=28 M=462 add d2=1 d3=1 nx=11 wx=5 ny=1 wy=0 dx=5 dy=0 m2=14 m3=14
+  m=29 M=276 add d2=0 d3=1 nx=24 wx=2 ny=1 wy=0 dx=2 dy=0 m2=2 m3=27
+  m=30 M=792 add d2=1 d3=1 nx=12 wx=5 ny=1 wy=0 dx=5 dy=0 m2=15 m3=15
+  m=31 M=325 add d2=0 d3=1 nx=26 wx=2 ny=1 wy=0 dx=2 dy=0 m2=2 m3=29
+  m=32 M=1287 add d2=1 d3=1 nx=13 wx=5 ny=1 wy=0 dx=5 dy=0 m2=16 m3=16
+BEST_SPLIT
+  m=1 M=1 split d2=0 d3=0 nx=1 wx=0 ny=1 wy=1
+  m=2 M=1 split d2=0 d3=0 nx=1 wx=0 ny=1 wy=1 sum
+  m=3 M=4 split d2=1 d3=1 nx=2 wx=1 ny=2 wy=1
+  m=4 M=9 split d2=1 d3=1 nx=3 wx=1 ny=3 wy=1
+  m=5 M=24 split d2=1 d3=1 nx=4 wx=1 ny=4 wy=2
+  m=6 M=50 split d2=1 d3=1 nx=5 wx=1 ny=5 wy=2
+  m=7 M=90 split d2=1 d3=1 nx=6 wx=1 ny=6 wy=2
+  m=8 M=147 split d2=1 d3=1 nx=7 wx=1 ny=7 wy=2
+  m=9 M=224 split d2=1 d3=1 nx=8 wx=1 ny=8 wy=2
+  m=10 M=324 split d2=1 d3=1 nx=9 wx=1 ny=9 wy=2
+  m=11 M=450 split d2=1 d3=1 nx=10 wx=1 ny=10 wy=2
+  m=12 M=605 split d2=1 d3=1 nx=11 wx=1 ny=11 wy=2
+  m=13 M=792 split d2=1 d3=1 nx=12 wx=1 ny=12 wy=2
+  m=14 M=1014 split d2=1 d3=1 nx=13 wx=1 ny=13 wy=2
+  m=15 M=1274 split d2=1 d3=1 nx=14 wx=1 ny=14 wy=2
+  m=16 M=1575 split d2=1 d3=1 nx=15 wx=1 ny=15 wy=2
+  m=17 M=1920 split d2=1 d3=1 nx=16 wx=1 ny=16 wy=2
+  m=18 M=2312 split d2=1 d3=1 nx=17 wx=1 ny=17 wy=2
+  m=19 M=2754 split d2=1 d3=1 nx=18 wx=1 ny=18 wy=2
+  m=20 M=3249 split d2=1 d3=1 nx=19 wx=1 ny=19 wy=2
+  m=21 M=3800 split d2=1 d3=1 nx=20 wx=1 ny=20 wy=2
+  m=22 M=4410 split d2=1 d3=1 nx=21 wx=1 ny=21 wy=2
+  m=23 M=5082 split d2=1 d3=1 nx=22 wx=1 ny=22 wy=2
+  m=24 M=5819 split d2=1 d3=1 nx=23 wx=1 ny=23 wy=2
+  m=25 M=6624 split d2=1 d3=1 nx=24 wx=1 ny=24 wy=2
+  m=26 M=7500 split d2=1 d3=1 nx=25 wx=1 ny=25 wy=2
+  m=27 M=8450 split d2=1 d3=1 nx=26 wx=1 ny=26 wy=2
+  m=28 M=9477 split d2=1 d3=1 nx=27 wx=1 ny=27 wy=2
+  m=29 M=10584 split d2=1 d3=1 nx=28 wx=1 ny=28 wy=2
+  m=30 M=11774 split d2=1 d3=1 nx=29 wx=1 ny=29 wy=2
+  m=31 M=13050 split d2=1 d3=1 nx=30 wx=1 ny=30 wy=2
+  m=32 M=14415 split d2=1 d3=1 nx=31 wx=1 ny=31 wy=2
+BEST_NONADD
+  m=4 M=1 nonadd nx=1 wx=0 ny=1 wy=1 m2=4 m3=4
+  m=8 M=2 nonadd nx=1 wx=0 ny=2 wy=1 m2=8 m3=8
+  m=14 M=3 nonadd nx=1 wx=0 ny=3 wy=1 m2=14 m3=14
+  m=16 M=4 nonadd nx=2 wx=1 ny=2 wy=1 m2=16 m3=16
+  m=22 M=6 nonadd nx=1 wx=0 ny=4 wy=2 m2=22 m3=22
+  m=28 M=6 nonadd nx=2 wx=1 ny=3 wy=1 m2=28 m3=28
+  m=32 M=10 nonadd nx=1 wx=0 ny=5 wy=2 m2=32 m3=32
+RECORD_BEATS 0

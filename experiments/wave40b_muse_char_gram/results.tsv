@@ -1,0 +1,39 @@
+PAIR name=parity_residue_n5 N=5 d=1 weak=1 coupled=1 Z=16 suppPZ=1 degq=1 degF=1 degP=2 realdegP=5 od=2 rankF3_2d=16 coupledF3rank1=1 Kbudget=2
+PAIR name=two_block_n8 N=8 d=2 weak=1 coupled=1 Z=64 suppPZ=1 degq=2 degF=2 degP=4 realdegP=8 od=4 rankF3_2d=64 coupledF3rank1=1 Kbudget=4
+PAIR name=e2_e1_n8 N=8 d=2 weak=1 coupled=1 Z=136 suppPZ=1 degq=2 degF=1 degP=2 realdegP=8 od=2 rankF3_2d=136 coupledF3rank1=1 Kbudget=4
+PAIR name=two_block_n10 N=10 d=2 weak=1 coupled=1 Z=256 suppPZ=1 degq=2 degF=2 degP=4 realdegP=10 od=4 rankF3_2d=-1 coupledF3rank1=-1 Kbudget=4
+PAIR name=wt4_c3_n11 N=11 d=3 weak=1 coupled=1 Z=496 suppPZ=1 degq=3 degF=3 degP=6 realdegP=10 od=2 rankF3_2d=-1 coupledF3rank1=-1 Kbudget=6
+PAIR name=sym3_e1_n11 N=11 d=3 weak=1 coupled=1 Z=496 suppPZ=1 degq=3 degF=1 degP=2 realdegP=11 od=2 rankF3_2d=-1 coupledF3rank1=-1 Kbudget=6
+PAIR name=sym3_n12 N=12 d=3 weak=1 coupled=1 Z=992 suppPZ=1 degq=3 degF=3 degP=6 realdegP=12 od=3 rankF3_2d=-1 coupledF3rank1=-1 Kbudget=6
+PAIR name=wt4_c3_n16 N=16 d=3 weak=1 coupled=1 Z=16512 suppPZ=1 degq=3 degF=3 degP=6 realdegP=16 od=-1 rankF3_2d=-1 coupledF3rank1=-1 Kbudget=6
+PAIR name=sym3_n16 N=16 d=3 weak=1 coupled=1 Z=16512 suppPZ=1 degq=3 degF=3 degP=6 realdegP=16 od=-1 rankF3_2d=-1 coupledF3rank1=-1 Kbudget=6
+PAIR name=sym3_n27 N=27 d=3 weak=1 coupled=1 Z=33550336 suppPZ=1 degq=3 degF=3 degP=6 realdegP=-1 od=-1 rankF3_2d=-1 coupledF3rank1=-1 Kbudget=6
+SYM27_WEIGHT_WEAK=1
+SYM28_WEIGHT_WEAK=0
+SYM4_N36_WEIGHT_WEAK=1
+SYM4_N37_WEIGHT_WEAK=0
+PAIR name=sym4_n16 N=16 d=4 weak=1 coupled=1 Z=37384 suppPZ=1 degq=4 degF=4 degP=8 realdegP=16 od=-1 rankF3_2d=-1 coupledF3rank1=-1 Kbudget=8
+SYM5_E3_LAST_N=37
+RAND N=8 d=2 seed=4001 degq=2 Z=128 od=4 budget=4 partner_possible=1
+RAND N=10 d=2 seed=4002 degq=2 Z=512 od=5 budget=4 partner_possible=0
+RAND N=11 d=3 seed=4003 degq=3 Z=984 od=5 budget=6 partner_possible=1
+RAND N=12 d=3 seed=4004 degq=3 Z=2136 od=6 budget=6 partner_possible=1
+LIFT two_block_n10 saw_minus3=1 coupled_int_mass=-674 coupled_bool_mass=1
+ENGINE_DONE
+
+GRAM	name	N	d	m	rank_c	rank_Z	rank_P	all_ones	q_alone_ones	nuc	tr	tr2	tr3	realdegP	f2rank_d
+GRAM	parity_residue_n5	5	1	6	1	6	6	1	0	6.0	6.0	36.0	216.0	5	5
+OMEGA	parity_residue_n5	m=18	rank_c=1	rank_Z=11	all_ones=1	err=0.000e+00	nuc=18.0
+GRAM	two_block_n8	8	2	37	1	31	25	1	0	37.0	37.0	1369.0	50653.0	8	22
+OMEGA	two_block_n8	m=111	rank_c=1	rank_Z=44	all_ones=1	err=0.000e+00	nuc=111.0
+GRAM	e2_e1_n8	8	2	37	1	37	37	1	0	37.0	37.0	1369.0	50653.0	8	36
+OMEGA	e2_e1_n8	m=111	rank_c=1	rank_Z=66	all_ones=1	err=0.000e+00	nuc=111.0
+GRAM	two_block_n10	10	2	56	1	56	46	1	0	56.0	56.0	3136.0	175616.0	10	37
+GRAM	wt4_c3_n11	11	3	232	1	221	122	1	0	232.0	232.0	53824.0	12487168.0	10	165
+GRAM	sym3_n12	12	3	299	1	288	299	1	0	299.0	299.0	89401.0	26730899.0	12	220
+UNCOUPLED_P_RANK_N5=6
+COUPLED_COLLAPSE_OK=1
+Q_ALONE_NOT_DELTA=1
+TRACE_POWER_OK=1
+REAL_DEGREE_GAP=1
+GRAM_DONE

@@ -1,0 +1,244 @@
+[
+  {
+    "m": 6,
+    "best_stored_L": 80,
+    "best_stored_name": "clique_any_m6",
+    "best_stored_ratio": 1.3364709818968386,
+    "poly_cert_L": 32,
+    "poly_cert": {
+      "L": 32,
+      "n": 5,
+      "d": 1,
+      "dim": 6
+    },
+    "poly_cert_ratio": 1.0570121660966554,
+    "bbr_L": 4,
+    "bbr": {
+      "L": 4,
+      "n": 2,
+      "d": 2,
+      "dim": 4
+    },
+    "bbr_ratio": 0.42280486643866216
+  },
+  {
+    "m": 8,
+    "best_stored_L": 80,
+    "best_stored_name": "clique_any_m6",
+    "best_stored_ratio": 1.0743768987629048,
+    "poly_cert_L": 32,
+    "poly_cert": {
+      "L": 32,
+      "n": 5,
+      "d": 1,
+      "dim": 6
+    },
+    "poly_cert_ratio": 0.8497224918073408,
+    "bbr_L": 8,
+    "bbr": {
+      "L": 8,
+      "n": 3,
+      "d": 2,
+      "dim": 7
+    },
+    "bbr_ratio": 0.5098334950844045
+  },
+  {
+    "m": 10,
+    "best_stored_L": 80,
+    "best_stored_name": "clique_any_m6",
+    "best_stored_ratio": 0.9132026615806519,
+    "poly_cert_L": 32,
+    "poly_cert": {
+      "L": 32,
+      "n": 5,
+      "d": 1,
+      "dim": 6
+    },
+    "poly_cert_ratio": 0.7222501172697398,
+    "bbr_L": 8,
+    "bbr": {
+      "L": 8,
+      "n": 3,
+      "d": 2,
+      "dim": 7
+    },
+    "bbr_ratio": 0.4333500703618438
+  },
+  {
+    "m": 12,
+    "best_stored_L": 80,
+    "best_stored_name": "clique_any_m6",
+    "best_stored_ratio": 0.8024710076082713,
+    "poly_cert_L": 32,
+    "poly_cert": {
+      "L": 32,
+      "n": 5,
+      "d": 1,
+      "dim": 6
+    },
+    "poly_cert_ratio": 0.6346726786225563,
+    "bbr_L": 16,
+    "bbr": {
+      "L": 16,
+      "n": 4,
+      "d": 2,
+      "dim": 11
+    },
+    "bbr_ratio": 0.5077381428980451
+  },
+  {
+    "m": 16,
+    "best_stored_L": 792,
+    "best_stored_name": "uniform_h12_w5_d1",
+    "best_stored_ratio": 1.0021206570661478,
+    "poly_cert_L": 32,
+    "poly_cert": {
+      "L": 32,
+      "n": 5,
+      "d": 1,
+      "dim": 6
+    },
+    "poly_cert_ratio": 0.5203466319735611,
+    "bbr_L": 32,
+    "bbr": {
+      "L": 32,
+      "n": 5,
+      "d": 2,
+      "dim": 16
+    },
+    "bbr_ratio": 0.5203466319735611
+  },
+  {
+    "m": 20,
+    "best_stored_L": 792,
+    "best_stored_name": "uniform_h12_w5_d1",
+    "best_stored_ratio": 0.8622957291251593,
+    "poly_cert_L": 32,
+    "poly_cert": {
+      "L": 32,
+      "n": 5,
+      "d": 1,
+      "dim": 6
+    },
+    "poly_cert_ratio": 0.4477431687009377,
+    "bbr_L": 32,
+    "bbr": {
+      "L": 32,
+      "n": 5,
+      "d": 2,
+      "dim": 16
+    },
+    "bbr_ratio": 0.4477431687009377
+  },
+  {
+    "m": 27,
+    "best_stored_L": 792,
+    "best_stored_name": "uniform_h12_w5_d1",
+    "best_stored_ratio": 0.707551402701642,
+    "poly_cert_L": 64,
+    "poly_cert": {
+      "L": 64,
+      "n": 6,
+      "d": 2,
+      "dim": 22
+    },
+    "poly_cert_ratio": 0.4408714500569358,
+    "bbr_L": 32,
+    "bbr": {
+      "L": 32,
+      "n": 5,
+      "d": 2,
+      "dim": 16
+    },
+    "bbr_ratio": 0.3673928750474465
+  },
+  {
+    "m": 37,
+    "best_stored_L": 792,
+    "best_stored_name": "uniform_h12_w5_d1",
+    "best_stored_ratio": 0.5774482401704896,
+    "poly_cert_L": 256,
+    "poly_cert": {
+      "L": 256,
+      "n": 8,
+      "d": 2,
+      "dim": 37
+    },
+    "poly_cert_ratio": 0.4797398313954774,
+    "bbr_L": 32,
+    "bbr": {
+      "L": 32,
+      "n": 5,
+      "d": 2,
+      "dim": 16
+    },
+    "bbr_ratio": 0.2998373946221734
+  },
+  {
+    "m": 48,
+    "best_stored_L": 1225,
+    "best_stored_name": "amp_s134_m6_L35",
+    "best_stored_ratio": 0.5216373013221202,
+    "poly_cert_L": 256,
+    "poly_cert": {
+      "L": 256,
+      "n": 8,
+      "d": 2,
+      "dim": 37
+    },
+    "poly_cert_ratio": 0.40679159219629935,
+    "bbr_L": 64,
+    "bbr": {
+      "L": 64,
+      "n": 6,
+      "d": 3,
+      "dim": 42
+    },
+    "bbr_ratio": 0.3050936941472245
+  },
+  {
+    "m": 56,
+    "best_stored_L": 1225,
+    "best_stored_name": "amp_s134_m6_L35",
+    "best_stored_ratio": 0.47360490407877515,
+    "poly_cert_L": 256,
+    "poly_cert": {
+      "L": 256,
+      "n": 8,
+      "d": 2,
+      "dim": 37
+    },
+    "poly_cert_ratio": 0.36933419545319396,
+    "bbr_L": 64,
+    "bbr": {
+      "L": 64,
+      "n": 6,
+      "d": 3,
+      "dim": 42
+    },
+    "bbr_ratio": 0.2770006465898955
+  },
+  {
+    "m": 79,
+    "best_stored_L": 1225,
+    "best_stored_name": "amp_s134_m6_L35",
+    "best_stored_ratio": 0.38272364437419787,
+    "poly_cert_L": 256,
+    "poly_cert": {
+      "L": 256,
+      "n": 8,
+      "d": 2,
+      "dim": 37
+    },
+    "poly_cert_ratio": 0.29846170945127576,
+    "bbr_L": 128,
+    "bbr": {
+      "L": 128,
+      "n": 7,
+      "d": 3,
+      "dim": 64
+    },
+    "bbr_ratio": 0.26115399576986625
+  }
+]

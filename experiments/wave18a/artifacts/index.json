@@ -1,0 +1,24 @@
+{
+  "families": [
+    "clique_any_m6",
+    "clique_s134_m6",
+    "clique_s123_m6",
+    "clique_s135_m6",
+    "clique_s134_m5",
+    "clique_s123_m5",
+    "clique_s135_m5",
+    "clique_s135_m8",
+    "clique_s135_m10",
+    "clique_135_m12",
+    "clique_135_m16",
+    "clique_135_m20",
+    "poly_s134_n8_d2",
+    "poly_n10_d3",
+    "uniform_s134_h12_w8_d2",
+    "uniform_h12_w5_d1",
+    "poly_z12_n10_d2",
+    "amp_s134_m6_L35"
+  ],
+  "m68": "m68_lift_tests.json",
+  "certs": "polynomial_certificates.json"
+}

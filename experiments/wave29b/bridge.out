@@ -1,0 +1,129 @@
+WAVE29B_START
+CAL sym-d3-N27 ok=1 deg2=3 deg3=3
+CAL sym-d3-N27 N+1_still=0 bad=28
+CAL sym-d4-N36 ok=1 deg2=4 deg3=4
+CAL sym-d4-N36 N+1_still=0 bad=37
+CAL sym-d5-N53 ok=1 deg2=5 deg3=5
+CAL sym-d5-N53 N+1_still=0 bad=54
+CAL sym-d6-N62 ok=1 deg2=6 deg3=5
+CAL sym-d6-N62 N+1_still=0 bad=63
+CAL sym-d7-N71 ok=1 deg2=7 deg3=7
+CAL sym-d7-N71 N+1_still=0 bad=72
+CAL twoblock-d6-N66 ok=1 deg2=6 deg3=6
+CAL twoblock-d7-N77 ok=1 deg2=7 deg3=7
+BBR_SANITY_OK
+MV_LOAD m6=1 m16=1
+MV_CHECK m6 OK M=116
+MV_CHECK m16 OK M=6188
+DIAG grolmusz_dim_d4_N37 74518 vs record MV dims 6 and 16 (cannot invert)
+DIAG grolmusz_dim_d5_N54 3505050
+DIAG s-decoding F7 roots: 3 2 6 4 5 P(1)=6 denom=6 (selector, not a Boolean weak-OR)
+MAP linear-crt-pair-6-0 N=6 d_target=1 degq=1 degF=1 ok=0 bad_mask=3
+MAP linear-crt-pair-6-1 N=6 d_target=1 degq=1 degF=1 ok=0 bad_mask=3
+MAP linear-crt-pair-6-2 N=6 d_target=1 degq=1 degF=1 ok=0 bad_mask=3
+MAP linear-crt-pair-6-3 N=6 d_target=1 degq=1 degF=1 ok=0 bad_mask=3
+MAP linear-crt-pair-6-4 N=6 d_target=1 degq=1 degF=1 ok=0 bad_mask=5
+MAP linear-crt-pair-6-5 N=6 d_target=1 degq=1 degF=1 ok=0 bad_mask=5
+MAP linear-crt-pair-6-6 N=6 d_target=1 degq=1 degF=1 ok=0 bad_mask=5
+MAP linear-crt-pair-6-7 N=6 d_target=1 degq=1 degF=1 ok=0 bad_mask=9
+MAP linear-crt-pair-6-8 N=6 d_target=1 degq=1 degF=1 ok=0 bad_mask=9
+MAP linear-crt-pair-6-9 N=6 d_target=1 degq=1 degF=1 ok=0 bad_mask=14
+MAP linear-crt-pair-6-10 N=6 d_target=1 degq=1 degF=1 ok=0 bad_mask=6
+MAP linear-crt-pair-6-11 N=6 d_target=1 degq=1 degF=1 ok=0 bad_mask=6
+MAP linear-crt-pair-6-12 N=6 d_target=1 degq=1 degF=1 ok=0 bad_mask=6
+MAP linear-crt-pair-6-13 N=6 d_target=1 degq=1 degF=1 ok=0 bad_mask=10
+MAP linear-crt-pair-6-14 N=6 d_target=1 degq=1 degF=1 ok=0 bad_mask=10
+MAP linear-crt-pair-6-15 N=6 d_target=1 degq=1 degF=1 ok=0 bad_mask=13
+MAP linear-crt-pair-6-16 N=6 d_target=1 degq=1 degF=1 ok=0 bad_mask=12
+MAP linear-crt-pair-6-17 N=6 d_target=1 degq=1 degF=1 ok=0 bad_mask=12
+MAP linear-crt-pair-6-18 N=6 d_target=1 degq=1 degF=1 ok=0 bad_mask=11
+MAP linear-crt-pair-6-19 N=6 d_target=1 degq=1 degF=1 ok=0 bad_mask=5
+MAP linear-crt-pair-6-20 N=6 d_target=1 degq=1 degF=1 ok=0 bad_mask=9
+MAP linear-crt-pair-6-21 N=6 d_target=1 degq=1 degF=1 ok=0 bad_mask=15
+MAP linear-crt-pair-6-22 N=6 d_target=1 degq=1 degF=1 ok=0 bad_mask=15
+MAP linear-crt-pair-6-23 N=6 d_target=1 degq=1 degF=1 ok=0 bad_mask=9
+MAP matching-quadratic-6 N=6 d_target=2 degq=2 degF=2 ok=0 bad_mask=1
+MAP s-decoding-expand m=6 support=3 composed_degree=3 (equals support, not o(sqrt N))
+MAP weighted-parity-weight-6 N=6 d_target=4 degq=1 degF=1 ok=0 bad_mask=11
+MAP grolmusz-inverse m=6 M=116 power_of_two=0 implied_n_if_size_2n~7
+MAP linear-crt-pair-16-0 N=16 d_target=1 degq=1 degF=1 ok=0 bad_mask=3
+MAP linear-crt-pair-16-1 N=16 d_target=1 degq=1 degF=1 ok=0 bad_mask=3
+MAP linear-crt-pair-16-2 N=16 d_target=1 degq=1 degF=1 ok=0 bad_mask=3
+MAP linear-crt-pair-16-3 N=16 d_target=1 degq=1 degF=1 ok=0 bad_mask=3
+MAP linear-crt-pair-16-4 N=16 d_target=1 degq=1 degF=1 ok=0 bad_mask=3
+MAP linear-crt-pair-16-5 N=16 d_target=1 degq=1 degF=1 ok=0 bad_mask=3
+MAP linear-crt-pair-16-6 N=16 d_target=1 degq=1 degF=1 ok=0 bad_mask=3
+MAP linear-crt-pair-16-7 N=16 d_target=1 degq=1 degF=1 ok=0 bad_mask=3
+MAP linear-crt-pair-16-8 N=16 d_target=1 degq=1 degF=1 ok=0 bad_mask=3
+MAP linear-crt-pair-16-9 N=16 d_target=1 degq=1 degF=1 ok=0 bad_mask=3
+MAP linear-crt-pair-16-10 N=16 d_target=1 degq=1 degF=1 ok=0 bad_mask=3
+MAP linear-crt-pair-16-11 N=16 d_target=1 degq=1 degF=1 ok=0 bad_mask=3
+MAP linear-crt-pair-16-12 N=16 d_target=1 degq=1 degF=1 ok=0 bad_mask=3
+MAP linear-crt-pair-16-13 N=16 d_target=1 degq=1 degF=1 ok=0 bad_mask=3
+MAP linear-crt-pair-16-14 N=16 d_target=1 degq=1 degF=1 ok=0 bad_mask=3
+MAP linear-crt-pair-16-15 N=16 d_target=1 degq=1 degF=1 ok=0 bad_mask=3
+MAP linear-crt-pair-16-16 N=16 d_target=1 degq=1 degF=1 ok=0 bad_mask=3
+MAP linear-crt-pair-16-17 N=16 d_target=1 degq=1 degF=1 ok=0 bad_mask=3
+MAP linear-crt-pair-16-18 N=16 d_target=1 degq=1 degF=1 ok=0 bad_mask=3
+MAP linear-crt-pair-16-19 N=16 d_target=1 degq=1 degF=1 ok=0 bad_mask=3
+MAP linear-crt-pair-16-20 N=16 d_target=1 degq=1 degF=1 ok=0 bad_mask=3
+MAP linear-crt-pair-16-21 N=16 d_target=1 degq=1 degF=1 ok=0 bad_mask=3
+MAP linear-crt-pair-16-22 N=16 d_target=1 degq=1 degF=1 ok=0 bad_mask=3
+MAP linear-crt-pair-16-23 N=16 d_target=1 degq=1 degF=1 ok=0 bad_mask=3
+MAP matching-quadratic-16 N=16 d_target=2 degq=2 degF=2 ok=0 bad_mask=1
+MAP s-decoding-expand m=16 support=5 composed_degree=5 (equals support, not o(sqrt N))
+MAP weighted-parity-weight-16 N=16 d_target=4 degq=1 degF=1 ok=0 bad_mask=35
+MAP grolmusz-inverse m=16 M=6188 power_of_two=0 implied_n_if_size_2n~13
+SYM_SCAN d=4 N=37 hits=0
+SYM_SCAN d=5 N=54 hits=0
+SEARCH exact two-block d=4 N=37
+  partition (1,36) M=8 t=0.58995
+  partition (2,35) M=11 t=0.592343
+  partition (3,34) M=13 t=0.664682
+  partition (4,33) M=14 t=1.57219
+  partition (5,32) M=14 t=5.02284
+  partition (6,31) M=14 t=8.92028
+  partition (7,30) M=14 t=14.821
+  partition (8,29) M=14 t=21.5421
+  partition (9,28) M=14 t=24.5587
+  partition (10,27) M=14 t=27.8097
+  partition (11,26) M=14 t=31.1387
+  partition (12,25) M=14 t=34.683
+  partition (13,24) M=14 t=38.3876
+  partition (14,23) M=14 t=42.1995
+  partition (15,22) M=14 t=48.3792
+  partition (16,21) M=14 t=54.606
+  partition (17,20) M=14 t=58.5253
+  partition (18,19) M=14 t=62.4417
+SEARCH two-block d=5 N=54 t=66.304
+  partition (1,53) M=10
+  partition (2,52) M=14
+  partition (3,51) M=17
+  partition (4,50) M=19
+  partition (5,49) M=20
+  partition (6,48) M=20
+  partition (7,47) M=20
+  partition (8,46) M=20
+  partition (9,45) M=20
+  partition (10,44) M=20
+  partition (11,43) M=20
+  partition (12,42) M=20
+SEARCH two-block d=6 N=67 / d=7 N=78 t=68.6477
+CLIMB d6 N67 fail
+CLIMB d7 N78 fail
+SEARCH three-block probes t=70.447
+THREE d=4 blocks=(1,6,30) hit=0
+THREE d=4 blocks=(2,5,30) hit=0
+THREE d=4 blocks=(6,6,25) hit=0
+THREE d=4 blocks=(1,16,20) hit=0
+THREE d=5 blocks=(1,6,47) hit=0
+THREE d=5 blocks=(6,8,40) hit=0
+THREE d=6 blocks=(1,4,62) hit=0
+THREE d=6 blocks=(6,6,55) hit=0
+THREE d=7 blocks=(1,6,71) hit=0
+THREE d=7 blocks=(6,6,66) hit=0
+MAP bilinear-lift-m6 N=12 d_target=4 degq=2 degF=1 ok=0 bad_mask=1
+MAPS_TRIED 55 MAPS_FAIL 55
+CAPTURES 0
+ELAPSED 70.4473
+NO_CAPTURE

@@ -1,0 +1,28 @@
+make: Entering directory '/agent/repos/mod6-weak-or/experiments/wave26b'
+g++ -O3 -std=c++17 -march=native -fopenmp -Wall -Wno-unused-function -o verify verify.cpp
+make: Leaving directory '/agent/repos/mod6-weak-or/experiments/wave26b'
+VERIFIED d=3 N=27 group=none checked=134217727 method=full cube
+TAMPER_REJECTED violations=19804152 first_bad=1
+VERIFIED d=2 N=10 group=none checked=1023 method=full cube
+TAMPER_REJECTED violations=108 first_bad=7
+VERIFIED d=3 N=27 group=cyclic checked=134217727 method=full cube
+TAMPER_REJECTED violations=7005208 first_bad=1
+VERIFIED d=4 N=36 group=cyclic checked=36 method=symmetric weight enumeration
+TAMPER_REJECTED violations=4 first_bad=1
+VERIFIED d=2 N=8 group=cyclic checked=255 method=full cube
+TAMPER_REJECTED violations=32 first_bad=1
+VERIFIED d=2 N=10 group=cyclic checked=1023 method=full cube
+TAMPER_REJECTED violations=140 first_bad=7
+VERIFIED d=2 N=10 group=dihedral checked=1023 method=full cube
+TAMPER_REJECTED violations=20 first_bad=21
+VERIFIED d=3 N=27 group=dihedral checked=134217727 method=full cube
+TAMPER_REJECTED violations=7005208 first_bad=1
+VERIFIED d=3 N=27 group=cyclic checked=134217727 method=full cube
+TAMPER_REJECTED violations=7005208 first_bad=1
+VERIFIED d=3 N=27 group=cyclic checked=134217727 method=full cube
+TAMPER_REJECTED violations=7005208 first_bad=1
+VERIFIED 10/10
+TAMPER_REJECTED 10/10
+BBR_SANITY_OK
+B_SUM_GATE_OK
+CAPTURES 0

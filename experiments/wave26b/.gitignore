@@ -1,0 +1,9 @@
+search
+verify
+results/**/*.cnf
+results/**/*.sat
+results/checkenc.cnf
+results/checkenc.sat
+logs/*.tmp
+__pycache__/
+

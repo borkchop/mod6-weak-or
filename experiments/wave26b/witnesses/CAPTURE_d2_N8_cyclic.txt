@@ -1,0 +1,6 @@
+# wave26b weak-OR witness
+d 2
+N 8
+group cyclic
+qorb 1 1 1 1 0
+forb 0 0 1 0 2

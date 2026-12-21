@@ -1,0 +1,32 @@
+{
+  "base_crushed": false,
+  "omega_log": false,
+  "d2_n10": {
+    "N": 10,
+    "d": 2,
+    "zero_dim": 8,
+    "identity_rank": 256,
+    "walsh_rank": 256,
+    "binom_2d": 386,
+    "origin_degree": 4
+  },
+  "d3_n8": {
+    "N": 8,
+    "d": 3,
+    "zero_dim": 4,
+    "identity_rank": 16,
+    "walsh_rank": 191,
+    "binom_2d": 247
+  },
+  "design_scale_fire": {
+    "3": false,
+    "4": false,
+    "5": false,
+    "8": false
+  },
+  "notes": {
+    "counting_engine_already_on_main": true,
+    "guaranteed_k_on_design_scale_d3": 8,
+    "need_k_on_design_scale_d3": 25
+  }
+}

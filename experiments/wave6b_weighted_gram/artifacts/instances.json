@@ -1,0 +1,152 @@
+[
+  {
+    "name": "lowcube_cubic_N14",
+    "N": 14,
+    "source": "wave5b",
+    "zeros": 8048,
+    "deg": 3,
+    "cube": 2,
+    "flat": 5,
+    "qhash": "0f77afa615070c50"
+  },
+  {
+    "name": "gl_cubic_N12",
+    "N": 12,
+    "source": "wave5b",
+    "zeros": 2000,
+    "deg": 3,
+    "cube": 2,
+    "flat": 5,
+    "qhash": "abfd75c4e31e24ae"
+  },
+  {
+    "name": "gl_cubic_N16",
+    "N": 16,
+    "source": "wave5b recipe N=16",
+    "zeros": 32832,
+    "deg": 3,
+    "cube": 3,
+    "flat": 5,
+    "qhash": "78dbdc07331acd81"
+  },
+  {
+    "name": "rand_cubic_N14",
+    "N": 14,
+    "source": "wave5b",
+    "zeros": 8240,
+    "deg": 3,
+    "cube": 4,
+    "flat": 5,
+    "qhash": "c7420484c53274c8"
+  },
+  {
+    "name": "rand_cubic_N16",
+    "N": 16,
+    "source": "wave5e",
+    "zeros": 33056,
+    "deg": 3,
+    "cube": 4,
+    "flat": 5,
+    "qhash": "94e5eebd602d715a"
+  },
+  {
+    "name": "rand_cubic_N20",
+    "N": 20,
+    "source": "extended",
+    "zeros": 524544,
+    "deg": 3,
+    "cube": 4,
+    "flat": 6,
+    "qhash": "02caa5fbe98757b9"
+  },
+  {
+    "name": "elliptic_r4",
+    "N": 8,
+    "source": "wave5b",
+    "zeros": 120,
+    "deg": 2,
+    "cube": 3,
+    "flat": 3,
+    "qhash": "0f9ea53cc1424256"
+  },
+  {
+    "name": "elliptic_r6",
+    "N": 12,
+    "source": "wave5b",
+    "zeros": 2016,
+    "deg": 2,
+    "cube": 5,
+    "flat": 5,
+    "qhash": "63dd9a59748e4c9b"
+  },
+  {
+    "name": "dickson_r4",
+    "N": 8,
+    "source": "wave5b",
+    "zeros": 136,
+    "deg": 2,
+    "cube": 4,
+    "flat": 4,
+    "qhash": "a0c62fb0a95ff777"
+  },
+  {
+    "name": "dickson_r6",
+    "N": 12,
+    "source": "formula",
+    "zeros": 2080,
+    "deg": 2,
+    "cube": 6,
+    "flat": 6,
+    "qhash": "69a0802746f9a6f2"
+  },
+  {
+    "name": "e123_N14",
+    "N": 14,
+    "source": "symmetric",
+    "zeros": 4096,
+    "deg": 3,
+    "cube": 0,
+    "flat": 6,
+    "qhash": "7ce7356a240c130b"
+  },
+  {
+    "name": "e123_N16",
+    "N": 16,
+    "source": "symmetric",
+    "zeros": 16512,
+    "deg": 3,
+    "cube": 0,
+    "flat": 8,
+    "qhash": "84b45d02a54b36fb"
+  },
+  {
+    "name": "e123_N20",
+    "N": 20,
+    "source": "symmetric",
+    "zeros": 261632,
+    "deg": 3,
+    "cube": 0,
+    "flat": 9,
+    "qhash": "8d16b2787ec036d4"
+  },
+  {
+    "name": "e123_N23",
+    "N": 23,
+    "source": "symmetric",
+    "zeros": 2098176,
+    "deg": 3,
+    "cube": 0,
+    "flat": null,
+    "qhash": "eafcc79611bde5fc"
+  },
+  {
+    "name": "e123_N24",
+    "N": 24,
+    "source": "symmetric",
+    "zeros": 4196352,
+    "deg": 3,
+    "cube": 0,
+    "flat": null,
+    "qhash": "6db308e41d5346c8"
+  }
+]

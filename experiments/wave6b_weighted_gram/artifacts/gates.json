@@ -1,0 +1,40 @@
+{
+  "BBR_SANITY_OK": true,
+  "e123_N23_separator_degree": 5,
+  "e123_N23_o_le": 5,
+  "two_d": 6,
+  "B_SUM_GATE_OK": true,
+  "b_sum_rows": [
+    {
+      "N": 6,
+      "o": 4,
+      "floor_N_over_3": 2,
+      "ok": true
+    },
+    {
+      "N": 8,
+      "o": 6,
+      "floor_N_over_3": 2,
+      "ok": true
+    },
+    {
+      "N": 9,
+      "o": 7,
+      "floor_N_over_3": 3,
+      "ok": true
+    },
+    {
+      "N": 10,
+      "o": 7,
+      "floor_N_over_3": 3,
+      "ok": true
+    },
+    {
+      "N": 12,
+      "o": 7,
+      "floor_N_over_3": 4,
+      "ok": true
+    }
+  ],
+  "seconds": 1.679
+}

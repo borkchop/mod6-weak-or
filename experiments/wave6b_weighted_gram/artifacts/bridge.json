@@ -1,0 +1,18 @@
+{
+  "checks": [
+    {
+      "name": "elliptic_r4",
+      "monomial_walsh_ok": 163,
+      "total": 163
+    },
+    {
+      "name": "e123_N8",
+      "monomial_walsh_ok": 163,
+      "total": 163
+    }
+  ],
+  "elliptic_r4_K2_integer_diag_dominant_rows": 0,
+  "M": 37,
+  "note": "Punctured monomial moments are Walsh combinations of 1_Z. Diagonal dominance does not hold.",
+  "seconds": 0.701
+}

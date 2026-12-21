@@ -99,6 +99,9 @@ import Mod6WeakOR.UnrestrictedDerivativeN28
 import Mod6WeakOR.CoeffCorrelation
 import Mod6WeakOR.DerivativeCrossing
 import Mod6WeakOR.EnlargedSeparatorN28
+import Mod6WeakOR.QuadraticRestriction
+import Mod6WeakOR.QuadraticExtension
 import Mod6WeakOR.TraceCubicGate
+import Mod6WeakOR.Wave24fTB
 import Mod6WeakOR.EnlargedDualMeasure
 import Mod6WeakOR.Axioms

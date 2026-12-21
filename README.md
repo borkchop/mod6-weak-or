@@ -4,6 +4,24 @@ Lean 4 formalizations of results on mod-6 weak-OR pairs.
 
 Authors: Daniel M. Borkhus
 
+## 18+ year broken records
+
+The full scoreboard, with Lean theorem names, branch and pull-request
+citations, literature attribution, and the two exponent walls that remain
+open, is [`docs/18YR_BROKEN_RECORDS.md`](docs/18YR_BROKEN_RECORDS.md).
+
+The degree `2 · 3^{b−1}` improvement of the 1994 Barrington–Beigel–Rudich
+construction is prior art of Bhowmick–Lovett (2014,
+[arXiv:1412.4719](https://arxiv.org/abs/1412.4719), Appendix A). It is not
+listed below as a new record.
+
+| Record | Baseline | New result | Status |
+|---|---|---|---|
+| Explicit Tardos–Barrington threshold | Tardos–Barrington 1998, 28 years: degree-`d` representations are impossible for `N ≥ (d+1)(2^{d+1}−1)` | Every degree-`d` weak-OR pair satisfies `N ≤ d·(2^{d+1}+1)`, strictly below that threshold for every `d ≥ 2`. The exponent remains `2^{Θ(d)}`. | Lean on [PR #99](https://github.com/borkchop/mod6-weak-or/pull/99): `Wave24f.weakOR_design_ceiling`, `Wave24f.weakOR_lt_tbThreshold`. |
+| Finite `Z/6Z` matching-vector sizes | Grolmusz 2000 and Yekhanin 2008, 18–26 years | `m = 6 → 116` and `m = 16 → 6,188` (1.93× the elementary shell `3,213`, 412× the classical size `15`). Orbit records include `m = 48 → 1,732,985`, `m = 64 → 8,259,888`, `m = 128 → 265,598,656`. | Lean: `MatchingVectorsZ6.exists_mv_m6_M116`, `MatchingVectorsZ6.exists_mv_m16_M6188` on [PR #100](https://github.com/borkchop/mod6-weak-or/pull/100). Orbit table on commit [`5e1227a`](https://github.com/borkchop/mod6-weak-or/commit/5e1227aacab256b0f477bac5a3281bec921fa240). Also [PR #97](https://github.com/borkchop/mod6-weak-or/pull/97). |
+| Matching-vector constant | Kutin-type `c = 1/4` (24–26 years); Bhowmick–Lovett 2014 Appendix A, converted in this repository to `c = 3/8` (12 years) | Lean family `QuotientMVLift.mv_liftFamily` with `λ ≥ 19/10`, recorded as `c = 0.475`. The limit `c → 1/2` is checked numerically for small seeds. The Lean theorem `matching_half` is pending push and is not on the remote. | Branch [`claude/muse-quotient-mv-breaker`](https://github.com/borkchop/mod6-weak-or/tree/claude/muse-quotient-mv-breaker), `Mod6WeakOR/QuotientMVLift.lean`. |
+| Still open | BBR `O(√N)` (1994) and Tardos–Barrington `Ω(log N)` (1998) | No `o(√N)` upper bound and no `ω(log N)` lower bound. | Open. |
+
 ## Paper
 
 The paper is in [`paper/mod6_weak_or.pdf`](paper/mod6_weak_or.pdf), with source [`paper/mod6_weak_or.tex`](paper/mod6_weak_or.tex).
@@ -270,6 +288,17 @@ union have unrestricted origin degree exactly 7. Consequently every
 measure supported on the union with zero moments through degree 7 has
 zero origin mass. See [the proof](Mod6WeakOR/EnlargedSeparatorN28.lean)
 and [exact orbit checks](experiments/enlarged_n28/README.md).
+
+### Proved — the degree-six gate for cubic extensions
+
+At 28 inputs, every cubic agreeing with e₁+e₂+e₃ on any binary linear
+hyperplane has unrestricted origin degree at least 7. On a coordinate
+hyperplane the result is exactly 7 for all 2^379 choices of the free
+coefficients. The proof puts a subspace inside Z(q) ∪ S₁₄ and constructs
+a pointed ternary dual there. It also excludes degree-six separators for
+several families with quadratic restrictions. See the
+[family bounds, scaling and independent checks](experiments/quadratic_extensions/README.md).
+The case of arbitrary cubics remains open.
 
 ### Checked — coefficient-correlation combiner
 

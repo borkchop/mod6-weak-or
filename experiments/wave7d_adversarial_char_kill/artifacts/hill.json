@@ -1,0 +1,129 @@
+{
+  "rows": [
+    {
+      "N": 14,
+      "K": 3,
+      "steps": 180,
+      "seed": 21,
+      "start": "bent",
+      "best": {
+        "n": "14",
+        "K": "3",
+        "fails": "12/18",
+        "o_gt": "1",
+        "rankE": "470",
+        "a6b_pivot": "1",
+        "w2_pivot": "1",
+        "w2_alpha": "3",
+        "deg": "3"
+      },
+      "seconds": 25.049,
+      "dual_alpha": 16383,
+      "dual_kind": "a6b"
+    },
+    {
+      "N": 14,
+      "K": 3,
+      "steps": 180,
+      "seed": 22,
+      "start": "lowcube",
+      "best": {
+        "n": "14",
+        "K": "3",
+        "fails": "8/18",
+        "o_gt": "1",
+        "rankE": "470",
+        "a6b_pivot": "1",
+        "w2_pivot": "1",
+        "w2_alpha": "3",
+        "deg": "3"
+      },
+      "seconds": 34.388,
+      "dual_alpha": 16383,
+      "dual_kind": "a6b"
+    },
+    {
+      "N": 14,
+      "K": 4,
+      "steps": 28,
+      "seed": 24,
+      "start": "lowcube",
+      "best": {
+        "n": "14",
+        "K": "4",
+        "fails": "8/18",
+        "o_gt": "1",
+        "rankE": "1471",
+        "a6b_pivot": "1",
+        "w2_pivot": "1",
+        "w2_alpha": "9",
+        "deg": "3"
+      },
+      "seconds": 46.033,
+      "dual_alpha": 8192,
+      "dual_kind": "a6b"
+    },
+    {
+      "N": 16,
+      "K": 3,
+      "steps": 40,
+      "seed": 26,
+      "start": "lowcube",
+      "best": {
+        "n": "16",
+        "K": "3",
+        "fails": "7/20",
+        "o_gt": "1",
+        "rankE": "697",
+        "a6b_pivot": "1",
+        "w2_pivot": "1",
+        "w2_alpha": "5",
+        "deg": "3"
+      },
+      "seconds": 29.792,
+      "dual_alpha": 65535,
+      "dual_kind": "a6b"
+    },
+    {
+      "N": 16,
+      "K": 3,
+      "steps": 40,
+      "seed": 25,
+      "start": "bent",
+      "best": {
+        "n": "16",
+        "K": "3",
+        "fails": "8/20",
+        "o_gt": "1",
+        "rankE": "697",
+        "a6b_pivot": "1",
+        "w2_pivot": "1",
+        "w2_alpha": "3",
+        "deg": "3"
+      },
+      "seconds": 26.94,
+      "dual_alpha": 65535,
+      "dual_kind": "a6b"
+    }
+  ],
+  "worst": {
+    "fails": 12,
+    "tested": 18,
+    "N": 14,
+    "K": 3,
+    "start": "bent",
+    "best": {
+      "n": "14",
+      "K": "3",
+      "fails": "12/18",
+      "o_gt": "1",
+      "rankE": "470",
+      "a6b_pivot": "1",
+      "w2_pivot": "1",
+      "w2_alpha": "3",
+      "deg": "3"
+    }
+  },
+  "broken": 0,
+  "seconds": 164.671
+}

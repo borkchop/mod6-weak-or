@@ -1,0 +1,53 @@
+{
+  "verdict": "CHARACTER FAMILY SURVIVES TO N=27",
+  "family": "A_6B = {0, e_0, ..., e_{N-1}, 63, alternating, all-ones} plus weight-2 characters",
+  "counterexample": null,
+  "stress": {
+    "rows": 43,
+    "broken": 0,
+    "worst_full_a6b": {
+      "instance": "dickson",
+      "N": 14,
+      "K": 3,
+      "a6b_failed": 16,
+      "a6b_tested": 18,
+      "rescue": "alternating"
+    }
+  },
+  "hill": {
+    "rows": 5,
+    "broken": 0,
+    "worst": {
+      "N": 14,
+      "K": 3,
+      "start": "bent",
+      "a6b_failed": 12,
+      "a6b_tested": 18,
+      "rescue": "all-ones"
+    }
+  },
+  "e123_winning_weight": {
+    "20_K4": 3,
+    "23_K4": 6,
+    "24_K4": 7,
+    "24_K5": 7,
+    "27_K4": 1,
+    "27_K5": 1,
+    "28_K5": 2,
+    "28_K6": 2
+  },
+  "e123_origin": {
+    "20": 5,
+    "23": 5,
+    "24": 6,
+    "27": 6,
+    "28": 7
+  },
+  "notes": [
+    "No Wave 6C killer and no hill-climbed cubic produced an instance with o>K and every tested character failing.",
+    "At the BBR wall N=27, e1+e2+e3 is certified through K=5 by the weight-1 character e_0, which lies in A_6B. Symmetric origin degree is 6.",
+    "At the crossing N=28, e1+e2+e3 is certified through K=6 by a weight-2 character. Symmetric origin degree is 7.",
+    "Compressed S_w x S_{N-w} failure is not a kill over F_3: |S_w x S_{N-w}| is divisible by 3, so an invariant dual need not exist even when a full dual does. Compressed success is a sound certificate.",
+    "Winning weights 3,6,7,1,2 at N=20,23,24,27,28 are not monotone in N."
+  ]
+}

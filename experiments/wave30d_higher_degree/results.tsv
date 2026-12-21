@@ -1,0 +1,100 @@
+family	d	N	instance	status	source
+standing	5	53	sym	WITNESS	verifier
+standing	6	66	(4,62)	WITNESS	verifier
+standing	7	77	(6,71)	WITNESS	verifier
+perturb	5	54	k=1	UNSAT	perturb_search
+perturb	5	55	k=2	UNSAT	perturb_search
+perturb	5	56	k=3	UNSAT	perturb_search
+perturb	5	57	k=4	UNSAT	perturb_search
+perturb	6	67	k=1	NO_HIT	perturb_search
+perturb	6	68	k=2	NO_HIT	perturb_search
+perturb	6	69	k=3	NO_HIT	perturb_search
+perturb	6	70	k=4	NO_HIT	perturb_search
+perturb	7	78	k=1	NO_HIT	perturb_search
+perturb	7	79	k=2	NO_HIT	perturb_search
+perturb	7	80	k=3	NO_HIT	perturb_search
+perturb	7	81	k=4	NO_HIT	perturb_search
+dedicated	6	67	(1, 4, 62)	UNSAT	kissat
+dedicated	7	78	(1, 6, 71)	UNSAT	kissat
+dedicated	5	55	(1, 1, 53)	UNSAT	kissat
+dedicated	5	54	(18, 18, 18)	UNSAT	kissat
+dedicated	5	54	(4, 25, 25)	UNSAT	kissat
+followup	5	54	2block:(1, 53)	UNSAT	followup_sat
+followup	5	54	2block:(2, 52)	UNSAT	followup_sat
+followup	5	54	2block:(3, 51)	UNSAT	followup_sat
+followup	5	54	2block:(4, 50)	UNSAT	followup_sat
+followup	5	54	2block:(5, 49)	UNSAT	followup_sat
+followup	5	54	2block:(6, 48)	UNSAT	followup_sat
+followup	5	54	2block:(7, 47)	UNSAT	followup_sat
+followup	5	54	2block:(8, 46)	UNSAT	followup_sat
+followup	5	54	2block:(9, 45)	UNSAT	followup_sat
+followup	5	54	2block:(10, 44)	UNSAT	followup_sat
+followup	5	54	2block:(11, 43)	UNSAT	followup_sat
+followup	5	54	2block:(12, 42)	UNSAT	followup_sat
+followup	5	54	2block:(13, 41)	UNSAT	followup_sat
+followup	5	54	2block:(14, 40)	UNSAT	followup_sat
+followup	5	54	2block:(15, 39)	UNSAT	followup_sat
+followup	5	54	2block:(16, 38)	UNSAT	followup_sat
+followup	5	54	2block:(17, 37)	UNSAT	followup_sat
+followup	5	54	2block:(18, 36)	UNSAT	followup_sat
+followup	5	54	2block:(19, 35)	UNSAT	followup_sat
+followup	5	54	2block:(20, 34)	UNSAT	followup_sat
+followup	5	54	2block:(21, 33)	UNSAT	followup_sat
+followup	5	54	2block:(22, 32)	UNSAT	followup_sat
+followup	5	54	2block:(23, 31)	UNSAT	followup_sat
+followup	5	54	2block:(24, 30)	UNSAT	followup_sat
+followup	5	54	2block:(25, 29)	UNSAT	followup_sat
+followup	5	54	2block:(26, 28)	UNSAT	followup_sat
+followup	5	54	2block:(27, 27)	UNSAT	followup_sat
+followup	5	54	3block:(1, 1, 52)	UNSAT	followup_sat
+followup	5	54	3block:(1, 2, 51)	UNSAT	followup_sat
+followup	5	54	3block:(1, 3, 50)	UNSAT	followup_sat
+followup	5	54	3block:(1, 4, 49)	UNSAT	followup_sat
+followup	5	54	3block:(1, 5, 48)	UNSAT	followup_sat
+followup	5	54	3block:(1, 6, 47)	UNSAT	followup_sat
+followup	5	54	3block:(1, 7, 46)	UNSAT	followup_sat
+followup	5	54	3block:(1, 8, 45)	UNSAT	followup_sat
+followup	5	54	3block:(1, 9, 44)	UNSAT	followup_sat
+followup	5	54	3block:(1, 10, 43)	UNSAT	followup_sat
+followup	5	54	3block:(1, 11, 42)	UNSAT	followup_sat
+followup	5	54	3block:(1, 12, 41)	UNSAT	followup_sat
+followup	5	54	3block:(1, 13, 40)	UNSAT	followup_sat
+followup	5	54	3block:(1, 14, 39)	UNSAT	followup_sat
+followup	5	54	3block:(1, 15, 38)	UNSAT	followup_sat
+followup	5	54	3block:(1, 16, 37)	UNSAT	followup_sat
+followup	5	54	3block:(1, 17, 36)	UNSAT	followup_sat
+followup	5	54	3block:(1, 18, 35)	UNSAT	followup_sat
+followup	5	54	3block:(1, 19, 34)	UNSAT	followup_sat
+followup	5	54	3block:(1, 20, 33)	UNSAT	followup_sat
+followup	5	54	3block:(1, 21, 32)	UNSAT	followup_sat
+followup	5	54	3block:(1, 22, 31)	UNSAT	followup_sat
+followup	5	54	3block:(1, 23, 30)	UNSAT	followup_sat
+followup	5	54	3block:(1, 24, 29)	UNSAT	followup_sat
+followup	5	54	3block:(1, 25, 28)	UNSAT	followup_sat
+followup	5	54	3block:(1, 26, 27)	UNSAT	followup_sat
+followup	5	54	3block:(2, 3, 49)	UNSAT	followup_sat
+followup	5	54	3block:(2, 4, 48)	UNSAT	followup_sat
+followup	5	54	3block:(2, 6, 46)	UNSAT	followup_sat
+followup	5	54	3block:(2, 7, 45)	UNSAT	followup_sat
+followup	5	54	3block:(2, 9, 43)	UNSAT	followup_sat
+followup	5	54	3block:(2, 10, 42)	UNSAT	followup_sat
+followup	5	54	3block:(2, 12, 40)	UNSAT	followup_sat
+followup	5	54	3block:(2, 13, 39)	UNSAT	followup_sat
+followup	5	54	3block:(3, 3, 48)	UNSAT	followup_sat
+followup	5	54	3block:(3, 6, 45)	UNSAT	followup_sat
+followup	5	54	3block:(3, 7, 44)	UNSAT	followup_sat
+followup	5	54	3block:(3, 9, 42)	UNSAT	followup_sat
+sample	5	54	(1, 1, 1, 51)	UNSAT	kissat
+sample	5	54	(1, 1, 2, 50)	UNSAT	kissat
+sample	5	54	(1, 1, 3, 49)	UNSAT	kissat
+sample	5	54	(1, 2, 2, 49)	UNSAT	kissat
+sample	5	54	(1, 1, 4, 48)	UNSAT	kissat
+sample	5	54	(1, 2, 3, 48)	UNSAT	kissat
+sample	5	54	(1, 1, 5, 47)	UNKNOWN	kissat
+sample	5	54	(1, 2, 4, 47)	UNKNOWN	kissat
+sample	5	54	(1, 3, 3, 47)	UNSAT	kissat
+sample	5	54	(1, 1, 6, 46)	UNSAT	kissat
+sample	5	54	(1, 2, 5, 46)	UNKNOWN	kissat
+sample	5	54	(1, 3, 4, 46)	UNSAT	kissat
+sample	5	54	(5, 5, 5, 39)	UNKNOWN	kissat
+sample	5	54	(8, 8, 8, 30)	UNKNOWN	kissat

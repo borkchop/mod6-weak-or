@@ -1,0 +1,8 @@
+RUN standalone_verify timeout=180s remaining_total=738s
+VERIFIED 3/3
+  sym_d5_N53: OK deg=(5,5) q0=0 F0=0 orbit_bad=0 cube_bad=0 orbits=53
+  twoblock_d6_4_62: OK deg=(6,6) q0=0 F0=0 orbit_bad=0 cube_bad=0 orbits=314
+  twoblock_d7_6_71: OK deg=(7,7) q0=0 F0=0 orbit_bad=0 cube_bad=0 orbits=503
+TAMPER_REJECTED
+BBR_SANITY_OK symmetric seeds match N=27/36/53/62/71 and die at N+1; 5-point full cube OK
+NO_CAPTURE

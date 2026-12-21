@@ -1,0 +1,97 @@
+RUN perturb_search timeout=180s remaining_total=1078s
+SELF d=5 N=53 bad=0 deg=(5,5) q0=0 f0=0 M=5 S=54
+SELF d=5 N=54 symmetric pad bad=1
+SELF d=6 N=66 bad=0 deg=(6,6) M=24 S=315
+SELF d=7 N=77 bad=0 deg=(7,7) M=34 S=504
+SELF_TEST_OK
+SEARCH d=5 k=1 N=54 M=10 S=108 seed_bad=1
+  memetic best orbit_bad=1
+    CEGAR round 1 working=107 solver=/tmp/cadical/build/cadical status=20
+    CEGAR UNSAT on working set of 107 states
+  CEGAR proved UNSAT for this extra-variable ansatz
+SEARCH d=5 k=2 N=55 M=19 S=216 seed_bad=3
+    memetic improve N=55 orbit_bad=2
+    memetic improve N=55 orbit_bad=1
+  memetic best orbit_bad=1
+    CEGAR round 1 working=215 solver=/tmp/cadical/build/cadical status=20
+    CEGAR UNSAT on working set of 215 states
+  CEGAR proved UNSAT for this extra-variable ansatz
+SEARCH d=5 k=3 N=56 M=35 S=432 seed_bad=7
+    memetic improve N=56 orbit_bad=4
+    memetic improve N=56 orbit_bad=3
+    memetic improve N=56 orbit_bad=2
+  memetic best orbit_bad=2
+    CEGAR round 1 working=431 solver=/tmp/cadical/build/cadical status=20
+    CEGAR UNSAT on working set of 431 states
+  CEGAR proved UNSAT for this extra-variable ansatz
+SEARCH d=5 k=4 N=57 M=63 S=864 seed_bad=15
+  memetic best orbit_bad=15
+    CEGAR round 1 working=863 solver=/tmp/cadical/build/cadical status=20
+    CEGAR UNSAT on working set of 863 states
+  CEGAR proved UNSAT for this extra-variable ansatz
+SEARCH d=6 k=1 N=67 M=44 S=630 seed_bad=1
+  memetic best orbit_bad=1
+    CEGAR round 1 working=629 solver=/tmp/cadical/build/cadical status=0
+  CEGAR best orbit_bad=1
+SEARCH d=6 k=2 N=68 M=79 S=1260 seed_bad=3
+  memetic best orbit_bad=3
+    CEGAR round 1 working=64 solver=/tmp/cadical/build/cadical status=10
+    CEGAR round 2 working=224 solver=/tmp/kissat/build/kissat status=10
+    CEGAR round 3 working=309 solver=/tmp/cadical/build/cadical status=10
+    CEGAR round 4 working=424 solver=/tmp/kissat/build/kissat status=10
+    CEGAR round 5 working=553 solver=/tmp/cadical/build/cadical status=10
+    CEGAR round 6 working=647 solver=/tmp/kissat/build/kissat status=10
+    CEGAR round 7 working=726 solver=/tmp/cadical/build/cadical status=10
+    CEGAR round 8 working=778 solver=/tmp/kissat/build/kissat status=10
+    CEGAR round 9 working=839 solver=/tmp/cadical/build/cadical status=10
+    CEGAR round 10 working=879 solver=/tmp/kissat/build/kissat status=10
+    CEGAR round 11 working=946 solver=/tmp/cadical/build/cadical status=0
+  CEGAR best orbit_bad=3
+SEARCH d=6 k=3 N=69 M=139 S=2520 seed_bad=7
+  memetic best orbit_bad=7
+    CEGAR round 1 working=64 solver=/tmp/cadical/build/cadical status=10
+    CEGAR round 2 working=544 solver=/tmp/kissat/build/kissat status=10
+    CEGAR round 3 working=814 solver=/tmp/cadical/build/cadical status=0
+  CEGAR best orbit_bad=7
+SEARCH d=6 k=4 N=70 M=240 S=5040 seed_bad=15
+  memetic best orbit_bad=15
+    CEGAR round 1 working=64 solver=/tmp/cadical/build/cadical status=10
+    CEGAR round 2 working=1035 solver=/tmp/kissat/build/kissat status=10
+    CEGAR round 3 working=1683 solver=/tmp/cadical/build/cadical status=0
+  CEGAR best orbit_bad=15
+SEARCH d=7 k=1 N=78 M=62 S=1008 seed_bad=1
+  memetic best orbit_bad=1
+    CEGAR round 1 working=64 solver=/tmp/cadical/build/cadical status=10
+    CEGAR round 2 working=203 solver=/tmp/kissat/build/kissat status=10
+    CEGAR round 3 working=345 solver=/tmp/cadical/build/cadical status=10
+    CEGAR round 4 working=433 solver=/tmp/kissat/build/kissat status=10
+    CEGAR round 5 working=499 solver=/tmp/cadical/build/cadical status=10
+    CEGAR round 6 working=530 solver=/tmp/kissat/build/kissat status=10
+    CEGAR round 7 working=584 solver=/tmp/cadical/build/cadical status=10
+    CEGAR round 8 working=617 solver=/tmp/kissat/build/kissat status=10
+    CEGAR round 9 working=638 solver=/tmp/cadical/build/cadical status=10
+    CEGAR round 10 working=680 solver=/tmp/kissat/build/kissat status=10
+    CEGAR round 11 working=730 solver=/tmp/cadical/build/cadical status=10
+    CEGAR round 12 working=754 solver=/tmp/kissat/build/kissat status=10
+    CEGAR round 13 working=803 solver=/tmp/cadical/build/cadical status=0
+  CEGAR best orbit_bad=1
+SEARCH d=7 k=2 N=79 M=111 S=2016 seed_bad=3
+  memetic best orbit_bad=3
+    CEGAR round 1 working=64 solver=/tmp/cadical/build/cadical status=10
+    CEGAR round 2 working=438 solver=/tmp/kissat/build/kissat status=10
+    CEGAR round 3 working=719 solver=/tmp/cadical/build/cadical status=10
+    CEGAR round 4 working=951 solver=/tmp/kissat/build/kissat status=10
+    CEGAR round 5 working=1098 solver=/tmp/cadical/build/cadical status=0
+  CEGAR best orbit_bad=3
+SEARCH d=7 k=3 N=80 M=196 S=4032 seed_bad=7
+  memetic best orbit_bad=7
+    CEGAR round 1 working=64 solver=/tmp/cadical/build/cadical status=10
+    CEGAR round 2 working=963 solver=/tmp/kissat/build/kissat status=10
+    CEGAR round 3 working=1415 solver=/tmp/cadical/build/cadical status=0
+  CEGAR best orbit_bad=7
+SEARCH d=7 k=4 N=81 M=342 S=8064 seed_bad=15
+  memetic best orbit_bad=15
+    CEGAR round 1 working=64 solver=/tmp/cadical/build/cadical status=10
+    CEGAR round 2 working=1748 solver=/tmp/kissat/build/kissat status=0
+  CEGAR best orbit_bad=15
+PERTURB_NO_CAPTURE

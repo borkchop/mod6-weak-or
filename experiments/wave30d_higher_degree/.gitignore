@@ -1,0 +1,5 @@
+perturb_search
+*.o
+*.cnf
+*.out
+__pycache__/

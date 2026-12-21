@@ -1,0 +1,42 @@
+{
+  "modulus": 12,
+  "N12_baseline": {
+    "s": 34,
+    "construction": "I_7 direct sum with S_5 punctured at columns {1,2,3,8}",
+    "weights": [1, 2, 3, 4, 5, 6, 7, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+  },
+  "N12_search": {
+    "targets": [33, 32, 30, 28, 26, 24, 22, 20, 18],
+    "best_bad_after_anneal": {
+      "33": 6,
+      "32": 24,
+      "30": 73,
+      "28": 25,
+      "26": 1,
+      "24": 1,
+      "22": 3,
+      "20": 207,
+      "18": 95
+    },
+    "one_column_repair": {
+      "33": 3,
+      "26": 1,
+      "24": 1,
+      "22": 3
+    },
+    "found_shorter_than_34": false,
+    "single_puncture_of_34": "no coordinate puncture preserves rank 12 and zero bad words"
+  },
+  "sat_length_18": {
+    "status": "unresolved",
+    "note": "Cadical systematic search for [18,12] was started and stopped at the 3-minute command cap; not claimed UNSAT. Prior literature/repo SAT already gives f_12(12) >= 18."
+  },
+  "upper_bounds": {
+    "12": 34,
+    "13": 57,
+    "14": 124,
+    "15": 125,
+    "16": 248
+  },
+  "N13_improvement": "Puncturing the [59,13] code I_3 + MacDonald(5,2) + MacDonald(5,2) twice yields a verified [57,13] code."
+}

@@ -1,0 +1,247 @@
+WAVE33A_ENGINE
+XORDEG 1:1 2:2 3:3 4:4 5:5 6:6
+IND e_d N=6 d=2 deg=6 |Z|=28
+IND sum_e N=6 d=2 deg=6 |Z|=36
+IND blocks N=6 d=2 deg=6 |Z|=36
+IND quad N=6 d=2 deg=6 |Z|=36
+IND rand N=6 d=2 min=3 max=6
+IND e_d N=6 d=3 deg=6 |Z|=44
+IND sum_e N=6 d=3 deg=6 |Z|=16
+IND blocks N=6 d=3 deg=6 |Z|=50
+IND rand N=6 d=3 min=5 max=6
+IND e_d N=6 d=4 deg=6 |Z|=42
+IND sum_e N=6 d=4 deg=6 |Z|=8
+IND blocks N=6 d=4 deg=4 |Z|=60
+IND rand N=6 d=4 min=5 max=6
+IND e_d N=7 d=2 deg=7 |Z|=64
+IND sum_e N=7 d=2 deg=6 |Z|=72
+IND blocks N=7 d=2 deg=6 |Z|=72
+IND quad N=7 d=2 deg=6 |Z|=72
+IND rand N=7 d=2 min=6 max=7
+IND e_d N=7 d=3 deg=6 |Z|=92
+IND sum_e N=7 d=3 deg=6 |Z|=36
+IND blocks N=7 d=3 deg=6 |Z|=100
+IND rand N=7 d=3 min=6 max=7
+IND e_d N=7 d=4 deg=7 |Z|=64
+IND sum_e N=7 d=4 deg=7 |Z|=30
+IND blocks N=7 d=4 deg=4 |Z|=120
+IND rand N=7 d=4 min=6 max=7
+IND e_d N=8 d=2 deg=8 |Z|=136
+IND sum_e N=8 d=2 deg=8 |Z|=136
+IND blocks N=8 d=2 deg=8 |Z|=136
+IND quad N=8 d=2 deg=8 |Z|=136
+IND rand N=8 d=2 min=7 max=8
+IND e_d N=8 d=3 deg=8 |Z|=192
+IND sum_e N=8 d=3 deg=6 |Z|=72
+IND blocks N=8 d=3 deg=6 |Z|=200
+IND rand N=8 d=3 min=7 max=8
+IND e_d N=8 d=4 deg=8 |Z|=94
+IND sum_e N=8 d=4 deg=8 |Z|=94
+IND blocks N=8 d=4 deg=8 |Z|=226
+IND rand N=8 d=4 min=7 max=8
+IND e_d N=9 d=2 deg=8 |Z|=272
+IND sum_e N=9 d=2 deg=9 |Z|=256
+IND blocks N=9 d=2 deg=8 |Z|=272
+IND quad N=9 d=2 deg=9 |Z|=256
+IND rand N=9 d=2 min=7 max=9
+IND e_d N=9 d=3 deg=8 |Z|=392
+IND sum_e N=9 d=3 deg=9 |Z|=136
+IND blocks N=9 d=3 deg=9 |Z|=364
+IND rand N=9 d=3 min=8 max=9
+IND e_d N=9 d=4 deg=8 |Z|=140
+IND sum_e N=9 d=4 deg=9 |Z|=256
+IND blocks N=9 d=4 deg=8 |Z|=452
+IND rand N=9 d=4 min=8 max=9
+IND e_d N=10 d=2 deg=10 |Z|=528
+IND sum_e N=10 d=2 deg=10 |Z|=496
+IND blocks N=10 d=2 deg=10 |Z|=528
+IND quad N=10 d=2 deg=10 |Z|=496
+IND rand N=10 d=2 min=9 max=10
+IND e_d N=10 d=3 deg=8 |Z|=784
+IND sum_e N=10 d=3 deg=10 |Z|=256
+IND blocks N=10 d=3 deg=9 |Z|=728
+IND rand N=10 d=3 min=9 max=10
+IND e_d N=10 d=4 deg=8 |Z|=232
+IND sum_e N=10 d=4 deg=10 |Z|=628
+IND blocks N=10 d=4 deg=8 |Z|=904
+IND rand N=10 d=4 min=9 max=10
+IND e_d N=11 d=2 deg=11 |Z|=1024
+IND sum_e N=11 d=2 deg=10 |Z|=992
+IND blocks N=11 d=2 deg=10 |Z|=1056
+IND quad N=11 d=2 deg=10 |Z|=992
+IND rand N=11 d=2 min=10 max=11
+IND e_d N=11 d=3 deg=11 |Z|=1552
+IND sum_e N=11 d=3 deg=11 |Z|=496
+IND blocks N=11 d=3 deg=9 |Z|=1456
+IND rand N=11 d=3 min=10 max=11
+IND e_d N=11 d=4 deg=8 |Z|=464
+IND sum_e N=11 d=4 deg=11 |Z|=1420
+IND blocks N=11 d=4 deg=8 |Z|=1808
+IND rand N=11 d=4 min=10 max=11
+IND e_d N=12 d=2 deg=12 |Z|=2016
+IND sum_e N=12 d=2 deg=12 |Z|=2016
+IND blocks N=12 d=2 deg=12 |Z|=2080
+IND quad N=12 d=2 deg=12 |Z|=2016
+IND rand N=12 d=2 min=11 max=12
+IND e_d N=12 d=3 deg=12 |Z|=3072
+IND sum_e N=12 d=3 deg=12 |Z|=992
+IND blocks N=12 d=3 deg=12 |Z|=2696
+IND rand N=12 d=3 min=11 max=12
+IND e_d N=12 d=4 deg=12 |Z|=1092
+IND sum_e N=12 d=4 deg=12 |Z|=3004
+IND blocks N=12 d=4 deg=12 |Z|=3420
+IND rand N=12 d=4 min=11 max=12
+FAM e_d N=6 d=2 |Z|=28 r1=2 r2=2 unr=2 thr_r1=4 thr_r2=8 tbk=1 ind_deg=6 r1_gt=0 r2_gt=0
+FAM sum_e N=6 d=2 |Z|=36 r1=1 r2=3 unr=3 thr_r1=4 thr_r2=8 tbk=1 ind_deg=6 r1_gt=0 r2_gt=0
+FAM blocks N=6 d=2 |Z|=36 r1=3 r2=3 unr=3 thr_r1=4 thr_r2=8 tbk=1 ind_deg=6 r1_gt=0 r2_gt=0
+FAM quad N=6 d=2 |Z|=36 r1=1 r2=3 unr=3 thr_r1=4 thr_r2=8 tbk=1 ind_deg=6 r1_gt=0 r2_gt=0
+RAND N=6 d=2 samples=8 incomplete=0 r1=3..4 r2=3..4 unr=3..4 thr_r1=4 thr_r2=8 tbk=1
+FAM e_d N=6 d=3 |Z|=44 r1=3 r2=5 unr=5 thr_r1=6 thr_r2=12 tbk=1 ind_deg=6 r1_gt=0 r2_gt=0
+FAM sum_e N=6 d=3 |Z|=16 r1=1 r2=2 unr=2 thr_r1=6 thr_r2=12 tbk=1 ind_deg=6 r1_gt=0 r2_gt=0
+FAM blocks N=6 d=3 |Z|=50 r1=4 r2=4 unr=4 thr_r1=6 thr_r2=12 tbk=1 ind_deg=6 r1_gt=0 r2_gt=0
+RAND N=6 d=3 samples=8 incomplete=0 r1=2..3 r2=3..4 unr=3..4 thr_r1=6 thr_r2=12 tbk=1
+FAM e_d N=6 d=4 |Z|=42 r1=3 r2=3 unr=3 thr_r1=8 thr_r2=16 tbk=1 ind_deg=6 r1_gt=0 r2_gt=0
+FAM sum_e N=6 d=4 |Z|=8 r1=1 r2=1 unr=1 thr_r1=8 thr_r2=16 tbk=1 ind_deg=6 r1_gt=0 r2_gt=0
+FAM blocks N=6 d=4 |Z|=60 r1=5 r2=5 unr=5 thr_r1=8 thr_r2=16 tbk=1 ind_deg=4 r1_gt=0 r2_gt=0
+RAND N=6 d=4 samples=8 incomplete=0 r1=2..3 r2=3..3 unr=3..3 thr_r1=8 thr_r2=16 tbk=1
+FAM e_d N=7 d=2 |Z|=64 r1=2 r2=3 unr=3 thr_r1=4 thr_r2=8 tbk=2 ind_deg=7 r1_gt=0 r2_gt=0
+FAM sum_e N=7 d=2 |Z|=72 r1=2 r2=3 unr=4 thr_r1=4 thr_r2=8 tbk=2 ind_deg=6 r1_gt=0 r2_gt=0
+FAM blocks N=7 d=2 |Z|=72 r1=4 r2=4 unr=4 thr_r1=4 thr_r2=8 tbk=2 ind_deg=6 r1_gt=0 r2_gt=0
+FAM quad N=7 d=2 |Z|=72 r1=2 r2=3 unr=4 thr_r1=4 thr_r2=8 tbk=2 ind_deg=6 r1_gt=0 r2_gt=0
+RAND N=7 d=2 samples=8 incomplete=0 r1=3..4 r2=3..4 unr=3..4 thr_r1=4 thr_r2=8 tbk=2
+FAM e_d N=7 d=3 |Z|=92 r1=3 r2=6 unr=6+ thr_r1=6 thr_r2=12 tbk=1 ind_deg=6 r1_gt=0 r2_gt=0
+FAM sum_e N=7 d=3 |Z|=36 r1=1 r2=2 unr=3 thr_r1=6 thr_r2=12 tbk=1 ind_deg=6 r1_gt=0 r2_gt=0
+FAM blocks N=7 d=3 |Z|=100 r1=5 r2=5 unr=5+ thr_r1=6 thr_r2=12 tbk=1 ind_deg=6 r1_gt=0 r2_gt=0
+RAND N=7 d=3 samples=8 incomplete=0 r1=3..4 r2=3..4 unr=3..4 thr_r1=6 thr_r2=12 tbk=1
+FAM e_d N=7 d=4 |Z|=64 r1=3 r2=3 unr=3 thr_r1=8 thr_r2=16 tbk=1 ind_deg=7 r1_gt=0 r2_gt=0
+FAM sum_e N=7 d=4 |Z|=30 r1=1 r2=1 unr=1 thr_r1=8 thr_r2=16 tbk=1 ind_deg=7 r1_gt=0 r2_gt=0
+FAM blocks N=7 d=4 |Z|=120 r1=6 r2=6 unr=6+ thr_r1=8 thr_r2=16 tbk=1 ind_deg=4 r1_gt=0 r2_gt=0
+RAND N=7 d=4 samples=8 incomplete=0 r1=3..4 r2=3..4 unr=3..4 thr_r1=8 thr_r2=16 tbk=1
+FAM e_d N=8 d=2 |Z|=136 r1=2 r2=3 unr=4 thr_r1=4 thr_r2=8 tbk=2 ind_deg=8 r1_gt=0 r2_gt=0
+FAM sum_e N=8 d=2 |Z|=136 r1=2 r2=3 unr=4 thr_r1=4 thr_r2=8 tbk=2 ind_deg=8 r1_gt=0 r2_gt=0
+FAM blocks N=8 d=2 |Z|=136 r1=4 r2=4 unr=4 thr_r1=4 thr_r2=8 tbk=2 ind_deg=8 r1_gt=0 r2_gt=0
+FAM quad N=8 d=2 |Z|=136 r1=2 r2=3 unr=4 thr_r1=4 thr_r2=8 tbk=2 ind_deg=8 r1_gt=0 r2_gt=0
+RAND N=8 d=2 samples=8 incomplete=0 r1=3..4 r2=3..4 unr=3..4 thr_r1=4 thr_r2=8 tbk=2
+FAM e_d N=8 d=3 |Z|=192 r1=4 r2=7+ unr=7+ thr_r1=6 thr_r2=12 tbk=1 ind_deg=8 r1_gt=0 r2_gt=0
+FAM sum_e N=8 d=3 |Z|=72 r1=2 r2=3 unr=4 thr_r1=6 thr_r2=12 tbk=1 ind_deg=6 r1_gt=0 r2_gt=0
+FAM blocks N=8 d=3 |Z|=200 r1=6 r2=6+ unr=6+ thr_r1=6 thr_r2=12 tbk=1 ind_deg=6 r1_gt=0 r2_gt=0
+RAND N=8 d=3 samples=8 incomplete=0 r1=3..4 r2=3..4 unr=3..4 thr_r1=6 thr_r2=12 tbk=1
+FAM e_d N=8 d=4 |Z|=94 r1=3 r2=3 unr=3 thr_r1=8 thr_r2=16 tbk=1 ind_deg=8 r1_gt=0 r2_gt=0
+FAM sum_e N=8 d=4 |Z|=94 r1=1 r2=2 unr=2 thr_r1=8 thr_r2=16 tbk=1 ind_deg=8 r1_gt=0 r2_gt=0
+FAM blocks N=8 d=4 |Z|=226 r1=6 r2=6+ unr=6+ thr_r1=8 thr_r2=16 tbk=1 ind_deg=8 r1_gt=0 r2_gt=0
+RAND N=8 d=4 samples=8 incomplete=0 r1=3..4 r2=3..4 unr=3..4 thr_r1=8 thr_r2=16 tbk=1
+FAM e_d N=9 d=2 |Z|=272 r1=3 r2=4 unr=5+ thr_r1=4 thr_r2=8 tbk=2 ind_deg=8 r1_gt=0 r2_gt=0
+FAM sum_e N=9 d=2 |Z|=256 r1=2 r2=4 unr=4+ thr_r1=4 thr_r2=8 tbk=2 ind_deg=9 r1_gt=0 r2_gt=0
+FAM blocks N=9 d=2 |Z|=272 r1=5 r2=5+ unr=5+ thr_r1=4 thr_r2=8 tbk=2 ind_deg=8 r1_gt=1 r2_gt=0
+FAM quad N=9 d=2 |Z|=256 r1=2 r2=4 unr=4+ thr_r1=4 thr_r2=8 tbk=2 ind_deg=9 r1_gt=0 r2_gt=0
+RAND N=9 d=2 samples=5 incomplete=5 r1=4..5 r2=4..5 unr=4..5 thr_r1=4 thr_r2=8 tbk=2
+FAM e_d N=9 d=3 |Z|=392 r1=4 r2=8+ unr=8+ thr_r1=6 thr_r2=12 tbk=1 ind_deg=8 r1_gt=0 r2_gt=0
+FAM sum_e N=9 d=3 |Z|=136 r1=2 r2=3 unr=4 thr_r1=6 thr_r2=12 tbk=1 ind_deg=9 r1_gt=0 r2_gt=0
+FAM blocks N=9 d=3 |Z|=364 r1=6 r2=6+ unr=6+ thr_r1=6 thr_r2=12 tbk=1 ind_deg=9 r1_gt=0 r2_gt=0
+RAND N=9 d=3 samples=5 incomplete=2 r1=4..4 r2=4..5 unr=4..5 thr_r1=6 thr_r2=12 tbk=1
+FAM e_d N=9 d=4 |Z|=140 r1=3 r2=3 unr=3 thr_r1=8 thr_r2=16 tbk=1 ind_deg=8 r1_gt=0 r2_gt=0
+FAM sum_e N=9 d=4 |Z|=256 r1=1 r2=2 unr=2 thr_r1=8 thr_r2=16 tbk=1 ind_deg=9 r1_gt=0 r2_gt=0
+FAM blocks N=9 d=4 |Z|=452 r1=7 r2=7+ unr=7+ thr_r1=8 thr_r2=16 tbk=1 ind_deg=8 r1_gt=0 r2_gt=0
+RAND N=9 d=4 samples=5 incomplete=1 r1=3..4 r2=4..4 unr=4..4 thr_r1=8 thr_r2=16 tbk=1
+FAM e_d N=10 d=2 |Z|=528 r1=3 r2=4+ unr=5+ thr_r1=4 thr_r2=8 tbk=2 ind_deg=10 r1_gt=0 r2_gt=0
+FAM sum_e N=10 d=2 |Z|=496 r1=2 r2=4+ unr=4+ thr_r1=4 thr_r2=8 tbk=2 ind_deg=10 r1_gt=0 r2_gt=0
+FAM blocks N=10 d=2 |Z|=528 r1=5 r2=5+ unr=5+ thr_r1=4 thr_r2=8 tbk=2 ind_deg=10 r1_gt=1 r2_gt=0
+FAM quad N=10 d=2 |Z|=496 r1=2 r2=4+ unr=4+ thr_r1=4 thr_r2=8 tbk=2 ind_deg=10 r1_gt=0 r2_gt=0
+RAND N=10 d=2 samples=5 incomplete=5 r1=4..5 r2=5..5 unr=5..5 thr_r1=4 thr_r2=8 tbk=2
+FAM e_d N=10 d=3 |Z|=784 r1=5 r2=7+ unr=9+ thr_r1=6 thr_r2=12 tbk=2 ind_deg=8 r1_gt=0 r2_gt=0
+FAM sum_e N=10 d=3 |Z|=256 r1=2 r2=4 unr=4+ thr_r1=6 thr_r2=12 tbk=2 ind_deg=10 r1_gt=0 r2_gt=0
+FAM blocks N=10 d=3 |Z|=728 r1=7 r2=7+ unr=7+ thr_r1=6 thr_r2=12 tbk=2 ind_deg=9 r1_gt=1 r2_gt=0
+RAND N=10 d=3 samples=5 incomplete=5 r1=4..4 r2=4..5 unr=4..5 thr_r1=6 thr_r2=12 tbk=2
+FAM e_d N=10 d=4 |Z|=232 r1=3 r2=3 unr=3 thr_r1=8 thr_r2=16 tbk=1 ind_deg=8 r1_gt=0 r2_gt=0
+FAM sum_e N=10 d=4 |Z|=628 r1=1 r2=3+ unr=3+ thr_r1=8 thr_r2=16 tbk=1 ind_deg=10 r1_gt=0 r2_gt=0
+FAM blocks N=10 d=4 |Z|=904 r1=8+ r2=8+ unr=8+ thr_r1=8 thr_r2=16 tbk=1 ind_deg=8 r1_gt=0 r2_gt=0
+RAND N=10 d=4 samples=5 incomplete=5 r1=3..4 r2=4..4 unr=4..4 thr_r1=8 thr_r2=16 tbk=1
+SYMR1 d=2 N=8 k=2 block_lower=2 thr=4 tbk=2 exceeds=0
+SYMR1 d=2 N=12 k=3 block_lower=3 thr=4 tbk=3 exceeds=0
+SYMR1 d=2 N=16 k=4 block_lower=4 thr=4 tbk=3 exceeds=0
+SYMR1 d=2 N=20 k=5 block_lower=5 thr=4 tbk=4 exceeds=1
+SYMR1 d=2 N=27 k=7 block_lower=6 thr=4 tbk=5 exceeds=1
+SYMR1 d=2 N=28 k=7 block_lower=7 thr=4 tbk=5 exceeds=1
+SYMR1 d=2 N=36 k=9 block_lower=9 thr=4 tbk=6 exceeds=1
+SYMR1 d=2 N=37 k=9 block_lower=9 thr=4 tbk=6 exceeds=1
+SYMR1 d=3 N=8 k=2 block_lower=2 thr=6 tbk=1 exceeds=0
+SYMR1 d=3 N=12 k=3 block_lower=3 thr=6 tbk=2 exceeds=0
+SYMR1 d=3 N=16 k=4 block_lower=4 thr=6 tbk=2 exceeds=0
+SYMR1 d=3 N=20 k=5 block_lower=5 thr=6 tbk=3 exceeds=0
+SYMR1 d=3 N=27 k=6 block_lower=6 thr=6 tbk=3 exceeds=0
+SYMR1 d=3 N=28 k=7 block_lower=7 thr=6 tbk=3 exceeds=1
+SYMR1 d=3 N=36 k=9 block_lower=9 thr=6 tbk=4 exceeds=1
+SYMR1 d=3 N=37 k=9 block_lower=9 thr=6 tbk=4 exceeds=1
+SYMR1 d=4 N=8 k=1 block_lower=1 thr=8 tbk=1 exceeds=0
+SYMR1 d=4 N=12 k=1 block_lower=1 thr=8 tbk=1 exceeds=0
+SYMR1 d=4 N=16 k=2 block_lower=2 thr=8 tbk=2 exceeds=0
+SYMR1 d=4 N=20 k=2 block_lower=2 thr=8 tbk=2 exceeds=0
+SYMR1 d=4 N=27 k=3 block_lower=3 thr=8 tbk=3 exceeds=0
+SYMR1 d=4 N=28 k=3 block_lower=3 thr=8 tbk=3 exceeds=0
+SYMR1 d=4 N=36 k=4 block_lower=4 thr=8 tbk=3 exceeds=0
+SYMR1 d=4 N=37 k=5 block_lower=4 thr=8 tbk=3 exceeds=0
+SYMR1 d=5 N=8 k=1 block_lower=1 thr=10 tbk=1 exceeds=0
+SYMR1 d=5 N=12 k=1 block_lower=1 thr=10 tbk=1 exceeds=0
+SYMR1 d=5 N=16 k=2 block_lower=2 thr=10 tbk=2 exceeds=0
+SYMR1 d=5 N=20 k=2 block_lower=2 thr=10 tbk=2 exceeds=0
+SYMR1 d=5 N=27 k=3 block_lower=3 thr=10 tbk=2 exceeds=0
+SYMR1 d=5 N=28 k=3 block_lower=3 thr=10 tbk=2 exceeds=0
+SYMR1 d=5 N=36 k=4 block_lower=4 thr=10 tbk=3 exceeds=0
+SYMR1 d=5 N=37 k=4 block_lower=4 thr=10 tbk=3 exceeds=0
+ORIG sum_e N=6 d=2 o=3 2d=4
+ORIG e_d N=6 d=2 o=2 2d=4
+ORIG blocks N=6 d=2 o=3 2d=4
+ORIG sum_e N=6 d=3 o=1 2d=6
+ORIG e_d N=6 d=3 o=3 2d=6
+ORIG blocks N=6 d=3 o=4 2d=6
+ORIG sum_e N=7 d=2 o=4 2d=4
+ORIG e_d N=7 d=2 o=2 2d=4
+ORIG blocks N=7 d=2 o=4 2d=4
+ORIG sum_e N=7 d=3 o=1 2d=6
+ORIG e_d N=7 d=3 o=4 2d=6
+ORIG blocks N=7 d=3 o=5 2d=6
+ORIG sum_e N=8 d=2 o=4 2d=4
+ORIG e_d N=8 d=2 o=2 2d=4
+ORIG blocks N=8 d=2 o=4 2d=4
+ORIG sum_e N=8 d=3 o=2 2d=6
+ORIG e_d N=8 d=3 o=5 2d=6
+ORIG blocks N=8 d=3 o=6 2d=6
+ORIG sum_e N=9 d=2 o=4 2d=4
+ORIG e_d N=9 d=2 o=3 2d=4
+ORIG blocks N=9 d=2 o=5 2d=4
+ORIG sum_e N=9 d=3 o=2 2d=6
+ORIG e_d N=9 d=3 o=6 2d=6
+ORIG blocks N=9 d=3 o=6 2d=6
+FOUR sym_d2 N=8 d=2 pair_ok=0 real_deg_b=8 f3_deg_b=2 R3=36 stab05=0.675712 stay=0.532872 corr=0.000101 |Z|=136
+FOUR sym_d3 N=12 d=3 pair_ok=1 real_deg_b=12 f3_deg_b=6 R3=1949 stab05=0.289439 stay=0.484912 corr=0.995844 |Z|=992
+FOUR sym_d3 N=16 d=3 pair_ok=1 real_deg_b=16 f3_deg_b=6 R3=8689 stab05=0.399559 stay=0.503936 corr=0.999279 |Z|=16512
+FOUR sym_d4 N=16 d=4 pair_ok=1 real_deg_b=16 f3_deg_b=8 R3=25927 stab05=0.400296 stay=0.584495 corr=0.287930 |Z|=37384
+FOUR two_block N=10 d=2 pair_ok=1 real_deg_b=10 f3_deg_b=4 R3=256 stab05=0.164103 stay=1.000000 corr=0.580215 |Z|=256
+FAM two_block N=10 d=2 |Z|=256 r1=4 r2=8+ unr=8+ thr_r1=4 thr_r2=8 tbk=2 ind_deg=10 r1_gt=0 r2_gt=0
+THRESH d=2 N_tb_exceed_2d=25 root=5.0000 two_pow=4
+THRESH d=3 N_tb_exceed_2d=105 root=4.7177 two_pow=8
+THRESH d=4 N_tb_exceed_2d=447 root=4.5981 two_pow=16
+THRESH d=5 N_tb_exceed_2d=1903 root=4.5278 two_pow=32
+THRESH d=6 N_tb_exceed_2d=8060 root=4.4777 two_pow=64
+THRESH d=7 N_tb_exceed_2d=33939 root=4.4386 two_pow=128
+THRESH d=8 N_tb_exceed_2d=142171 root=4.4066 two_pow=256
+THRESH d=9 N_tb_exceed_2d=-1 root=-1.0000 two_pow=512
+THRESH d=10 N_tb_exceed_2d=-1 root=-1.0000 two_pow=1024
+THRESH d=11 N_tb_exceed_2d=-1 root=-1.0000 two_pow=2048
+THRESH d=12 N_tb_exceed_2d=-1 root=-1.0000 two_pow=4096
+UNION d=3 k=7 two_pow=8 need=8 crude_ok=1
+UNION d=4 k=9 two_pow=16 need=10 crude_ok=1
+UNION d=5 k=11 two_pow=32 need=12 crude_ok=1
+UNION d=6 k=13 two_pow=64 need=14 crude_ok=1
+UNION d=7 k=15 two_pow=128 need=16 crude_ok=1
+UNION d=8 k=17 two_pow=256 need=18 crude_ok=1
+UNION d=9 k=19 two_pow=512 need=20 crude_ok=1
+UNION d=10 k=21 two_pow=1024 need=22 crude_ok=1
+UNION d=11 k=23 two_pow=2048 need=24 crude_ok=1
+UNION d=12 k=25 two_pow=4096 need=26 crude_ok=1
+UNION d=13 k=27 two_pow=8192 need=28 crude_ok=1
+UNION d=14 k=29 two_pow=16384 need=30 crude_ok=1
+UNION d=15 k=31 two_pow=32768 need=32 crude_ok=1
+UNION d=16 k=33 two_pow=65536 need=34 crude_ok=1
+WITNESS d=3 N=8 deg_ok=1 q0=0 unr=4 r1=3 r2=4 2d=6
+ENGINE_DONE

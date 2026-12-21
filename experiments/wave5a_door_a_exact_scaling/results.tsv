@@ -1,0 +1,13 @@
+family	N	o	d3_01	d3_sq	d3_sq_sym	ratio_dsq_over_o	antipodal_drop	status
+parity	6	3	3	2	3	0.666667	n/a	exact
+parity	8	4	4..5	3	3	0.75	1	exact_dsq
+parity	10	5	5..6	3	3	0.6	0	exact_dsq
+parity	12	6	6	3	3	0.5	0	exact
+parity	14	7	7..8	4	4	0.571429	1	exact_dsq
+parity	16	8	8	4	5	0.5	0	exact
+parity	18	9	9..12	5..6	9	0.555556..0.666667	drop_dsq<=5	bounded
+dell_ell	10	5	5..6	3	n/a	0.6	n/a	exact_dsq
+dell_ell	12	6	6	3	n/a	0.5	n/a	exact
+e123	18	4	4..6	3	3	0.75	n/a	exact_dsq
+e123	20	5	5..6	3	3	0.6	n/a	exact_dsq
+e123	23	5	5..6	3	3	0.6	n/a	exact_dsq_BBR

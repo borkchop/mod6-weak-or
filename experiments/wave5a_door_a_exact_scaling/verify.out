@@ -1,0 +1,47 @@
+BBR_SANITY_OK e123_N8 deg1 partner
+parity_6 o=3 separator_deg=3
+parity_8 o=4 separator_deg=4
+parity_9 o=4 separator_deg=4
+parity_10 o=5 separator_deg=5
+parity_11 o=5 separator_deg=5
+parity_12 o=6 separator_deg=6
+parity_14 o=7 separator_deg=7
+parity_16 o=8 separator_deg=8
+parity_18 o=9 separator_deg=9
+parity_6 partner deg=2 tamper rejected
+parity_8 partner deg=3 tamper rejected
+parity_9 partner deg=3 tamper rejected
+parity_10 partner deg=3 tamper rejected
+parity_12 partner deg=3 tamper rejected
+parity_14 partner deg=4 tamper rejected
+parity_16 partner deg=4 tamper rejected
+parity_18 partner deg=6 tamper rejected
+dell_r5 partner deg=3 tamper rejected
+dell_r6 partner deg=3 tamper rejected
+e123_18 partner deg=3 tamper rejected
+e123_20 partner deg=3 tamper rejected
+e123_23 partner deg=3 tamper rejected
+parity_6 01-separator deg=3
+parity_12 01-separator deg=6
+parity_16 01-separator deg=8
+e123_18 01-separator deg=6
+e123_20 01-separator deg=6
+e123_23 01-separator deg=6
+dell_r5 o=5
+dell_r6 o=6
+e123_18 o=4 separator_deg=4
+e123_20 o=5 separator_deg=5
+e123_23 o=5 separator_deg=5
+e123_18 pullback parity_9 OK
+e123_20 pullback parity_10 OK
+parity_8 minus antipode o=3
+parity_10 minus antipode o=4
+parity_12 minus antipode o=5
+parity_14 minus antipode o=6
+parity_16 minus antipode o=7
+UNSAT DFS parity_8 D=2
+UNSAT DFS parity_9 D=2
+UNSAT DFS parity_10 drop D=2
+TAMPER_REJECTED
+BBR_SANITY_OK
+VERIFIED 46/46

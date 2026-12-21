@@ -1,0 +1,31 @@
+{
+  "wave": "35B",
+  "attack": "Huang signed hypercube and sensitivity on joint (Z(q), P=1-F^2)",
+  "verdict": {
+    "alpha_lt_2": false,
+    "d_omega_log_N": false,
+    "base_still_2": true,
+    "lean": false
+  },
+  "gates": {
+    "linear_N": 5,
+    "linear_ceiling_6d_plus_1": 7,
+    "bbr_d2_N": 4,
+    "bbr_d3_N": 9,
+    "bbr_d4_N": 16,
+    "bbr_d4_pair_degree": 3,
+    "random_q_N": [8, 9, 10],
+    "random_q_degrees": [2, 3, 4]
+  },
+  "witnesses": {
+    "linear_parity_N5": {"deg_q": 1, "deg_F": 1, "real_deg_P": 5, "sP": 5},
+    "two_block_N10": {"deg_q": 2, "deg_F": 2, "real_deg_P": 10, "sP": 10},
+    "bbr_ind_N9": {"a": 2, "b": 1, "deg_q": 3, "deg_F": 2, "real_deg_P": 8, "sP": 9},
+    "sym_mod4_Cwt3_N16": {"deg_q": 3, "deg_F": 3, "deg_P3": 6, "real_deg_P": 16}
+  },
+  "obstructions": [
+    "real_deg(P) equals N on the N=16 symmetric pair while deg_F3(P)=6",
+    "joint Huang spectral radius saturates at sqrt(N)",
+    "Z(q) is an independent set for BBR weight layers, so q-alone Huang is idle"
+  ]
+}

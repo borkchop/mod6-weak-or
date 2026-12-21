@@ -78,8 +78,8 @@ census rules out `K = 1` there:
 | e1+e4+e5 | 9 | 1 | all 3 = 2K+1 | 3.0 | TB-tight |
 | e1+e2+e3 | 11 | 2 | all 5 = 2K+1 (weights 3,6,9) | 2.5 | TB-tight, **independently verified** |
 | e1+e4 | 11 | 2 | all 5 = 2K+1 | 2.5 | TB-tight, **independently verified** |
-| e1+e4 | 14 | 2 | all 5 = 2K+1 | 2.5 | TB-tight |
-| e1+e4+e5 | 14 | 2 | all 5 = 2K+1 | 2.5 | TB-tight |
+| e1+e4 | 14 | 2 | all 5 = 2K+1 | 2.5 | TB-tight, **verified** (block certificates, all shifts) |
+| e1+e4+e5 | 14 | 2 | all 5 = 2K+1 | 2.5 | TB-tight, **verified** (block certificates, all shifts) |
 | e1+e2+e3 | 12–15 | 3 | all 6 = 2K | 2.0 | `K = 3` exact at N = 15 by `cubic_fano` |
 | e1+e2+e3 | 16 | 4 | min 7 | 1.75 | |
 

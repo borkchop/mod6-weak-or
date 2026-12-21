@@ -148,8 +148,10 @@ symmetric degree remains `Θ(√N)` while `λ` stays bounded by 2.
 ## What did not move
 
 No verified construction has `λ > 2`, `c > 1/2`, or weak-OR degree `o(√N)`.
-The matching-vector exponent remains the Grolmusz value `1/2` along this
-covering-pair route, and the Barrington–Beigel–Rudich degree remains `O(√N)`.
+Along this covering-pair route the matching-vector exponent stays at most
+`c = λ/4 < 1/2` (for comparison, the published Grolmusz/DGY route gives
+`c = 1/4`; see `docs/wave44_mv_constant_literature.md`). The
+Barrington–Beigel–Rudich degree remains `O(√N)`.
 
 ## Replay
 

@@ -1,0 +1,189 @@
+GROUPS S5=120 A5=60 SL2=144
+HIT family=rand d=2 k=3 N=1 trials=1
+HIT family=rand d=2 k=3 N=2 trials=2
+HIT family=rand d=2 k=3 N=3 trials=7
+HIT family=rand d=2 k=3 N=4 trials=35
+HIT family=rand d=2 k=3 N=5 trials=189
+HIT family=rand d=2 k=3 N=6 trials=101841
+FAMILY rand d=2 k=3 maxN=6 trials=2237804 time=5.83
+HIT family=rank1 d=2 k=3 N=1 trials=1
+HIT family=rank1 d=2 k=3 N=2 trials=2
+HIT family=rank1 d=2 k=3 N=3 trials=3
+HIT family=rank1 d=2 k=3 N=4 trials=11
+HIT family=rank1 d=2 k=3 N=5 trials=70
+HIT family=rank1 d=2 k=3 N=6 trials=11435
+FAMILY rank1 d=2 k=3 maxN=6 trials=2156494 time=5.83
+HIT family=diag_nil d=2 k=4 N=1 trials=1
+HIT family=diag_nil d=2 k=4 N=2 trials=2
+HIT family=diag_nil d=2 k=4 N=3 trials=3
+HIT family=diag_nil d=2 k=4 N=4 trials=10
+HIT family=diag_nil d=2 k=4 N=5 trials=199
+HIT family=diag_nil d=2 k=4 N=6 trials=13302
+FAMILY diag_nil d=2 k=4 maxN=6 trials=1521030 time=5.83
+HIT family=s5_perm d=2 k=5 N=1 trials=1
+HIT family=s5_perm d=2 k=5 N=2 trials=2
+HIT family=s5_perm d=2 k=5 N=3 trials=3
+HIT family=s5_perm d=2 k=5 N=4 trials=5
+HIT family=s5_perm d=2 k=5 N=5 trials=68
+HIT family=s5_perm d=2 k=5 N=6 trials=1817
+HIT family=s5_perm d=2 k=5 N=7 trials=768278
+FAMILY s5_perm d=2 k=5 maxN=7 trials=849708 time=5.83
+HIT family=s5_std d=2 k=4 N=1 trials=1
+HIT family=s5_std d=2 k=4 N=2 trials=2
+HIT family=s5_std d=2 k=4 N=3 trials=3
+HIT family=s5_std d=2 k=4 N=4 trials=5
+HIT family=s5_std d=2 k=4 N=5 trials=6
+HIT family=s5_std d=2 k=4 N=6 trials=196
+HIT family=s5_std d=2 k=4 N=7 trials=597311
+FAMILY s5_std d=2 k=4 maxN=7 trials=1162284 time=5.83
+HIT family=a5 d=2 k=5 N=1 trials=1
+HIT family=a5 d=2 k=5 N=2 trials=2
+HIT family=a5 d=2 k=5 N=3 trials=3
+HIT family=a5 d=2 k=5 N=4 trials=9
+HIT family=a5 d=2 k=5 N=5 trials=43
+HIT family=a5 d=2 k=5 N=6 trials=303
+HIT family=a5 d=2 k=5 N=7 trials=604025
+FAMILY a5 d=2 k=5 maxN=7 trials=814484 time=5.83
+HIT family=sl2 d=2 k=2 N=1 trials=1
+HIT family=sl2 d=2 k=2 N=2 trials=4
+HIT family=sl2 d=2 k=2 N=3 trials=8
+HIT family=sl2 d=2 k=2 N=4 trials=26
+HIT family=sl2 d=2 k=2 N=5 trials=734
+HIT family=sl2 d=2 k=2 N=6 trials=6063
+FAMILY sl2 d=2 k=2 maxN=6 trials=3054782 time=5.83
+HIT family=s5_alg d=2 k=5 N=1 trials=1
+HIT family=s5_alg d=2 k=5 N=2 trials=2
+HIT family=s5_alg d=2 k=5 N=3 trials=4
+HIT family=s5_alg d=2 k=5 N=4 trials=11
+HIT family=s5_alg d=2 k=5 N=5 trials=43
+HIT family=s5_alg d=2 k=5 N=6 trials=4836
+FAMILY s5_alg d=2 k=5 maxN=6 trials=866884 time=5.83
+HIT family=rand d=3 k=3 N=1 trials=1
+HIT family=rand d=3 k=3 N=2 trials=2
+HIT family=rand d=3 k=3 N=3 trials=6
+HIT family=rand d=3 k=3 N=4 trials=10
+HIT family=rand d=3 k=3 N=5 trials=44
+HIT family=rand d=3 k=3 N=6 trials=68776
+FAMILY rand d=3 k=3 maxN=6 trials=809408 time=5.83
+HIT family=rank1 d=3 k=3 N=1 trials=1
+HIT family=rank1 d=3 k=3 N=2 trials=2
+HIT family=rank1 d=3 k=3 N=3 trials=3
+HIT family=rank1 d=3 k=3 N=4 trials=5
+HIT family=rank1 d=3 k=3 N=5 trials=89
+HIT family=rank1 d=3 k=3 N=6 trials=1082
+HIT family=rank1 d=3 k=3 N=7 trials=7988
+HIT family=rank1 d=3 k=3 N=8 trials=284686
+FAMILY rank1 d=3 k=3 maxN=8 trials=440900 time=5.83
+HIT family=diag_nil d=3 k=4 N=1 trials=1
+HIT family=diag_nil d=3 k=4 N=2 trials=2
+HIT family=diag_nil d=3 k=4 N=3 trials=3
+HIT family=diag_nil d=3 k=4 N=4 trials=13
+HIT family=diag_nil d=3 k=4 N=5 trials=118
+HIT family=diag_nil d=3 k=4 N=6 trials=183
+HIT family=diag_nil d=3 k=4 N=7 trials=124484
+FAMILY diag_nil d=3 k=4 maxN=7 trials=389536 time=5.83
+HIT family=s5_perm d=3 k=5 N=1 trials=1
+HIT family=s5_perm d=3 k=5 N=2 trials=2
+HIT family=s5_perm d=3 k=5 N=3 trials=3
+HIT family=s5_perm d=3 k=5 N=4 trials=4
+HIT family=s5_perm d=3 k=5 N=5 trials=6
+HIT family=s5_perm d=3 k=5 N=6 trials=21
+HIT family=s5_perm d=3 k=5 N=7 trials=70459
+FAMILY s5_perm d=3 k=5 maxN=7 trials=200294 time=5.83
+HIT family=s5_std d=3 k=4 N=1 trials=1
+HIT family=s5_std d=3 k=4 N=2 trials=2
+HIT family=s5_std d=3 k=4 N=3 trials=3
+HIT family=s5_std d=3 k=4 N=4 trials=4
+HIT family=s5_std d=3 k=4 N=5 trials=6
+HIT family=s5_std d=3 k=4 N=6 trials=15
+HIT family=s5_std d=3 k=4 N=7 trials=23058
+FAMILY s5_std d=3 k=4 maxN=7 trials=266292 time=5.83
+HIT family=a5 d=3 k=5 N=1 trials=1
+HIT family=a5 d=3 k=5 N=2 trials=2
+HIT family=a5 d=3 k=5 N=3 trials=3
+HIT family=a5 d=3 k=5 N=4 trials=5
+HIT family=a5 d=3 k=5 N=5 trials=6
+HIT family=a5 d=3 k=5 N=6 trials=71
+HIT family=a5 d=3 k=5 N=7 trials=6094
+FAMILY a5 d=3 k=5 maxN=7 trials=189258 time=5.83
+HIT family=sl2 d=3 k=2 N=1 trials=1
+HIT family=sl2 d=3 k=2 N=2 trials=2
+HIT family=sl2 d=3 k=2 N=3 trials=8
+HIT family=sl2 d=3 k=2 N=4 trials=22
+HIT family=sl2 d=3 k=2 N=5 trials=706
+HIT family=sl2 d=3 k=2 N=6 trials=19304
+FAMILY sl2 d=3 k=2 maxN=6 trials=1129462 time=5.83
+HIT family=s5_alg d=3 k=5 N=1 trials=1
+HIT family=s5_alg d=3 k=5 N=2 trials=2
+HIT family=s5_alg d=3 k=5 N=3 trials=3
+HIT family=s5_alg d=3 k=5 N=4 trials=4
+HIT family=s5_alg d=3 k=5 N=5 trials=15
+HIT family=s5_alg d=3 k=5 N=6 trials=1388
+HIT family=s5_alg d=3 k=5 N=7 trials=96962
+FAMILY s5_alg d=3 k=5 maxN=7 trials=239408 time=5.83
+HIT family=rand d=4 k=3 N=1 trials=1
+HIT family=rand d=4 k=3 N=2 trials=2
+HIT family=rand d=4 k=3 N=3 trials=4
+HIT family=rand d=4 k=3 N=4 trials=5
+HIT family=rand d=4 k=3 N=5 trials=13
+HIT family=rand d=4 k=3 N=6 trials=1269
+FAMILY rand d=4 k=3 maxN=6 trials=429974 time=5.83
+HIT family=rank1 d=4 k=3 N=1 trials=1
+HIT family=rank1 d=4 k=3 N=2 trials=2
+HIT family=rank1 d=4 k=3 N=3 trials=4
+HIT family=rank1 d=4 k=3 N=4 trials=5
+HIT family=rank1 d=4 k=3 N=5 trials=21
+HIT family=rank1 d=4 k=3 N=6 trials=281
+HIT family=rank1 d=4 k=3 N=7 trials=922
+HIT family=rank1 d=4 k=3 N=8 trials=38995
+FAMILY rank1 d=4 k=3 maxN=8 trials=167916 time=5.83
+HIT family=diag_nil d=4 k=4 N=1 trials=1
+HIT family=diag_nil d=4 k=4 N=2 trials=3
+HIT family=diag_nil d=4 k=4 N=3 trials=8
+HIT family=diag_nil d=4 k=4 N=4 trials=10
+HIT family=diag_nil d=4 k=4 N=5 trials=16
+HIT family=diag_nil d=4 k=4 N=6 trials=131
+HIT family=diag_nil d=4 k=4 N=7 trials=972
+HIT family=diag_nil d=4 k=4 N=8 trials=33681
+FAMILY diag_nil d=4 k=4 maxN=8 trials=112062 time=5.83
+HIT family=s5_perm d=4 k=5 N=1 trials=1
+HIT family=s5_perm d=4 k=5 N=2 trials=2
+HIT family=s5_perm d=4 k=5 N=3 trials=3
+HIT family=s5_perm d=4 k=5 N=4 trials=4
+HIT family=s5_perm d=4 k=5 N=5 trials=5
+HIT family=s5_perm d=4 k=5 N=6 trials=19
+HIT family=s5_perm d=4 k=5 N=7 trials=224
+FAMILY s5_perm d=4 k=5 maxN=7 trials=84276 time=5.83
+HIT family=s5_std d=4 k=4 N=1 trials=1
+HIT family=s5_std d=4 k=4 N=2 trials=2
+HIT family=s5_std d=4 k=4 N=3 trials=3
+HIT family=s5_std d=4 k=4 N=4 trials=4
+HIT family=s5_std d=4 k=4 N=5 trials=5
+HIT family=s5_std d=4 k=4 N=6 trials=10
+HIT family=s5_std d=4 k=4 N=7 trials=406
+FAMILY s5_std d=4 k=4 maxN=7 trials=125800 time=5.83
+HIT family=a5 d=4 k=5 N=1 trials=1
+HIT family=a5 d=4 k=5 N=2 trials=2
+HIT family=a5 d=4 k=5 N=3 trials=3
+HIT family=a5 d=4 k=5 N=4 trials=4
+HIT family=a5 d=4 k=5 N=5 trials=7
+HIT family=a5 d=4 k=5 N=6 trials=17
+HIT family=a5 d=4 k=5 N=7 trials=1455
+FAMILY a5 d=4 k=5 maxN=7 trials=89230 time=5.83
+HIT family=sl2 d=4 k=2 N=1 trials=2
+HIT family=sl2 d=4 k=2 N=2 trials=3
+HIT family=sl2 d=4 k=2 N=3 trials=4
+HIT family=sl2 d=4 k=2 N=4 trials=45
+HIT family=sl2 d=4 k=2 N=5 trials=999
+HIT family=sl2 d=4 k=2 N=6 trials=9373
+FAMILY sl2 d=4 k=2 maxN=6 trials=619890 time=5.83
+HIT family=s5_alg d=4 k=5 N=1 trials=1
+HIT family=s5_alg d=4 k=5 N=2 trials=2
+HIT family=s5_alg d=4 k=5 N=3 trials=5
+HIT family=s5_alg d=4 k=5 N=4 trials=9
+HIT family=s5_alg d=4 k=5 N=5 trials=36
+HIT family=s5_alg d=4 k=5 N=6 trials=597
+HIT family=s5_alg d=4 k=5 N=7 trials=17852
+FAMILY s5_alg d=4 k=5 maxN=7 trials=105626 time=5.83
+BEST found=1 family=s5_alg N=7 d=4 form=2
+ENGINE_DONE

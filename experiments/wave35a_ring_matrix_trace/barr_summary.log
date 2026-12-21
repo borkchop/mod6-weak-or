@@ -1,0 +1,30 @@
+GROUPS S5=120 A5=60 SL2=144
+BARRINGTON untruncated traces with exact degree
+UNTRUNC fam=s5_barr N=5 d=2 k=5 barr=1 trials=71419 no_hit time=2.00
+UNTRUNC fam=a5_barr N=5 d=2 k=5 barr=1 trials=62254 no_hit time=1.50
+UNTRUNC fam=sl2_barr N=5 d=2 k=2 barr=1 trials=1110395 no_hit time=1.50
+UNTRUNC fam=s5_std_barr N=5 d=2 k=4 barr=1 trials=80087 no_hit time=1.50
+UNTRUNC fam=s5_barr N=6 d=2 k=5 barr=1 trials=37277 no_hit time=2.00
+UNTRUNC fam=a5_barr N=6 d=2 k=5 barr=1 trials=38838 no_hit time=1.50
+UNTRUNC fam=sl2_barr N=6 d=2 k=2 barr=1 trials=948027 no_hit time=1.50
+UNTRUNC fam=s5_std_barr N=6 d=2 k=4 barr=1 trials=42417 no_hit time=1.50
+BARR d=2 maxN=4
+UNTRUNC fam=s5_barr N=6 d=3 k=5 barr=1 trials=37206 no_hit time=2.00
+UNTRUNC fam=a5_barr N=6 d=3 k=5 barr=1 trials=38762 no_hit time=1.50
+UNTRUNC fam=sl2_barr N=6 d=3 k=2 barr=1 trials=950534 no_hit time=1.50
+UNTRUNC fam=s5_std_barr N=6 d=3 k=4 barr=1 trials=42285 no_hit time=1.50
+UNTRUNC fam=s5_barr N=7 d=3 k=5 barr=1 trials=23052 no_hit time=2.00
+UNTRUNC fam=a5_barr N=7 d=3 k=5 barr=1 trials=31388 no_hit time=1.50
+UNTRUNC fam=sl2_barr N=7 d=3 k=2 barr=1 trials=810652 no_hit time=1.51
+UNTRUNC fam=s5_std_barr N=7 d=3 k=4 barr=1 trials=26797 no_hit time=1.50
+BARR d=3 maxN=5
+UNTRUNC fam=s5_barr N=7 d=4 k=5 barr=1 trials=23625 no_hit time=2.00
+UNTRUNC fam=a5_barr N=7 d=4 k=5 barr=1 trials=31519 no_hit time=1.50
+UNTRUNC fam=sl2_barr N=7 d=4 k=2 barr=1 trials=817690 no_hit time=1.50
+UNTRUNC fam=s5_std_barr N=7 d=4 k=4 barr=1 trials=26844 no_hit time=1.50
+UNTRUNC fam=s5_barr N=8 d=4 k=5 barr=1 trials=19298 no_hit time=2.00
+UNTRUNC fam=a5_barr N=8 d=4 k=5 barr=1 trials=30837 no_hit time=1.50
+UNTRUNC fam=sl2_barr N=8 d=4 k=2 barr=1 trials=724261 no_hit time=1.50
+UNTRUNC fam=s5_std_barr N=8 d=4 k=4 barr=1 trials=21475 no_hit time=1.50
+BARR d=4 maxN=6
+BEST found=1 family=s5_std_barr N=6 d=4 form=1

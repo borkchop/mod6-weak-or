@@ -1,0 +1,7 @@
+GROUPS S5=120 A5=60 SL2=144
+SPECIAL Dickson/Chebyshev/cyclotomic/weighted
+SPECIAL d=2 dickson_sym_maxN=5 cheby_sym_maxN=2 cyclo_raw_maxN=14 weighted_dickson_maxN=5
+SPECIAL d=3 dickson_sym_maxN=5 cheby_sym_maxN=5 cyclo_raw_maxN=16 weighted_dickson_maxN=0
+SPECIAL d=4 dickson_sym_maxN=5 cheby_sym_maxN=0 cyclo_raw_maxN=16 weighted_dickson_maxN=0
+BEST found=0 family= N=0 d=0 form=0
+ENGINE_DONE

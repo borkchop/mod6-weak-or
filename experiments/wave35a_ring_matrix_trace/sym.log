@@ -1,0 +1,9 @@
+GROUPS S5=120 A5=60 SL2=144
+SYM d=1 maxN=5
+SYM d=2 maxN=8
+SYM d=3 maxN=27
+SYM d=4 maxN=36
+SYM d=5 maxN=53
+SYM d=6 maxN=62
+BEST found=0 family= N=0 d=0 form=0
+ENGINE_DONE

@@ -1,0 +1,40 @@
+{
+  "wave": "35A",
+  "verdict": "NO_CAPTURE",
+  "capture": false,
+  "records": {"2": 10, "3": 27, "4": 36},
+  "targets": {"2": 14, "3": 27, "4": 36},
+  "d2_ceiling": 14,
+  "symmetric_ceilings": {"1": 5, "2": 8, "3": 27, "4": 36, "5": 53, "6": 62},
+  "hensel_symmetric": {
+    "d1": {"mod6": 5, "mod12": 5, "mod18": 5, "mod36": 5},
+    "d2": {"mod6": 8, "mod12": 8, "mod18": 8, "mod36": 8},
+    "d3": {"mod6": 27, "mod12": 27, "mod18": 27, "mod36": 27},
+    "d4": {"mod6": 36, "mod12": 36}
+  },
+  "special_maxN": {
+    "d2": {"dickson": 5, "chebyshev": 2, "cyclotomic": 5},
+    "d3": {"dickson": 5, "chebyshev": 5, "cyclotomic": 5},
+    "d4": {"dickson": 5, "chebyshev": 0, "cyclotomic": 5}
+  },
+  "truncated_trace_maxN": {
+    "d2": {"rand": 6, "rank1": 6, "diag_nil": 6, "s5_perm": 7, "s5_std": 7, "a5": 7, "sl2": 6, "s5_alg": 6},
+    "d3": {"rand": 6, "rank1": 8, "diag_nil": 7, "s5_perm": 7, "s5_std": 7, "a5": 7, "sl2": 6, "s5_alg": 7},
+    "d4": {"rand": 6, "rank1": 8, "diag_nil": 8, "s5_perm": 7, "s5_std": 7, "a5": 7, "sl2": 6, "s5_alg": 7}
+  },
+  "barrington_exact_degree_maxN": {"2": 4, "3": 5, "4": 6},
+  "entry_truncated_maxN": {"d2_k3": 6, "d3_k3": 7, "d3_k4": 6, "d4_k4": 6},
+  "scale_d3_truncated_rand": {"k2": 7, "k3": 6, "k4": 6, "k5": 6},
+  "target_lowweight_survivors": {
+    "d2_N14": 0,
+    "d3_N28": 0,
+    "d4_N37": 0
+  },
+  "hill_d2_N11_best_bad": {"rand": 228, "rank1": 213, "diag_nil": 238, "s5_perm": 229},
+  "obstructions": {
+    "lift_mod36_mismatch": 0,
+    "deg_crt_fail": 0,
+    "nilpotent_nonzero_trace": 0,
+    "s5std_hom_fail": 0
+  }
+}

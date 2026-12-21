@@ -1,0 +1,33 @@
+GROUPS S5=120 A5=60 SL2=144
+SCALE truncated random matrices, d=3, varying k
+HIT family=rand_scale d=3 k=2 N=1 trials=1
+HIT family=rand_scale d=3 k=2 N=2 trials=3
+HIT family=rand_scale d=3 k=2 N=3 trials=4
+HIT family=rand_scale d=3 k=2 N=4 trials=5
+HIT family=rand_scale d=3 k=2 N=5 trials=13
+HIT family=rand_scale d=3 k=2 N=6 trials=2455
+HIT family=rand_scale d=3 k=2 N=7 trials=11856
+FAMILY rand_scale d=3 k=2 maxN=7 trials=971554 time=8.00
+HIT family=rand_scale d=3 k=3 N=1 trials=1
+HIT family=rand_scale d=3 k=3 N=2 trials=3
+HIT family=rand_scale d=3 k=3 N=3 trials=8
+HIT family=rand_scale d=3 k=3 N=4 trials=67
+HIT family=rand_scale d=3 k=3 N=5 trials=217
+HIT family=rand_scale d=3 k=3 N=6 trials=24616
+FAMILY rand_scale d=3 k=3 maxN=6 trials=1067236 time=8.00
+HIT family=rand_scale d=3 k=4 N=1 trials=1
+HIT family=rand_scale d=3 k=4 N=2 trials=5
+HIT family=rand_scale d=3 k=4 N=3 trials=9
+HIT family=rand_scale d=3 k=4 N=4 trials=17
+HIT family=rand_scale d=3 k=4 N=5 trials=31
+HIT family=rand_scale d=3 k=4 N=6 trials=153705
+FAMILY rand_scale d=3 k=4 maxN=6 trials=813922 time=8.00
+HIT family=rand_scale d=3 k=5 N=1 trials=1
+HIT family=rand_scale d=3 k=5 N=2 trials=2
+HIT family=rand_scale d=3 k=5 N=3 trials=3
+HIT family=rand_scale d=3 k=5 N=4 trials=11
+HIT family=rand_scale d=3 k=5 N=5 trials=118
+HIT family=rand_scale d=3 k=5 N=6 trials=6338
+FAMILY rand_scale d=3 k=5 maxN=6 trials=495654 time=8.00
+BEST found=1 family=rand_scale N=6 d=3 form=2
+ENGINE_DONE

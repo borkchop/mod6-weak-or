@@ -1,0 +1,25 @@
+GROUPS S5=120 A5=60 SL2=144
+HILL start fam=rand N=11 d=2 k=3 bad=324
+HILL done fam=rand N=11 d=2 best_bad=228 steps=309427 time=10.00
+HILL start fam=rank1 N=11 d=2 k=4 bad=307
+HILL done fam=rank1 N=11 d=2 best_bad=213 steps=298255 time=10.00
+HILL start fam=diag_nil N=11 d=2 k=4 bad=345
+HILL done fam=diag_nil N=11 d=2 best_bad=238 steps=231862 time=8.00
+HILL start fam=s5_perm N=11 d=2 k=5 bad=322
+HILL done fam=s5_perm N=11 d=2 best_bad=229 steps=201762 time=8.00
+TARGET fam=s5_perm N=28 d=3 trials=5119 lowweight_survivors=0 time=8.00
+TARGET fam=s5_alg N=28 d=3 trials=6266 lowweight_survivors=0 time=8.00
+TARGET fam=s5_std N=28 d=3 trials=7591 lowweight_survivors=0 time=8.00
+TARGET fam=sl2 N=28 d=3 trials=22796 lowweight_survivors=0 time=8.00
+TARGET fam=diag_nil N=28 d=3 trials=10430 lowweight_survivors=0 time=8.00
+TARGET fam=rank1 N=28 d=3 trials=10443 lowweight_survivors=0 time=8.00
+TARGET fam=s5_perm N=37 d=4 trials=667 lowweight_survivors=0 time=8.01
+TARGET fam=s5_std N=37 d=4 trials=1128 lowweight_survivors=0 time=8.00
+TARGET fam=a5 N=37 d=4 trials=663 lowweight_survivors=0 time=8.01
+TARGET fam=s5_alg N=37 d=4 trials=664 lowweight_survivors=0 time=8.01
+TARGET fam=rank1 N=14 d=2 trials=501039 lowweight_survivors=0 time=8.00
+TARGET fam=rand N=14 d=2 trials=747415 lowweight_survivors=0 time=8.00
+UNTRUNC fam=rand N=8 d=2 k=3 barr=0 trials=1558075 no_hit time=6.00
+UNTRUNC candidate fam=s5_barr N=8 d=3 barr=1 leak=0 leakdeg=0 trials=10
+UNTRUNC fam=sl2_barr N=8 d=3 k=2 barr=1 trials=2945721 no_hit time=6.00
+BEST found=1 family=s5_barr N=8 d=3 form=1

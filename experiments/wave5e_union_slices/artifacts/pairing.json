@@ -1,0 +1,260 @@
+{
+  "gl_cubic_N12": {
+    "meta": {
+      "best_single": 5,
+      "M": [
+        "M 2 best_o=5 hits=0 minU=-1",
+        "M 3 best_o=6 hits=286 minU=1700"
+      ],
+      "union_coord": "UNION_COORD size=2000 o=6",
+      "min_m_line": "MIN_M 3 hits=286 minU=1700 dirs=1,4,256, qa=1,0,0,",
+      "dirs": [
+        1,
+        4,
+        256
+      ],
+      "qa": [
+        1,
+        0,
+        0
+      ],
+      "min_m": 3,
+      "hits": 286,
+      "minU": 1700,
+      "exact_o": 6,
+      "dual_supp": 1047
+    },
+    "pairs": [
+      {
+        "a": 1,
+        "qa": 1,
+        "supp_in_Sa": 634,
+        "closed_under_a": 200,
+        "pairs_same": 50,
+        "pairs_opp": 50
+      },
+      {
+        "a": 4,
+        "qa": 0,
+        "supp_in_Sa": 588,
+        "closed_under_a": 382,
+        "pairs_same": 96,
+        "pairs_opp": 95
+      },
+      {
+        "a": 256,
+        "qa": 0,
+        "supp_in_Sa": 611,
+        "closed_under_a": 378,
+        "pairs_same": 89,
+        "pairs_opp": 100
+      }
+    ],
+    "unique": 425,
+    "multi": 622,
+    "none": 0,
+    "supp": 1047
+  },
+  "lowcube_cubic_N12": {
+    "meta": {
+      "best_single": 5,
+      "M": [
+        "M 2 best_o=6 hits=6 minU=1528"
+      ],
+      "union_coord": "UNION_COORD size=2062 o=6",
+      "min_m_line": "MIN_M 2 hits=6 minU=1528 dirs=32,128, qa=0,0,",
+      "dirs": [
+        32,
+        128
+      ],
+      "qa": [
+        0,
+        0
+      ],
+      "min_m": 2,
+      "hits": 6,
+      "minU": 1528,
+      "exact_o": 6,
+      "dual_supp": 1027
+    },
+    "pairs": [
+      {
+        "a": 32,
+        "qa": 0,
+        "supp_in_Sa": 695,
+        "closed_under_a": 490,
+        "pairs_same": 85,
+        "pairs_opp": 160
+      },
+      {
+        "a": 128,
+        "qa": 0,
+        "supp_in_Sa": 670,
+        "closed_under_a": 490,
+        "pairs_same": 91,
+        "pairs_opp": 154
+      }
+    ],
+    "unique": 689,
+    "multi": 338,
+    "none": 0,
+    "supp": 1027
+  },
+  "rand_cubic_N12_s1": {
+    "meta": {
+      "best_single": 5,
+      "M": [
+        "M 2 best_o=6 hits=41 minU=1508"
+      ],
+      "union_coord": "UNION_COORD size=2040 o=6",
+      "min_m_line": "MIN_M 2 hits=41 minU=1508 dirs=2,4, qa=0,0,",
+      "dirs": [
+        2,
+        4
+      ],
+      "qa": [
+        0,
+        0
+      ],
+      "min_m": 2,
+      "hits": 41,
+      "minU": 1508,
+      "exact_o": 6,
+      "dual_supp": 1002
+    },
+    "pairs": [
+      {
+        "a": 2,
+        "qa": 0,
+        "supp_in_Sa": 674,
+        "closed_under_a": 518,
+        "pairs_same": 90,
+        "pairs_opp": 169
+      },
+      {
+        "a": 4,
+        "qa": 0,
+        "supp_in_Sa": 703,
+        "closed_under_a": 546,
+        "pairs_same": 98,
+        "pairs_opp": 175
+      }
+    ],
+    "unique": 627,
+    "multi": 375,
+    "none": 0,
+    "supp": 1002
+  },
+  "lowcube_cubic_N14": {
+    "meta": {
+      "best_single": 6,
+      "M": [
+        "M 2 best_o=6 hits=0 minU=-1",
+        "M 3 best_o=7 hits=455 minU=6928"
+      ],
+      "union_coord": "UNION_COORD size=8048 o=7",
+      "min_m_line": "MIN_M 3 hits=455 minU=6928 dirs=16,64,8192, qa=0,0,0,",
+      "dirs": [
+        16,
+        64,
+        8192
+      ],
+      "qa": [
+        0,
+        0,
+        0
+      ],
+      "min_m": 3,
+      "hits": 455,
+      "minU": 6928,
+      "exact_o": 7,
+      "dual_supp": 4287
+    },
+    "pairs": [
+      {
+        "a": 16,
+        "qa": 0,
+        "supp_in_Sa": 2514,
+        "closed_under_a": 1710,
+        "pairs_same": 413,
+        "pairs_opp": 442
+      },
+      {
+        "a": 64,
+        "qa": 0,
+        "supp_in_Sa": 2387,
+        "closed_under_a": 1632,
+        "pairs_same": 405,
+        "pairs_opp": 411
+      },
+      {
+        "a": 8192,
+        "qa": 0,
+        "supp_in_Sa": 2484,
+        "closed_under_a": 1554,
+        "pairs_same": 348,
+        "pairs_opp": 429
+      }
+    ],
+    "unique": 1803,
+    "multi": 2484,
+    "none": 0,
+    "supp": 4287
+  },
+  "rand_cubic_N14_s1": {
+    "meta": {
+      "best_single": 6,
+      "M": [
+        "M 2 best_o=6 hits=0 minU=-1",
+        "M 3 best_o=7 hits=455 minU=7112"
+      ],
+      "union_coord": "UNION_COORD size=8240 o=7",
+      "min_m_line": "MIN_M 3 hits=455 minU=7112 dirs=128,1024,4096, qa=0,1,1,",
+      "dirs": [
+        128,
+        1024,
+        4096
+      ],
+      "qa": [
+        0,
+        1,
+        1
+      ],
+      "min_m": 3,
+      "hits": 455,
+      "minU": 7112,
+      "exact_o": 7,
+      "dual_supp": 4296
+    },
+    "pairs": [
+      {
+        "a": 128,
+        "qa": 0,
+        "supp_in_Sa": 2519,
+        "closed_under_a": 1684,
+        "pairs_same": 447,
+        "pairs_opp": 395
+      },
+      {
+        "a": 1024,
+        "qa": 1,
+        "supp_in_Sa": 2487,
+        "closed_under_a": 862,
+        "pairs_same": 208,
+        "pairs_opp": 223
+      },
+      {
+        "a": 4096,
+        "qa": 1,
+        "supp_in_Sa": 2440,
+        "closed_under_a": 782,
+        "pairs_same": 207,
+        "pairs_opp": 184
+      }
+    ],
+    "unique": 1796,
+    "multi": 2500,
+    "none": 0,
+    "supp": 4296
+  }
+}

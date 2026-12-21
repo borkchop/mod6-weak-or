@@ -1,0 +1,122 @@
+{
+  "verified": 16,
+  "failed": 0,
+  "tamper_rejected": 16,
+  "tamper_events": 16,
+  "rows": [
+    {
+      "name": "gl_cubic_N12",
+      "k": 5,
+      "supp": 1047,
+      "moments": 1586,
+      "origin": 1
+    },
+    {
+      "name": "lowcube_cubic_N12",
+      "k": 5,
+      "supp": 1027,
+      "moments": 1586,
+      "origin": 1
+    },
+    {
+      "name": "rand_cubic_N12_s1",
+      "k": 5,
+      "supp": 1002,
+      "moments": 1586,
+      "origin": 1
+    },
+    {
+      "name": "lowcube_cubic_N14",
+      "k": 6,
+      "supp": 4287,
+      "moments": 6476,
+      "origin": 1
+    },
+    {
+      "name": "rand_cubic_N14_s1",
+      "k": 6,
+      "supp": 4296,
+      "moments": 6476,
+      "origin": 1
+    },
+    {
+      "name": "rand4_N16",
+      "k": 7,
+      "supp": 10942,
+      "moments": 26333,
+      "origin": 1
+    },
+    {
+      "name": "e123_N18",
+      "k": 3,
+      "supp": 502,
+      "moments": 988,
+      "origin": 1
+    },
+    {
+      "name": "rand_d3_N24",
+      "k": 6,
+      "supp": 4203,
+      "moments": 14893,
+      "origin": 1
+    },
+    {
+      "name": "gl_d3_N24",
+      "k": 6,
+      "supp": 4259,
+      "moments": 14893,
+      "origin": 1
+    },
+    {
+      "name": "rand_d3_N28",
+      "k": 6,
+      "supp": 4198,
+      "moments": 14893,
+      "origin": 1
+    },
+    {
+      "name": "gl_d3_N28",
+      "k": 6,
+      "supp": 4231,
+      "moments": 14893,
+      "origin": 1
+    },
+    {
+      "name": "rand_d3_N32",
+      "k": 6,
+      "supp": 4211,
+      "moments": 14893,
+      "origin": 1
+    },
+    {
+      "name": "gl_d3_N32",
+      "k": 6,
+      "supp": 4152,
+      "moments": 14893,
+      "origin": 1
+    },
+    {
+      "name": "rand_d3_N16",
+      "k": 6,
+      "supp": 4114,
+      "moments": 14893,
+      "origin": 1
+    },
+    {
+      "name": "e2_N10",
+      "k": 3,
+      "supp": 146,
+      "moments": 176,
+      "origin": 1
+    },
+    {
+      "name": "e123_N16",
+      "k": 3,
+      "supp": 502,
+      "moments": 697,
+      "origin": 1
+    }
+  ],
+  "bbr_sanity_ok": true,
+  "e123_N23_sym_deg": 5
+}

@@ -303,6 +303,18 @@ weight-1 shifts have polar rank `26` and derivative origin degree `9`,
 while weight-2 shifts have polar rank `2` and derivative origin degree
 `13`. See [RecursiveGlued.md](RecursiveGlued.md).
 
+### Checked — direct `Z/6Z` and block searches at the `d = 3`, `N = 28` and `d = 4`, `N = 37` frontiers
+
+Direct `Z/6Z` polynomials, Hensel lifts through `Z/36Z`, and CRT pairs
+describe the same multilinear functions on the Boolean cube: leading
+terms cannot cancel in `H = 3q + 2F`. Symmetric scans recover the known
+ceilings `N = 27` at degree `3` and `N = 36` at degree `4`. Exhaustive
+and SAT searches find no weak-OR pair in the two-, three- and
+four-block families at `d = 3`, `N = 28`, and none in the two- and
+three-block families at `d = 4`, `N = 37`. Unrestricted and cyclic
+CEGAR timed out without a `bad = 0` witness. See
+[`experiments/wave28p/README.md`](experiments/wave28p/README.md).
+
 ### Proved — symmetric quartic ratio
 
 `σ₁ + σ₄` has origin degree exactly `2` for every `M` with `7 ≤ M ≤ 14`

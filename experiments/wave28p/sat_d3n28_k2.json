@@ -1,0 +1,149 @@
+{
+  "d": 3,
+  "N": 28,
+  "k": 2,
+  "hits": 0,
+  "reports": [
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        27
+      ],
+      "d": 3,
+      "ntypes": 6,
+      "elapsed": 0.008881330490112305
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        2,
+        26
+      ],
+      "d": 3,
+      "ntypes": 8,
+      "elapsed": 0.015570878982543945
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        3,
+        25
+      ],
+      "d": 3,
+      "ntypes": 9,
+      "elapsed": 0.02050304412841797
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        4,
+        24
+      ],
+      "d": 3,
+      "ntypes": 9,
+      "elapsed": 0.02477240562438965
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        5,
+        23
+      ],
+      "d": 3,
+      "ntypes": 9,
+      "elapsed": 0.028539180755615234
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        6,
+        22
+      ],
+      "d": 3,
+      "ntypes": 9,
+      "elapsed": 0.029915332794189453
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        7,
+        21
+      ],
+      "d": 3,
+      "ntypes": 9,
+      "elapsed": 0.03357863426208496
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        8,
+        20
+      ],
+      "d": 3,
+      "ntypes": 9,
+      "elapsed": 0.03856515884399414
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        9,
+        19
+      ],
+      "d": 3,
+      "ntypes": 9,
+      "elapsed": 0.03835868835449219
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        10,
+        18
+      ],
+      "d": 3,
+      "ntypes": 9,
+      "elapsed": 0.04436230659484863
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        11,
+        17
+      ],
+      "d": 3,
+      "ntypes": 9,
+      "elapsed": 0.047197818756103516
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        12,
+        16
+      ],
+      "d": 3,
+      "ntypes": 9,
+      "elapsed": 0.04345440864562988
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        13,
+        15
+      ],
+      "d": 3,
+      "ntypes": 9,
+      "elapsed": 0.04201197624206543
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        14,
+        14
+      ],
+      "d": 3,
+      "ntypes": 9,
+      "elapsed": 0.0464479923248291
+    }
+  ],
+  "witness": null
+}

@@ -1,0 +1,1122 @@
+{
+  "d": 3,
+  "N": 28,
+  "k": 4,
+  "hits": 0,
+  "reports": [
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        1,
+        1,
+        25
+      ],
+      "d": 3,
+      "ntypes": 19,
+      "elapsed": 0.16100239753723145
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        1,
+        2,
+        24
+      ],
+      "d": 3,
+      "ntypes": 23,
+      "elapsed": 0.23286199569702148
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        1,
+        3,
+        23
+      ],
+      "d": 3,
+      "ntypes": 24,
+      "elapsed": 0.29636430740356445
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        1,
+        4,
+        22
+      ],
+      "d": 3,
+      "ntypes": 24,
+      "elapsed": 0.4514470100402832
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        1,
+        5,
+        21
+      ],
+      "d": 3,
+      "ntypes": 24,
+      "elapsed": 0.36374330520629883
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        1,
+        6,
+        20
+      ],
+      "d": 3,
+      "ntypes": 24,
+      "elapsed": 0.3841409683227539
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        1,
+        7,
+        19
+      ],
+      "d": 3,
+      "ntypes": 24,
+      "elapsed": 0.4515390396118164
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        1,
+        8,
+        18
+      ],
+      "d": 3,
+      "ntypes": 24,
+      "elapsed": 0.4435863494873047
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        1,
+        9,
+        17
+      ],
+      "d": 3,
+      "ntypes": 24,
+      "elapsed": 0.5239417552947998
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        1,
+        10,
+        16
+      ],
+      "d": 3,
+      "ntypes": 24,
+      "elapsed": 0.6763708591461182
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        1,
+        11,
+        15
+      ],
+      "d": 3,
+      "ntypes": 24,
+      "elapsed": 0.6370720863342285
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        1,
+        12,
+        14
+      ],
+      "d": 3,
+      "ntypes": 24,
+      "elapsed": 0.5516657829284668
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        1,
+        13,
+        13
+      ],
+      "d": 3,
+      "ntypes": 24,
+      "elapsed": 0.5528333187103271
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        2,
+        2,
+        23
+      ],
+      "d": 3,
+      "ntypes": 27,
+      "elapsed": 0.4843413829803467
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        2,
+        3,
+        22
+      ],
+      "d": 3,
+      "ntypes": 28,
+      "elapsed": 0.5619711875915527
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        2,
+        4,
+        21
+      ],
+      "d": 3,
+      "ntypes": 28,
+      "elapsed": 0.7637183666229248
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        2,
+        5,
+        20
+      ],
+      "d": 3,
+      "ntypes": 28,
+      "elapsed": 1.0665514469146729
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        2,
+        6,
+        19
+      ],
+      "d": 3,
+      "ntypes": 28,
+      "elapsed": 0.78706955909729
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        2,
+        7,
+        18
+      ],
+      "d": 3,
+      "ntypes": 28,
+      "elapsed": 0.831892728805542
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        2,
+        8,
+        17
+      ],
+      "d": 3,
+      "ntypes": 28,
+      "elapsed": 1.035691499710083
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        2,
+        9,
+        16
+      ],
+      "d": 3,
+      "ntypes": 28,
+      "elapsed": 0.960411787033081
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        2,
+        10,
+        15
+      ],
+      "d": 3,
+      "ntypes": 28,
+      "elapsed": 1.2321686744689941
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        2,
+        11,
+        14
+      ],
+      "d": 3,
+      "ntypes": 28,
+      "elapsed": 1.9408354759216309
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        2,
+        12,
+        13
+      ],
+      "d": 3,
+      "ntypes": 28,
+      "elapsed": 0.959014892578125
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        3,
+        3,
+        21
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 0.6632966995239258
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        3,
+        4,
+        20
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 0.9060037136077881
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        3,
+        5,
+        19
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 0.8992695808410645
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        3,
+        6,
+        18
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 1.114238977432251
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        3,
+        7,
+        17
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 1.2781016826629639
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        3,
+        8,
+        16
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 1.1769804954528809
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        3,
+        9,
+        15
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 1.3532838821411133
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        3,
+        10,
+        14
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 1.4287245273590088
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        3,
+        11,
+        13
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 1.5399417877197266
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        3,
+        12,
+        12
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 1.2744355201721191
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        4,
+        4,
+        19
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 1.2656641006469727
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        4,
+        5,
+        18
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 1.213024377822876
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        4,
+        6,
+        17
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 1.2045836448669434
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        4,
+        7,
+        16
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 1.4601378440856934
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        4,
+        8,
+        15
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 1.4196598529815674
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        4,
+        9,
+        14
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 1.5129046440124512
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        4,
+        10,
+        13
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 2.652395725250244
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        4,
+        11,
+        12
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 1.8219594955444336
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        5,
+        5,
+        17
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 1.66636323928833
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        5,
+        6,
+        16
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 1.4014875888824463
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        5,
+        7,
+        15
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 1.653817892074585
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        5,
+        8,
+        14
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 1.741760492324829
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        5,
+        9,
+        13
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 1.6026310920715332
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        5,
+        10,
+        12
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 1.709428071975708
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        5,
+        11,
+        11
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 3.1166889667510986
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        6,
+        6,
+        15
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 1.3558001518249512
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        6,
+        7,
+        14
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 1.6270036697387695
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        6,
+        8,
+        13
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 1.6647796630859375
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        6,
+        9,
+        12
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 1.7242708206176758
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        6,
+        10,
+        11
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 1.8395252227783203
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        7,
+        7,
+        13
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 1.8732728958129883
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        7,
+        8,
+        12
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 1.7872803211212158
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        7,
+        9,
+        11
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 2.1217286586761475
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        7,
+        10,
+        10
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 2.1681599617004395
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        8,
+        8,
+        11
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 2.885047674179077
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        8,
+        9,
+        10
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 2.2381372451782227
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        1,
+        9,
+        9,
+        9
+      ],
+      "d": 3,
+      "ntypes": 29,
+      "elapsed": 1.987159013748169
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        2,
+        2,
+        2,
+        22
+      ],
+      "d": 3,
+      "ntypes": 31,
+      "elapsed": 1.1517813205718994
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        2,
+        2,
+        3,
+        21
+      ],
+      "d": 3,
+      "ntypes": 32,
+      "elapsed": 1.3263089656829834
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        2,
+        2,
+        4,
+        20
+      ],
+      "d": 3,
+      "ntypes": 32,
+      "elapsed": 1.5336556434631348
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        2,
+        2,
+        5,
+        19
+      ],
+      "d": 3,
+      "ntypes": 32,
+      "elapsed": 1.622415542602539
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        2,
+        2,
+        6,
+        18
+      ],
+      "d": 3,
+      "ntypes": 32,
+      "elapsed": 1.1385042667388916
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        2,
+        2,
+        7,
+        17
+      ],
+      "d": 3,
+      "ntypes": 32,
+      "elapsed": 1.6859216690063477
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        2,
+        2,
+        8,
+        16
+      ],
+      "d": 3,
+      "ntypes": 32,
+      "elapsed": 1.8416101932525635
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        2,
+        2,
+        9,
+        15
+      ],
+      "d": 3,
+      "ntypes": 32,
+      "elapsed": 1.7659423351287842
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        2,
+        2,
+        10,
+        14
+      ],
+      "d": 3,
+      "ntypes": 32,
+      "elapsed": 3.0922722816467285
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        2,
+        2,
+        11,
+        13
+      ],
+      "d": 3,
+      "ntypes": 32,
+      "elapsed": 2.403212070465088
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        2,
+        2,
+        12,
+        12
+      ],
+      "d": 3,
+      "ntypes": 32,
+      "elapsed": 1.6586394309997559
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        2,
+        3,
+        3,
+        20
+      ],
+      "d": 3,
+      "ntypes": 33,
+      "elapsed": 1.3563294410705566
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        2,
+        3,
+        4,
+        19
+      ],
+      "d": 3,
+      "ntypes": 33,
+      "elapsed": 1.6044597625732422
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        2,
+        3,
+        5,
+        18
+      ],
+      "d": 3,
+      "ntypes": 33,
+      "elapsed": 1.917663335800171
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        2,
+        3,
+        6,
+        17
+      ],
+      "d": 3,
+      "ntypes": 33,
+      "elapsed": 1.9871783256530762
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        2,
+        3,
+        7,
+        16
+      ],
+      "d": 3,
+      "ntypes": 33,
+      "elapsed": 2.171628713607788
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        2,
+        3,
+        8,
+        15
+      ],
+      "d": 3,
+      "ntypes": 33,
+      "elapsed": 2.155716896057129
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        2,
+        3,
+        9,
+        14
+      ],
+      "d": 3,
+      "ntypes": 33,
+      "elapsed": 2.339092969894409
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        2,
+        3,
+        10,
+        13
+      ],
+      "d": 3,
+      "ntypes": 33,
+      "elapsed": 2.4221930503845215
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        2,
+        3,
+        11,
+        12
+      ],
+      "d": 3,
+      "ntypes": 33,
+      "elapsed": 2.886591672897339
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        2,
+        4,
+        4,
+        18
+      ],
+      "d": 3,
+      "ntypes": 33,
+      "elapsed": 2.5341060161590576
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        2,
+        4,
+        5,
+        17
+      ],
+      "d": 3,
+      "ntypes": 33,
+      "elapsed": 2.7710323333740234
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        2,
+        4,
+        6,
+        16
+      ],
+      "d": 3,
+      "ntypes": 33,
+      "elapsed": 2.5991547107696533
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        2,
+        4,
+        7,
+        15
+      ],
+      "d": 3,
+      "ntypes": 33,
+      "elapsed": 2.699112892150879
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        2,
+        4,
+        8,
+        14
+      ],
+      "d": 3,
+      "ntypes": 33,
+      "elapsed": 3.383735179901123
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        2,
+        4,
+        9,
+        13
+      ],
+      "d": 3,
+      "ntypes": 33,
+      "elapsed": 2.800215721130371
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        2,
+        4,
+        10,
+        12
+      ],
+      "d": 3,
+      "ntypes": 33,
+      "elapsed": 3.6690986156463623
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        2,
+        4,
+        11,
+        11
+      ],
+      "d": 3,
+      "ntypes": 33,
+      "elapsed": 3.9261116981506348
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        2,
+        5,
+        5,
+        16
+      ],
+      "d": 3,
+      "ntypes": 33,
+      "elapsed": 2.7147467136383057
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        2,
+        5,
+        6,
+        15
+      ],
+      "d": 3,
+      "ntypes": 33,
+      "elapsed": 2.540745735168457
+    },
+    {
+      "status": "UNSAT",
+      "sizes": [
+        2,
+        5,
+        7,
+        14
+      ],
+      "d": 3,
+      "ntypes": 33,
+      "elapsed": 3.148423194885254
+    },
+    {
+      "status": "TIMEOUT",
+      "sizes": [
+        2,
+        5,
+        8,
+        13
+      ]
+    }
+  ],
+  "witness": null
+}

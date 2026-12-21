@@ -11,3 +11,7 @@ experiments/unrestricted_derivative_n28/cube_dual
 experiments/unrestricted_derivative_n28/even_product_sep
 experiments/unrestricted_derivative_n28/unrestricted_degree
 experiments/unrestricted_derivative_n28/__pycache__/
+experiments/wave28p/search
+experiments/wave28p/check_unrestricted
+experiments/wave28p/quad_int_scan
+experiments/wave28p/__pycache__/

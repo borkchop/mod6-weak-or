@@ -76,6 +76,7 @@ import Mod6WeakOR.CodeWeight
 import Mod6WeakOR.CodeWeightLower
 import Mod6WeakOR.CutWeakOR
 import Mod6WeakOR.MuseMatching
+import Mod6WeakOR.ShortRowLength
 import Mod6WeakOR.CutM6Exact
 import Mod6WeakOR.WLocalCaps
 import Mod6WeakOR.CodeWeightOps
@@ -1254,3 +1255,8 @@ rank-1 bound `N ≤ 8`. -/
 #print axioms Mod6Statements.MuseMatching.matching
 #print axioms Mod6Statements.MuseMatching.uniform_grid
 #print axioms Mod6Statements.MuseMatching.half_of_growth
+#print axioms Mod6Statements.MuseMatching.short_common_zero
+#print axioms Mod6Statements.MuseMatching.shortOK_iff
+#print axioms Mod6Statements.MuseMatching.short_row_isGreatest
+#print axioms Mod6Statements.MuseMatching.short_row_length
+#print axioms Mod6Statements.MuseMatching.short_row_polys

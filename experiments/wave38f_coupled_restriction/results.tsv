@@ -1,0 +1,8 @@
+tag	record
+hyper	linear N=5 vanish=1 qdrop=1 cover=1
+hyper	two-block N=10 vanish=0 qdrop=3 cover=0
+hyper	sym-cubic N=12 vanish=0 qdrop=1 cover=0
+hyper	rand-cubic N=10 vanish=0 qdrop=0 cover=0
+hyper	rand-quartic N=10 vanish=0 qdrop=0 cover=0
+hyper	rand-cubic N=12 vanish=0 qdrop=0 cover=0
+hyper	rand-quartic N=12 vanish=0 qdrop=0 cover=0

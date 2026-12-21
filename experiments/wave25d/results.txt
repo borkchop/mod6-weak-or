@@ -1,0 +1,215 @@
+wave25d spectral/circuit reduction scan
+HUANG_SQUARE N=1 OK
+HUANG_SQUARE N=2 OK
+HUANG_SQUARE N=3 OK
+HUANG_SQUARE N=4 OK
+HUANG_SQUARE N=5 OK
+HUANG_SQUARE N=6 OK
+HUANG_SQUARE N=7 OK
+HUANG_SQUARE N=8 OK
+HUANG_SQUARE N=9 OK
+HUANG_SQUARE N=10 OK
+
+== witnesses ==
+name N deg2 deg3 deg maxlevel half huang_or_deg sqrtN rank monoms tb_crude tb_tight
+bbr N=1 deg2=1 deg3=1 deg=1 maxlevel=1 half=1 acc_deg=0 sqrt=1.000 rank2=1 rank3=1 monoms=2 tb_crude=8 tb_tight=9
+LEVEL_HUANG_IDLE name=bbr N=1 maxlevel=1 half=1
+bbr N=2 deg2=1 deg3=2 deg=2 maxlevel=2 half=2 acc_deg=2 sqrt=1.414 rank2=2 rank3=3 monoms=4 tb_crude=32 tb_tight=45
+LEVEL_HUANG_IDLE name=bbr N=2 maxlevel=2 half=2
+bbr N=3 deg2=1 deg3=2 deg=2 maxlevel=3 half=4 acc_deg=3 sqrt=1.732 rank2=3 rank3=6 monoms=7 tb_crude=32 tb_tight=45
+LEVEL_HUANG_IDLE name=bbr N=3 maxlevel=3 half=4
+bbr N=4 deg2=1 deg3=2 deg=2 maxlevel=7 half=8 acc_deg=4 sqrt=2.000 rank2=4 rank3=10 monoms=11 tb_crude=32 tb_tight=45
+LEVEL_HUANG_IDLE name=bbr N=4 maxlevel=7 half=8
+bbr N=5 deg2=1 deg3=2 deg=2 maxlevel=15 half=16 acc_deg=5 sqrt=2.236 rank2=5 rank3=15 monoms=16 tb_crude=32 tb_tight=45
+REFUTE_SQRT name=bbr N=5 deg=2
+REFUTE_N_LE_2D name=bbr N=5 deg=2
+LEVEL_HUANG_IDLE name=bbr N=5 maxlevel=15 half=16
+bbr N=6 deg2=3 deg3=2 deg=3 maxlevel=27 half=32 acc_deg=6 sqrt=2.449 rank2=41 rank3=21 monoms=42 tb_crude=96 tb_tight=203
+LEVEL_HUANG_IDLE name=bbr N=6 maxlevel=27 half=32
+bbr N=7 deg2=3 deg3=2 deg=3 maxlevel=50 half=64 acc_deg=7 sqrt=2.646 rank2=63 rank3=28 monoms=64 tb_crude=96 tb_tight=203
+LEVEL_HUANG_IDLE name=bbr N=7 maxlevel=50 half=64
+bbr N=8 deg2=3 deg3=2 deg=3 maxlevel=100 half=128 acc_deg=8 sqrt=2.828 rank2=92 rank3=36 monoms=93 tb_crude=96 tb_tight=203
+LEVEL_HUANG_IDLE name=bbr N=8 maxlevel=100 half=128
+bbr N=9 deg2=3 deg3=2 deg=3 maxlevel=207 half=256 acc_deg=9 sqrt=3.000 rank2=129 rank3=45 monoms=130 tb_crude=96 tb_tight=203
+REFUTE_N_LE_2D name=bbr N=9 deg=3
+LEVEL_HUANG_IDLE name=bbr N=9 maxlevel=207 half=256
+bbr N=10 deg2=3 deg3=2 deg=3 maxlevel=428 half=512 acc_deg=10 sqrt=3.162 rank2=175 rank3=55 monoms=176 tb_crude=96 tb_tight=203
+REFUTE_SQRT name=bbr N=10 deg=3
+REFUTE_N_LE_2D name=bbr N=10 deg=3
+LEVEL_HUANG_IDLE name=bbr N=10 maxlevel=428 half=512
+bbr N=11 deg2=3 deg3=2 deg=3 maxlevel=870 half=1024 acc_deg=11 sqrt=3.317 rank2=-1 rank3=-1 monoms=232 tb_crude=96 tb_tight=203
+REFUTE_SQRT name=bbr N=11 deg=3
+REFUTE_N_LE_2D name=bbr N=11 deg=3
+LEVEL_HUANG_IDLE name=bbr N=11 maxlevel=870 half=1024
+bbr N=12 deg2=7 deg3=2 deg=7 maxlevel=2235 half=2048 acc_deg=12 sqrt=3.464 rank2=-1 rank3=-1 monoms=3302 tb_crude=3584 tb_tight=67863
+LEVEL_HUANG_APPLIES name=bbr N=12 maxlevel=2235 half=2048
+bbr N=13 deg2=7 deg3=2 deg=7 maxlevel=4174 half=4096 acc_deg=13 sqrt=3.606 rank2=-1 rank3=-1 monoms=5812 tb_crude=3584 tb_tight=67863
+LEVEL_HUANG_APPLIES name=bbr N=13 maxlevel=4174 half=4096
+bbr N=14 deg2=7 deg3=2 deg=7 maxlevel=7920 half=8192 acc_deg=14 sqrt=3.742 rank2=-1 rank3=-1 monoms=9908 tb_crude=3584 tb_tight=67863
+LEVEL_HUANG_IDLE name=bbr N=14 maxlevel=7920 half=8192
+bbr N=15 deg2=7 deg3=2 deg=7 maxlevel=15411 half=16384 acc_deg=15 sqrt=3.873 rank2=-1 rank3=-1 monoms=16384 tb_crude=3584 tb_tight=67863
+LEVEL_HUANG_IDLE name=bbr N=15 maxlevel=15411 half=16384
+bbr N=16 deg2=7 deg3=2 deg=7 maxlevel=30820 half=32768 acc_deg=16 sqrt=4.000 rank2=-1 rank3=-1 monoms=26333 tb_crude=3584 tb_tight=67863
+LEVEL_HUANG_IDLE name=bbr N=16 maxlevel=30820 half=32768
+bbr N=17 deg2=7 deg3=2 deg=7 maxlevel=63054 half=65536 acc_deg=17 sqrt=4.123 rank2=-1 rank3=-1 monoms=41226 tb_crude=3584 tb_tight=67863
+LEVEL_HUANG_IDLE name=bbr N=17 maxlevel=63054 half=65536
+bbr N=18 deg2=7 deg3=2 deg=7 maxlevel=130851 half=131072 acc_deg=18 sqrt=4.243 rank2=-1 rank3=-1 monoms=63004 tb_crude=3584 tb_tight=67863
+LEVEL_HUANG_IDLE name=bbr N=18 maxlevel=130851 half=131072
+bbr N=19 deg2=7 deg3=2 deg=7 maxlevel=272974 half=262144 acc_deg=19 sqrt=4.359 rank2=-1 rank3=-1 monoms=94184 tb_crude=3584 tb_tight=67863
+LEVEL_HUANG_APPLIES name=bbr N=19 maxlevel=272974 half=262144
+bbr N=20 deg2=7 deg3=2 deg=7 maxlevel=568236 half=524288 acc_deg=20 sqrt=4.472 rank2=-1 rank3=-1 monoms=137980 tb_crude=3584 tb_tight=67863
+LEVEL_HUANG_APPLIES name=bbr N=20 maxlevel=568236 half=524288
+bbr N=21 deg2=7 deg3=2 deg=7 maxlevel=1174263 half=1048576 acc_deg=21 sqrt=4.583 rank2=-1 rank3=-1 monoms=198440 tb_crude=3584 tb_tight=67863
+LEVEL_HUANG_APPLIES name=bbr N=21 maxlevel=1174263 half=1048576
+bbr N=22 deg2=7 deg3=2 deg=7 maxlevel=2401820 half=2097152 acc_deg=22 sqrt=4.690 rank2=-1 rank3=-1 monoms=280600 tb_crude=3584 tb_tight=67863
+LEVEL_HUANG_APPLIES name=bbr N=22 maxlevel=2401820 half=2097152
+bbr N=23 deg2=7 deg3=2 deg=7 maxlevel=4856934 half=4194304 acc_deg=23 sqrt=4.796 rank2=-1 rank3=-1 monoms=390656 tb_crude=3584 tb_tight=67863
+LEVEL_HUANG_APPLIES name=bbr N=23 maxlevel=4856934 half=4194304
+bbr N=24 deg2=3 deg3=8 deg=8 maxlevel=11138764 half=8388608 acc_deg=24 sqrt=4.899 rank2=-1 rank3=-1 monoms=1271626 tb_crude=8192 tb_tight=284325
+LEVEL_HUANG_APPLIES name=bbr N=24 maxlevel=11138764 half=8388608
+twoblock10 N=10 deg2=2 deg3=2 deg=2 maxlevel=432 half=512 acc_deg=10 sqrt=3.162 rank2=35 rank3=30 monoms=56 tb_crude=32 tb_tight=45
+REFUTE_SQRT name=twoblock10 N=10 deg=2
+REFUTE_N_LE_2D name=twoblock10 N=10 deg=2
+LEVEL_HUANG_IDLE name=twoblock10 N=10 maxlevel=432 half=512
+matching N=2 deg2=2 deg3=2 deg=2 maxlevel=3 half=2 acc_deg=2 sqrt=1.414 rank2=3 rank3=3 monoms=4 tb_crude=32 tb_tight=45
+LEVEL_HUANG_APPLIES name=matching N=2 maxlevel=3 half=2
+matching N=4 deg2=2 deg3=2 deg=2 maxlevel=9 half=8 acc_deg=4 sqrt=2.000 rank2=6 rank3=6 monoms=11 tb_crude=32 tb_tight=45
+LEVEL_HUANG_APPLIES name=matching N=4 maxlevel=9 half=8
+matching N=6 deg2=2 deg3=2 deg=2 maxlevel=27 half=32 acc_deg=6 sqrt=2.449 rank2=9 rank3=9 monoms=22 tb_crude=32 tb_tight=45
+REFUTE_SQRT name=matching N=6 deg=2
+REFUTE_N_LE_2D name=matching N=6 deg=2
+LEVEL_HUANG_IDLE name=matching N=6 maxlevel=27 half=32
+matching N=8 deg2=2 deg3=2 deg=2 maxlevel=108 half=128 acc_deg=8 sqrt=2.828 rank2=12 rank3=12 monoms=37 tb_crude=32 tb_tight=45
+REFUTE_SQRT name=matching N=8 deg=2
+REFUTE_N_LE_2D name=matching N=8 deg=2
+LEVEL_HUANG_IDLE name=matching N=8 maxlevel=108 half=128
+matching N=10 deg2=2 deg3=2 deg=2 maxlevel=405 half=512 acc_deg=10 sqrt=3.162 rank2=15 rank3=15 monoms=56 tb_crude=32 tb_tight=45
+REFUTE_SQRT name=matching N=10 deg=2
+REFUTE_N_LE_2D name=matching N=10 deg=2
+LEVEL_HUANG_IDLE name=matching N=10 maxlevel=405 half=512
+linear N=1 deg2=1 deg3=1 deg=1 maxlevel=1 half=1 acc_deg=0 sqrt=1.000 rank2=1 rank3=1 monoms=2 tb_crude=8 tb_tight=9
+LEVEL_HUANG_IDLE name=linear N=1 maxlevel=1 half=1
+linear N=2 deg2=1 deg3=1 deg=1 maxlevel=2 half=2 acc_deg=2 sqrt=1.414 rank2=2 rank3=2 monoms=3 tb_crude=8 tb_tight=9
+REFUTE_SQRT name=linear N=2 deg=1
+LEVEL_HUANG_IDLE name=linear N=2 maxlevel=2 half=2
+linear N=3 deg2=1 deg3=1 deg=1 maxlevel=3 half=4 acc_deg=3 sqrt=1.732 rank2=3 rank3=3 monoms=4 tb_crude=8 tb_tight=9
+REFUTE_SQRT name=linear N=3 deg=1
+REFUTE_N_LE_2D name=linear N=3 deg=1
+LEVEL_HUANG_IDLE name=linear N=3 maxlevel=3 half=4
+linear N=4 deg2=1 deg3=1 deg=1 maxlevel=6 half=8 acc_deg=4 sqrt=2.000 rank2=4 rank3=4 monoms=5 tb_crude=8 tb_tight=9
+REFUTE_SQRT name=linear N=4 deg=1
+REFUTE_N_LE_2D name=linear N=4 deg=1
+LEVEL_HUANG_IDLE name=linear N=4 maxlevel=6 half=8
+linear N=5 deg2=1 deg3=1 deg=1 maxlevel=10 half=16 acc_deg=5 sqrt=2.236 rank2=5 rank3=5 monoms=6 tb_crude=8 tb_tight=9
+REFUTE_SQRT name=linear N=5 deg=1
+REFUTE_N_LE_2D name=linear N=5 deg=1
+LEVEL_HUANG_IDLE name=linear N=5 maxlevel=10 half=16
+
+== Huang on zero sets of q, BBR, N<=16 ==
+ZQ N=2 |Z|=2 half=2 maxdeg=0 lambda=0.0000 sqrtN=1.4142 huang_hyp=NO
+ZQ N=3 |Z|=4 half=4 maxdeg=0 lambda=0.0000 sqrtN=1.7321 huang_hyp=NO
+ZQ N=4 |Z|=8 half=8 maxdeg=0 lambda=0.0000 sqrtN=2.0000 huang_hyp=NO
+ZQ N=5 |Z|=16 half=16 maxdeg=0 lambda=0.0000 sqrtN=2.2361 huang_hyp=NO
+ZQ N=6 |Z|=16 half=32 maxdeg=0 lambda=0.0000 sqrtN=2.4495 huang_hyp=NO
+ZQ N=7 |Z|=36 half=64 maxdeg=0 lambda=0.0000 sqrtN=2.6458 huang_hyp=NO
+ZQ N=8 |Z|=72 half=128 maxdeg=0 lambda=0.0000 sqrtN=2.8284 huang_hyp=NO
+ZQ N=9 |Z|=136 half=256 maxdeg=0 lambda=0.0000 sqrtN=3.0000 huang_hyp=NO
+ZQ N=10 |Z|=256 half=512 maxdeg=0 lambda=0.0000 sqrtN=3.1623 huang_hyp=NO
+ZQ N=11 |Z|=496 half=1024 maxdeg=0 lambda=0.0000 sqrtN=3.3166 huang_hyp=NO
+ZQ N=12 |Z|=496 half=2048 maxdeg=0 lambda=0.0000 sqrtN=3.4641 huang_hyp=NO
+ZQ N=13 |Z|=1288 half=4096 maxdeg=0 lambda=0.0000 sqrtN=3.6056 huang_hyp=NO
+ZQ N=14 |Z|=3004 half=8192 maxdeg=0 lambda=0.0000 sqrtN=3.7417 huang_hyp=NO
+ZQ N=15 |Z|=6436 half=16384 maxdeg=0 lambda=0.0000 sqrtN=3.8730 huang_hyp=NO
+ZQ N=16 |Z|=12872 half=32768 maxdeg=0 lambda=0.0000 sqrtN=4.0000 huang_hyp=NO
+
+== Huang on largest level set, BBR ==
+LEVEL N=2 c=1 size=2 half=2 maxdeg=0 lambda=0.0000
+LEVEL N=3 c=1 size=3 half=4 maxdeg=0 lambda=0.0000
+LEVEL N=4 c=4 size=7 half=8 maxdeg=0 lambda=0.0000
+LEVEL N=5 c=4 size=15 half=16 maxdeg=0 lambda=0.0000
+LEVEL N=6 c=1 size=27 half=32 maxdeg=5 lambda=0.0505
+LEVEL N=7 c=1 size=50 half=64 maxdeg=6 lambda=1.4896
+LEVEL N=8 c=1 size=100 half=128 maxdeg=7 lambda=0.5670
+LEVEL N=9 c=1 size=207 half=256 maxdeg=8 lambda=0.2538
+LEVEL N=10 c=1 size=428 half=512 maxdeg=9 lambda=0.9361
+LEVEL N=11 c=1 size=870 half=1024 maxdeg=11 lambda=0.0426
+LEVEL N=12 c=1 size=2235 half=2048 maxdeg=11 lambda=0.1708
+LEVEL N=13 c=1 size=4174 half=4096 maxdeg=12 lambda=0.0947
+LEVEL N=14 c=1 size=7920 half=8192 maxdeg=14 lambda=0.0146
+
+== largest BBR level set, induced degree through N=24 ==
+LEVEL24 N=2 c=1 size=2 half=2 maxdeg=0 sqrtN=1.414 huang=NO
+LEVEL24 N=3 c=1 size=3 half=4 maxdeg=0 sqrtN=1.732 huang=NO
+LEVEL24 N=4 c=4 size=7 half=8 maxdeg=0 sqrtN=2.000 huang=NO
+LEVEL24 N=5 c=4 size=15 half=16 maxdeg=0 sqrtN=2.236 huang=NO
+LEVEL24 N=6 c=1 size=27 half=32 maxdeg=5 sqrtN=2.449 huang=NO
+LEVEL24 N=7 c=1 size=50 half=64 maxdeg=6 sqrtN=2.646 huang=NO
+LEVEL24 N=8 c=1 size=100 half=128 maxdeg=7 sqrtN=2.828 huang=NO
+LEVEL24 N=9 c=1 size=207 half=256 maxdeg=8 sqrtN=3.000 huang=NO
+LEVEL24 N=10 c=1 size=428 half=512 maxdeg=9 sqrtN=3.162 huang=NO
+LEVEL24 N=11 c=1 size=870 half=1024 maxdeg=11 sqrtN=3.317 huang=NO
+LEVEL24 N=12 c=1 size=2235 half=2048 maxdeg=11 sqrtN=3.464 huang=YES
+LEVEL24 N=13 c=1 size=4174 half=4096 maxdeg=12 sqrtN=3.606 huang=YES
+LEVEL24 N=14 c=1 size=7920 half=8192 maxdeg=14 sqrtN=3.742 huang=NO
+LEVEL24 N=15 c=1 size=15411 half=16384 maxdeg=14 sqrtN=3.873 huang=NO
+LEVEL24 N=16 c=1 size=30820 half=32768 maxdeg=15 sqrtN=4.000 huang=NO
+LEVEL24 N=17 c=1 size=63054 half=65536 maxdeg=16 sqrtN=4.123 huang=NO
+LEVEL24 N=18 c=1 size=130851 half=131072 maxdeg=17 sqrtN=4.243 huang=NO
+LEVEL24 N=19 c=1 size=272974 half=262144 maxdeg=18 sqrtN=4.359 huang=YES
+LEVEL24 N=20 c=1 size=568236 half=524288 maxdeg=20 sqrtN=4.472 huang=YES
+LEVEL24 N=21 c=1 size=1174263 half=1048576 maxdeg=20 sqrtN=4.583 huang=YES
+LEVEL24 N=22 c=1 size=2401820 half=2097152 maxdeg=21 sqrtN=4.690 huang=YES
+LEVEL24 N=23 c=1 size=4856934 half=4194304 maxdeg=23 sqrtN=4.796 huang=YES
+LEVEL24 N=24 c=1 size=11138764 half=8388608 maxdeg=24 sqrtN=4.899 huang=YES
+
+== function-signed square defect, twoblock10 and bbr N=8 ==
+SIGN_DEFECT twoblock10 mode=0 defect=0.000000
+SIGN_DEFECT twoblock10 mode=1 defect=0.000000
+SIGN_DEFECT twoblock10 mode=2 defect=0.000000
+SIGN_DEFECT twoblock10 mode=3 defect=2.000000
+SIGN_DEFECT twoblock10 mode=4 defect=0.000000
+SIGN_DEFECT bbr8 mode=0 defect=0.000000
+SIGN_DEFECT bbr8 mode=1 defect=0.000000
+SIGN_DEFECT bbr8 mode=2 defect=0.000000
+SIGN_DEFECT bbr8 mode=3 defect=0.000000
+SIGN_DEFECT bbr8 mode=4 defect=0.000000
+SIGN_DEFECT matching8 mode=0 defect=0.000000
+SIGN_DEFECT matching8 mode=1 defect=0.000000
+SIGN_DEFECT matching8 mode=2 defect=0.000000
+SIGN_DEFECT matching8 mode=3 defect=0.000000
+SIGN_DEFECT matching8 mode=4 defect=0.000000
+SIGN_DEFECT bbr6 mode=1 defect=0.000000
+SIGN_DEFECT bbr6 mode=2 defect=0.000000
+SIGN_DEFECT bbr6 mode=3 defect=0.000000
+SIGN_DEFECT bbr6 mode=4 defect=0.000000
+
+== candidate lower-bound formulae versus constructions ==
+A formula is refuted when it exceeds the degree of a verified pair.
+FORMULA_REFUTED ceil_sqrt on matching10 N=10 claim=4 deg=2
+FORMULA_REFUTED ceil_sqrt on twoblock10 N=10 claim=4 deg=2
+FORMULA_REFUTED ceil_sqrt on linear5 N=5 claim=3 deg=1
+FORMULA_REFUTED ceil_log2 on matching10 N=10 claim=4 deg=2
+FORMULA_REFUTED ceil_log2 on twoblock10 N=10 claim=4 deg=2
+FORMULA_REFUTED ceil_log2 on linear5 N=5 claim=3 deg=1
+FORMULA_REFUTED ceil_N_over_4 on matching10 N=10 claim=3 deg=2
+FORMULA_REFUTED ceil_N_over_4 on twoblock10 N=10 claim=3 deg=2
+FORMULA_REFUTED ceil_N_over_4 on linear5 N=5 claim=2 deg=1
+FORMULA_REFUTED huang_s on matching10 N=10 claim=4 deg=2
+FORMULA_REFUTED huang_s on twoblock10 N=10 claim=4 deg=2
+FORMULA_REFUTED huang_s on linear5 N=5 claim=3 deg=1
+
+== query quantities independent of degree ==
+OR_QUERY N=4 dt_depth=4 sensitivity=4 block_sens=4 huang_s_lower=2.000
+OR_QUERY N=8 dt_depth=8 sensitivity=8 block_sens=8 huang_s_lower=2.828
+OR_QUERY N=12 dt_depth=12 sensitivity=12 block_sens=12 huang_s_lower=3.464
+OR_QUERY N=16 dt_depth=16 sensitivity=16 block_sens=16 huang_s_lower=4.000
+OR_QUERY N=24 dt_depth=24 sensitivity=24 block_sens=24 huang_s_lower=4.899
+
+== circuit size consequence if deg = ceil(log2 N) ==
+CIRCUIT N=8 d=3 and_fanin=3 size_le=93 quasipoly=yes
+CIRCUIT N=16 d=4 and_fanin=4 size_le=2517 quasipoly=yes
+CIRCUIT N=24 d=5 and_fanin=5 size_le=55455 quasipoly=yes
+TAMPER_LOCAL base=PASS tampered=REJECT reason=common zero at 1
+VERIFIED_WITNESSES 35
+ELAPSED 3.848
+SCAN_OK

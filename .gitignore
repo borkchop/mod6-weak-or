@@ -11,3 +11,10 @@ experiments/unrestricted_derivative_n28/cube_dual
 experiments/unrestricted_derivative_n28/even_product_sep
 experiments/unrestricted_derivative_n28/unrestricted_degree
 experiments/unrestricted_derivative_n28/__pycache__/
+experiments/wave25b/scan
+experiments/wave25b/scan_fast
+experiments/wave25b/origin_census
+experiments/wave25b/two_block
+experiments/wave25b/f_search
+experiments/wave25b/local_search
+experiments/wave25b/__pycache__/

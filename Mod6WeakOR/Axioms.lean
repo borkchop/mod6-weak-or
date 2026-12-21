@@ -1245,3 +1245,13 @@ rank-1 bound `N ≤ 8`. -/
 #print axioms Mod6Statements.trace7m8_originDegree_gt_three
 #print axioms Mod6Statements.trace7m8_certificate
 #print axioms Mod6Statements.trace3m8_origin_ge_two
+
+-- Finite-geometry / quadratic wave 25B
+#print axioms Mod6Statements.quadratic_weakOR_card_le_six
+#print axioms Mod6Statements.quadratic_no_d3_n28
+#print axioms Mod6Statements.quadratic_no_d4_n37
+#print axioms Mod6Statements.quadratic_no_d7_n78
+#print axioms Mod6Statements.quadratic_not_superdquadratic
+#print axioms Mod6Statements.fixed_binary_degree_linear
+#print axioms Mod6Statements.complete_weakORPair
+#print axioms Mod6Statements.complete_quadratic_capture

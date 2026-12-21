@@ -1,0 +1,111 @@
+two-block exhaustive d=3 nmax=28
+HIT N=1 blocks=(0,1) types=1
+  q: (0,1)
+  F:
+OK N=1
+HIT N=2 blocks=(0,2) types=2
+  q: (0,1)
+  F: (0,1):1
+OK N=2
+HIT N=3 blocks=(0,3) types=3
+  q: (0,1)
+  F: (0,1):1
+OK N=3
+HIT N=4 blocks=(0,4) types=3
+  q: (0,1)
+  F: (0,1):1
+OK N=4
+HIT N=5 blocks=(0,5) types=3
+  q: (0,1)
+  F: (0,1):1
+OK N=5
+HIT N=6 blocks=(0,6) types=3
+  q: (0,1)
+  F: (0,1):1 (0,3):1
+OK N=6
+HIT N=7 blocks=(0,7) types=3
+  q: (0,1)
+  F: (0,1):1 (0,3):1
+OK N=7
+HIT N=8 blocks=(0,8) types=3
+  q: (0,1)
+  F: (0,1):1 (0,3):1
+OK N=8
+HIT N=9 blocks=(0,9) types=3
+  q: (0,1)
+  F: (0,1):1 (0,3):1
+OK N=9
+HIT N=10 blocks=(0,10) types=3
+  q: (0,1)
+  F: (0,1):1 (0,3):1
+OK N=10
+HIT N=11 blocks=(0,11) types=3
+  q: (0,1)
+  F: (0,1):1 (0,3):1
+OK N=11
+HIT N=12 blocks=(0,12) types=3
+  q: (0,1)
+  F: (0,1):1 (0,3):1
+OK N=12
+HIT N=13 blocks=(0,13) types=3
+  q: (0,1)
+  F: (0,1):1 (0,3):1
+OK N=13
+HIT N=14 blocks=(0,14) types=3
+  q: (0,1) (0,2)
+  F: (0,2):2 (0,3):1
+OK N=14
+HIT N=15 blocks=(0,15) types=3
+  q: (0,1) (0,2)
+  F: (0,2):2 (0,3):1
+OK N=15
+HIT N=16 blocks=(0,16) types=3
+  q: (0,1) (0,2)
+  F: (0,2):2 (0,3):1
+OK N=16
+HIT N=17 blocks=(0,17) types=3
+  q: (0,1) (0,2)
+  F: (0,2):2 (0,3):1
+OK N=17
+HIT N=18 blocks=(0,18) types=3
+  q: (0,1) (0,2)
+  F: (0,2):2 (0,3):1
+OK N=18
+HIT N=19 blocks=(0,19) types=3
+  q: (0,1) (0,2) (0,3)
+  F: (0,3):1
+OK N=19
+HIT N=20 blocks=(0,20) types=3
+  q: (0,1) (0,2) (0,3)
+  F: (0,2):2 (0,3):1
+OK N=20
+HIT N=21 blocks=(0,21) types=3
+  q: (0,1) (0,2) (0,3)
+  F: (0,2):2 (0,3):1
+OK N=21
+HIT N=22 blocks=(0,22) types=3
+  q: (0,1) (0,2) (0,3)
+  F: (0,2):2 (0,3):1
+OK N=22
+HIT N=23 blocks=(0,23) types=3
+  q: (0,1) (0,2) (0,3)
+  F: (0,2):2 (0,3):1
+OK N=23
+HIT N=24 blocks=(0,24) types=3
+  q: (0,1) (0,2) (0,3)
+  F: (0,2):2 (0,3):1
+OK N=24
+HIT N=25 blocks=(0,25) types=3
+  q: (0,1) (0,2) (0,3)
+  F: (0,2):2 (0,3):1
+OK N=25
+HIT N=26 blocks=(0,26) types=3
+  q: (0,1) (0,2) (0,3)
+  F: (0,2):2 (0,3):1
+OK N=26
+HIT N=27 blocks=(0,27) types=3
+  q: (0,1) (0,2) (0,3)
+  F: (0,2):2 (0,3):1
+OK N=27
+NOHIT N=28
+BEST N=27 blocks=(0,27) d=3

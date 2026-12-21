@@ -1,0 +1,48 @@
+two-block exhaustive d=2 nmax=16
+HIT N=1 blocks=(0,1) types=1
+  q: (0,1)
+  F:
+OK N=1
+HIT N=2 blocks=(0,2) types=2
+  q: (0,1)
+  F: (0,1):1
+OK N=2
+HIT N=3 blocks=(0,3) types=2
+  q: (0,1)
+  F: (0,1):1
+OK N=3
+HIT N=4 blocks=(0,4) types=2
+  q: (0,1)
+  F: (0,1):1
+OK N=4
+HIT N=5 blocks=(0,5) types=2
+  q: (0,1)
+  F: (0,1):1
+OK N=5
+HIT N=6 blocks=(0,6) types=2
+  q: (0,2)
+  F: (0,1):1
+OK N=6
+HIT N=7 blocks=(0,7) types=2
+  q: (0,2)
+  F: (0,1):1
+OK N=7
+HIT N=8 blocks=(0,8) types=2
+  q: (0,2)
+  F: (0,1):1
+OK N=8
+HIT N=9 blocks=(1,8) types=4
+  q: (0,2)
+  F: (0,1):2 (1,0):2 (0,2):1
+OK N=9
+HIT N=10 blocks=(2,8) types=5
+  q: (0,2)
+  F: (0,1):2 (1,0):2 (0,2):1 (2,0):1
+OK N=10
+NOHIT N=11
+NOHIT N=12
+NOHIT N=13
+NOHIT N=14
+NOHIT N=15
+NOHIT N=16
+BEST N=10 blocks=(2,8) d=2

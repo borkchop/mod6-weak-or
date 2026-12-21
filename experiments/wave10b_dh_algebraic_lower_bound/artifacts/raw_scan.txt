@@ -1,0 +1,312 @@
+ROW	rand_cubic_N8	N=8	o=4	dH=4	sum=8	|Z|=116	|ones|=140	dim_or_sub=2	dim_any_sub=3	gate_supp=68	gate_deg=4	sep_deg=4
+DUAL	rand_cubic_N8	prod_ok=1	sum_eq_N=1
+SPACE	rand_cubic_N8	D=4	feas=1	dim=22	nfree=22	rank=56
+ANAT	rand_cubic_N8	D=4	K=4	dim=22	min_supp=53	exact=0	samples=700	part_supp=68	two_NminusD=16	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=5	best_prod=f3_linear_product	prod_le_D=0
+SPACE	rand_cubic_N8	D=5	feas=1	dim=78	nfree=78	rank=22
+ANAT	rand_cubic_N8	D=5	K=3	dim=78	min_supp=12	exact=0	samples=720	part_supp=22	two_NminusD=8	zero_one=0	takes_two=1	coord_peel=0	linear_peel=1	subcube_supp=0	subcube_dim=-1	best_prod_deg=5	best_prod=f3_linear_product	prod_le_D=1
+SPACE	rand_cubic_N8	D=6	feas=1	dim=106	nfree=106	rank=6
+ANAT	rand_cubic_N8	D=6	K=2	dim=106	min_supp=4	exact=0	samples=720	part_supp=7	two_NminusD=4	zero_one=1	takes_two=0	coord_peel=2	linear_peel=1	subcube_supp=0	subcube_dim=-1	best_prod_deg=5	best_prod=f3_linear_product	prod_le_D=1
+CERT	rand_cubic_N8	K=1	D=7	min_supp=2	exact=0	two_K=2
+CERT	rand_cubic_N8	K=2	D=6	min_supp=4	exact=0	two_K=4
+CERT	rand_cubic_N8	K=3	D=5	min_supp=12	exact=0	two_K=8
+CERT	rand_cubic_N8	K=4	D=4	min_supp=53	exact=0	two_K=16
+CONS	rand_cubic_N8	alg=origin_subcube	valid=1	deg=6	savings=2	factors=6	o=4	dim_or_sub=2	beat_sub=0	match_o=0
+CONS	rand_cubic_N8	alg=f3_linear_product	valid=1	deg=5	savings=3	factors=3	o=4	dim_or_sub=2	beat_sub=1	match_o=0
+CONS	rand_cubic_N8	alg=monomial_product	valid=1	deg=6	savings=2	factors=6	o=4	dim_or_sub=2	beat_sub=0	match_o=0
+CONS	rand_cubic_N8	alg=block_local_product	valid=0	deg=3	savings=0	factors=2	o=4	dim_or_sub=2	beat_sub=0	match_o=0
+GATEF	rand_cubic_N8	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	supp=68	deg=4
+ROW	tr7_N8	N=8	o=4	dH=4	sum=8	|Z|=128	|ones|=128	dim_or_sub=1	dim_any_sub=3	gate_supp=61	gate_deg=4	sep_deg=4
+DUAL	tr7_N8	prod_ok=1	sum_eq_N=1
+SPACE	tr7_N8	D=4	feas=1	dim=34	nfree=34	rank=48
+ANAT	tr7_N8	D=4	K=4	dim=34	min_supp=54	exact=0	samples=720	part_supp=61	two_NminusD=16	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=6	best_prod=f3_linear_product	prod_le_D=0
+SPACE	tr7_N8	D=5	feas=1	dim=90	nfree=90	rank=15
+ANAT	tr7_N8	D=5	K=3	dim=90	min_supp=18	exact=0	samples=720	part_supp=20	two_NminusD=8	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=6	best_prod=f3_linear_product	prod_le_D=0
+SPACE	tr7_N8	D=6	feas=1	dim=118	nfree=118	rank=3
+ANAT	tr7_N8	D=6	K=2	dim=118	min_supp=5	exact=0	samples=720	part_supp=9	two_NminusD=4	zero_one=0	takes_two=1	coord_peel=0	linear_peel=1	subcube_supp=0	subcube_dim=-1	best_prod_deg=6	best_prod=f3_linear_product	prod_le_D=1
+CERT	tr7_N8	K=1	D=7	min_supp=2	exact=0	two_K=2
+CERT	tr7_N8	K=2	D=6	min_supp=4	exact=0	two_K=4
+CERT	tr7_N8	K=3	D=5	min_supp=16	exact=0	two_K=8
+CERT	tr7_N8	K=4	D=4	min_supp=56	exact=0	two_K=16
+CONS	tr7_N8	alg=origin_subcube	valid=1	deg=7	savings=1	factors=7	o=4	dim_or_sub=1	beat_sub=0	match_o=0
+CONS	tr7_N8	alg=f3_linear_product	valid=1	deg=6	savings=2	factors=3	o=4	dim_or_sub=1	beat_sub=1	match_o=0
+CONS	tr7_N8	alg=monomial_product	valid=1	deg=7	savings=1	factors=7	o=4	dim_or_sub=1	beat_sub=0	match_o=0
+CONS	tr7_N8	alg=block_local_product	valid=0	deg=4	savings=0	factors=2	o=4	dim_or_sub=1	beat_sub=0	match_o=0
+GATEF	tr7_N8	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	supp=61	deg=4
+ROW	tr37_N8	N=8	o=4	dH=4	sum=8	|Z|=144	|ones|=112	dim_or_sub=2	dim_any_sub=4	gate_supp=55	gate_deg=4	sep_deg=4
+DUAL	tr37_N8	prod_ok=1	sum_eq_N=1
+SPACE	tr37_N8	D=4	feas=1	dim=50	nfree=50	rank=40
+ANAT	tr37_N8	D=4	K=4	dim=50	min_supp=53	exact=0	samples=720	part_supp=55	two_NminusD=16	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=6	best_prod=origin_subcube	prod_le_D=0
+SPACE	tr37_N8	D=5	feas=1	dim=106	nfree=106	rank=15
+ANAT	tr37_N8	D=5	K=3	dim=106	min_supp=21	exact=0	samples=720	part_supp=28	two_NminusD=8	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=6	best_prod=origin_subcube	prod_le_D=0
+SPACE	tr37_N8	D=6	feas=1	dim=134	nfree=134	rank=4
+ANAT	tr37_N8	D=6	K=2	dim=134	min_supp=5	exact=0	samples=720	part_supp=9	two_NminusD=4	zero_one=0	takes_two=1	coord_peel=0	linear_peel=1	subcube_supp=0	subcube_dim=-1	best_prod_deg=6	best_prod=origin_subcube	prod_le_D=1
+CERT	tr37_N8	K=1	D=7	min_supp=2	exact=0	two_K=2
+CERT	tr37_N8	K=2	D=6	min_supp=5	exact=0	two_K=4
+CERT	tr37_N8	K=3	D=5	min_supp=23	exact=0	two_K=8
+CERT	tr37_N8	K=4	D=4	min_supp=53	exact=0	two_K=16
+CONS	tr37_N8	alg=origin_subcube	valid=1	deg=6	savings=2	factors=6	o=4	dim_or_sub=2	beat_sub=0	match_o=0
+CONS	tr37_N8	alg=f3_linear_product	valid=1	deg=6	savings=2	factors=3	o=4	dim_or_sub=2	beat_sub=0	match_o=0
+CONS	tr37_N8	alg=monomial_product	valid=1	deg=6	savings=2	factors=6	o=4	dim_or_sub=2	beat_sub=0	match_o=0
+CONS	tr37_N8	alg=block_local_product	valid=0	deg=3	savings=0	factors=2	o=4	dim_or_sub=2	beat_sub=0	match_o=0
+GATEF	tr37_N8	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	supp=55	deg=4
+ROW	e123_N8	N=8	o=2	dH=6	sum=8	|Z|=72	|ones|=184	dim_or_sub=0	dim_any_sub=0	gate_supp=10	gate_deg=6	sep_deg=2
+DUAL	e123_N8	prod_ok=1	sum_eq_N=1
+SPACE	e123_N8	D=4	feas=0	dim=-1	nfree=0	rank=0
+SPACE	e123_N8	D=5	feas=0	dim=-1	nfree=0	rank=0
+SPACE	e123_N8	D=6	feas=1	dim=62	nfree=62	rank=8
+ANAT	e123_N8	D=6	K=2	dim=62	min_supp=4	exact=0	samples=720	part_supp=10	two_NminusD=4	zero_one=0	takes_two=1	coord_peel=0	linear_peel=1	subcube_supp=0	subcube_dim=-1	best_prod_deg=6	best_prod=block_local_product	prod_le_D=1
+SPACE	e123_N8	D=7	feas=1	dim=70	nfree=70	rank=0
+ANAT	e123_N8	D=7	K=1	dim=70	min_supp=2	exact=0	samples=720	part_supp=2	two_NminusD=2	zero_one=0	takes_two=1	coord_peel=0	linear_peel=1	subcube_supp=0	subcube_dim=-1	best_prod_deg=6	best_prod=block_local_product	prod_le_D=1
+CERT	e123_N8	K=1	D=7	min_supp=2	exact=0	two_K=2
+CERT	e123_N8	K=2	D=6	min_supp=4	exact=0	two_K=4
+CONS	e123_N8	alg=origin_subcube	valid=1	deg=8	savings=0	factors=8	o=2	dim_or_sub=0	beat_sub=0	match_o=0
+CONS	e123_N8	alg=f3_linear_product	valid=1	deg=8	savings=0	factors=4	o=2	dim_or_sub=0	beat_sub=0	match_o=0
+CONS	e123_N8	alg=monomial_product	valid=1	deg=8	savings=0	factors=8	o=2	dim_or_sub=0	beat_sub=0	match_o=0
+CONS	e123_N8	alg=block_local_product	valid=1	deg=6	savings=2	factors=2	o=2	dim_or_sub=0	beat_sub=1	match_o=1
+GATEF	e123_N8	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	supp=10	deg=6
+ROW	rand_cubic_N10	N=10	o=5	dH=5	sum=10	|Z|=504	|ones|=520	dim_or_sub=3	dim_any_sub=3	gate_supp=255	gate_deg=5	sep_deg=5
+DUAL	rand_cubic_N10	prod_ok=1	sum_eq_N=1
+SPACE	rand_cubic_N10	D=5	feas=1	dim=117	nfree=117	rank=198
+ANAT	rand_cubic_N10	D=5	K=5	dim=117	min_supp=231	exact=0	samples=720	part_supp=255	two_NminusD=32	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=7	best_prod=origin_subcube	prod_le_D=0
+SPACE	rand_cubic_N10	D=6	feas=1	dim=327	nfree=327	rank=94
+ANAT	rand_cubic_N10	D=6	K=4	dim=327	min_supp=103	exact=0	samples=720	part_supp=121	two_NminusD=16	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=7	best_prod=origin_subcube	prod_le_D=0
+SPACE	rand_cubic_N10	D=7	feas=1	dim=447	nfree=447	rank=26
+ANAT	rand_cubic_N10	D=7	K=3	dim=447	min_supp=28	exact=0	samples=720	part_supp=42	two_NminusD=8	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=7	best_prod=origin_subcube	prod_le_D=1
+SPACE	rand_cubic_N10	D=8	feas=1	dim=492	nfree=492	rank=6
+ANAT	rand_cubic_N10	D=8	K=2	dim=492	min_supp=5	exact=0	samples=720	part_supp=8	two_NminusD=4	zero_one=0	takes_two=1	coord_peel=0	linear_peel=1	subcube_supp=0	subcube_dim=-1	best_prod_deg=7	best_prod=origin_subcube	prod_le_D=1
+CERT	rand_cubic_N10	K=1	D=9	min_supp=2	exact=0	two_K=2
+CERT	rand_cubic_N10	K=2	D=8	min_supp=6	exact=0	two_K=4
+CERT	rand_cubic_N10	K=3	D=7	min_supp=33	exact=0	two_K=8
+CERT	rand_cubic_N10	K=4	D=6	min_supp=106	exact=0	two_K=16
+CERT	rand_cubic_N10	K=5	D=5	min_supp=239	exact=0	two_K=32
+CONS	rand_cubic_N10	alg=origin_subcube	valid=1	deg=7	savings=3	factors=7	o=5	dim_or_sub=3	beat_sub=0	match_o=0
+CONS	rand_cubic_N10	alg=f3_linear_product	valid=1	deg=7	savings=3	factors=4	o=5	dim_or_sub=3	beat_sub=0	match_o=0
+CONS	rand_cubic_N10	alg=monomial_product	valid=1	deg=7	savings=3	factors=7	o=5	dim_or_sub=3	beat_sub=0	match_o=0
+CONS	rand_cubic_N10	alg=block_local_product	valid=0	deg=5	savings=0	factors=3	o=5	dim_or_sub=3	beat_sub=0	match_o=0
+GATEF	rand_cubic_N10	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	supp=255	deg=5
+ROW	tr7_N10	N=10	o=5	dH=5	sum=10	|Z|=512	|ones|=512	dim_or_sub=1	dim_any_sub=4	gate_supp=260	gate_deg=5	sep_deg=5
+DUAL	tr7_N10	prod_ok=1	sum_eq_N=1
+SPACE	tr7_N10	D=5	feas=1	dim=125	nfree=125	rank=194
+ANAT	tr7_N10	D=5	K=5	dim=125	min_supp=237	exact=0	samples=720	part_supp=260	two_NminusD=32	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=8	best_prod=f3_linear_product	prod_le_D=0
+SPACE	tr7_N10	D=6	feas=1	dim=335	nfree=335	rank=86
+ANAT	tr7_N10	D=6	K=4	dim=335	min_supp=107	exact=0	samples=720	part_supp=124	two_NminusD=16	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=8	best_prod=f3_linear_product	prod_le_D=0
+SPACE	tr7_N10	D=7	feas=1	dim=455	nfree=455	rank=24
+ANAT	tr7_N10	D=7	K=3	dim=455	min_supp=25	exact=0	samples=720	part_supp=48	two_NminusD=8	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=8	best_prod=f3_linear_product	prod_le_D=0
+SPACE	tr7_N10	D=8	feas=1	dim=500	nfree=500	rank=4
+ANAT	tr7_N10	D=8	K=2	dim=500	min_supp=5	exact=0	samples=720	part_supp=11	two_NminusD=4	zero_one=0	takes_two=1	coord_peel=0	linear_peel=1	subcube_supp=0	subcube_dim=-1	best_prod_deg=8	best_prod=f3_linear_product	prod_le_D=1
+CERT	tr7_N10	K=1	D=9	min_supp=2	exact=0	two_K=2
+CERT	tr7_N10	K=2	D=8	min_supp=6	exact=0	two_K=4
+CERT	tr7_N10	K=3	D=7	min_supp=32	exact=0	two_K=8
+CERT	tr7_N10	K=4	D=6	min_supp=108	exact=0	two_K=16
+CERT	tr7_N10	K=5	D=5	min_supp=239	exact=0	two_K=32
+CONS	tr7_N10	alg=origin_subcube	valid=1	deg=9	savings=1	factors=9	o=5	dim_or_sub=1	beat_sub=0	match_o=0
+CONS	tr7_N10	alg=f3_linear_product	valid=1	deg=8	savings=2	factors=4	o=5	dim_or_sub=1	beat_sub=1	match_o=0
+CONS	tr7_N10	alg=monomial_product	valid=1	deg=10	savings=0	factors=10	o=5	dim_or_sub=1	beat_sub=0	match_o=0
+CONS	tr7_N10	alg=block_local_product	valid=0	deg=5	savings=0	factors=3	o=5	dim_or_sub=1	beat_sub=0	match_o=0
+GATEF	tr7_N10	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	supp=260	deg=5
+ROW	tr37_N10	N=10	o=5	dH=5	sum=10	|Z|=552	|ones|=472	dim_or_sub=2	dim_any_sub=3	gate_supp=262	gate_deg=5	sep_deg=5
+DUAL	tr37_N10	prod_ok=1	sum_eq_N=1
+SPACE	tr37_N10	D=5	feas=1	dim=165	nfree=165	rank=173
+ANAT	tr37_N10	D=5	K=5	dim=165	min_supp=237	exact=0	samples=720	part_supp=262	two_NminusD=32	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=7	best_prod=f3_linear_product	prod_le_D=0
+SPACE	tr37_N10	D=6	feas=1	dim=375	nfree=375	rank=81
+ANAT	tr37_N10	D=6	K=4	dim=375	min_supp=88	exact=0	samples=720	part_supp=122	two_NminusD=16	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=7	best_prod=f3_linear_product	prod_le_D=0
+SPACE	tr37_N10	D=7	feas=1	dim=495	nfree=495	rank=25
+ANAT	tr37_N10	D=7	K=3	dim=495	min_supp=25	exact=0	samples=720	part_supp=41	two_NminusD=8	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=7	best_prod=f3_linear_product	prod_le_D=1
+SPACE	tr37_N10	D=8	feas=1	dim=540	nfree=540	rank=5
+ANAT	tr37_N10	D=8	K=2	dim=540	min_supp=5	exact=0	samples=720	part_supp=11	two_NminusD=4	zero_one=0	takes_two=1	coord_peel=0	linear_peel=1	subcube_supp=0	subcube_dim=-1	best_prod_deg=7	best_prod=f3_linear_product	prod_le_D=1
+CERT	tr37_N10	K=1	D=9	min_supp=2	exact=0	two_K=2
+CERT	tr37_N10	K=2	D=8	min_supp=4	exact=0	two_K=4
+CERT	tr37_N10	K=3	D=7	min_supp=26	exact=0	two_K=8
+CERT	tr37_N10	K=4	D=6	min_supp=84	exact=0	two_K=16
+CERT	tr37_N10	K=5	D=5	min_supp=236	exact=0	two_K=32
+CONS	tr37_N10	alg=origin_subcube	valid=1	deg=8	savings=2	factors=8	o=5	dim_or_sub=2	beat_sub=0	match_o=0
+CONS	tr37_N10	alg=f3_linear_product	valid=1	deg=7	savings=3	factors=4	o=5	dim_or_sub=2	beat_sub=1	match_o=0
+CONS	tr37_N10	alg=monomial_product	valid=1	deg=9	savings=1	factors=9	o=5	dim_or_sub=2	beat_sub=0	match_o=0
+CONS	tr37_N10	alg=block_local_product	valid=0	deg=5	savings=0	factors=3	o=5	dim_or_sub=2	beat_sub=0	match_o=0
+GATEF	tr37_N10	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	supp=262	deg=5
+ROW	e123_N10	N=10	o=2	dH=8	sum=10	|Z|=256	|ones|=768	dim_or_sub=0	dim_any_sub=0	gate_supp=11	gate_deg=8	sep_deg=2
+DUAL	e123_N10	prod_ok=1	sum_eq_N=1
+SPACE	e123_N10	D=6	feas=0	dim=-1	nfree=0	rank=0
+SPACE	e123_N10	D=7	feas=0	dim=-1	nfree=0	rank=0
+SPACE	e123_N10	D=8	feas=1	dim=244	nfree=244	rank=11
+ANAT	e123_N10	D=8	K=2	dim=244	min_supp=6	exact=0	samples=720	part_supp=11	two_NminusD=4	zero_one=0	takes_two=1	coord_peel=0	linear_peel=1	subcube_supp=0	subcube_dim=-1	best_prod_deg=8	best_prod=block_local_product	prod_le_D=1
+SPACE	e123_N10	D=9	feas=1	dim=254	nfree=254	rank=1
+ANAT	e123_N10	D=9	K=1	dim=254	min_supp=2	exact=0	samples=720	part_supp=2	two_NminusD=2	zero_one=0	takes_two=1	coord_peel=2	linear_peel=1	subcube_supp=0	subcube_dim=-1	best_prod_deg=8	best_prod=block_local_product	prod_le_D=1
+CERT	e123_N10	K=1	D=9	min_supp=2	exact=0	two_K=2
+CERT	e123_N10	K=2	D=8	min_supp=6	exact=0	two_K=4
+CONS	e123_N10	alg=origin_subcube	valid=1	deg=10	savings=0	factors=10	o=2	dim_or_sub=0	beat_sub=0	match_o=0
+CONS	e123_N10	alg=f3_linear_product	valid=1	deg=10	savings=0	factors=5	o=2	dim_or_sub=0	beat_sub=0	match_o=0
+CONS	e123_N10	alg=monomial_product	valid=1	deg=10	savings=0	factors=10	o=2	dim_or_sub=0	beat_sub=0	match_o=0
+CONS	e123_N10	alg=block_local_product	valid=1	deg=8	savings=2	factors=3	o=2	dim_or_sub=0	beat_sub=1	match_o=1
+GATEF	e123_N10	zero_one=0	takes_two=1	coord_peel=1	linear_peel=1	subcube_supp=0	supp=11	deg=8
+ROW	rand_cubic_N12	N=12	o=6	dH=6	sum=12	|Z|=2064	|ones|=2032	dim_or_sub=3	dim_any_sub=3	gate_supp=1056	gate_deg=6	sep_deg=6
+DUAL	rand_cubic_N12	prod_ok=1	sum_eq_N=1
+SPACE	rand_cubic_N12	D=6	feas=1	dim=477	nfree=477	rank=768
+ANAT	rand_cubic_N12	D=6	K=6	dim=477	min_supp=1016	exact=0	samples=720	part_supp=1056	two_NminusD=64	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=8	best_prod=f3_linear_product	prod_le_D=0
+SPACE	rand_cubic_N12	D=7	feas=1	dim=1269	nfree=1269	rank=372
+ANAT	rand_cubic_N12	D=7	K=5	dim=1269	min_supp=494	exact=0	samples=720	part_supp=526	two_NminusD=32	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=8	best_prod=f3_linear_product	prod_le_D=0
+SPACE	rand_cubic_N12	D=8	feas=1	dim=1764	nfree=1764	rank=144
+ANAT	rand_cubic_N12	D=8	K=4	dim=1764	min_supp=167	exact=0	samples=720	part_supp=222	two_NminusD=16	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=8	best_prod=f3_linear_product	prod_le_D=1
+SPACE	rand_cubic_N12	D=9	feas=1	dim=1984	nfree=1984	rank=41
+ANAT	rand_cubic_N12	D=9	K=3	dim=1984	min_supp=40	exact=0	samples=720	part_supp=63	two_NminusD=8	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=8	best_prod=f3_linear_product	prod_le_D=1
+SPACE	rand_cubic_N12	D=10	feas=1	dim=2050	nfree=2050	rank=7
+ANAT	rand_cubic_N12	D=10	K=2	dim=2050	min_supp=5	exact=0	samples=720	part_supp=10	two_NminusD=4	zero_one=0	takes_two=1	coord_peel=0	linear_peel=1	subcube_supp=0	subcube_dim=-1	best_prod_deg=8	best_prod=f3_linear_product	prod_le_D=1
+CERT	rand_cubic_N12	K=1	D=11	min_supp=2	exact=0	two_K=2
+CERT	rand_cubic_N12	K=2	D=10	min_supp=7	exact=0	two_K=4
+CERT	rand_cubic_N12	K=3	D=9	min_supp=38	exact=0	two_K=8
+CERT	rand_cubic_N12	K=4	D=8	min_supp=180	exact=0	two_K=16
+CERT	rand_cubic_N12	K=5	D=7	min_supp=503	exact=0	two_K=32
+CERT	rand_cubic_N12	K=6	D=6	min_supp=999	exact=0	two_K=64
+CONS	rand_cubic_N12	alg=origin_subcube	valid=1	deg=9	savings=3	factors=9	o=6	dim_or_sub=3	beat_sub=0	match_o=0
+CONS	rand_cubic_N12	alg=f3_linear_product	valid=1	deg=8	savings=4	factors=4	o=6	dim_or_sub=3	beat_sub=1	match_o=0
+CONS	rand_cubic_N12	alg=monomial_product	valid=1	deg=9	savings=3	factors=9	o=6	dim_or_sub=3	beat_sub=0	match_o=0
+CONS	rand_cubic_N12	alg=block_local_product	valid=0	deg=6	savings=0	factors=3	o=6	dim_or_sub=3	beat_sub=0	match_o=0
+GATEF	rand_cubic_N12	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	supp=1056	deg=6
+ROW	tr7_N12	N=12	o=6	dH=6	sum=12	|Z|=2024	|ones|=2072	dim_or_sub=4	dim_any_sub=4	gate_supp=1059	gate_deg=6	sep_deg=6
+DUAL	tr7_N12	prod_ok=1	sum_eq_N=1
+SPACE	tr7_N12	D=6	feas=1	dim=437	nfree=437	rank=776
+ANAT	tr7_N12	D=6	K=6	dim=437	min_supp=1009	exact=0	samples=720	part_supp=1059	two_NminusD=64	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=8	best_prod=origin_subcube	prod_le_D=0
+SPACE	tr7_N12	D=7	feas=1	dim=1229	nfree=1229	rank=392
+ANAT	tr7_N12	D=7	K=5	dim=1229	min_supp=501	exact=0	samples=720	part_supp=524	two_NminusD=32	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=8	best_prod=origin_subcube	prod_le_D=0
+SPACE	tr7_N12	D=8	feas=1	dim=1724	nfree=1724	rank=138
+ANAT	tr7_N12	D=8	K=4	dim=1724	min_supp=166	exact=0	samples=720	part_supp=219	two_NminusD=16	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=8	best_prod=origin_subcube	prod_le_D=1
+SPACE	tr7_N12	D=9	feas=1	dim=1944	nfree=1944	rank=36
+ANAT	tr7_N12	D=9	K=3	dim=1944	min_supp=42	exact=0	samples=720	part_supp=65	two_NminusD=8	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=8	best_prod=origin_subcube	prod_le_D=1
+SPACE	tr7_N12	D=10	feas=1	dim=2010	nfree=2010	rank=5
+ANAT	tr7_N12	D=10	K=2	dim=2010	min_supp=5	exact=0	samples=720	part_supp=11	two_NminusD=4	zero_one=0	takes_two=1	coord_peel=0	linear_peel=1	subcube_supp=0	subcube_dim=-1	best_prod_deg=8	best_prod=origin_subcube	prod_le_D=1
+CERT	tr7_N12	K=1	D=11	min_supp=2	exact=0	two_K=2
+CERT	tr7_N12	K=2	D=10	min_supp=5	exact=0	two_K=4
+CERT	tr7_N12	K=3	D=9	min_supp=34	exact=0	two_K=8
+CERT	tr7_N12	K=4	D=8	min_supp=167	exact=0	two_K=16
+CERT	tr7_N12	K=5	D=7	min_supp=499	exact=0	two_K=32
+CERT	tr7_N12	K=6	D=6	min_supp=1015	exact=0	two_K=64
+CONS	tr7_N12	alg=origin_subcube	valid=1	deg=8	savings=4	factors=8	o=6	dim_or_sub=4	beat_sub=0	match_o=0
+CONS	tr7_N12	alg=f3_linear_product	valid=1	deg=8	savings=4	factors=4	o=6	dim_or_sub=4	beat_sub=0	match_o=0
+CONS	tr7_N12	alg=monomial_product	valid=1	deg=9	savings=3	factors=9	o=6	dim_or_sub=4	beat_sub=0	match_o=0
+CONS	tr7_N12	alg=block_local_product	valid=0	deg=6	savings=0	factors=3	o=6	dim_or_sub=4	beat_sub=0	match_o=0
+GATEF	tr7_N12	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	supp=1059	deg=6
+ROW	tr37_N12	N=12	o=6	dH=6	sum=12	|Z|=2088	|ones|=2008	dim_or_sub=3	dim_any_sub=4	gate_supp=1070	gate_deg=6	sep_deg=6
+DUAL	tr37_N12	prod_ok=1	sum_eq_N=1
+SPACE	tr37_N12	D=6	feas=1	dim=501	nfree=501	rank=768
+ANAT	tr37_N12	D=6	K=6	dim=501	min_supp=1003	exact=0	samples=720	part_supp=1070	two_NminusD=64	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=9	best_prod=origin_subcube	prod_le_D=0
+SPACE	tr37_N12	D=7	feas=1	dim=1293	nfree=1293	rank=382
+ANAT	tr37_N12	D=7	K=5	dim=1293	min_supp=502	exact=0	samples=720	part_supp=533	two_NminusD=32	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=9	best_prod=origin_subcube	prod_le_D=0
+SPACE	tr37_N12	D=8	feas=1	dim=1788	nfree=1788	rank=142
+ANAT	tr37_N12	D=8	K=4	dim=1788	min_supp=166	exact=0	samples=720	part_supp=220	two_NminusD=16	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=9	best_prod=origin_subcube	prod_le_D=0
+SPACE	tr37_N12	D=9	feas=1	dim=2008	nfree=2008	rank=43
+ANAT	tr37_N12	D=9	K=3	dim=2008	min_supp=38	exact=0	samples=720	part_supp=60	two_NminusD=8	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=9	best_prod=origin_subcube	prod_le_D=1
+SPACE	tr37_N12	D=10	feas=1	dim=2074	nfree=2074	rank=5
+ANAT	tr37_N12	D=10	K=2	dim=2074	min_supp=5	exact=0	samples=720	part_supp=13	two_NminusD=4	zero_one=0	takes_two=1	coord_peel=0	linear_peel=1	subcube_supp=0	subcube_dim=-1	best_prod_deg=9	best_prod=origin_subcube	prod_le_D=1
+CERT	tr37_N12	K=1	D=11	min_supp=2	exact=0	two_K=2
+CERT	tr37_N12	K=2	D=10	min_supp=7	exact=0	two_K=4
+CERT	tr37_N12	K=3	D=9	min_supp=44	exact=0	two_K=8
+CERT	tr37_N12	K=4	D=8	min_supp=172	exact=0	two_K=16
+CERT	tr37_N12	K=5	D=7	min_supp=510	exact=0	two_K=32
+CERT	tr37_N12	K=6	D=6	min_supp=1027	exact=0	two_K=64
+CONS	tr37_N12	alg=origin_subcube	valid=1	deg=9	savings=3	factors=9	o=6	dim_or_sub=3	beat_sub=0	match_o=0
+CONS	tr37_N12	alg=f3_linear_product	valid=1	deg=9	savings=3	factors=5	o=6	dim_or_sub=3	beat_sub=0	match_o=0
+CONS	tr37_N12	alg=monomial_product	valid=1	deg=9	savings=3	factors=9	o=6	dim_or_sub=3	beat_sub=0	match_o=0
+CONS	tr37_N12	alg=block_local_product	valid=0	deg=6	savings=0	factors=3	o=6	dim_or_sub=3	beat_sub=0	match_o=0
+GATEF	tr37_N12	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	supp=1070	deg=6
+ROW	e123_N12	N=12	o=3	dH=9	sum=12	|Z|=992	|ones|=3104	dim_or_sub=0	dim_any_sub=0	gate_supp=65	gate_deg=9	sep_deg=3
+DUAL	e123_N12	prod_ok=1	sum_eq_N=1
+SPACE	e123_N12	D=8	feas=0	dim=-1	nfree=0	rank=0
+SPACE	e123_N12	D=9	feas=1	dim=912	nfree=912	rank=78
+ANAT	e123_N12	D=9	K=3	dim=912	min_supp=35	exact=0	samples=720	part_supp=65	two_NminusD=8	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=9	best_prod=block_local_product	prod_le_D=1
+SPACE	e123_N12	D=10	feas=1	dim=978	nfree=978	rank=12
+ANAT	e123_N12	D=10	K=2	dim=978	min_supp=6	exact=0	samples=720	part_supp=14	two_NminusD=4	zero_one=0	takes_two=1	coord_peel=0	linear_peel=1	subcube_supp=0	subcube_dim=-1	best_prod_deg=9	best_prod=block_local_product	prod_le_D=1
+CERT	e123_N12	K=1	D=11	min_supp=2	exact=0	two_K=2
+CERT	e123_N12	K=2	D=10	min_supp=6	exact=0	two_K=4
+CERT	e123_N12	K=3	D=9	min_supp=44	exact=0	two_K=8
+CONS	e123_N12	alg=origin_subcube	valid=1	deg=12	savings=0	factors=12	o=3	dim_or_sub=0	beat_sub=0	match_o=0
+CONS	e123_N12	alg=f3_linear_product	valid=1	deg=12	savings=0	factors=6	o=3	dim_or_sub=0	beat_sub=0	match_o=0
+CONS	e123_N12	alg=monomial_product	valid=1	deg=12	savings=0	factors=12	o=3	dim_or_sub=0	beat_sub=0	match_o=0
+CONS	e123_N12	alg=block_local_product	valid=1	deg=9	savings=3	factors=3	o=3	dim_or_sub=0	beat_sub=1	match_o=1
+GATEF	e123_N12	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	supp=65	deg=9
+ROW	rand_cubic_N14	N=14	o=7	dH=7	sum=14	|Z|=8240	|ones|=8144	dim_or_sub=4	dim_any_sub=-1	gate_supp=4303	gate_deg=7	sep_deg=7
+DUAL	rand_cubic_N14	prod_ok=1	sum_eq_N=1
+SPACE	rand_cubic_N14	D=7	feas=1	dim=1763	nfree=1763	rank=3252
+ANAT	rand_cubic_N14	D=7	K=7	dim=1763	min_supp=4219	exact=0	samples=240	part_supp=4303	two_NminusD=128	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=10	best_prod=origin_subcube	prod_le_D=0
+SPACE	rand_cubic_N14	D=8	feas=1	dim=4766	nfree=4766	rank=1776
+ANAT	rand_cubic_N14	D=8	K=6	dim=4766	min_supp=2234	exact=0	samples=240	part_supp=2270	two_NminusD=64	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=10	best_prod=origin_subcube	prod_le_D=0
+SPACE	rand_cubic_N14	D=10	feas=1	dim=7769	nfree=7769	rank=249
+ANAT	rand_cubic_N14	D=10	K=4	dim=7769	min_supp=286	exact=0	samples=240	part_supp=330	two_NminusD=16	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=10	best_prod=origin_subcube	prod_le_D=1
+SPACE	rand_cubic_N14	D=11	feas=1	dim=8133	nfree=8133	rank=57
+ANAT	rand_cubic_N14	D=11	K=3	dim=8133	min_supp=57	exact=0	samples=240	part_supp=73	two_NminusD=8	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=10	best_prod=origin_subcube	prod_le_D=1
+SPACE	rand_cubic_N14	D=12	feas=1	dim=8224	nfree=8224	rank=7
+ANAT	rand_cubic_N14	D=12	K=2	dim=8224	min_supp=7	exact=0	samples=240	part_supp=12	two_NminusD=4	zero_one=0	takes_two=1	coord_peel=0	linear_peel=1	subcube_supp=0	subcube_dim=-1	best_prod_deg=10	best_prod=origin_subcube	prod_le_D=1
+CERT	rand_cubic_N14	K=1	D=13	min_supp=2	exact=0	two_K=2
+CERT	rand_cubic_N14	K=2	D=12	min_supp=8	exact=0	two_K=4
+CERT	rand_cubic_N14	K=3	D=11	min_supp=50	exact=0	two_K=8
+CERT	rand_cubic_N14	K=4	D=10	min_supp=289	exact=0	two_K=16
+CERT	rand_cubic_N14	K=5	D=9	min_supp=924	exact=0	two_K=32
+CERT	rand_cubic_N14	K=6	D=8	min_supp=2255	exact=0	two_K=64
+CERT	rand_cubic_N14	K=7	D=7	min_supp=4252	exact=0	two_K=128
+CONS	rand_cubic_N14	alg=origin_subcube	valid=1	deg=10	savings=4	factors=10	o=7	dim_or_sub=4	beat_sub=0	match_o=0
+CONS	rand_cubic_N14	alg=f3_linear_product	valid=1	deg=11	savings=3	factors=6	o=7	dim_or_sub=4	beat_sub=0	match_o=0
+CONS	rand_cubic_N14	alg=monomial_product	valid=1	deg=11	savings=3	factors=11	o=7	dim_or_sub=4	beat_sub=0	match_o=0
+CONS	rand_cubic_N14	alg=block_local_product	valid=0	deg=6	savings=0	factors=4	o=7	dim_or_sub=4	beat_sub=0	match_o=0
+GATEF	rand_cubic_N14	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	supp=4303	deg=7
+ROW	tr7_N14	N=14	o=7	dH=7	sum=14	|Z|=8192	|ones|=8192	dim_or_sub=3	dim_any_sub=-1	gate_supp=4302	gate_deg=7	sep_deg=7
+DUAL	tr7_N14	prod_ok=1	sum_eq_N=1
+SPACE	tr7_N14	D=7	feas=1	dim=1715	nfree=1715	rank=3272
+ANAT	tr7_N14	D=7	K=7	dim=1715	min_supp=4228	exact=0	samples=240	part_supp=4302	two_NminusD=128	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=11	best_prod=origin_subcube	prod_le_D=0
+SPACE	tr7_N14	D=8	feas=1	dim=4718	nfree=4718	rank=1744
+ANAT	tr7_N14	D=8	K=6	dim=4718	min_supp=2253	exact=0	samples=240	part_supp=2339	two_NminusD=64	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=11	best_prod=origin_subcube	prod_le_D=0
+SPACE	tr7_N14	D=10	feas=1	dim=7721	nfree=7721	rank=244
+ANAT	tr7_N14	D=10	K=4	dim=7721	min_supp=284	exact=0	samples=240	part_supp=327	two_NminusD=16	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=11	best_prod=origin_subcube	prod_le_D=0
+SPACE	tr7_N14	D=11	feas=1	dim=8085	nfree=8085	rank=56
+ANAT	tr7_N14	D=11	K=3	dim=8085	min_supp=52	exact=0	samples=240	part_supp=78	two_NminusD=8	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=11	best_prod=origin_subcube	prod_le_D=1
+SPACE	tr7_N14	D=12	feas=1	dim=8176	nfree=8176	rank=8
+ANAT	tr7_N14	D=12	K=2	dim=8176	min_supp=7	exact=0	samples=240	part_supp=13	two_NminusD=4	zero_one=0	takes_two=1	coord_peel=0	linear_peel=1	subcube_supp=0	subcube_dim=-1	best_prod_deg=11	best_prod=origin_subcube	prod_le_D=1
+CERT	tr7_N14	K=1	D=13	min_supp=2	exact=0	two_K=2
+CERT	tr7_N14	K=2	D=12	min_supp=6	exact=0	two_K=4
+CERT	tr7_N14	K=3	D=11	min_supp=57	exact=0	two_K=8
+CERT	tr7_N14	K=4	D=10	min_supp=275	exact=0	two_K=16
+CERT	tr7_N14	K=5	D=9	min_supp=899	exact=0	two_K=32
+CERT	tr7_N14	K=6	D=8	min_supp=2260	exact=0	two_K=64
+CERT	tr7_N14	K=7	D=7	min_supp=4237	exact=0	two_K=128
+CONS	tr7_N14	alg=origin_subcube	valid=1	deg=11	savings=3	factors=11	o=7	dim_or_sub=3	beat_sub=0	match_o=0
+CONS	tr7_N14	alg=f3_linear_product	valid=1	deg=12	savings=2	factors=6	o=7	dim_or_sub=3	beat_sub=0	match_o=0
+CONS	tr7_N14	alg=monomial_product	valid=1	deg=12	savings=2	factors=12	o=7	dim_or_sub=3	beat_sub=0	match_o=0
+CONS	tr7_N14	alg=block_local_product	valid=0	deg=6	savings=0	factors=4	o=7	dim_or_sub=3	beat_sub=0	match_o=0
+GATEF	tr7_N14	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	supp=4302	deg=7
+ROW	tr37_N14	N=14	o=7	dH=7	sum=14	|Z|=8192	|ones|=8192	dim_or_sub=3	dim_any_sub=-1	gate_supp=4250	gate_deg=7	sep_deg=7
+DUAL	tr37_N14	prod_ok=1	sum_eq_N=1
+SPACE	tr37_N14	D=7	feas=1	dim=1715	nfree=1715	rank=3198
+ANAT	tr37_N14	D=7	K=7	dim=1715	min_supp=4233	exact=0	samples=240	part_supp=4250	two_NminusD=128	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=11	best_prod=origin_subcube	prod_le_D=0
+SPACE	tr37_N14	D=8	feas=1	dim=4718	nfree=4718	rank=1710
+ANAT	tr37_N14	D=8	K=6	dim=4718	min_supp=2245	exact=0	samples=240	part_supp=2330	two_NminusD=64	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=11	best_prod=origin_subcube	prod_le_D=0
+SPACE	tr37_N14	D=10	feas=1	dim=7721	nfree=7721	rank=243
+ANAT	tr37_N14	D=10	K=4	dim=7721	min_supp=270	exact=0	samples=240	part_supp=344	two_NminusD=16	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=11	best_prod=origin_subcube	prod_le_D=0
+SPACE	tr37_N14	D=11	feas=1	dim=8085	nfree=8085	rank=53
+ANAT	tr37_N14	D=11	K=3	dim=8085	min_supp=56	exact=0	samples=240	part_supp=80	two_NminusD=8	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=11	best_prod=origin_subcube	prod_le_D=1
+SPACE	tr37_N14	D=12	feas=1	dim=8176	nfree=8176	rank=5
+ANAT	tr37_N14	D=12	K=2	dim=8176	min_supp=7	exact=0	samples=240	part_supp=13	two_NminusD=4	zero_one=0	takes_two=1	coord_peel=0	linear_peel=1	subcube_supp=0	subcube_dim=-1	best_prod_deg=11	best_prod=origin_subcube	prod_le_D=1
+CERT	tr37_N14	K=1	D=13	min_supp=2	exact=0	two_K=2
+CERT	tr37_N14	K=2	D=12	min_supp=8	exact=0	two_K=4
+CERT	tr37_N14	K=3	D=11	min_supp=61	exact=0	two_K=8
+CERT	tr37_N14	K=4	D=10	min_supp=270	exact=0	two_K=16
+CERT	tr37_N14	K=5	D=9	min_supp=942	exact=0	two_K=32
+CERT	tr37_N14	K=6	D=8	min_supp=2246	exact=0	two_K=64
+CERT	tr37_N14	K=7	D=7	min_supp=4213	exact=0	two_K=128
+CONS	tr37_N14	alg=origin_subcube	valid=1	deg=11	savings=3	factors=11	o=7	dim_or_sub=3	beat_sub=0	match_o=0
+CONS	tr37_N14	alg=f3_linear_product	valid=1	deg=12	savings=2	factors=6	o=7	dim_or_sub=3	beat_sub=0	match_o=0
+CONS	tr37_N14	alg=monomial_product	valid=1	deg=12	savings=2	factors=12	o=7	dim_or_sub=3	beat_sub=0	match_o=0
+CONS	tr37_N14	alg=block_local_product	valid=0	deg=7	savings=0	factors=4	o=7	dim_or_sub=3	beat_sub=0	match_o=0
+GATEF	tr37_N14	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	supp=4250	deg=7
+ROW	e123_N14	N=14	o=3	dH=11	sum=14	|Z|=4096	|ones|=12288	dim_or_sub=0	dim_any_sub=-1	gate_supp=92	gate_deg=11	sep_deg=3
+DUAL	e123_N14	prod_ok=1	sum_eq_N=1
+SPACE	e123_N14	D=10	feas=0	dim=-1	nfree=0	rank=0
+SPACE	e123_N14	D=11	feas=1	dim=3989	nfree=3989	rank=15
+ANAT	e123_N14	D=11	K=3	dim=3989	min_supp=53	exact=0	samples=240	part_supp=92	two_NminusD=8	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	subcube_dim=-1	best_prod_deg=11	best_prod=block_local_product	prod_le_D=1
+SPACE	e123_N14	D=12	feas=1	dim=4080	nfree=4080	rank=15
+ANAT	e123_N14	D=12	K=2	dim=4080	min_supp=6	exact=0	samples=240	part_supp=14	two_NminusD=4	zero_one=0	takes_two=1	coord_peel=1	linear_peel=1	subcube_supp=0	subcube_dim=-1	best_prod_deg=11	best_prod=block_local_product	prod_le_D=1
+CERT	e123_N14	K=1	D=13	min_supp=2	exact=0	two_K=2
+CERT	e123_N14	K=2	D=12	min_supp=8	exact=0	two_K=4
+CERT	e123_N14	K=3	D=11	min_supp=59	exact=0	two_K=8
+CONS	e123_N14	alg=origin_subcube	valid=1	deg=14	savings=0	factors=14	o=3	dim_or_sub=0	beat_sub=0	match_o=0
+CONS	e123_N14	alg=f3_linear_product	valid=1	deg=14	savings=0	factors=7	o=3	dim_or_sub=0	beat_sub=0	match_o=0
+CONS	e123_N14	alg=monomial_product	valid=1	deg=14	savings=0	factors=14	o=3	dim_or_sub=0	beat_sub=0	match_o=0
+CONS	e123_N14	alg=block_local_product	valid=1	deg=11	savings=3	factors=4	o=3	dim_or_sub=0	beat_sub=1	match_o=1
+GATEF	e123_N14	zero_one=0	takes_two=1	coord_peel=0	linear_peel=0	subcube_supp=0	supp=92	deg=11

@@ -1,0 +1,17 @@
+name	zero_one	takes_two	coord_peel	linear_peel	subcube_supp	supp	deg
+rand_cubic_N8	0	1	0	0	0	68	4
+tr7_N8	0	1	0	0	0	61	4
+tr37_N8	0	1	0	0	0	55	4
+e123_N8	0	1	0	0	0	10	6
+rand_cubic_N10	0	1	0	0	0	255	5
+tr7_N10	0	1	0	0	0	260	5
+tr37_N10	0	1	0	0	0	262	5
+e123_N10	0	1	1	1	0	11	8
+rand_cubic_N12	0	1	0	0	0	1056	6
+tr7_N12	0	1	0	0	0	1059	6
+tr37_N12	0	1	0	0	0	1070	6
+e123_N12	0	1	0	0	0	65	9
+rand_cubic_N14	0	1	0	0	0	4303	7
+tr7_N14	0	1	0	0	0	4302	7
+tr37_N14	0	1	0	0	0	4250	7
+e123_N14	0	1	0	0	0	92	11

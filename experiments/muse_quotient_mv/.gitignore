@@ -1,0 +1,4 @@
+build/
+__pycache__/
+# 48 Z/6 MV families (~15 MB); regenerate with s2_crt_slice.py
+families/

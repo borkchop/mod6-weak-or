@@ -1,0 +1,50 @@
+family	lambda	c_limit=lambda/4	L=ln_m	c_eff(L)	c_eff/c_eff(BBR)
+BBR (Grolmusz/Kutin-type)	1.0	0.25	1e+03	0.2995	1.0
+BBR (Grolmusz/Kutin-type)	1.0	0.25	1e+04	0.2579	1.0
+BBR (Grolmusz/Kutin-type)	1.0	0.25	1e+05	0.2143	1.0
+BBR (Grolmusz/Kutin-type)	1.0	0.25	1e+06	0.2274	1.0
+BBR (Grolmusz/Kutin-type)	1.0	0.25	1e+08	0.2089	1.0
+BBR (Grolmusz/Kutin-type)	1.0	0.25	1e+10	0.1533	1.0
+BBR (Grolmusz/Kutin-type)	1.0	0.25	1e+12	0.1469	1.0
+BL exact-3 (2*3^(b-1)-1)	1.5	0.375	1e+03	0.4121	1.3757
+BL exact-3 (2*3^(b-1)-1)	1.5	0.375	1e+04	0.4463	1.7308
+BL exact-3 (2*3^(b-1)-1)	1.5	0.375	1e+05	0.4377	2.0425
+BL exact-3 (2*3^(b-1)-1)	1.5	0.375	1e+06	0.3903	1.7162
+BL exact-3 (2*3^(b-1)-1)	1.5	0.375	1e+08	0.3127	1.4966
+BL exact-3 (2*3^(b-1)-1)	1.5	0.375	1e+10	0.4193	2.7355
+BL exact-3 (2*3^(b-1)-1)	1.5	0.375	1e+12	0.1935	1.317
+mixed deg-3 seed W=27	1.75	0.4375	1e+03	0.4258	1.4216
+mixed deg-3 seed W=27	1.75	0.4375	1e+04	0.3539	1.3722
+mixed deg-3 seed W=27	1.75	0.4375	1e+05	0.3822	1.7838
+mixed deg-3 seed W=27	1.75	0.4375	1e+06	0.4116	1.8098
+mixed deg-3 seed W=27	1.75	0.4375	1e+08	0.303	1.4503
+mixed deg-3 seed W=27	1.75	0.4375	1e+10	0.292	1.9046
+mixed deg-3 seed W=27	1.75	0.4375	1e+12	0.1531	1.0421
+pure F3 seed deg 9 (Lean)	1.9	0.475	1e+03	0.4881	1.6295
+pure F3 seed deg 9 (Lean)	1.9	0.475	1e+04	0.3976	1.542
+pure F3 seed deg 9 (Lean)	1.9	0.475	1e+05	0.348	1.6241
+pure F3 seed deg 9 (Lean)	1.9	0.475	1e+06	0.3914	1.7211
+pure F3 seed deg 9 (Lean)	1.9	0.475	1e+08	0.2791	1.3358
+pure F3 seed deg 9 (Lean)	1.9	0.475	1e+10	0.2732	1.782
+pure F3 seed deg 9 (Lean)	1.9	0.475	1e+12	0.2358	1.6054
+pure F3 seed deg 27	1.9643	0.4911	1e+03	0.528	1.7626
+pure F3 seed deg 27	1.9643	0.4911	1e+04	0.4435	1.7198
+pure F3 seed deg 27	1.9643	0.4911	1e+05	0.3594	1.6774
+pure F3 seed deg 27	1.9643	0.4911	1e+06	0.3836	1.6865
+pure F3 seed deg 27	1.9643	0.4911	1e+08	0.3174	1.5193
+pure F3 seed deg 27	1.9643	0.4911	1e+10	0.2898	1.8905
+pure F3 seed deg 27	1.9643	0.4911	1e+12	0.2554	1.7387
+pure F3 seed deg 81	1.9878	0.497	1e+03	0.5422	1.8101
+pure F3 seed deg 81	1.9878	0.497	1e+04	0.4597	1.7828
+pure F3 seed deg 81	1.9878	0.497	1e+05	0.3767	1.7581
+pure F3 seed deg 81	1.9878	0.497	1e+06	0.3803	1.6721
+pure F3 seed deg 81	1.9878	0.497	1e+08	0.3498	1.6744
+pure F3 seed deg 81	1.9878	0.497	1e+10	0.26	1.6962
+pure F3 seed deg 81	1.9878	0.497	1e+12	0.253	1.7222
+pure F3 seed deg 243	1.9959	0.499	1e+03	0.0252	0.0841
+pure F3 seed deg 243	1.9959	0.499	1e+04	0.4653	1.8042
+pure F3 seed deg 243	1.9959	0.499	1e+05	0.3826	1.7856
+pure F3 seed deg 243	1.9959	0.499	1e+06	0.3792	1.6673
+pure F3 seed deg 243	1.9959	0.499	1e+08	0.3608	1.7268
+pure F3 seed deg 243	1.9959	0.499	1e+10	0.2688	1.7538
+pure F3 seed deg 243	1.9959	0.499	1e+12	0.2524	1.718

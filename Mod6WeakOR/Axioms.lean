@@ -97,6 +97,7 @@ import Mod6WeakOR.EnlargedSeparatorN28
 import Mod6WeakOR.QuadraticRestriction
 import Mod6WeakOR.QuadraticExtension
 import Mod6WeakOR.TraceCubicGate
+import Mod6WeakOR.QuotientMVLift
 
 /-! Axiom check for the main theorems. Each should print exactly
 `[propext, Classical.choice, Quot.sound]`. -/
@@ -1245,3 +1246,20 @@ rank-1 bound `N ≤ 8`. -/
 #print axioms Mod6Statements.trace7m8_originDegree_gt_three
 #print axioms Mod6Statements.trace7m8_certificate
 #print axioms Mod6Statements.trace3m8_origin_ge_two
+
+-- Lifting maps for symmetric mod-6 weak-OR pairs and the λ = 19/10 matching-vector family
+#print axioms Mod6Statements.QuotientMVLift.hasBinDeg_iff_fwdDiff
+#print axioms Mod6Statements.QuotientMVLift.hasBinDeg_comp_mul
+#print axioms Mod6Statements.QuotientMVLift.hasBinDeg_periodic
+#print axioms Mod6Statements.QuotientMVLift.lift2_hasBinDeg
+#print axioms Mod6Statements.QuotientMVLift.lift3_hasBinDeg
+#print axioms Mod6Statements.QuotientMVLift.lift2_covers
+#print axioms Mod6Statements.QuotientMVLift.lift2_zero
+#print axioms Mod6Statements.QuotientMVLift.lift3_covers
+#print axioms Mod6Statements.QuotientMVLift.lift3_zero
+#print axioms Mod6Statements.QuotientMVLift.seed3_values
+#print axioms Mod6Statements.QuotientMVLift.liftFamily
+#print axioms Mod6Statements.QuotientMVLift.instance_W303
+#print axioms Mod6Statements.QuotientMVLift.mv_of_covers
+#print axioms Mod6Statements.QuotientMVLift.mv_dimension
+#print axioms Mod6Statements.QuotientMVLift.mv_liftFamily

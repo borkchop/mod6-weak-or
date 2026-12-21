@@ -20,7 +20,11 @@ The proven cap only gives λ ≤ 3. The lifts (Lean: `lift2_covers`, `lift3_cove
 
 `rho.py` reports ρ = (W + 1)/((W3 + 1)(d2 + 1)). Any ρ > 1 would falsify fact 2.
 
-Box d2 = 0..31, d3 = 14..60 (still running): see `sweep_d2_0_31_d3_14_60.tsv`. So far the maximum ρ is exactly 1, with zero violations. The maximum λ is 55/28 = 1.964286, reached by the lifted degree-27 seed.
+Box d2 = 0..31, d3 = 14..60, complete (1,504 cells, every W exact): see `sweep_d2_0_31_d3_14_60.tsv`.
+
+- **No λ > 2.** The maximum λ is 55/28 = 1.964286, reached only by the lifted degree-27 seed at d2 = 2^i − 1.
+- **The product inequality holds throughout.** The maximum ρ is exactly 1, with zero violations.
+- **Every distinct λ > 1.9 passes the independent checker.** The values are 55/28, 1679/868, 56/29, 59/31 and 799/420 (`witnesses/`), and each gives `VERIFIED` and `TAMPER_REJECTED` from `scripts/verify_lambda_pair.py`.
 
 For pure ternary runs, W3(d3) = d3 + 3^b when 3^b ≤ d3 < 2·3^b, and W3(d3) = 2·3^b up to the next power of 3. This never exceeds 2·d3.
 

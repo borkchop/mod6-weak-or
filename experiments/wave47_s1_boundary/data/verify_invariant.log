@@ -1,0 +1,16 @@
+== chunk 0
+invariant certificates checked: 9177
+VERIFIED
+TAMPER_REJECTED
+== chunk 1
+invariant certificates checked: 9182
+VERIFIED
+TAMPER_REJECTED
+== chunk 2
+invariant certificates checked: 9182
+VERIFIED
+TAMPER_REJECTED
+== chunk 3
+invariant certificates checked: 9184
+VERIFIED
+TAMPER_REJECTED

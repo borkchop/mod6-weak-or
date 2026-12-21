@@ -1,0 +1,5 @@
+{"label":"singleton_freeze:2","profile":[6,71,1],"seconds":10.395,"freeze":true,"fix_q":false,"fix_f":false,"status":"UNSAT"}
+{"label":"singleton_fix_q:2","profile":[6,71,1],"seconds":0.379,"freeze":true,"fix_q":true,"fix_f":false,"status":"UNSAT"}
+{"label":"singleton_fix_f:2","profile":[6,71,1],"seconds":0.287,"freeze":true,"fix_q":false,"fix_f":true,"status":"UNSAT"}
+{"label":"singleton_phase:2","profile":[6,71,1],"seconds":46.964,"freeze":false,"fix_q":false,"fix_f":false,"status":"UNKNOWN"}
+{"summary":"lift","captures":0}

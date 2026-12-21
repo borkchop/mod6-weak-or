@@ -75,6 +75,7 @@ import Mod6WeakOR.H3CosetCollapse
 import Mod6WeakOR.CodeWeight
 import Mod6WeakOR.CodeWeightLower
 import Mod6WeakOR.CutWeakOR
+import Mod6WeakOR.MuseMatching
 import Mod6WeakOR.CutM6Exact
 import Mod6WeakOR.WLocalCaps
 import Mod6WeakOR.CodeWeightOps
@@ -1245,3 +1246,11 @@ rank-1 bound `N ≤ 8`. -/
 #print axioms Mod6Statements.trace7m8_originDegree_gt_three
 #print axioms Mod6Statements.trace7m8_certificate
 #print axioms Mod6Statements.trace3m8_origin_ge_two
+
+-- Modified BBR, the explicit matching-vector lift and parameter bounds
+#print axioms Mod6Statements.MuseMatching.ternary_ne
+#print axioms Mod6Statements.MuseMatching.weakOR
+#print axioms Mod6Statements.MuseMatching.feature_card
+#print axioms Mod6Statements.MuseMatching.matching
+#print axioms Mod6Statements.MuseMatching.uniform_grid
+#print axioms Mod6Statements.MuseMatching.half_of_growth

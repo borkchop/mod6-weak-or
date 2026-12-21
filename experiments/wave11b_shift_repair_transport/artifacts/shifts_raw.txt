@@ -1,0 +1,132 @@
+SHIFT	rand_cubic_N8	kind=min_rank	x0=113	wt=4	rank=4	rhalf=2	leak=64	delta_f2=2	D1=4	drepL=3	drepD=3	sumL=7	prod_part=7	prod_best=7	prodD=7	deg_1mdelta=8	sing_dim=5	r_eff=3	degR_sub=4	D1_rest=2	rest_sum=6	rest_prod=6
+SHIFT	rand_cubic_N8	kind=min_leak	x0=1	wt=1	rank=6	rhalf=3	leak=56	delta_f2=2	D1=4	drepL=3	drepD=3	sumL=7	prod_part=7	prod_best=7	prodD=7	deg_1mdelta=6	sing_dim=5	r_eff=3	degR_sub=4	D1_rest=1	rest_sum=5	rest_prod=5
+SHIFT	rand_cubic_N8	kind=sample	x0=212	wt=4	rank=6	rhalf=3	leak=72	delta_f2=2	D1=4	drepL=3	drepD=4	sumL=7	prod_part=7	prod_best=7	prodD=8	deg_1mdelta=8	sing_dim=4	r_eff=4	degR_sub=5	D1_rest=2	rest_sum=7	rest_prod=7
+SHIFT	rand_cubic_N8	kind=sample	x0=203	wt=5	rank=6	rhalf=3	leak=64	delta_f2=2	D1=4	drepL=3	drepD=4	sumL=7	prod_part=7	prod_best=7	prodD=7	deg_1mdelta=7	sing_dim=4	r_eff=4	degR_sub=5	D1_rest=2	rest_sum=7	rest_prod=7
+SHIFT	rand_cubic_N8	kind=sample	x0=193	wt=3	rank=4	rhalf=2	leak=64	delta_f2=2	D1=4	drepL=3	drepD=4	sumL=7	prod_part=7	prod_best=7	prodD=8	deg_1mdelta=7	sing_dim=5	r_eff=3	degR_sub=4	D1_rest=3	rest_sum=7	rest_prod=7
+BEST	rand_cubic_N8	kind=min_leak	x0=1	D1=4	drepL=3	sumL=7	prod_best=7	rest_prod=5	savings_prod=1	savings_rest=3
+SHIFT	tr7_N8	kind=min_rank	x0=12	wt=2	rank=4	rhalf=2	leak=48	delta_f2=2	D1=4	drepL=2	drepD=2	sumL=6	prod_part=6	prod_best=6	prodD=6	deg_1mdelta=7	sing_dim=6	r_eff=2	degR_sub=2	D1_rest=3	rest_sum=5	rest_prod=5
+SHIFT	tr7_N8	kind=max_rank	x0=3	wt=2	rank=6	rhalf=3	leak=64	delta_f2=2	D1=4	drepL=3	drepD=4	sumL=7	prod_part=7	prod_best=7	prodD=8	deg_1mdelta=8	sing_dim=4	r_eff=4	degR_sub=5	D1_rest=2	rest_sum=7	rest_prod=7
+SHIFT	tr7_N8	kind=wt1	x0=1	wt=1	rank=4	rhalf=2	leak=80	delta_f2=2	D1=4	drepL=3	drepD=4	sumL=7	prod_part=7	prod_best=7	prodD=7	deg_1mdelta=6	sing_dim=5	r_eff=3	degR_sub=4	D1_rest=0	rest_sum=4	rest_prod=4
+SHIFT	tr7_N8	kind=sample	x0=212	wt=4	rank=6	rhalf=3	leak=64	delta_f2=2	D1=4	drepL=3	drepD=4	sumL=7	prod_part=7	prod_best=7	prodD=7	deg_1mdelta=7	sing_dim=4	r_eff=4	degR_sub=5	D1_rest=2	rest_sum=7	rest_prod=7
+SHIFT	tr7_N8	kind=sample	x0=249	wt=6	rank=6	rhalf=3	leak=64	delta_f2=2	D1=4	drepL=3	drepD=4	sumL=7	prod_part=7	prod_best=7	prodD=8	deg_1mdelta=8	sing_dim=4	r_eff=4	degR_sub=5	D1_rest=1	rest_sum=6	rest_prod=6
+SHIFT	tr7_N8	kind=sample	x0=190	wt=6	rank=6	rhalf=3	leak=64	delta_f2=2	D1=4	drepL=3	drepD=4	sumL=7	prod_part=7	prod_best=7	prodD=8	deg_1mdelta=8	sing_dim=4	r_eff=4	degR_sub=5	D1_rest=2	rest_sum=7	rest_prod=7
+BEST	tr7_N8	kind=min_rank	x0=12	D1=4	drepL=2	sumL=6	prod_best=6	rest_prod=5	savings_prod=2	savings_rest=3
+SHIFT	tr37_N8	kind=min_rank	x0=12	wt=2	rank=4	rhalf=2	leak=48	delta_f2=2	D1=4	drepL=3	drepD=3	sumL=7	prod_part=7	prod_best=7	prodD=7	deg_1mdelta=7	sing_dim=6	r_eff=2	degR_sub=3	D1_rest=2	rest_sum=5	rest_prod=5
+SHIFT	tr37_N8	kind=max_rank	x0=3	wt=2	rank=6	rhalf=3	leak=72	delta_f2=2	D1=4	drepL=3	drepD=4	sumL=7	prod_part=7	prod_best=7	prodD=7	deg_1mdelta=7	sing_dim=4	r_eff=4	degR_sub=5	D1_rest=1	rest_sum=6	rest_prod=6
+SHIFT	tr37_N8	kind=wt1	x0=1	wt=1	rank=4	rhalf=2	leak=80	delta_f2=2	D1=4	drepL=3	drepD=4	sumL=7	prod_part=7	prod_best=7	prodD=7	deg_1mdelta=6	sing_dim=5	r_eff=3	degR_sub=4	D1_rest=1	rest_sum=5	rest_prod=5
+SHIFT	tr37_N8	kind=sample	x0=177	wt=4	rank=6	rhalf=3	leak=56	delta_f2=2	D1=4	drepL=3	drepD=3	sumL=7	prod_part=7	prod_best=7	prodD=7	deg_1mdelta=6	sing_dim=5	r_eff=3	degR_sub=4	D1_rest=3	rest_sum=7	rest_prod=7
+SHIFT	tr37_N8	kind=sample	x0=217	wt=5	rank=6	rhalf=3	leak=72	delta_f2=2	D1=4	drepL=3	drepD=4	sumL=7	prod_part=7	prod_best=7	prodD=7	deg_1mdelta=7	sing_dim=4	r_eff=4	degR_sub=6	D1_rest=2	rest_sum=8	rest_prod=8
+SHIFT	tr37_N8	kind=sample	x0=158	wt=5	rank=6	rhalf=3	leak=72	delta_f2=2	D1=4	drepL=3	drepD=4	sumL=7	prod_part=7	prod_best=7	prodD=7	deg_1mdelta=7	sing_dim=4	r_eff=4	degR_sub=6	D1_rest=1	rest_sum=7	rest_prod=7
+BEST	tr37_N8	kind=min_rank	x0=12	D1=4	drepL=3	sumL=7	prod_best=7	rest_prod=5	savings_prod=1	savings_rest=3
+SHIFT	dickson_N8	kind=min_rank	x0=1	wt=1	rank=0	rhalf=0	leak=64	delta_f2=1	D1=4	drepL=1	drepD=1	sumL=5	prod_part=5	prod_best=5	prodD=5	deg_1mdelta=1	sing_dim=7	r_eff=1	degR_sub=1	D1_rest=3	rest_sum=4	rest_prod=4
+SHIFT	dickson_N8	kind=sample	x0=175	wt=6	rank=0	rhalf=0	leak=64	delta_f2=1	D1=4	drepL=3	drepD=3	sumL=7	prod_part=7	prod_best=7	prodD=7	deg_1mdelta=6	sing_dim=7	r_eff=1	degR_sub=3	D1_rest=3	rest_sum=6	rest_prod=6
+SHIFT	dickson_N8	kind=sample	x0=236	wt=5	rank=0	rhalf=0	leak=64	delta_f2=1	D1=4	drepL=3	drepD=3	sumL=7	prod_part=7	prod_best=7	prodD=7	deg_1mdelta=5	sing_dim=7	r_eff=1	degR_sub=3	D1_rest=3	rest_sum=6	rest_prod=6
+SHIFT	dickson_N8	kind=sample	x0=161	wt=3	rank=0	rhalf=0	leak=64	delta_f2=1	D1=4	drepL=2	drepD=2	sumL=6	prod_part=6	prod_best=6	prodD=6	deg_1mdelta=3	sing_dim=7	r_eff=1	degR_sub=2	D1_rest=2	rest_sum=4	rest_prod=4
+BEST	dickson_N8	kind=min_rank	x0=1	D1=4	drepL=1	sumL=5	prod_best=5	rest_prod=4	savings_prod=3	savings_rest=4
+SHIFT	bent_plus_cubic_N8	kind=min_rank	x0=8	wt=1	rank=0	rhalf=0	leak=64	delta_f2=1	D1=4	drepL=1	drepD=1	sumL=5	prod_part=5	prod_best=5	prodD=5	deg_1mdelta=1	sing_dim=7	r_eff=1	degR_sub=1	D1_rest=3	rest_sum=4	rest_prod=4
+SHIFT	bent_plus_cubic_N8	kind=min_leak	x0=1	wt=1	rank=2	rhalf=1	leak=64	delta_f2=2	D1=4	drepL=2	drepD=2	sumL=6	prod_part=6	prod_best=6	prodD=6	deg_1mdelta=3	sing_dim=6	r_eff=2	degR_sub=2	D1_rest=2	rest_sum=4	rest_prod=4
+SHIFT	bent_plus_cubic_N8	kind=sample	x0=189	wt=6	rank=2	rhalf=1	leak=64	delta_f2=2	D1=4	drepL=3	drepD=3	sumL=7	prod_part=7	prod_best=7	prodD=7	deg_1mdelta=6	sing_dim=6	r_eff=2	degR_sub=4	D1_rest=2	rest_sum=6	rest_prod=6
+SHIFT	bent_plus_cubic_N8	kind=sample	x0=234	wt=5	rank=2	rhalf=1	leak=64	delta_f2=2	D1=4	drepL=3	drepD=3	sumL=7	prod_part=7	prod_best=7	prodD=7	deg_1mdelta=6	sing_dim=6	r_eff=2	degR_sub=3	D1_rest=2	rest_sum=5	rest_prod=5
+SHIFT	bent_plus_cubic_N8	kind=sample	x0=170	wt=4	rank=2	rhalf=1	leak=64	delta_f2=2	D1=4	drepL=3	drepD=3	sumL=7	prod_part=7	prod_best=7	prodD=7	deg_1mdelta=6	sing_dim=6	r_eff=2	degR_sub=3	D1_rest=2	rest_sum=5	rest_prod=5
+BEST	bent_plus_cubic_N8	kind=min_rank	x0=8	D1=4	drepL=1	sumL=5	prod_best=5	rest_prod=4	savings_prod=3	savings_rest=4
+SHIFT	e123_N8	kind=min_rank	x0=255	wt=8	rank=0	rhalf=0	leak=0	delta_f2=0	D1=6	drepL=0	drepD=0	sumL=6	prod_part=6	prod_best=6	prodD=6	deg_1mdelta=0	sing_dim=8	r_eff=0	degR_sub=0	D1_rest=6	rest_sum=6	rest_prod=6
+SHIFT	e123_N8	kind=max_rank	x0=15	wt=4	rank=2	rhalf=1	leak=32	delta_f2=2	D1=4	drepL=2	drepD=2	sumL=6	prod_part=6	prod_best=6	prodD=6	deg_1mdelta=8	sing_dim=7	r_eff=1	degR_sub=2	D1_rest=4	rest_sum=6	rest_prod=6
+SHIFT	e123_N8	kind=sample	x0=201	wt=4	rank=2	rhalf=1	leak=32	delta_f2=2	D1=4	drepL=2	drepD=2	sumL=6	prod_part=6	prod_best=6	prodD=6	deg_1mdelta=8	sing_dim=7	r_eff=1	degR_sub=2	D1_rest=4	rest_sum=6	rest_prod=6
+SHIFT	e123_N8	kind=sample	x0=85	wt=4	rank=2	rhalf=1	leak=32	delta_f2=2	D1=4	drepL=2	drepD=2	sumL=6	prod_part=6	prod_best=6	prodD=6	deg_1mdelta=8	sing_dim=7	r_eff=1	degR_sub=2	D1_rest=4	rest_sum=6	rest_prod=6
+SHIFT	e123_N8	kind=sample	x0=163	wt=4	rank=2	rhalf=1	leak=32	delta_f2=2	D1=4	drepL=2	drepD=2	sumL=6	prod_part=6	prod_best=6	prodD=6	deg_1mdelta=8	sing_dim=7	r_eff=1	degR_sub=2	D1_rest=4	rest_sum=6	rest_prod=6
+BEST	e123_N8	kind=min_rank	x0=255	D1=6	drepL=0	sumL=6	prod_best=6	rest_prod=6	savings_prod=2	savings_rest=2
+SHIFT	rand_cubic_N10	kind=min_rank	x0=66	wt=2	rank=6	rhalf=3	leak=224	delta_f2=2	D1=5	drepL=4	drepD=4	sumL=9	prod_part=9	prod_best=9	prodD=9	deg_1mdelta=9	sing_dim=7	r_eff=3	degR_sub=4	D1_rest=3	rest_sum=7	rest_prod=7
+SHIFT	rand_cubic_N10	kind=max_rank	x0=1	wt=1	rank=8	rhalf=4	leak=240	delta_f2=2	D1=5	drepL=4	drepD=4	sumL=9	prod_part=9	prod_best=9	prodD=9	deg_1mdelta=8	sing_dim=6	r_eff=4	degR_sub=5	D1_rest=3	rest_sum=8	rest_prod=8
+SHIFT	rand_cubic_N10	kind=sample	x0=49	wt=3	rank=8	rhalf=4	leak=272	delta_f2=2	D1=5	drepL=4	drepD=4	sumL=9	prod_part=9	prod_best=9	prodD=9	deg_1mdelta=9	sing_dim=5	r_eff=5	degR_sub=5	D1_rest=2	rest_sum=7	rest_prod=7
+SHIFT	rand_cubic_N10	kind=sample	x0=1021	wt=9	rank=8	rhalf=4	leak=256	delta_f2=2	D1=5	drepL=4	drepD=5	sumL=9	prod_part=9	prod_best=9	prodD=9	deg_1mdelta=9	sing_dim=5	r_eff=5	degR_sub=7	D1_rest=1	rest_sum=8	rest_prod=8
+SHIFT	rand_cubic_N10	kind=sample	x0=533	wt=4	rank=8	rhalf=4	leak=240	delta_f2=2	D1=5	drepL=4	drepD=5	sumL=9	prod_part=9	prod_best=9	prodD=10	deg_1mdelta=9	sing_dim=6	r_eff=4	degR_sub=5	D1_rest=3	rest_sum=8	rest_prod=8
+BEST	rand_cubic_N10	kind=min_rank	x0=66	D1=5	drepL=4	sumL=9	prod_best=9	rest_prod=7	savings_prod=1	savings_rest=3
+SHIFT	tr7_N10	kind=min_rank	x0=90	wt=4	rank=6	rhalf=3	leak=224	delta_f2=2	D1=5	drepL=4	drepD=4	sumL=9	prod_part=9	prod_best=9	prodD=9	deg_1mdelta=8	sing_dim=7	r_eff=3	degR_sub=4	D1_rest=3	rest_sum=7	rest_prod=7
+SHIFT	tr7_N10	kind=max_rank	x0=1	wt=1	rank=8	rhalf=4	leak=240	delta_f2=2	D1=5	drepL=4	drepD=4	sumL=9	prod_part=9	prod_best=9	prodD=9	deg_1mdelta=8	sing_dim=6	r_eff=4	degR_sub=5	D1_rest=2	rest_sum=7	rest_prod=7
+SHIFT	tr7_N10	kind=sample	x0=63	wt=6	rank=8	rhalf=4	leak=240	delta_f2=2	D1=5	drepL=4	drepD=5	sumL=9	prod_part=9	prod_best=9	prodD=9	deg_1mdelta=9	sing_dim=6	r_eff=4	degR_sub=5	D1_rest=2	rest_sum=7	rest_prod=7
+SHIFT	tr7_N10	kind=sample	x0=1022	wt=9	rank=8	rhalf=4	leak=256	delta_f2=2	D1=5	drepL=4	drepD=5	sumL=9	prod_part=9	prod_best=9	prodD=9	deg_1mdelta=9	sing_dim=5	r_eff=5	degR_sub=6	D1_rest=2	rest_sum=8	rest_prod=8
+SHIFT	tr7_N10	kind=sample	x0=534	wt=4	rank=8	rhalf=4	leak=256	delta_f2=2	D1=5	drepL=4	drepD=5	sumL=9	prod_part=9	prod_best=9	prodD=10	deg_1mdelta=10	sing_dim=5	r_eff=5	degR_sub=6	D1_rest=2	rest_sum=8	rest_prod=8
+BEST	tr7_N10	kind=min_rank	x0=90	D1=5	drepL=4	sumL=9	prod_best=9	rest_prod=7	savings_prod=1	savings_rest=3
+SHIFT	tr37_N10	kind=min_rank	x0=14	wt=3	rank=6	rhalf=3	leak=256	delta_f2=2	D1=5	drepL=4	drepD=5	sumL=9	prod_part=9	prod_best=9	prodD=10	deg_1mdelta=8	sing_dim=6	r_eff=4	degR_sub=6	D1_rest=1	rest_sum=7	rest_prod=7
+SHIFT	tr37_N10	kind=min_leak	x0=1	wt=1	rank=8	rhalf=4	leak=240	delta_f2=2	D1=5	drepL=4	drepD=4	sumL=9	prod_part=9	prod_best=9	prodD=9	deg_1mdelta=8	sing_dim=6	r_eff=4	degR_sub=5	D1_rest=2	rest_sum=7	rest_prod=7
+SHIFT	tr37_N10	kind=sample	x0=74	wt=3	rank=8	rhalf=4	leak=256	delta_f2=2	D1=5	drepL=4	drepD=5	sumL=9	prod_part=9	prod_best=9	prodD=10	deg_1mdelta=9	sing_dim=5	r_eff=5	degR_sub=6	D1_rest=2	rest_sum=8	rest_prod=8
+SHIFT	tr37_N10	kind=sample	x0=943	wt=8	rank=8	rhalf=4	leak=256	delta_f2=2	D1=5	drepL=4	drepD=5	sumL=9	prod_part=9	prod_best=9	prodD=9	deg_1mdelta=8	sing_dim=5	r_eff=5	degR_sub=6	D1_rest=3	rest_sum=9	rest_prod=9
+SHIFT	tr37_N10	kind=sample	x0=486	wt=6	rank=6	rhalf=3	leak=256	delta_f2=2	D1=5	drepL=4	drepD=5	sumL=9	prod_part=9	prod_best=9	prodD=10	deg_1mdelta=8	sing_dim=6	r_eff=4	degR_sub=6	D1_rest=2	rest_sum=8	rest_prod=8
+BEST	tr37_N10	kind=min_rank	x0=14	D1=5	drepL=4	sumL=9	prod_best=9	rest_prod=7	savings_prod=1	savings_rest=3
+SHIFT	dickson_N10	kind=min_rank	x0=1	wt=1	rank=0	rhalf=0	leak=256	delta_f2=1	D1=5	drepL=1	drepD=1	sumL=6	prod_part=6	prod_best=6	prodD=6	deg_1mdelta=1	sing_dim=9	r_eff=1	degR_sub=1	D1_rest=4	rest_sum=5	rest_prod=5
+SHIFT	dickson_N10	kind=sample	x0=55	wt=5	rank=0	rhalf=0	leak=256	delta_f2=1	D1=5	drepL=3	drepD=3	sumL=8	prod_part=8	prod_best=8	prodD=8	deg_1mdelta=5	sing_dim=9	r_eff=1	degR_sub=3	D1_rest=4	rest_sum=7	rest_prod=7
+SHIFT	dickson_N10	kind=sample	x0=991	wt=9	rank=0	rhalf=0	leak=256	delta_f2=1	D1=5	drepL=3	drepD=5	sumL=8	prod_part=8	prod_best=8	prodD=10	deg_1mdelta=9	sing_dim=9	r_eff=1	degR_sub=5	D1_rest=3	rest_sum=8	rest_prod=8
+SHIFT	dickson_N10	kind=sample	x0=498	wt=6	rank=0	rhalf=0	leak=256	delta_f2=1	D1=5	drepL=3	drepD=3	sumL=8	prod_part=8	prod_best=8	prodD=8	deg_1mdelta=6	sing_dim=9	r_eff=1	degR_sub=3	D1_rest=4	rest_sum=7	rest_prod=7
+BEST	dickson_N10	kind=min_rank	x0=1	D1=5	drepL=1	sumL=6	prod_best=6	rest_prod=5	savings_prod=4	savings_rest=5
+SHIFT	bent_plus_cubic_N10	kind=min_rank	x0=8	wt=1	rank=0	rhalf=0	leak=256	delta_f2=1	D1=5	drepL=1	drepD=1	sumL=6	prod_part=6	prod_best=6	prodD=6	deg_1mdelta=1	sing_dim=9	r_eff=1	degR_sub=1	D1_rest=4	rest_sum=5	rest_prod=5
+SHIFT	bent_plus_cubic_N10	kind=min_leak	x0=1	wt=1	rank=2	rhalf=1	leak=256	delta_f2=2	D1=5	drepL=2	drepD=2	sumL=7	prod_part=7	prod_best=7	prodD=7	deg_1mdelta=3	sing_dim=8	r_eff=2	degR_sub=2	D1_rest=3	rest_sum=5	rest_prod=5
+SHIFT	bent_plus_cubic_N10	kind=sample	x0=38	wt=3	rank=2	rhalf=1	leak=256	delta_f2=2	D1=5	drepL=2	drepD=2	sumL=7	prod_part=7	prod_best=7	prodD=7	deg_1mdelta=5	sing_dim=8	r_eff=2	degR_sub=2	D1_rest=3	rest_sum=5	rest_prod=5
+SHIFT	bent_plus_cubic_N10	kind=sample	x0=990	wt=8	rank=2	rhalf=1	leak=256	delta_f2=2	D1=5	drepL=3	drepD=5	sumL=8	prod_part=8	prod_best=8	prodD=10	deg_1mdelta=9	sing_dim=8	r_eff=2	degR_sub=5	D1_rest=3	rest_sum=8	rest_prod=8
+SHIFT	bent_plus_cubic_N10	kind=sample	x0=496	wt=5	rank=0	rhalf=0	leak=256	delta_f2=1	D1=5	drepL=3	drepD=3	sumL=8	prod_part=8	prod_best=8	prodD=8	deg_1mdelta=5	sing_dim=9	r_eff=1	degR_sub=3	D1_rest=2	rest_sum=5	rest_prod=5
+BEST	bent_plus_cubic_N10	kind=min_rank	x0=8	D1=5	drepL=1	sumL=6	prod_best=6	rest_prod=5	savings_prod=4	savings_rest=5
+SHIFT	e123_N10	kind=min_rank	x0=15	wt=4	rank=2	rhalf=1	leak=128	delta_f2=2	D1=6	drepL=2	drepD=2	sumL=8	prod_part=8	prod_best=8	prodD=8	deg_1mdelta=10	sing_dim=9	r_eff=1	degR_sub=3	D1_rest=5	rest_sum=8	rest_prod=8
+SHIFT	e123_N10	kind=sample	x0=108	wt=4	rank=2	rhalf=1	leak=128	delta_f2=2	D1=6	drepL=2	drepD=2	sumL=8	prod_part=8	prod_best=8	prodD=8	deg_1mdelta=10	sing_dim=9	r_eff=1	degR_sub=2	D1_rest=6	rest_sum=8	rest_prod=8
+SHIFT	e123_N10	kind=sample	x0=833	wt=4	rank=2	rhalf=1	leak=128	delta_f2=2	D1=6	drepL=2	drepD=2	sumL=8	prod_part=8	prod_best=8	prodD=8	deg_1mdelta=10	sing_dim=9	r_eff=1	degR_sub=3	D1_rest=5	rest_sum=8	rest_prod=8
+SHIFT	e123_N10	kind=sample	x0=564	wt=4	rank=2	rhalf=1	leak=128	delta_f2=2	D1=6	drepL=2	drepD=2	sumL=8	prod_part=8	prod_best=8	prodD=8	deg_1mdelta=10	sing_dim=9	r_eff=1	degR_sub=2	D1_rest=6	rest_sum=8	rest_prod=8
+BEST	e123_N10	kind=min_rank	x0=15	D1=6	drepL=2	sumL=8	prod_best=8	rest_prod=8	savings_prod=2	savings_rest=2
+SHIFT	rand_cubic_N12	kind=min_rank	x0=16	wt=1	rank=8	rhalf=4	leak=960	delta_f2=2	D1=6	drepL=5	drepD=5	sumL=11	prod_part=11	prod_best=11	prodD=11	deg_1mdelta=10	sing_dim=8	r_eff=4	degR_sub=6	D1_rest=3	rest_sum=9	rest_prod=9
+SHIFT	rand_cubic_N12	kind=max_rank	x0=1	wt=1	rank=10	rhalf=5	leak=1056	delta_f2=2	D1=6	drepL=5	drepD=6	sumL=11	prod_part=11	prod_best=11	prodD=12	deg_1mdelta=11	sing_dim=6	r_eff=6	degR_sub=7	D1_rest=3	rest_sum=10	rest_prod=10
+SHIFT	rand_cubic_N12	kind=sample	x0=1513	wt=7	rank=10	rhalf=5	leak=992	delta_f2=2	D1=6	drepL=5	drepD=6	sumL=11	prod_part=11	prod_best=11	prodD=12	deg_1mdelta=11	sing_dim=7	r_eff=5	degR_sub=7	D1_rest=3	rest_sum=10	rest_prod=10
+SHIFT	rand_cubic_N12	kind=sample	x0=1416	wt=4	rank=8	rhalf=4	leak=1024	delta_f2=2	D1=6	drepL=5	drepD=6	sumL=11	prod_part=11	prod_best=11	prodD=11	deg_1mdelta=12	sing_dim=7	r_eff=5	degR_sub=8	D1_rest=2	rest_sum=10	rest_prod=10
+BEST	rand_cubic_N12	kind=min_rank	x0=16	D1=6	drepL=5	sumL=11	prod_best=11	rest_prod=9	savings_prod=1	savings_rest=3
+SHIFT	tr7_N12	kind=min_rank	x0=1	wt=1	rank=8	rhalf=4	leak=1024	delta_f2=2	D1=6	drepL=5	drepD=5	sumL=11	prod_part=11	prod_best=11	prodD=11	deg_1mdelta=10	sing_dim=7	r_eff=5	degR_sub=6	D1_rest=3	rest_sum=9	rest_prod=9
+SHIFT	tr7_N12	kind=min_leak	x0=8	wt=1	rank=10	rhalf=5	leak=992	delta_f2=2	D1=6	drepL=5	drepD=5	sumL=11	prod_part=11	prod_best=11	prodD=11	deg_1mdelta=11	sing_dim=7	r_eff=5	degR_sub=7	D1_rest=2	rest_sum=9	rest_prod=9
+SHIFT	tr7_N12	kind=max_rank	x0=2	wt=1	rank=10	rhalf=5	leak=1024	delta_f2=2	D1=6	drepL=5	drepD=5	sumL=11	prod_part=11	prod_best=11	prodD=11	deg_1mdelta=11	sing_dim=6	r_eff=6	degR_sub=7	D1_rest=2	rest_sum=9	rest_prod=9
+SHIFT	tr7_N12	kind=sample	x0=1528	wt=7	rank=10	rhalf=5	leak=1024	delta_f2=2	D1=6	drepL=5	drepD=6	sumL=11	prod_part=11	prod_best=11	prodD=12	deg_1mdelta=11	sing_dim=6	r_eff=6	degR_sub=8	D1_rest=2	rest_sum=10	rest_prod=10
+SHIFT	tr7_N12	kind=sample	x0=1449	wt=6	rank=8	rhalf=4	leak=1024	delta_f2=2	D1=6	drepL=5	drepD=6	sumL=11	prod_part=11	prod_best=11	prodD=11	deg_1mdelta=11	sing_dim=7	r_eff=5	degR_sub=7	D1_rest=3	rest_sum=10	rest_prod=10
+BEST	tr7_N12	kind=min_rank	x0=1	D1=6	drepL=5	sumL=11	prod_best=11	rest_prod=9	savings_prod=1	savings_rest=3
+SHIFT	tr37_N12	kind=min_rank	x0=130	wt=2	rank=8	rhalf=4	leak=960	delta_f2=2	D1=6	drepL=5	drepD=6	sumL=11	prod_part=11	prod_best=11	prodD=11	deg_1mdelta=11	sing_dim=8	r_eff=4	degR_sub=7	D1_rest=3	rest_sum=10	rest_prod=10
+SHIFT	tr37_N12	kind=max_rank	x0=2	wt=1	rank=10	rhalf=5	leak=1056	delta_f2=2	D1=6	drepL=5	drepD=6	sumL=11	prod_part=11	prod_best=11	prodD=12	deg_1mdelta=10	sing_dim=6	r_eff=6	degR_sub=8	D1_rest=2	rest_sum=10	rest_prod=10
+SHIFT	tr37_N12	kind=wt1	x0=1	wt=1	rank=8	rhalf=4	leak=1024	delta_f2=2	D1=6	drepL=5	drepD=5	sumL=11	prod_part=11	prod_best=11	prodD=11	deg_1mdelta=10	sing_dim=7	r_eff=5	degR_sub=6	D1_rest=3	rest_sum=9	rest_prod=9
+SHIFT	tr37_N12	kind=sample	x0=1472	wt=4	rank=10	rhalf=5	leak=1056	delta_f2=2	D1=6	drepL=5	drepD=6	sumL=11	prod_part=11	prod_best=11	prodD=12	deg_1mdelta=11	sing_dim=6	r_eff=6	degR_sub=7	D1_rest=3	rest_sum=10	rest_prod=10
+SHIFT	tr37_N12	kind=sample	x0=1372	wt=6	rank=10	rhalf=5	leak=1056	delta_f2=2	D1=6	drepL=5	drepD=6	sumL=11	prod_part=11	prod_best=11	prodD=12	deg_1mdelta=12	sing_dim=6	r_eff=6	degR_sub=8	D1_rest=2	rest_sum=10	rest_prod=10
+BEST	tr37_N12	kind=wt1	x0=1	D1=6	drepL=5	sumL=11	prod_best=11	rest_prod=9	savings_prod=1	savings_rest=3
+SHIFT	dickson_N12	kind=min_rank	x0=1	wt=1	rank=0	rhalf=0	leak=1024	delta_f2=1	D1=6	drepL=1	drepD=1	sumL=7	prod_part=7	prod_best=7	prodD=7	deg_1mdelta=1	sing_dim=11	r_eff=1	degR_sub=1	D1_rest=5	rest_sum=6	rest_prod=6
+SHIFT	dickson_N12	kind=sample	x0=1434	wt=6	rank=0	rhalf=0	leak=1024	delta_f2=1	D1=6	drepL=3	drepD=3	sumL=9	prod_part=9	prod_best=9	prodD=9	deg_1mdelta=6	sing_dim=11	r_eff=1	degR_sub=3	D1_rest=3	rest_sum=6	rest_prod=6
+SHIFT	dickson_N12	kind=sample	x0=1354	wt=5	rank=0	rhalf=0	leak=1024	delta_f2=1	D1=6	drepL=3	drepD=3	sumL=9	prod_part=9	prod_best=9	prodD=9	deg_1mdelta=5	sing_dim=11	r_eff=1	degR_sub=3	D1_rest=3	rest_sum=6	rest_prod=6
+BEST	dickson_N12	kind=min_rank	x0=1	D1=6	drepL=1	sumL=7	prod_best=7	rest_prod=6	savings_prod=5	savings_rest=6
+SHIFT	bent_plus_cubic_N12	kind=min_rank	x0=8	wt=1	rank=0	rhalf=0	leak=1024	delta_f2=1	D1=6	drepL=1	drepD=1	sumL=7	prod_part=7	prod_best=7	prodD=7	deg_1mdelta=1	sing_dim=11	r_eff=1	degR_sub=1	D1_rest=5	rest_sum=6	rest_prod=6
+SHIFT	bent_plus_cubic_N12	kind=min_leak	x0=1	wt=1	rank=2	rhalf=1	leak=1024	delta_f2=2	D1=6	drepL=2	drepD=2	sumL=8	prod_part=8	prod_best=8	prodD=8	deg_1mdelta=3	sing_dim=10	r_eff=2	degR_sub=2	D1_rest=4	rest_sum=6	rest_prod=6
+SHIFT	bent_plus_cubic_N12	kind=sample	x0=1446	wt=6	rank=2	rhalf=1	leak=1024	delta_f2=2	D1=6	drepL=4	drepD=4	sumL=10	prod_part=10	prod_best=10	prodD=10	deg_1mdelta=7	sing_dim=10	r_eff=2	degR_sub=4	D1_rest=3	rest_sum=7	rest_prod=7
+SHIFT	bent_plus_cubic_N12	kind=sample	x0=1354	wt=5	rank=2	rhalf=1	leak=1024	delta_f2=2	D1=6	drepL=3	drepD=3	sumL=9	prod_part=9	prod_best=9	prodD=9	deg_1mdelta=5	sing_dim=10	r_eff=2	degR_sub=3	D1_rest=3	rest_sum=6	rest_prod=6
+BEST	bent_plus_cubic_N12	kind=min_rank	x0=8	D1=6	drepL=1	sumL=7	prod_best=7	rest_prod=6	savings_prod=5	savings_rest=6
+SHIFT	e123_N12	kind=min_rank	x0=4095	wt=12	rank=0	rhalf=0	leak=0	delta_f2=0	D1=9	drepL=0	drepD=0	sumL=9	prod_part=9	prod_best=9	prodD=9	deg_1mdelta=0	sing_dim=12	r_eff=0	degR_sub=0	D1_rest=9	rest_sum=9	rest_prod=9
+SHIFT	e123_N12	kind=max_rank	x0=15	wt=4	rank=2	rhalf=1	leak=512	delta_f2=2	D1=7	drepL=2	drepD=2	sumL=9	prod_part=9	prod_best=9	prodD=9	deg_1mdelta=12	sing_dim=11	r_eff=1	degR_sub=4	D1_rest=5	rest_sum=9	rest_prod=9
+SHIFT	e123_N12	kind=sample	x0=3140	wt=4	rank=2	rhalf=1	leak=512	delta_f2=2	D1=7	drepL=2	drepD=2	sumL=9	prod_part=9	prod_best=9	prodD=9	deg_1mdelta=12	sing_dim=11	r_eff=1	degR_sub=2	D1_rest=7	rest_sum=9	rest_prod=9
+SHIFT	e123_N12	kind=sample	x0=2989	wt=8	rank=2	rhalf=1	leak=512	delta_f2=2	D1=7	drepL=2	drepD=2	sumL=9	prod_part=9	prod_best=9	prodD=9	deg_1mdelta=12	sing_dim=11	r_eff=1	degR_sub=2	D1_rest=7	rest_sum=9	rest_prod=9
+BEST	e123_N12	kind=min_rank	x0=4095	D1=9	drepL=0	sumL=9	prod_best=9	rest_prod=9	savings_prod=3	savings_rest=3
+SHIFT	rand_cubic_N14	kind=min_rank	x0=743	wt=7	rank=8	rhalf=4	leak=4096	delta_f2=2	D1=7	drepL=6	drepD=6	sumL=13	prod_part=13	prod_best=13	prodD=13	deg_1mdelta=12	sing_dim=9	r_eff=5	degR_sub=8	D1_rest=4	rest_sum=12	rest_prod=12
+SHIFT	rand_cubic_N14	kind=min_leak	x0=111	wt=6	rank=10	rhalf=5	leak=3968	delta_f2=2	D1=7	drepL=6	drepD=7	sumL=13	prod_part=13	prod_best=13	prodD=14	deg_1mdelta=12	sing_dim=9	r_eff=5	degR_sub=8	D1_rest=3	rest_sum=11	rest_prod=11
+SHIFT	rand_cubic_N14	kind=max_rank	x0=2	wt=1	rank=12	rhalf=6	leak=4096	delta_f2=2	D1=7	drepL=6	drepD=6	sumL=13	prod_part=13	prod_best=13	prodD=13	deg_1mdelta=13	sing_dim=7	r_eff=7	degR_sub=8	D1_rest=2	rest_sum=10	rest_prod=10
+SHIFT	rand_cubic_N14	kind=wt1	x0=1	wt=1	rank=10	rhalf=5	leak=4096	delta_f2=2	D1=7	drepL=6	drepD=6	sumL=13	prod_part=13	prod_best=13	prodD=13	deg_1mdelta=12	sing_dim=8	r_eff=6	degR_sub=8	D1_rest=3	rest_sum=11	rest_prod=11
+SHIFT	rand_cubic_N14	kind=sample	x0=14316	wt=10	rank=12	rhalf=6	leak=4160	delta_f2=2	D1=7	drepL=6	drepD=7	sumL=13	prod_part=13	prod_best=13	prodD=13	deg_1mdelta=13	sing_dim=7	r_eff=7	degR_sub=10	D1_rest=2	rest_sum=12	rest_prod=12
+SHIFT	rand_cubic_N14	kind=sample	x0=1080	wt=4	rank=12	rhalf=6	leak=4096	delta_f2=2	D1=7	drepL=6	drepD=7	sumL=13	prod_part=13	prod_best=13	prodD=13	deg_1mdelta=13	sing_dim=7	r_eff=7	degR_sub=8	D1_rest=3	rest_sum=11	rest_prod=11
+BEST	rand_cubic_N14	kind=max_rank	x0=2	D1=7	drepL=6	sumL=13	prod_best=13	rest_prod=10	savings_prod=1	savings_rest=4
+SHIFT	tr7_N14	kind=min_rank	x0=53	wt=4	rank=10	rhalf=5	leak=3968	delta_f2=2	D1=7	drepL=6	drepD=7	sumL=13	prod_part=13	prod_best=13	prodD=14	deg_1mdelta=13	sing_dim=9	r_eff=5	degR_sub=8	D1_rest=4	rest_sum=12	rest_prod=12
+SHIFT	tr7_N14	kind=max_rank	x0=1	wt=1	rank=12	rhalf=6	leak=4032	delta_f2=2	D1=7	drepL=6	drepD=6	sumL=13	prod_part=13	prod_best=13	prodD=13	deg_1mdelta=12	sing_dim=8	r_eff=6	degR_sub=8	D1_rest=3	rest_sum=11	rest_prod=11
+SHIFT	tr7_N14	kind=sample	x0=14389	wt=7	rank=12	rhalf=6	leak=4096	delta_f2=2	D1=7	drepL=6	drepD=7	sumL=13	prod_part=13	prod_best=13	prodD=14	deg_1mdelta=13	sing_dim=7	r_eff=7	degR_sub=9	D1_rest=3	rest_sum=12	rest_prod=12
+SHIFT	tr7_N14	kind=sample	x0=1088	wt=2	rank=12	rhalf=6	leak=4032	delta_f2=2	D1=7	drepL=6	drepD=7	sumL=13	prod_part=13	prod_best=13	prodD=13	deg_1mdelta=14	sing_dim=8	r_eff=6	degR_sub=8	D1_rest=3	rest_sum=11	rest_prod=11
+BEST	tr7_N14	kind=max_rank	x0=1	D1=7	drepL=6	sumL=13	prod_best=13	rest_prod=11	savings_prod=1	savings_rest=3
+SHIFT	tr37_N14	kind=min_rank	x0=14	wt=3	rank=10	rhalf=5	leak=3968	delta_f2=2	D1=7	drepL=6	drepD=7	sumL=13	prod_part=13	prod_best=13	prodD=14	deg_1mdelta=13	sing_dim=9	r_eff=5	degR_sub=7	D1_rest=4	rest_sum=11	rest_prod=11
+SHIFT	tr37_N14	kind=max_rank	x0=1	wt=1	rank=12	rhalf=6	leak=4032	delta_f2=2	D1=7	drepL=6	drepD=6	sumL=13	prod_part=13	prod_best=13	prodD=13	deg_1mdelta=12	sing_dim=8	r_eff=6	degR_sub=8	D1_rest=3	rest_sum=11	rest_prod=11
+SHIFT	tr37_N14	kind=sample	x0=14417	wt=6	rank=12	rhalf=6	leak=4096	delta_f2=2	D1=7	drepL=6	drepD=7	sumL=13	prod_part=13	prod_best=13	prodD=14	deg_1mdelta=13	sing_dim=7	r_eff=7	degR_sub=9	D1_rest=3	rest_sum=12	rest_prod=12
+SHIFT	tr37_N14	kind=sample	x0=1098	wt=4	rank=12	rhalf=6	leak=4096	delta_f2=2	D1=7	drepL=6	drepD=7	sumL=13	prod_part=13	prod_best=13	prodD=14	deg_1mdelta=14	sing_dim=7	r_eff=7	degR_sub=9	D1_rest=3	rest_sum=12	rest_prod=12
+BEST	tr37_N14	kind=min_rank	x0=14	D1=7	drepL=6	sumL=13	prod_best=13	rest_prod=11	savings_prod=1	savings_rest=3
+SHIFT	dickson_N14	kind=min_rank	x0=1	wt=1	rank=0	rhalf=0	leak=4096	delta_f2=1	D1=7	drepL=1	drepD=1	sumL=8	prod_part=8	prod_best=8	prodD=8	deg_1mdelta=1	sing_dim=13	r_eff=1	degR_sub=1	D1_rest=6	rest_sum=7	rest_prod=7
+SHIFT	dickson_N14	kind=sample	x0=14239	wt=11	rank=0	rhalf=0	leak=4096	delta_f2=1	D1=7	drepL=5	drepD=6	sumL=12	prod_part=12	prod_best=12	prodD=13	deg_1mdelta=11	sing_dim=13	r_eff=1	degR_sub=6	D1_rest=5	rest_sum=11	rest_prod=11
+SHIFT	dickson_N14	kind=sample	x0=1042	wt=3	rank=0	rhalf=0	leak=4096	delta_f2=1	D1=7	drepL=2	drepD=2	sumL=9	prod_part=9	prod_best=9	prodD=9	deg_1mdelta=3	sing_dim=13	r_eff=1	degR_sub=2	D1_rest=5	rest_sum=7	rest_prod=7
+BEST	dickson_N14	kind=min_rank	x0=1	D1=7	drepL=1	sumL=8	prod_best=8	rest_prod=7	savings_prod=6	savings_rest=7
+SHIFT	bent_plus_cubic_N14	kind=min_rank	x0=8	wt=1	rank=0	rhalf=0	leak=4096	delta_f2=1	D1=7	drepL=1	drepD=1	sumL=8	prod_part=8	prod_best=8	prodD=8	deg_1mdelta=1	sing_dim=13	r_eff=1	degR_sub=1	D1_rest=6	rest_sum=7	rest_prod=7
+SHIFT	bent_plus_cubic_N14	kind=min_leak	x0=1	wt=1	rank=2	rhalf=1	leak=4096	delta_f2=2	D1=7	drepL=2	drepD=2	sumL=9	prod_part=9	prod_best=9	prodD=9	deg_1mdelta=3	sing_dim=12	r_eff=2	degR_sub=2	D1_rest=5	rest_sum=7	rest_prod=7
+SHIFT	bent_plus_cubic_N14	kind=sample	x0=14248	wt=8	rank=0	rhalf=0	leak=4096	delta_f2=1	D1=7	drepL=4	drepD=4	sumL=11	prod_part=11	prod_best=11	prodD=11	deg_1mdelta=8	sing_dim=13	r_eff=1	degR_sub=4	D1_rest=5	rest_sum=9	rest_prod=9
+SHIFT	bent_plus_cubic_N14	kind=sample	x0=967	wt=7	rank=2	rhalf=1	leak=4096	delta_f2=2	D1=7	drepL=4	drepD=4	sumL=11	prod_part=11	prod_best=11	prodD=11	deg_1mdelta=7	sing_dim=12	r_eff=2	degR_sub=4	D1_rest=5	rest_sum=9	rest_prod=9
+BEST	bent_plus_cubic_N14	kind=min_rank	x0=8	D1=7	drepL=1	sumL=8	prod_best=8	rest_prod=7	savings_prod=6	savings_rest=7
+SHIFT	e123_N14	kind=min_rank	x0=15	wt=4	rank=2	rhalf=1	leak=2048	delta_f2=2	D1=9	drepL=2	drepD=2	sumL=11	prod_part=11	prod_best=11	prodD=11	deg_1mdelta=14	sing_dim=13	r_eff=1	degR_sub=5	D1_rest=6	rest_sum=11	rest_prod=11
+SHIFT	e123_N14	kind=sample	x0=12538	wt=8	rank=2	rhalf=1	leak=2048	delta_f2=2	D1=8	drepL=3	drepD=3	sumL=11	prod_part=11	prod_best=11	prodD=11	deg_1mdelta=14	sing_dim=13	r_eff=1	degR_sub=4	D1_rest=7	rest_sum=11	rest_prod=11
+SHIFT	e123_N14	kind=sample	x0=2196	wt=4	rank=2	rhalf=1	leak=2048	delta_f2=2	D1=9	drepL=2	drepD=2	sumL=11	prod_part=11	prod_best=11	prodD=11	deg_1mdelta=14	sing_dim=13	r_eff=1	degR_sub=2	D1_rest=9	rest_sum=11	rest_prod=11
+BEST	e123_N14	kind=min_rank	x0=15	D1=9	drepL=2	sumL=11	prod_best=11	rest_prod=11	savings_prod=3	savings_rest=3

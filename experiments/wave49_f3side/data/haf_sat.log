@@ -1,0 +1,4 @@
+(a,b)=(8,0) mode=haf  collapses= 105 vars=7353 clauses=31644: SAT
+(a,b)=(8,0) mode=full collapses= 105 vars=21213 clauses=93174: UNSAT
+(a,b)=(7,1) mode=haf  collapses= 105 vars=5463 clauses=23454: UNSAT
+(a,b)=(7,1) mode=full collapses= 105 vars=18693 clauses=82254: UNSAT

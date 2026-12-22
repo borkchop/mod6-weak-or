@@ -1,0 +1,15 @@
+d=s diagonal:  product | greedy G | design 2^d*2s+d | product-dual barrier
+  s=d=1:     5 |      5 |      5 |     2
+  s=d=2:    14 |     20 |     18 |     5
+  s=d=3:    27 |     59 |     51 |    10
+  s=d=4:    44 |    154 |    132 |    19
+  s=d=5:    65 |    377 |    325 |    36
+  s=d=6:    90 |    888 |    774 |    67
+  s=d=7:   119 |   2039 |   1799 |   127
+  s=d=8:   152 |   4598 |   4104 |   244
+s=2 row (d=0..8): G = [4, 11, 20, 31, 44, 59, 76, 95, 116]  = d^2+6d+4: True
+s=1 row: G = 3d+2: True ; d=0 column: G = 2s: True
+random F N=30 s=2: target T=4 needs N>=32; got 4 blocks (ok); sizes [1, 2, 3, 3]; independent cube check True
+random F N=40 s=2: target T=5 needs N>=45; got 5 blocks (ok); sizes [1, 1, 2, 3, 3]; independent cube check True
+random F N=36 s=3: target T=3 needs N>=35; got 3 blocks (ok); sizes [1, 2, 3]; independent cube check True
+random F N=60 s=3: target T=4 needs N>=60; got 4 blocks (ok); sizes [1, 2, 2, 4]; independent cube check True

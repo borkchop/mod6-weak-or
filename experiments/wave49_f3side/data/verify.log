@@ -1,0 +1,9 @@
+witnesses/sym_d0_s3.json: d=0 s=3 N=6 product bound=6 pair_ok=True attains_bound=True tamper_accepted=[]
+witnesses/sym_d1_s3.json: d=1 s=3 N=13 product bound=13 pair_ok=True attains_bound=True tamper_accepted=[]
+witnesses/sym_d3_s3.json: d=3 s=3 N=27 product bound=27 pair_ok=True attains_bound=True tamper_accepted=[]
+witnesses/sym_d7_s3.json: d=7 s=3 N=55 product bound=55 pair_ok=True attains_bound=True tamper_accepted=[]
+VERIFIED
+TAMPER_REJECTED
+greedy ceiling == TB threshold for d <= 79, s = 1 row = 3d+2, d = 0 column = 2s: True
+VERIFIED
+TAMPER_REJECTED

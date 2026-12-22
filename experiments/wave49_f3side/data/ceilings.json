@@ -1,0 +1,834 @@
+[
+{
+"d": 0,
+"s": 1,
+"product": 2,
+"greedy": 2,
+"design": 2,
+"barrier": 2
+},
+{
+"d": 1,
+"s": 1,
+"product": 5,
+"greedy": 5,
+"design": 5,
+"barrier": 2
+},
+{
+"d": 2,
+"s": 1,
+"product": 8,
+"greedy": 8,
+"design": 10,
+"barrier": 3
+},
+{
+"d": 3,
+"s": 1,
+"product": 11,
+"greedy": 11,
+"design": 19,
+"barrier": 3
+},
+{
+"d": 4,
+"s": 1,
+"product": 14,
+"greedy": 14,
+"design": 36,
+"barrier": 4
+},
+{
+"d": 5,
+"s": 1,
+"product": 17,
+"greedy": 17,
+"design": 69,
+"barrier": 4
+},
+{
+"d": 6,
+"s": 1,
+"product": 20,
+"greedy": 20,
+"design": 134,
+"barrier": 4
+},
+{
+"d": 7,
+"s": 1,
+"product": 23,
+"greedy": 23,
+"design": 263,
+"barrier": 4
+},
+{
+"d": 8,
+"s": 1,
+"product": 26,
+"greedy": 26,
+"design": 520,
+"barrier": 5
+},
+{
+"d": 9,
+"s": 1,
+"product": 29,
+"greedy": 29,
+"design": 1033,
+"barrier": 5
+},
+{
+"d": 10,
+"s": 1,
+"product": 32,
+"greedy": 32,
+"design": 2058,
+"barrier": 5
+},
+{
+"d": 11,
+"s": 1,
+"product": 35,
+"greedy": 35,
+"design": 4107,
+"barrier": 6
+},
+{
+"d": 12,
+"s": 1,
+"product": 38,
+"greedy": 38,
+"design": 8204,
+"barrier": 6
+},
+{
+"d": 0,
+"s": 2,
+"product": 4,
+"greedy": 4,
+"design": 4,
+"barrier": 2
+},
+{
+"d": 1,
+"s": 2,
+"product": 9,
+"greedy": 11,
+"design": 9,
+"barrier": 3
+},
+{
+"d": 2,
+"s": 2,
+"product": 14,
+"greedy": 20,
+"design": 18,
+"barrier": 5
+},
+{
+"d": 3,
+"s": 2,
+"product": 19,
+"greedy": 31,
+"design": 35,
+"barrier": 7
+},
+{
+"d": 4,
+"s": 2,
+"product": 24,
+"greedy": 44,
+"design": 68,
+"barrier": 10
+},
+{
+"d": 5,
+"s": 2,
+"product": 29,
+"greedy": 59,
+"design": 133,
+"barrier": 12
+},
+{
+"d": 6,
+"s": 2,
+"product": 34,
+"greedy": 76,
+"design": 262,
+"barrier": 15
+},
+{
+"d": 7,
+"s": 2,
+"product": 39,
+"greedy": 95,
+"design": 519,
+"barrier": 18
+},
+{
+"d": 8,
+"s": 2,
+"product": 44,
+"greedy": 116,
+"design": 1032,
+"barrier": 22
+},
+{
+"d": 9,
+"s": 2,
+"product": 49,
+"greedy": 139,
+"design": 2057,
+"barrier": 26
+},
+{
+"d": 10,
+"s": 2,
+"product": 54,
+"greedy": 164,
+"design": 4106,
+"barrier": 30
+},
+{
+"d": 11,
+"s": 2,
+"product": 59,
+"greedy": 191,
+"design": 8203,
+"barrier": 34
+},
+{
+"d": 12,
+"s": 2,
+"product": 64,
+"greedy": 220,
+"design": 16396,
+"barrier": 38
+},
+{
+"d": 0,
+"s": 3,
+"product": 6,
+"greedy": 6,
+"design": 6,
+"barrier": 2
+},
+{
+"d": 1,
+"s": 3,
+"product": 13,
+"greedy": 17,
+"design": 13,
+"barrier": 3
+},
+{
+"d": 2,
+"s": 3,
+"product": 20,
+"greedy": 34,
+"design": 26,
+"barrier": 6
+},
+{
+"d": 3,
+"s": 3,
+"product": 27,
+"greedy": 59,
+"design": 51,
+"barrier": 10
+},
+{
+"d": 4,
+"s": 3,
+"product": 34,
+"greedy": 94,
+"design": 100,
+"barrier": 16
+},
+{
+"d": 5,
+"s": 3,
+"product": 41,
+"greedy": 141,
+"design": 197,
+"barrier": 24
+},
+{
+"d": 6,
+"s": 3,
+"product": 48,
+"greedy": 202,
+"design": 390,
+"barrier": 34
+},
+{
+"d": 7,
+"s": 3,
+"product": 55,
+"greedy": 279,
+"design": 775,
+"barrier": 46
+},
+{
+"d": 8,
+"s": 3,
+"product": 62,
+"greedy": 374,
+"design": 1544,
+"barrier": 62
+},
+{
+"d": 9,
+"s": 3,
+"product": 69,
+"greedy": 489,
+"design": 3081,
+"barrier": 81
+},
+{
+"d": 10,
+"s": 3,
+"product": 76,
+"greedy": 626,
+"design": 6154,
+"barrier": 103
+},
+{
+"d": 11,
+"s": 3,
+"product": 83,
+"greedy": 787,
+"design": 12299,
+"barrier": 128
+},
+{
+"d": 12,
+"s": 3,
+"product": 90,
+"greedy": 974,
+"design": 24588,
+"barrier": 157
+},
+{
+"d": 0,
+"s": 4,
+"product": 8,
+"greedy": 8,
+"design": 8,
+"barrier": 2
+},
+{
+"d": 1,
+"s": 4,
+"product": 17,
+"greedy": 23,
+"design": 17,
+"barrier": 3
+},
+{
+"d": 2,
+"s": 4,
+"product": 26,
+"greedy": 48,
+"design": 34,
+"barrier": 6
+},
+{
+"d": 3,
+"s": 4,
+"product": 35,
+"greedy": 89,
+"design": 67,
+"barrier": 11
+},
+{
+"d": 4,
+"s": 4,
+"product": 44,
+"greedy": 154,
+"design": 132,
+"barrier": 19
+},
+{
+"d": 5,
+"s": 4,
+"product": 53,
+"greedy": 253,
+"design": 261,
+"barrier": 32
+},
+{
+"d": 6,
+"s": 4,
+"product": 62,
+"greedy": 398,
+"design": 518,
+"barrier": 52
+},
+{
+"d": 7,
+"s": 4,
+"product": 71,
+"greedy": 603,
+"design": 1031,
+"barrier": 81
+},
+{
+"d": 8,
+"s": 4,
+"product": 80,
+"greedy": 884,
+"design": 2056,
+"barrier": 122
+},
+{
+"d": 9,
+"s": 4,
+"product": 89,
+"greedy": 1259,
+"design": 4105,
+"barrier": 177
+},
+{
+"d": 10,
+"s": 4,
+"product": 98,
+"greedy": 1748,
+"design": 8202,
+"barrier": 249
+},
+{
+"d": 11,
+"s": 4,
+"product": 107,
+"greedy": 2373,
+"design": 16395,
+"barrier": 340
+},
+{
+"d": 12,
+"s": 4,
+"product": 116,
+"greedy": 3158,
+"design": 32780,
+"barrier": 455
+},
+{
+"d": 0,
+"s": 5,
+"product": 10,
+"greedy": 10,
+"design": 10,
+"barrier": 2
+},
+{
+"d": 1,
+"s": 5,
+"product": 21,
+"greedy": 29,
+"design": 21,
+"barrier": 3
+},
+{
+"d": 2,
+"s": 5,
+"product": 32,
+"greedy": 62,
+"design": 42,
+"barrier": 6
+},
+{
+"d": 3,
+"s": 5,
+"product": 43,
+"greedy": 119,
+"design": 83,
+"barrier": 11
+},
+{
+"d": 4,
+"s": 5,
+"product": 54,
+"greedy": 216,
+"design": 164,
+"barrier": 20
+},
+{
+"d": 5,
+"s": 5,
+"product": 65,
+"greedy": 377,
+"design": 325,
+"barrier": 36
+},
+{
+"d": 6,
+"s": 5,
+"product": 76,
+"greedy": 636,
+"design": 646,
+"barrier": 63
+},
+{
+"d": 7,
+"s": 5,
+"product": 87,
+"greedy": 1039,
+"design": 1287,
+"barrier": 109
+},
+{
+"d": 8,
+"s": 5,
+"product": 98,
+"greedy": 1646,
+"design": 2568,
+"barrier": 182
+},
+{
+"d": 9,
+"s": 5,
+"product": 109,
+"greedy": 2533,
+"design": 5129,
+"barrier": 292
+},
+{
+"d": 10,
+"s": 5,
+"product": 120,
+"greedy": 3794,
+"design": 10250,
+"barrier": 453
+},
+{
+"d": 11,
+"s": 5,
+"product": 131,
+"greedy": 5543,
+"design": 20491,
+"barrier": 679
+},
+{
+"d": 12,
+"s": 5,
+"product": 142,
+"greedy": 7916,
+"design": 40972,
+"barrier": 991
+},
+{
+"d": 0,
+"s": 6,
+"product": 12,
+"greedy": 12,
+"design": 12,
+"barrier": 2
+},
+{
+"d": 1,
+"s": 6,
+"product": 25,
+"greedy": 35,
+"design": 25,
+"barrier": 3
+},
+{
+"d": 2,
+"s": 6,
+"product": 38,
+"greedy": 76,
+"design": 50,
+"barrier": 6
+},
+{
+"d": 3,
+"s": 6,
+"product": 51,
+"greedy": 149,
+"design": 99,
+"barrier": 11
+},
+{
+"d": 4,
+"s": 6,
+"product": 64,
+"greedy": 278,
+"design": 196,
+"barrier": 20
+},
+{
+"d": 5,
+"s": 6,
+"product": 77,
+"greedy": 503,
+"design": 389,
+"barrier": 36
+},
+{
+"d": 6,
+"s": 6,
+"product": 90,
+"greedy": 888,
+"design": 774,
+"barrier": 67
+},
+{
+"d": 7,
+"s": 6,
+"product": 103,
+"greedy": 1531,
+"design": 1543,
+"barrier": 123
+},
+{
+"d": 8,
+"s": 6,
+"product": 116,
+"greedy": 2576,
+"design": 3080,
+"barrier": 222
+},
+{
+"d": 9,
+"s": 6,
+"product": 129,
+"greedy": 4227,
+"design": 6153,
+"barrier": 389
+},
+{
+"d": 10,
+"s": 6,
+"product": 142,
+"greedy": 6764,
+"design": 12298,
+"barrier": 657
+},
+{
+"d": 11,
+"s": 6,
+"product": 155,
+"greedy": 10561,
+"design": 24587,
+"barrier": 1075
+},
+{
+"d": 12,
+"s": 6,
+"product": 168,
+"greedy": 16106,
+"design": 49164,
+"barrier": 1705
+},
+{
+"d": 0,
+"s": 7,
+"product": 14,
+"greedy": 14,
+"design": 14,
+"barrier": 2
+},
+{
+"d": 1,
+"s": 7,
+"product": 29,
+"greedy": 41,
+"design": 29,
+"barrier": 3
+},
+{
+"d": 2,
+"s": 7,
+"product": 44,
+"greedy": 90,
+"design": 58,
+"barrier": 6
+},
+{
+"d": 3,
+"s": 7,
+"product": 59,
+"greedy": 179,
+"design": 115,
+"barrier": 11
+},
+{
+"d": 4,
+"s": 7,
+"product": 74,
+"greedy": 340,
+"design": 228,
+"barrier": 20
+},
+{
+"d": 5,
+"s": 7,
+"product": 89,
+"greedy": 629,
+"design": 453,
+"barrier": 36
+},
+{
+"d": 6,
+"s": 7,
+"product": 104,
+"greedy": 1142,
+"design": 902,
+"barrier": 68
+},
+{
+"d": 7,
+"s": 7,
+"product": 119,
+"greedy": 2039,
+"design": 1799,
+"barrier": 127
+},
+{
+"d": 8,
+"s": 7,
+"product": 134,
+"greedy": 3578,
+"design": 3592,
+"barrier": 240
+},
+{
+"d": 9,
+"s": 7,
+"product": 149,
+"greedy": 6161,
+"design": 7177,
+"barrier": 444
+},
+{
+"d": 10,
+"s": 7,
+"product": 164,
+"greedy": 10394,
+"design": 14346,
+"barrier": 803
+},
+{
+"d": 11,
+"s": 7,
+"product": 179,
+"greedy": 17163,
+"design": 28683,
+"barrier": 1414
+},
+{
+"d": 12,
+"s": 7,
+"product": 194,
+"greedy": 27728,
+"design": 57356,
+"barrier": 2420
+},
+{
+"d": 0,
+"s": 8,
+"product": 16,
+"greedy": 16,
+"design": 16,
+"barrier": 2
+},
+{
+"d": 1,
+"s": 8,
+"product": 33,
+"greedy": 47,
+"design": 33,
+"barrier": 3
+},
+{
+"d": 2,
+"s": 8,
+"product": 50,
+"greedy": 104,
+"design": 66,
+"barrier": 6
+},
+{
+"d": 3,
+"s": 8,
+"product": 67,
+"greedy": 209,
+"design": 131,
+"barrier": 11
+},
+{
+"d": 4,
+"s": 8,
+"product": 84,
+"greedy": 402,
+"design": 260,
+"barrier": 20
+},
+{
+"d": 5,
+"s": 8,
+"product": 101,
+"greedy": 755,
+"design": 517,
+"barrier": 36
+},
+{
+"d": 6,
+"s": 8,
+"product": 118,
+"greedy": 1396,
+"design": 1030,
+"barrier": 68
+},
+{
+"d": 7,
+"s": 8,
+"product": 135,
+"greedy": 2549,
+"design": 2055,
+"barrier": 128
+},
+{
+"d": 8,
+"s": 8,
+"product": 152,
+"greedy": 4598,
+"design": 4104,
+"barrier": 244
+},
+{
+"d": 9,
+"s": 8,
+"product": 169,
+"greedy": 8185,
+"design": 8201,
+"barrier": 464
+},
+{
+"d": 10,
+"s": 8,
+"product": 186,
+"greedy": 14354,
+"design": 16394,
+"barrier": 876
+},
+{
+"d": 11,
+"s": 8,
+"product": 203,
+"greedy": 24755,
+"design": 32779,
+"barrier": 1626
+},
+{
+"d": 12,
+"s": 8,
+"product": 220,
+"greedy": 41924,
+"design": 65548,
+"barrier": 2955
+}
+]

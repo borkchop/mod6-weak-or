@@ -1,0 +1,9 @@
+{"N": 10, "rep": 0, "o2": 4, "max_cube": 4, "k": 3, "dual_weight": 78, "product_dual_weight": 16, "is_zero_cube": false, "weight_profile": [1, 1, 4, 9, 15, 17, 16, 9, 6, 0, 0]}
+{"N": 10, "rep": 1, "o2": 4, "max_cube": 4, "k": 3, "dual_weight": 80, "product_dual_weight": 16, "is_zero_cube": false, "weight_profile": [1, 1, 4, 7, 17, 19, 16, 11, 4, 0, 0]}
+{"N": 10, "rep": 2, "o2": 4, "max_cube": 4, "k": 3, "dual_weight": 78, "product_dual_weight": 16, "is_zero_cube": false, "weight_profile": [1, 2, 1, 7, 13, 16, 21, 11, 6, 0, 0]}
+{"N": 12, "rep": 0, "o2": 5, "max_cube": 4, "k": 3, "dual_weight": 134, "product_dual_weight": 16, "is_zero_cube": false, "weight_profile": [1, 1, 1, 7, 13, 18, 33, 34, 14, 9, 2, 1, 0]}
+{"N": 12, "rep": 0, "o2": 5, "max_cube": 4, "k": 4, "dual_weight": 364, "product_dual_weight": 32, "is_zero_cube": false, "weight_profile": [1, 2, 5, 22, 43, 57, 86, 84, 34, 25, 3, 2, 0]}
+{"N": 12, "rep": 1, "o2": 5, "max_cube": 4, "k": 3, "dual_weight": 136, "product_dual_weight": 16, "is_zero_cube": false, "weight_profile": [1, 0, 3, 6, 19, 28, 27, 28, 14, 6, 4, 0, 0]}
+{"N": 12, "rep": 1, "o2": 5, "max_cube": 4, "k": 4, "dual_weight": 372, "product_dual_weight": 32, "is_zero_cube": false, "weight_profile": [1, 0, 8, 21, 47, 61, 78, 74, 50, 25, 6, 1, 0]}
+{"N": 12, "rep": 2, "o2": 5, "max_cube": 4, "k": 3, "dual_weight": 136, "product_dual_weight": 16, "is_zero_cube": false, "weight_profile": [1, 0, 2, 9, 11, 32, 32, 29, 12, 6, 2, 0, 0]}
+{"N": 12, "rep": 2, "o2": 5, "max_cube": 4, "k": 4, "dual_weight": 366, "product_dual_weight": 32, "is_zero_cube": false, "weight_profile": [1, 1, 6, 19, 31, 92, 72, 77, 40, 21, 6, 0, 0]}

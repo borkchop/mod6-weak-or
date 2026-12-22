@@ -1,0 +1,11 @@
+{"N": 12, "rank": 0, "samples": 16, "hit_tight": 0, "o2_min": 6, "o2_mean": 7.31}
+{"N": 12, "rank": 1, "samples": 14, "hit_tight": 0, "o2_min": 6, "o2_mean": 6.71}
+{"N": 12, "rank": 2, "samples": 19, "hit_tight": 1, "o2_min": 5, "o2_mean": 6.32}
+{"N": 12, "rank": 3, "samples": 14, "hit_tight": 8, "o2_min": 5, "o2_mean": 5.57}
+{"N": 12, "rank": 4, "samples": 16, "hit_tight": 7, "o2_min": 5, "o2_mean": 5.81}
+{"N": 12, "rank": 5, "samples": 19, "hit_tight": 9, "o2_min": 5, "o2_mean": 5.63}
+{"N": 12, "rank": 6, "samples": 12, "hit_tight": 8, "o2_min": 5, "o2_mean": 5.25}
+{"N": 12, "rank": 7, "samples": 10, "hit_tight": 10, "o2_min": 5, "o2_mean": 5.0}
+{"N": 12, "rank": 8, "samples": 6, "hit_tight": 6, "o2_min": 5, "o2_mean": 5.0}
+{"paley_p": 13, "linear": "zero", "rank": 7, "o2": 7, "hit": 4, "random_o2_at_N13": 6}
+{"paley_p": 13, "linear": "ones", "rank": 7, "o2": 7, "hit": 4, "random_o2_at_N13": 6}

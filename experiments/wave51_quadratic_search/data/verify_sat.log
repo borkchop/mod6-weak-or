@@ -1,0 +1,22 @@
+control: N=10 witness g admits F: True
+fixed g e1+cycle at N=11: F exists = False
+fixed g e1+e2 at N=11: F exists = False
+fixed g e1+matching at N=11: F exists = False
+fixed g e2 at N=11: F exists = False
+fixed g randgraph0 at N=11: F exists = False
+fixed g randgraph1 at N=11: F exists = False
+fixed g randgraph2 at N=11: F exists = False
+fixed g randgraph3 at N=11: F exists = False
+fixed g randgraph4 at N=11: F exists = False
+fixed g randgraph5 at N=11: F exists = False
+fixed g randgraph6 at N=11: F exists = False
+fixed g randgraph7 at N=11: F exists = False
+fixed g w10+0 at N=11: F exists = False
+fixed g w10+x10+edge at N=11: F exists = False
+fixed g w10+x10 at N=11: F exists = False
+extend anneal witness g to N=11: False
+extend squares g (SAT-derived) to N=11: False
+extend Wave 48 sat_10_2_2.json to N=11: False
+extend Wave 48 squares_d2.json to N=11: False
+VERIFIED
+TAMPER_REJECTED

@@ -1,0 +1,1 @@
+{"base": "../wave48_interior/witnesses/squares_d3.json", "N0": 13, "d": 3, "extends_to": 14, "result": "UNKNOWN", "note": "ext2.py killed by a 3000 s wall-clock limit (about 40 CPU-minutes recorded at 40:35 elapsed); no answer"}

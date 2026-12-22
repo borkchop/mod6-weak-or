@@ -1,0 +1,16 @@
+{"g": "gfix/ctl_w10_N10.txt", "N": 10, "F_exists": true, "secs": 0.08}
+{"g": "gfix/e1+cycle.txt", "N": 11, "F_exists": false, "secs": 3.76}
+{"g": "gfix/e1+e2.txt", "N": 11, "F_exists": false, "secs": 10.96}
+{"g": "gfix/e1+matching.txt", "N": 11, "F_exists": false, "secs": 17.34}
+{"g": "gfix/e2.txt", "N": 11, "F_exists": false, "secs": 7.46}
+{"g": "gfix/randgraph0.txt", "N": 11, "F_exists": false, "secs": 2.03}
+{"g": "gfix/randgraph1.txt", "N": 11, "F_exists": false, "secs": 2.3}
+{"g": "gfix/randgraph2.txt", "N": 11, "F_exists": false, "secs": 3.02}
+{"g": "gfix/randgraph3.txt", "N": 11, "F_exists": false, "secs": 0.19}
+{"g": "gfix/randgraph4.txt", "N": 11, "F_exists": false, "secs": 15.85}
+{"g": "gfix/randgraph5.txt", "N": 11, "F_exists": false, "secs": 31.86}
+{"g": "gfix/randgraph6.txt", "N": 11, "F_exists": false, "secs": 0.19}
+{"g": "gfix/randgraph7.txt", "N": 11, "F_exists": false, "secs": 7.53}
+{"g": "gfix/w10+0.txt", "N": 11, "F_exists": false, "secs": 1.95}
+{"g": "gfix/w10+x10+edge.txt", "N": 11, "F_exists": false, "secs": 2.91}
+{"g": "gfix/w10+x10.txt", "N": 11, "F_exists": false, "secs": 4.03}

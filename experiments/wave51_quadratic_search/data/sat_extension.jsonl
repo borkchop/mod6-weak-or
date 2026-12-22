@@ -1,0 +1,4 @@
+{"base": "g_w10.txt", "extends": false, "secs": 5.65}
+{"base": "g_sq10.txt", "extends": false, "secs": 7.23}
+{"base": "../wave48_interior/witnesses/sat_10_2_2.json", "N0": 10, "d": 2, "extends_to": 11, "result": "UNSAT", "secs": 2.5}
+{"base": "../wave48_interior/witnesses/squares_d2.json", "N0": 10, "d": 2, "extends_to": 11, "result": "UNSAT", "secs": 18.1}

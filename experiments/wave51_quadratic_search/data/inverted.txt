@@ -1,0 +1,16 @@
+e1+cycle N=11: N 11 k 2 seed 7 its 52599051 best_escapes 238 restarts 171
+e1+e2 N=11: N 11 k 2 seed 7 its 52774249 best_escapes 220 restarts 172
+e1+matching N=11: N 11 k 2 seed 7 its 60702143 best_escapes 232 restarts 197
+ctl_w10_N10 N=10: N 10 k 2 seed 7 its 196643175 best_escapes 35 restarts 638
+randgraph0 N=11: N 11 k 2 seed 7 its 63084793 best_escapes 218 restarts 205
+randgraph1 N=11: N 11 k 2 seed 7 its 54923378 best_escapes 239 restarts 179
+e2 N=11: N 11 k 2 seed 7 its 50889203 best_escapes 198 restarts 165
+randgraph2 N=11: N 11 k 2 seed 7 its 51555359 best_escapes 220 restarts 168
+randgraph3 N=11: N 11 k 2 seed 7 its 53139654 best_escapes 247 restarts 173
+randgraph4 N=11: N 11 k 2 seed 7 its 50176782 best_escapes 238 restarts 163
+randgraph5 N=11: N 11 k 2 seed 7 its 74245333 best_escapes 203 restarts 242
+randgraph6 N=11: N 11 k 2 seed 7 its 62886239 best_escapes 247 restarts 205
+randgraph7 N=11: N 11 k 2 seed 7 its 53424778 best_escapes 243 restarts 174
+w10+0 N=11: N 11 k 2 seed 7 its 61169145 best_escapes 226 restarts 199
+w10+x10+edge N=11: N 11 k 2 seed 7 its 55239565 best_escapes 203 restarts 180
+w10+x10 N=11: N 11 k 2 seed 7 its 50763976 best_escapes 239 restarts 165

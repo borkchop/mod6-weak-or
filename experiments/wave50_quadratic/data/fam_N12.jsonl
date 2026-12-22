@@ -1,0 +1,52 @@
+{"rank": 0, "o2": 7, "hit": 2, "lemma": 4, "lemma_ok": true, "kind": "planted r=0"}
+{"rank": 0, "o2": 8, "hit": 2, "lemma": 4, "lemma_ok": true, "kind": "planted r=0"}
+{"rank": 0, "o2": 6, "hit": 3, "lemma": 4, "lemma_ok": true, "kind": "planted r=0"}
+{"rank": 0, "o2": 8, "hit": 2, "lemma": 4, "lemma_ok": true, "kind": "planted r=0 sparse"}
+{"rank": 0, "o2": 6, "hit": 3, "lemma": 4, "lemma_ok": true, "kind": "planted r=0 sparse"}
+{"rank": 0, "o2": 8, "hit": 1, "lemma": 4, "lemma_ok": true, "kind": "planted r=0 sparse"}
+{"rank": 1, "o2": 6, "hit": 3, "lemma": 2, "lemma_ok": true, "kind": "planted r=1"}
+{"rank": 1, "o2": 6, "hit": 3, "lemma": 2, "lemma_ok": true, "kind": "planted r=1"}
+{"rank": 1, "o2": 6, "hit": 3, "lemma": 2, "lemma_ok": true, "kind": "planted r=1"}
+{"rank": 1, "o2": 7, "hit": 3, "lemma": 2, "lemma_ok": true, "kind": "planted r=1 sparse"}
+{"rank": 1, "o2": 7, "hit": 2, "lemma": 2, "lemma_ok": true, "kind": "planted r=1 sparse"}
+{"rank": 0, "o2": 8, "hit": 1, "lemma": 4, "lemma_ok": true, "kind": "planted r=1 sparse"}
+{"rank": 2, "o2": 6, "hit": 3, "lemma": 1, "lemma_ok": true, "kind": "planted r=2"}
+{"rank": 2, "o2": 6, "hit": 4, "lemma": 1, "lemma_ok": true, "kind": "planted r=2"}
+{"rank": 2, "o2": 6, "hit": 2, "lemma": 1, "lemma_ok": true, "kind": "planted r=2"}
+{"rank": 2, "o2": 8, "hit": 2, "lemma": 1, "lemma_ok": true, "kind": "planted r=2 sparse"}
+{"rank": 2, "o2": 7, "hit": 3, "lemma": 1, "lemma_ok": true, "kind": "planted r=2 sparse"}
+{"rank": 1, "o2": 7, "hit": 2, "lemma": 2, "lemma_ok": true, "kind": "planted r=2 sparse"}
+{"rank": 3, "o2": 6, "hit": 4, "lemma": 1, "lemma_ok": true, "kind": "planted r=3"}
+{"rank": 3, "o2": 5, "hit": 4, "lemma": 1, "lemma_ok": true, "kind": "planted r=3"}
+{"rank": 3, "o2": 5, "hit": 4, "lemma": 1, "lemma_ok": true, "kind": "planted r=3"}
+{"rank": 2, "o2": 7, "hit": 2, "lemma": 1, "lemma_ok": true, "kind": "planted r=3 sparse"}
+{"rank": 2, "o2": 6, "hit": 3, "lemma": 1, "lemma_ok": true, "kind": "planted r=3 sparse"}
+{"rank": 1, "o2": 6, "hit": 3, "lemma": 2, "lemma_ok": true, "kind": "planted r=3 sparse"}
+{"rank": 4, "o2": 5, "hit": 4, "lemma": 1, "lemma_ok": true, "kind": "planted r=4"}
+{"rank": 4, "o2": 5, "hit": 4, "lemma": 1, "lemma_ok": true, "kind": "planted r=4"}
+{"rank": 4, "o2": 5, "hit": 4, "lemma": 1, "lemma_ok": true, "kind": "planted r=4"}
+{"rank": 4, "o2": 6, "hit": 4, "lemma": 1, "lemma_ok": true, "kind": "planted r=4 sparse"}
+{"rank": 3, "o2": 6, "hit": 3, "lemma": 1, "lemma_ok": true, "kind": "planted r=4 sparse"}
+{"rank": 4, "o2": 6, "hit": 4, "lemma": 1, "lemma_ok": true, "kind": "planted r=4 sparse"}
+{"rank": 5, "o2": 5, "hit": 4, "lemma": 0, "lemma_ok": true, "kind": "planted r=5"}
+{"rank": 5, "o2": 5, "hit": 4, "lemma": 0, "lemma_ok": true, "kind": "planted r=5"}
+{"rank": 5, "o2": 5, "hit": 4, "lemma": 0, "lemma_ok": true, "kind": "planted r=5"}
+{"rank": 4, "o2": 6, "hit": 3, "lemma": 1, "lemma_ok": true, "kind": "planted r=5 sparse"}
+{"rank": 5, "o2": 6, "hit": 4, "lemma": 0, "lemma_ok": true, "kind": "planted r=5 sparse"}
+{"rank": 3, "o2": 6, "hit": 3, "lemma": 1, "lemma_ok": true, "kind": "planted r=5 sparse"}
+{"rank": 6, "o2": 5, "hit": 4, "lemma": 0, "lemma_ok": true, "kind": "planted r=6"}
+{"rank": 6, "o2": 5, "hit": 4, "lemma": 0, "lemma_ok": true, "kind": "planted r=6"}
+{"rank": 6, "o2": 5, "hit": 4, "lemma": 0, "lemma_ok": true, "kind": "planted r=6"}
+{"rank": 5, "o2": 5, "hit": 4, "lemma": 0, "lemma_ok": true, "kind": "planted r=6 sparse"}
+{"rank": 4, "o2": 7, "hit": 3, "lemma": 1, "lemma_ok": true, "kind": "planted r=6 sparse"}
+{"rank": 5, "o2": 5, "hit": 4, "lemma": 0, "lemma_ok": true, "kind": "planted r=6 sparse"}
+{"rank": 8, "o2": 5, "hit": 4, "lemma": 0, "lemma_ok": true, "kind": "uniform random"}
+{"rank": 8, "o2": 5, "hit": 4, "lemma": 0, "lemma_ok": true, "kind": "uniform random"}
+{"rank": 8, "o2": 5, "hit": 4, "lemma": 0, "lemma_ok": true, "kind": "uniform random"}
+{"rank": 2, "o2": 3, "hit": 0, "lemma": 1, "lemma_ok": true, "kind": "sum of squares of block sums (10, 2)"}
+{"rank": 3, "o2": 4, "hit": 1, "lemma": 1, "lemma_ok": true, "kind": "sum of squares of block sums (8, 2, 2)"}
+{"rank": 2, "o2": 4, "hit": 1, "lemma": 1, "lemma_ok": true, "kind": "sum of squares of block sums (6, 6)"}
+{"rank": 3, "o2": 5, "hit": 3, "lemma": 1, "lemma_ok": true, "kind": "sum of squares of block sums (4, 4, 4)"}
+{"rank": 1, "o2": 4, "hit": 3, "lemma": 2, "lemma_ok": true, "kind": "sum of squares of block sums (12,)"}
+{"rank": 6, "o2": 6, "hit": 3, "lemma": 0, "lemma_ok": true, "kind": "matching sum x_i y_i"}
+{"rank": 4, "o2": 5, "hit": 3, "lemma": 1, "lemma_ok": true, "kind": "mixture: norm(5,2) + random on the rest"}

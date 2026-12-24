@@ -1,0 +1,179 @@
+{"name": "matching_N10", "N": 10, "d": 2, "s": 2, "zdim": 5, "zdim_exact": true, "zeros": 528, "cover": "UNSAT", "degree": 2}
+{"name": "matching_plus_x0_N10", "N": 10, "d": 2, "s": 2, "zdim": 5, "zdim_exact": true, "zeros": 528, "cover": "UNSAT", "degree": 2}
+{"name": "matching_N11", "N": 11, "d": 2, "s": 2, "zdim": 6, "zdim_exact": true, "zeros": 1056, "cover": "UNSAT", "degree": 2}
+{"name": "matching_plus_x0_N11", "N": 11, "d": 2, "s": 2, "zdim": 6, "zdim_exact": true, "zeros": 1056, "cover": "UNSAT", "degree": 2}
+{"name": "matching_N12", "N": 12, "d": 2, "s": 2, "zdim": 6, "zdim_exact": true, "zeros": 2080, "cover": "UNSAT", "degree": 2}
+{"name": "matching_plus_x0_N12", "N": 12, "d": 2, "s": 2, "zdim": 6, "zdim_exact": true, "zeros": 2080, "cover": "UNSAT", "degree": 2}
+{"name": "tr3_k4_N10", "N": 10, "d": 2, "s": 2, "zdim": 8, "zdim_exact": true, "zeros": 256, "cover": "UNSAT", "degree": 2}
+{"name": "tr3_k4_N11", "N": 11, "d": 2, "s": 2, "zdim": 9, "zdim_exact": true, "zeros": 512, "cover": "UNSAT", "degree": 2}
+{"name": "tr5_k4_N10", "N": 10, "d": 0, "s": 2, "zdim": 10, "zdim_exact": true, "zeros": 1024, "cover": "UNSAT", "degree": 0}
+{"name": "tr5_k4_N11", "N": 11, "d": 0, "s": 2, "zdim": 11, "zdim_exact": true, "zeros": 2048, "cover": "UNSAT", "degree": 0}
+{"name": "tr7_k4_N10", "N": 10, "d": 3, "s": 2, "zdim": 8, "zdim_exact": true, "zeros": 512, "cover": "UNSAT", "degree": 3}
+{"name": "tr7_k4_N11", "N": 11, "d": 3, "s": 2, "zdim": 9, "zdim_exact": true, "zeros": 1024, "cover": "UNSAT", "degree": 3}
+{"name": "tr11_k4_N10", "N": 10, "d": 3, "s": 2, "zdim": 8, "zdim_exact": true, "zeros": 512, "cover": "UNSAT", "degree": 3}
+{"name": "tr11_k4_N11", "N": 11, "d": 3, "s": 2, "zdim": 9, "zdim_exact": true, "zeros": 1024, "cover": "UNSAT", "degree": 3}
+{"name": "tr13_k4_N10", "N": 10, "d": 3, "s": 2, "zdim": 8, "zdim_exact": true, "zeros": 512, "cover": "UNSAT", "degree": 3}
+{"name": "tr13_k4_N11", "N": 11, "d": 3, "s": 2, "zdim": 9, "zdim_exact": true, "zeros": 1024, "cover": "UNSAT", "degree": 3}
+{"name": "tr3_k5_N10", "N": 10, "d": 2, "s": 2, "zdim": 7, "zdim_exact": true, "zeros": 512, "cover": "UNSAT", "degree": 2}
+{"name": "tr3_k5_N11", "N": 11, "d": 2, "s": 2, "zdim": 8, "zdim_exact": true, "zeros": 1024, "cover": "UNSAT", "degree": 2}
+{"name": "tr5_k5_N10", "N": 10, "d": 2, "s": 2, "zdim": 7, "zdim_exact": true, "zeros": 512, "cover": "UNSAT", "degree": 2}
+{"name": "tr5_k5_N11", "N": 11, "d": 2, "s": 2, "zdim": 8, "zdim_exact": true, "zeros": 1024, "cover": "UNSAT", "degree": 2}
+{"name": "tr7_k5_N10", "N": 10, "d": 3, "s": 2, "zdim": 7, "zdim_exact": true, "zeros": 512, "cover": "UNSAT", "degree": 3}
+{"name": "tr7_k5_N11", "N": 11, "d": 3, "s": 2, "zdim": 8, "zdim_exact": true, "zeros": 1024, "cover": "UNSAT", "degree": 3}
+{"name": "tr11_k5_N10", "N": 10, "d": 3, "s": 2, "zdim": 7, "zdim_exact": true, "zeros": 512, "cover": "UNSAT", "degree": 3}
+{"name": "tr11_k5_N11", "N": 11, "d": 3, "s": 2, "zdim": 8, "zdim_exact": true, "zeros": 1024, "cover": "UNSAT", "degree": 3}
+{"name": "tr13_k5_N10", "N": 10, "d": 3, "s": 2, "zdim": 7, "zdim_exact": true, "zeros": 512, "cover": "UNSAT", "degree": 3}
+{"name": "tr13_k5_N11", "N": 11, "d": 3, "s": 2, "zdim": 8, "zdim_exact": true, "zeros": 1024, "cover": "UNSAT", "degree": 3}
+{"name": "tr3_k6_N11", "N": 11, "d": 2, "s": 2, "zdim": 9, "zdim_exact": true, "zeros": 1280, "cover": "UNSAT", "degree": 2}
+{"name": "tr3_k6_N12", "N": 12, "d": 2, "s": 2, "zdim": 10, "zdim_exact": true, "zeros": 2560, "cover": "UNSAT", "degree": 2}
+{"name": "tr5_k6_N11", "N": 11, "d": 2, "s": 2, "zdim": 8, "zdim_exact": true, "zeros": 1024, "cover": "UNSAT", "degree": 2}
+{"name": "tr5_k6_N12", "N": 12, "d": 2, "s": 2, "zdim": 9, "zdim_exact": true, "zeros": 2048, "cover": "UNSAT", "degree": 2}
+{"name": "tr7_k6_N11", "N": 11, "d": 3, "s": 2, "zdim": 8, "zdim_exact": true, "zeros": 1600, "cover": "UNSAT", "degree": 3}
+{"name": "tr7_k6_N12", "N": 12, "d": 3, "s": 2, "zdim": 9, "zdim_exact": true, "zeros": 3200, "cover": "UNSAT", "degree": 3}
+{"name": "tr11_k6_N11", "N": 11, "d": 3, "s": 2, "zdim": 9, "zdim_exact": true, "zeros": 1024, "cover": "UNSAT", "degree": 3}
+{"name": "tr11_k6_N12", "N": 12, "d": 3, "s": 2, "zdim": 10, "zdim_exact": true, "zeros": 2048, "cover": "UNSAT", "degree": 3}
+{"name": "tr13_k6_N11", "N": 11, "d": 3, "s": 2, "zdim": 8, "zdim_exact": true, "zeros": 1024, "cover": "UNSAT", "degree": 3}
+{"name": "tr13_k6_N12", "N": 12, "d": 3, "s": 2, "zdim": 9, "zdim_exact": true, "zeros": 2048, "cover": "UNSAT", "degree": 3}
+{"name": "tr3_k8_N11", "N": 11, "d": 2, "s": 2, "zdim": 7, "zdim_exact": true, "zeros": 896, "cover": "UNSAT", "degree": 2}
+{"name": "tr3_k8_N12", "N": 12, "d": 2, "s": 2, "zdim": 8, "zdim_exact": true, "zeros": 1792, "cover": "UNSAT", "degree": 2}
+{"name": "tr3_k8_N14", "N": 14, "d": 2, "s": 2, "zdim": 10, "zdim_exact": true, "zeros": 7168, "cover": "UNSAT", "degree": 2}
+{"name": "tr5_k8_N11", "N": 11, "d": 2, "s": 2, "zdim": 8, "zdim_exact": true, "zeros": 768, "cover": "UNSAT", "degree": 2}
+{"name": "tr5_k8_N12", "N": 12, "d": 2, "s": 2, "zdim": 9, "zdim_exact": true, "zeros": 1536, "cover": "UNSAT", "degree": 2}
+{"name": "tr5_k8_N14", "N": 14, "d": 2, "s": 2, "zdim": 11, "zdim_exact": true, "zeros": 6144, "cover": "UNSAT", "degree": 2}
+{"name": "tr7_k8_N11", "N": 11, "d": 3, "s": 2, "zdim": 8, "zdim_exact": true, "zeros": 1024, "cover": "UNSAT", "degree": 3}
+{"name": "tr7_k8_N12", "N": 12, "d": 3, "s": 2, "zdim": 9, "zdim_exact": true, "zeros": 2048, "cover": "UNSAT", "degree": 3}
+{"name": "tr7_k8_N14", "N": 14, "d": 3, "s": 2, "zdim": 11, "zdim_exact": true, "zeros": 8192, "cover": "UNSAT", "degree": 3}
+{"name": "tr11_k8_N11", "N": 11, "d": 3, "s": 2, "zdim": 7, "zdim_exact": true, "zeros": 1024, "cover": "UNSAT", "degree": 3}
+{"name": "tr11_k8_N12", "N": 12, "d": 3, "s": 2, "zdim": 8, "zdim_exact": true, "zeros": 2048, "cover": "UNSAT", "degree": 3}
+{"name": "tr11_k8_N14", "N": 14, "d": 3, "s": 2, "zdim": 10, "zdim_exact": true, "zeros": 8192, "cover": "UNSAT", "degree": 3}
+{"name": "tr13_k8_N11", "N": 11, "d": 3, "s": 2, "zdim": 7, "zdim_exact": true, "zeros": 1024, "cover": "UNSAT", "degree": 3}
+{"name": "tr13_k8_N12", "N": 12, "d": 3, "s": 2, "zdim": 8, "zdim_exact": true, "zeros": 2048, "cover": "UNSAT", "degree": 3}
+{"name": "tr13_k8_N14", "N": 14, "d": 3, "s": 2, "zdim": 10, "zdim_exact": true, "zeros": 8192, "cover": "UNSAT", "degree": 3}
+N11 {"tried": 1, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 2, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 3, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 4, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 5, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 6, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 7, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 8, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 9, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 10, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 11, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 12, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 13, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 14, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 15, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 16, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 17, "zdim": 7, "exact": true, "floor": 4}
+N11 {"tried": 18, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 19, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 20, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 21, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 22, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 23, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 24, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 25, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 26, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 27, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 28, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 29, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 30, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 31, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 32, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 33, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 34, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 35, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 36, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 37, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 38, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 39, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 40, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 41, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 42, "zdim": 7, "exact": true, "floor": 4}
+N11 {"tried": 43, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 44, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 45, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 46, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 47, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 48, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 49, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 50, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 51, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 52, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 53, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 54, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 55, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 56, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 57, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 58, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 59, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 60, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 61, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 62, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 63, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 64, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 65, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 66, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 67, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 68, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 69, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 70, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 71, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 72, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 73, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 74, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 75, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 76, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 77, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 78, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 79, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 80, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 81, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 82, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 83, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 84, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 85, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 86, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 87, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 88, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 89, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 90, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 91, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 92, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 93, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 94, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 95, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 96, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 97, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 98, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 99, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 100, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 101, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 102, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 103, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 104, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 105, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 106, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 107, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 108, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 109, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 110, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 111, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 112, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 113, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 114, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 115, "zdim": 6, "exact": true, "floor": 4}
+N11 {"tried": 116, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 117, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 118, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 119, "zdim": 5, "exact": true, "floor": 4}
+N11 {"tried": 120, "zdim": 6, "exact": true, "floor": 4}
+{"name": "e4_N12_s3_retry", "N": 12, "d": 4, "s": 3, "zdim": 4, "zdim_exact": true, "zeros": 1092, "cover": "TIMEOUT", "degree": 4}
+{"name": "randcubic_N12_0_s3_retry", "N": 12, "d": 3, "s": 3, "zdim": 5, "zdim_exact": true, "zeros": 2016, "cover": "TIMEOUT", "degree": 3}
+{"name": "randcubic_N12_1_s3_retry", "N": 12, "d": 3, "s": 3, "zdim": 5, "zdim_exact": true, "zeros": 2080, "cover": "TIMEOUT", "degree": 3}
+{"name": "randcubic_N12_2_s3_retry", "N": 12, "d": 3, "s": 3, "zdim": 5, "zdim_exact": true, "zeros": 2024, "cover": "TIMEOUT", "degree": 3}
+{"name": "randcubic_N12_3_s3_retry", "N": 12, "d": 3, "s": 3, "zdim": 5, "zdim_exact": true, "zeros": 2112, "cover": "TIMEOUT", "degree": 3}
+{"name": "e4_N14_s3", "N": 14, "d": 4, "s": 3, "zdim": 4, "zdim_exact": true, "zeros": 6840, "cover": "TIMEOUT", "degree": 4}
+WITNESSES ['squares_e2_N10']
+EXIT:0

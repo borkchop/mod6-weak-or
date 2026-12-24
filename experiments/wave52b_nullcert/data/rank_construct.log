@@ -1,0 +1,6 @@
+CONSTRRANK N=11 k=4 rank=0 samples=800 tries=800 cert=800 nocert=0 min_o3=5 max_o3=10
+CONSTRRANK N=11 k=4 rank=2 samples=800 tries=800 cert=800 nocert=0 min_o3=5 max_o3=9
+CONSTRRANK N=11 k=4 rank=4 samples=800 tries=803 cert=800 nocert=0 min_o3=5 max_o3=8
+CONSTRRANK N=11 k=4 rank=6 samples=800 tries=817 cert=800 nocert=0 min_o3=5 max_o3=8
+CONSTRRANK N=11 k=4 rank=8 samples=800 tries=891 cert=800 nocert=0 min_o3=5 max_o3=7
+CONSTRRANK N=11 k=4 rank=10 samples=800 tries=1357 cert=800 nocert=0 min_o3=5 max_o3=6

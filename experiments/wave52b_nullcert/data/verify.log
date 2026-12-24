@@ -1,0 +1,12 @@
+== self ==
+SELFTEST checks=1139 fails=0 OK
+== independent controls ==
+CONTROLS OK
+== N=10 e2, s=2 ==
+NOCERT N=10 k=4 |Z|=528
+NOCERT N=10 k=4
+== N=11 e2, s=2 ==
+CERT N=11 k=4 |Z|=1024
+CERT N=11 k=4
+== N=13 quadratic gap, s=3 ==
+NOCERT N=13 k=6

@@ -1,0 +1,37 @@
+CODIM 8 1
+CODIM N=8 k=1 subspaces=255 floor=4 cert_through_3 fail=0 witness_form=0
+CODIM 8 2
+CODIM N=8 k=2 subspaces=10795 floor=3 cert_through_2 fail=0 witness_form=0
+CODIM 8 3
+CODIM N=8 k=3 subspaces=2720340 floor=3 cert_through_2 fail=0 witness_form=0
+CODIM 9 2
+CODIM N=9 k=2 subspaces=43435 floor=4 cert_through_3 fail=0 witness_form=0
+CODIM 9 3
+CODIM N=9 k=3 subspaces=22064980 floor=3 cert_through_2 fail=0 witness_form=0
+CODIM 10 2
+CODIM N=10 k=2 subspaces=174251 floor=4 cert_through_3 fail=0 witness_form=0
+CODIM 11 1
+CODIM N=11 k=1 subspaces=2047 floor=5 cert_through_4 fail=0 witness_form=0
+CODIM 11 2
+CODIM N=11 k=2 subspaces=698027 floor=5 cert_through_4 fail=0 witness_form=0
+RANK2_N10
+NOCERT_RANK2 both=0 uonly=1 vonly=9 lin=3ff
+NOCERT_RANK2 both=0 uonly=3 vonly=7 lin=3ff
+NOCERT_RANK2 both=0 uonly=5 vonly=5 lin=3ff
+NOCERT_RANK2 both=0 uonly=7 vonly=3 lin=3ff
+NOCERT_RANK2 both=0 uonly=9 vonly=1 lin=3ff
+NOCERT_RANK2 both=1 uonly=0 vonly=9 lin=3fe
+NOCERT_RANK2 both=1 uonly=1 vonly=8 lin=3fe
+NOCERT_RANK2 both=1 uonly=2 vonly=7 lin=3fe
+RANK2 N=10 k=4 types=255 total=261120 cert=261075 nocert=45
+RANK2_N11
+RANK2 N=11 k=4 types=330 total=675840 cert=675840 nocert=0
+RAND 4
+RANDRANK N=11 k=4 rank=4 samples=0 tries=81000 cert=0 nocert=0 min_o3=12 max_o3=-1
+RAND 6
+RANDRANK N=11 k=4 rank=6 samples=110 tries=81000 cert=110 nocert=0 min_o3=6 max_o3=7
+RAND 8
+RANDRANK N=11 k=4 rank=8 samples=400 tries=2266 cert=400 nocert=0 min_o3=5 max_o3=7
+RAND 10
+RANDRANK N=11 k=4 rank=10 samples=400 tries=480 cert=400 nocert=0 min_o3=5 max_o3=6
+SCANS_DONE

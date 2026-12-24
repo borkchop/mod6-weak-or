@@ -1,0 +1,24 @@
+test	result
+nullcert_self	checks=1139 fails=0
+independent_controls	OK
+rank2_N10_k4	types=255 total=261120 cert=261075 nocert=45
+rank2_N11_k4	types=330 total=675840 cert=675840 nocert=0
+linear_N11	count=2047 min_o3=5 count_o3_le_4=0
+constrank_N11_k4_rank0	samples=800 cert=800 nocert=0 min_o3=5 max_o3=10
+constrank_N11_k4_rank2	samples=800 cert=800 nocert=0 min_o3=5 max_o3=9
+constrank_N11_k4_rank4	samples=800 cert=800 nocert=0 min_o3=5 max_o3=8
+constrank_N11_k4_rank6	samples=800 cert=800 nocert=0 min_o3=5 max_o3=8
+constrank_N11_k4_rank8	samples=800 cert=800 nocert=0 min_o3=5 max_o3=7
+constrank_N11_k4_rank10	samples=800 cert=800 nocert=0 min_o3=5 max_o3=6
+qhunt_N11_target4	hits=0 evals=37474
+qhunt_N13_target6	hits=1 o3=6
+qhunt_N14_target6	hits=0 evals=369
+e2_N10	o3=4
+e2_N11	o3=5
+e2_N12	o3=6
+e2_N13	o3=7
+sym_e1e2e3_N18	o3=4
+sym_e1e2e3_N19	o3=4
+sym_e1e2e3_N20	o3=5
+codim2_N11	subspaces=698027 floor=5 fail=0
+hamming_even_N7_codim4	o3=1 floor_formula=2

@@ -1,0 +1,87 @@
+Wave 53A non-binary Z/6Z matching-vector sprint
+canonical S = [1, 3, 4]
+EXACT n=1 M=2 timed_out=0 elapsed_ms=0 verified=1 method=bitset
+EXACT n=2 pairs=259 M=12 timed_out=0 elapsed_ms=0 verified=1
+binary EXACT n=2 pairs=2 M=2 timed_out=0 elapsed_ms=0 verified=1
+GREEDY n=4 alpha=6 restarts=25 M=19 verified=1
+GREEDY n=5 alpha=6 restarts=25 M=19 verified=1
+GREEDY n=6 alpha=6 restarts=25 M=22 verified=1
+GREEDY n=7 alpha=6 restarts=25 M=22 verified=1
+GREEDY n=8 alpha=6 restarts=25 M=23 verified=1
+GREEDY n=9 alpha=6 restarts=25 M=23 verified=1
+GREEDY n=10 alpha=6 restarts=25 M=24 verified=1
+GREEDY n=11 alpha=6 restarts=25 M=25 verified=1
+GREEDY n=12 alpha=6 restarts=25 M=28 verified=1
+GREEDY n=13 alpha=6 restarts=25 M=26 verified=1
+GREEDY n=14 alpha=6 restarts=25 M=26 verified=1
+GREEDY n=15 alpha=6 restarts=25 M=26 verified=1
+GREEDY n=16 alpha=6 restarts=25 M=27 verified=1
+GREEDY n=6 alpha=2 restarts=20 M=11 verified=1
+GREEDY n=6 alpha=3 restarts=20 M=18 verified=1
+GREEDY n=8 alpha=3 restarts=20 M=20 verified=1
+GREEDY n=6 alpha=6 restarts=20 M=22 verified=1
+INSERT n=6 start=124 M=124 added=0 verified=1
+INSERT n=16 start=6188 M=6188 added=0 verified=1
+standing m6 S=[1, 2, 3, 4, 5] alphabet=[0, 1, 2, 3, 4, 5] intersection={'checked': 15376, 'support_intersection_collisions': 12000, 'depends_only_on_support_intersection': False, 'bucket_values': {'1': 0, '2': 2, '3': 4, '4': 3, '5': 0, '6': 1}}
+standing m16 S=[1, 2, 3, 4, 5] alphabet=[0, 1, 5] intersection={'checked': 160000, 'support_intersection_collisions': 0, 'depends_only_on_support_intersection': True, 'bucket_values': {'0': 0, '1': 5, '2': 4, '3': 3, '4': 2}}
+BBR n=6 deg=3 covers=True residues=[1, 3, 4]
+BBR n=8 deg=3 covers=True residues=[1, 3, 4]
+BBR n=9 deg=3 covers=True residues=[1, 3, 4]
+BBR n=10 deg=3 covers=True residues=[1, 3, 4]
+BBR n=12 deg=7 covers=True residues=[1, 3, 4]
+BBR n=16 deg=7 covers=True residues=[1, 3, 4]
+BBR n=25 deg=8 covers=True residues=[1, 3, 4]
+BBR n=36 deg=8 covers=True residues=[1, 3, 4]
+BBR evaluator h=4 deg=2 escapes=0
+Veronese h=4 M=16 m=11 verified=True S=[1, 3, 4] alphabet=[0, 1, 2, 3, 4, 5]
+BBR evaluator h=5 deg=2 escapes=0
+Veronese h=5 M=32 m=16 verified=True S=[1, 3, 4] alphabet=[0, 1, 2, 3, 4, 5]
+BBR evaluator h=6 deg=3 escapes=0
+Veronese h=6 M=64 m=42 verified=True S=[1, 3, 4] alphabet=[0, 1, 2, 3, 4, 5]
+CRT product n=4 mod2=5 mod3=8 M=40 verified=True
+CRT product n=6 mod2=6 mod3=10 M=60 verified=True
+CRT product n=8 mod2=7 mod3=10 M=70 verified=True
+CRT product n=10 mod2=8 mod3=11 M=88 verified=True
+CRT product n=12 mod2=7 mod3=11 M=77 verified=True
+Hadamard n=4 matching=False zeros=12
+Hadamard n=8 matching=False zeros=56
+Hadamard n=16 matching=False zeros=240
+Conference matching=False zeros=30
+skew n=4 M=12 verified=True
+skew n=6 M=25 verified=True
+skew n=8 M=47 verified=True
+ternary cube h=2 f3={'f3_origin_zeros': 8, 'f3_origin_only_nonzero_at_0': True, 'f3_degree_bound': 4} random={'degree': 2, 'nterms': 3}
+ternary cube h=3 f3={'f3_origin_zeros': 26, 'f3_origin_only_nonzero_at_0': True, 'f3_degree_bound': 6} random=None
+ternary cube h=4 f3={'f3_origin_zeros': 80, 'f3_origin_only_nonzero_at_0': True, 'f3_degree_bound': 8} random=None
+ternary poly h=2 deg=1 only_origin=True residues=[1, 2, 3, 4]
+ternary MV h=2 M=9 m=9 verified=True S=[1, 2, 3, 4]
+ternary poly h=3 deg=3 only_origin=True residues=[1, 2, 3, 4, 5]
+ternary MV h=3 M=27 m=27 verified=True S=[1, 2, 3, 4, 5]
+mixed origin a=2 b=2 lower=4
+mixed origin a=3 b=2 lower=4
+mixed origin a=4 b=3 lower=6
+mixed origin a=6 b=3 lower=6
+alphabet 01 n=6 M=8 verified=True
+alphabet 01 n=8 M=15 verified=True
+alphabet 012 n=6 M=13 verified=True
+alphabet 012 n=8 M=15 verified=True
+alphabet 015 n=6 M=13 verified=True
+alphabet 015 n=8 M=15 verified=True
+alphabet 0123 n=6 M=14 verified=True
+alphabet 0123 n=8 M=16 verified=True
+S canonical n=4 M=5 verified=True
+S canonical n=6 M=5 verified=True
+S canonical n=8 M=6 verified=True
+S size4 n=4 M=8 verified=True
+S size4 n=6 M=10 verified=True
+S size4 n=8 M=11 verified=True
+S unit1 n=4 M=2 verified=True
+S unit1 n=6 M=3 verified=True
+S unit1 n=8 M=3 verified=True
+S units n=4 M=3 verified=True
+S units n=6 M=4 verified=True
+S units n=8 M=5 verified=True
+tensor n2 x n2 M=144 m=4 verified=False msg=offdiag 0,1
+direct_sum n2 x n2 M=144 m=4 verified=False collision={'i': 0, 'j': 15, 'ip': 0}
+No verified family beats M=124 at dimension 6 or M=6188 at dimension 16. No construction has a size formula with exponent above c=0.475 or above 1/2.
+stored_families=54

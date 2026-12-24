@@ -1,0 +1,1 @@
+{"kind": "weak_or_cube", "name": "squares_d0", "N": 4, "d": 2, "s": 2, "h_monomials": [], "F_terms": [{"mon": [0], "c": 1}, {"mon": [1], "c": 1}, {"mon": [2], "c": 1}, {"mon": [3], "c": 1}, {"mon": [0, 1], "c": 2}, {"mon": [2, 3], "c": 2}]}

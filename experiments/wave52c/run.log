@@ -1,0 +1,63 @@
+=== symmetric W(d) for d<=8 ===
+W(1)=5 N/d^2=5.000 h=[0, 1] F=[0, 1]
+W(2)=8 N/d^2=2.000 h=[0, 0, 1] F=[0, 1, 0]
+W(3)=27 N/d^2=3.000 h=[0, 1, 1, 1] F=[0, 0, 2, 1]
+W(4)=36 N/d^2=2.250 h=[0, 1, 1, 1, 1] F=[0, 0, 1, 1, 1]
+W(5)=53 N/d^2=2.120 h=[0, 1, 1, 1, 1, 1] F=[0, 1, 0, 1, 2, 1]
+W(6)=62 N/d^2=1.722 h=[0, 1, 1, 1, 1, 1, 1] F=[0, 1, 0, 1, 2, 1, 0]
+W(7)=71 N/d^2=1.449 h=[0, 1, 1, 1, 1, 1, 1, 1] F=[0, 1, 0, 1, 2, 1, 0, 0]
+W(8)=80 N/d^2=1.250 h=[0, 0, 1, 1, 1, 1, 1, 1, 1] F=[0, 1, 0, 1, 2, 1, 0, 0, 0]
+=== Bhowmick-Lovett and BBR pairs ===
+BL N=9 deg=6 covers=True zero=None N/deg^2=0.25
+BBR N=9 a=2 b=1 deg=3 covers=True zero=None
+BL N=16 deg=7 covers=True zero=None N/deg^2=0.32653061224489793
+BBR N=16 a=3 b=1 deg=7 covers=True zero=None
+BL N=25 deg=7 covers=True zero=None N/deg^2=0.5102040816326531
+BBR N=25 a=2 b=2 deg=8 covers=True zero=None
+BL N=36 deg=7 covers=True zero=None N/deg^2=0.7346938775510204
+BBR N=36 a=3 b=2 deg=8 covers=True zero=None
+BL N=49 deg=7 covers=True zero=None N/deg^2=1.0
+BBR N=49 a=3 b=2 deg=8 covers=True zero=None
+BL N=64 deg=15 covers=True zero=None N/deg^2=0.28444444444444444
+BBR N=64 a=3 b=2 deg=8 covers=True zero=None
+=== two-block repo witnesses: rank of the binary side ===
+block audit {'name': 'wave33b_twoblock_d6.json', 'N': 66, 'd': 6, 'blocks': [4, 62], 'face12': {'name': 'wave33b_twoblock_d6.json_face12', 'N': 12, 'anf_degree': 6, 'symplectic_rank_quad': 8, 'max_zero_subspace': 4, 'zero_subspace_exact': True, 'zero_count': 2448}, 'symplectic_rank_quad_face12': 8, 'max_zero_subspace_face12': 4, 'symplectic_rank_quad': 62}
+block audit {'name': 'wave44_twoblock_d7_6_71.json', 'N': 77, 'd': 7, 'blocks': [6, 71], 'face12': {'name': 'wave44_twoblock_d7_6_71.json_face12', 'N': 12, 'anf_degree': 6, 'symplectic_rank_quad': 6, 'max_zero_subspace': 6, 'zero_subspace_exact': True, 'zero_count': 64}, 'symplectic_rank_quad_face12': 6, 'max_zero_subspace_face12': 6, 'symplectic_rank_quad': 70}
+block audit {'name': 'wave44_twoblock_d8_8_80.json', 'N': 88, 'd': 8, 'blocks': [8, 80], 'face12': {'name': 'wave44_twoblock_d8_8_80.json_face12', 'N': 12, 'anf_degree': 8, 'symplectic_rank_quad': 6, 'max_zero_subspace': 4, 'zero_subspace_exact': True, 'zero_count': 1880}, 'symplectic_rank_quad_face12': 6, 'max_zero_subspace_face12': 4, 'symplectic_rank_quad': 80}
+block audit {'name': 'wave44_twoblock_d9_2_151.json', 'N': 153, 'd': 9, 'blocks': [2, 151], 'face12': {'name': 'wave44_twoblock_d9_2_151.json_face12', 'N': 12, 'anf_degree': 9, 'symplectic_rank_quad': 12, 'max_zero_subspace': 1, 'zero_subspace_exact': True, 'zero_count': 46}, 'symplectic_rank_quad_face12': 12, 'max_zero_subspace_face12': 1, 'symplectic_rank_quad': 152}
+=== squares family rank ===
+squares d=0 audit {'name': 'squares_d0', 'N': 4, 'anf_degree': 0, 'symplectic_rank_quad': 0, 'max_zero_subspace': 4, 'zero_subspace_exact': True, 'zero_count': 16}
+squares d=1 audit {'name': 'squares_d1', 'N': 7, 'anf_degree': 1, 'symplectic_rank_quad': 0, 'max_zero_subspace': 6, 'zero_subspace_exact': True, 'zero_count': 64}
+squares d=2 audit {'name': 'squares_d2', 'N': 10, 'anf_degree': 2, 'symplectic_rank_quad': 8, 'max_zero_subspace': 6, 'zero_subspace_exact': True, 'zero_count': 544}
+=== recursion attempts ===
+recursion {'name': 'direct_sum_block4_x2', 'N': 8, 'degree_unchanged': 2, 'common_zero': 119, 'works': False}
+recursion {'name': 'direct_sum_block8_x2', 'N': 16, 'degree_unchanged': 2, 'common_zero': 287, 'works': False}
+recursion {'name': 'product_two_blocks', 'N': 16, 'degree': 4, 'common_zero_weights': [0, 1], 'works': False}
+recursion {'name': 'recursive_sum_inner4_copies3', 'N': 12, 'inner_degree': 2, 'outer_degree': 2, 'claimed_degree_if_sum': 2, 'common_zero': {'weights': [0, 3, 3], 'z': [0, 1, 1], 't': [0, 0, 0]}, 'works': False, 'note': 'sum of inner values cancels; recorded as the obstruction if works is false'}
+recursion {'name': 'recursive_sum_inner6_copies4', 'N': 24, 'inner_degree': 3, 'outer_degree': 2, 'claimed_degree_if_sum': 3, 'common_zero': {'weights': [0, 0, 3, 3], 'z': [0, 0, 1, 1], 't': [0, 0, 0, 0]}, 'works': False, 'note': 'sum of inner values cancels; recorded as the obstruction if works is false'}
+=== high-rank matching partner search ===
+matching 4 s=2 exhaustive=True found=True
+matching 6 s=2 exhaustive=False found=False
+matching 6 s=3 exhaustive=False found=False
+matching 8 s=2 exhaustive=False found=False
+matching 8 s=3 exhaustive=False found=False
+=== perturbation of a BBR pair by a high-rank quadratic ===
+{'N': 12, 'base_degree': 7, 'perturbed_degree': 7, 'perturbed_symplectic_rank': 6, 'perturbed_zero_subspace': 4, 'zero_subspace_exact': True, 'common_zeros_with_old_F': 720, 'still_covers': False, 'example_common_zero': 7}
+=== matching-vector lifts ===
+mv {'name': 'sym_d2_first_zero', 'W': 8, 'first_zero': 9, 'P_at_zero': 0, 'P_below': [0, 4, 5, 3, 4, 2, 3, 1, 2], 'usable_slice': True}
+mv {'name': 'slice_h9_d2', 'found_poly': True, 'W': 5, 'usable_poly': True, 'P': [2, 2, 3], 'M': 126, 'm': 46, 'verified_locally': True, 'finite_c': 0.4429347564987621, 'h': [0, 0, 1], 'F': [0, 1, 0]}
+mv {'name': 'multislice_h9_d2', 'M': 252, 'm': 46, 'P_at_W_minus_1': 4, 'verified_locally': False}
+mv {'name': 'slice_h10_d2', 'found_poly': True, 'W': 6, 'usable_poly': True, 'P': [3, 5, 3], 'M': 210, 'm': 56, 'verified_locally': True, 'finite_c': 0.45955921512064773, 'h': [0, 0, 1], 'F': [0, 1, 0]}
+mv {'name': 'multislice_h10_d2', 'M': 462, 'm': 56, 'P_at_W_minus_1': 4, 'verified_locally': False}
+mv {'name': 'slice_h11_d2', 'found_poly': True, 'W': 6, 'usable_poly': True, 'P': [3, 5, 3], 'M': 462, 'm': 67, 'verified_locally': True, 'finite_c': 0.49842673738010773, 'h': [0, 0, 1], 'F': [0, 1, 0]}
+mv {'name': 'multislice_h11_d2', 'M': 924, 'm': 67, 'P_at_W_minus_1': 4, 'verified_locally': False}
+mv {'name': 'slice_h12_d3', 'found_poly': True, 'W': 5, 'usable_poly': True, 'P': [3, 1, 2, 5], 'M': 792, 'm': 299, 'verified_locally': True, 'finite_c': 0.35751184408140496, 'h': [0, 1, 1, 1], 'F': [0, 0, 2, 1]}
+mv {'name': 'multislice_h12_d3', 'M': 1287, 'm': 299, 'P_at_W_minus_1': 3, 'verified_locally': False}
+mv {'name': 'product_slice_self', 'M': 15876, 'm': 92, 'verified_locally': False, 'obstruction': 'off-diagonal residues of the two factors can sum to 0 mod 6'}
+mv {'name': 'asym_crt_m6', 'M': 0, 'm': 6, 'verified_locally': False, 'finite_c': None, 'published_yekhanin_shell': 21}
+mv {'name': 'asym_crt_m8', 'M': 0, 'm': 8, 'verified_locally': False, 'finite_c': None, 'published_yekhanin_shell': 63}
+mv {'name': 'asym_crt_m10', 'M': 0, 'm': 10, 'verified_locally': False, 'finite_c': None, 'published_yekhanin_shell': 198}
+mv {'name': 'asym_crt_m12', 'M': 0, 'm': 12, 'verified_locally': False, 'finite_c': None, 'published_yekhanin_shell': 572}
+mv {'name': 'lambda_note', 'c_record': 0.475, 'half': 0.5}
+WROTE summary
+mv off-orbit insertion on slice_h9_d2: M 126 -> 219 at dimension 46; stored for the independent verifier

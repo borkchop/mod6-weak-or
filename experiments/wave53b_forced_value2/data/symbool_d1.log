@@ -1,0 +1,7 @@
+OK N=1 mask=1 Q=00
+OK N=2 mask=1 Q=21
+OK N=3 mask=1 Q=21
+OK N=4 mask=1 Q=21
+OK N=5 mask=1 Q=21
+FAIL_AT 6
+FINAL d=1 bestN=5 mask=1

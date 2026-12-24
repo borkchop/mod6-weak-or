@@ -1,0 +1,7 @@
+LINEARSYM d=1 bestN=5 mask=1 two_d=2
+LINEARSYM d=2 bestN=10 mask=3 two_d=4
+LINEARSYM d=3 bestN=27 mask=7 two_d=8
+LINEARSYM d=4 bestN=44 mask=15 two_d=16
+LINEARSYM d=5 bestN=53 mask=31 two_d=32
+LINEARSYM d=6 bestN=76 mask=47 two_d=64
+LINEARSYM d=7 bestN=119 mask=127 two_d=128

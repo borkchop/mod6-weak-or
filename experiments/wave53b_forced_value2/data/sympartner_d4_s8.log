@@ -1,0 +1,13 @@
+BEST d=4 s=8 N=1 qmask=1 F=00000000
+BEST d=4 s=8 N=2 qmask=3 F=00000000
+BEST d=4 s=8 N=3 qmask=7 F=00000000
+BEST d=4 s=8 N=4 qmask=15 F=00000000
+BEST d=4 s=8 N=5 qmask=1 F=10000000
+BEST d=4 s=8 N=8 qmask=2 F=10000000
+BEST d=4 s=8 N=11 qmask=7 F=10000000
+BEST d=4 s=8 N=14 qmask=9 F=10000000
+BEST d=4 s=8 N=19 qmask=7 F=00100000
+BEST d=4 s=8 N=28 qmask=15 F=00100000
+BEST d=4 s=8 N=36 qmask=15 F=01110000
+BEST d=4 s=8 N=44 qmask=15 F=10121000
+FINAL d=4 s=8 bestN=44 qmask=15

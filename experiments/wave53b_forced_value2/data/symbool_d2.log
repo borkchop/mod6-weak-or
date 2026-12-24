@@ -1,0 +1,10 @@
+OK N=1 mask=1 Q=0000
+OK N=2 mask=1 Q=2100
+OK N=3 mask=1 Q=2100
+OK N=4 mask=1 Q=2100
+OK N=5 mask=1 Q=2100
+OK N=6 mask=2 Q=2100
+OK N=7 mask=2 Q=2100
+OK N=8 mask=2 Q=2100
+FAIL_AT 9
+FINAL d=2 bestN=8 mask=2

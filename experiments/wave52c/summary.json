@@ -1,0 +1,1153 @@
+{
+  "audits": [
+    {
+      "name": "sym_d1",
+      "N": 5,
+      "deg_h": 1,
+      "c2": 0,
+      "anf_degree": 1,
+      "symplectic_rank_quad": 0,
+      "max_zero_subspace": 4,
+      "zero_subspace_exact": true,
+      "zero_weights": [
+        0,
+        2,
+        4
+      ],
+      "true_N": 5,
+      "audit_N": 5,
+      "audit_note": "full cube"
+    },
+    {
+      "name": "sym_d2",
+      "N": 8,
+      "deg_h": 2,
+      "c2": 1,
+      "anf_degree": 2,
+      "symplectic_rank_quad": 8,
+      "max_zero_subspace": 4,
+      "zero_subspace_exact": true,
+      "zero_weights": [
+        0,
+        1,
+        4,
+        5,
+        8
+      ],
+      "true_N": 8,
+      "audit_N": 8,
+      "audit_note": "full cube"
+    },
+    {
+      "name": "sym_d3",
+      "N": 12,
+      "deg_h": 3,
+      "c2": 1,
+      "anf_degree": 3,
+      "symplectic_rank_quad": 12,
+      "max_zero_subspace": 5,
+      "zero_subspace_exact": true,
+      "zero_weights": [
+        0,
+        4,
+        8,
+        12
+      ],
+      "true_N": 27,
+      "audit_N": 12,
+      "audit_note": "restriction to the first 12 coordinates"
+    },
+    {
+      "name": "sym_d4",
+      "N": 12,
+      "deg_h": 4,
+      "c2": 1,
+      "anf_degree": 4,
+      "symplectic_rank_quad": 12,
+      "max_zero_subspace": 4,
+      "zero_subspace_exact": true,
+      "zero_weights": [
+        0,
+        5,
+        6,
+        7,
+        8
+      ],
+      "true_N": 36,
+      "audit_N": 12,
+      "audit_note": "restriction to the first 12 coordinates"
+    },
+    {
+      "name": "sym_d5",
+      "N": 12,
+      "deg_h": 5,
+      "c2": 1,
+      "anf_degree": 5,
+      "symplectic_rank_quad": 12,
+      "max_zero_subspace": 4,
+      "zero_subspace_exact": true,
+      "zero_weights": [
+        0,
+        6,
+        8
+      ],
+      "true_N": 53,
+      "audit_N": 12,
+      "audit_note": "restriction to the first 12 coordinates"
+    },
+    {
+      "name": "sym_d6",
+      "N": 12,
+      "deg_h": 6,
+      "c2": 1,
+      "anf_degree": 6,
+      "symplectic_rank_quad": 12,
+      "max_zero_subspace": 2,
+      "zero_subspace_exact": true,
+      "zero_weights": [
+        0,
+        7,
+        8
+      ],
+      "true_N": 62,
+      "audit_N": 12,
+      "audit_note": "restriction to the first 12 coordinates"
+    },
+    {
+      "name": "sym_d7",
+      "N": 12,
+      "deg_h": 7,
+      "c2": 1,
+      "anf_degree": 7,
+      "symplectic_rank_quad": 12,
+      "max_zero_subspace": 2,
+      "zero_subspace_exact": true,
+      "zero_weights": [
+        0,
+        8
+      ],
+      "true_N": 71,
+      "audit_N": 12,
+      "audit_note": "restriction to the first 12 coordinates"
+    },
+    {
+      "name": "sym_d8",
+      "N": 12,
+      "deg_h": 8,
+      "c2": 1,
+      "anf_degree": 8,
+      "symplectic_rank_quad": 12,
+      "max_zero_subspace": 1,
+      "zero_subspace_exact": true,
+      "zero_weights": [
+        0,
+        1,
+        3,
+        5,
+        7,
+        10,
+        12
+      ],
+      "true_N": 80,
+      "audit_N": 12,
+      "audit_note": "restriction to the first 12 coordinates"
+    },
+    {
+      "name": "bl_N9",
+      "N": 9,
+      "deg_h": 3,
+      "c2": 1,
+      "anf_degree": 3,
+      "symplectic_rank_quad": 8,
+      "max_zero_subspace": 4,
+      "zero_subspace_exact": true,
+      "zero_weights": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "name": "bbr_N9",
+      "N": 9,
+      "deg_h": 3,
+      "c2": 1,
+      "anf_degree": 3,
+      "symplectic_rank_quad": 8,
+      "max_zero_subspace": 4,
+      "zero_subspace_exact": true,
+      "zero_weights": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "name": "wave33b_twoblock_d6.json",
+      "N": 66,
+      "d": 6,
+      "blocks": [
+        4,
+        62
+      ],
+      "face12": {
+        "name": "wave33b_twoblock_d6.json_face12",
+        "N": 12,
+        "anf_degree": 6,
+        "symplectic_rank_quad": 8,
+        "max_zero_subspace": 4,
+        "zero_subspace_exact": true,
+        "zero_count": 2448
+      },
+      "symplectic_rank_quad_face12": 8,
+      "max_zero_subspace_face12": 4,
+      "symplectic_rank_quad": 62
+    },
+    {
+      "name": "wave44_twoblock_d7_6_71.json",
+      "N": 77,
+      "d": 7,
+      "blocks": [
+        6,
+        71
+      ],
+      "face12": {
+        "name": "wave44_twoblock_d7_6_71.json_face12",
+        "N": 12,
+        "anf_degree": 6,
+        "symplectic_rank_quad": 6,
+        "max_zero_subspace": 6,
+        "zero_subspace_exact": true,
+        "zero_count": 64
+      },
+      "symplectic_rank_quad_face12": 6,
+      "max_zero_subspace_face12": 6,
+      "symplectic_rank_quad": 70
+    },
+    {
+      "name": "wave44_twoblock_d8_8_80.json",
+      "N": 88,
+      "d": 8,
+      "blocks": [
+        8,
+        80
+      ],
+      "face12": {
+        "name": "wave44_twoblock_d8_8_80.json_face12",
+        "N": 12,
+        "anf_degree": 8,
+        "symplectic_rank_quad": 6,
+        "max_zero_subspace": 4,
+        "zero_subspace_exact": true,
+        "zero_count": 1880
+      },
+      "symplectic_rank_quad_face12": 6,
+      "max_zero_subspace_face12": 4,
+      "symplectic_rank_quad": 80
+    },
+    {
+      "name": "wave44_twoblock_d9_2_151.json",
+      "N": 153,
+      "d": 9,
+      "blocks": [
+        2,
+        151
+      ],
+      "face12": {
+        "name": "wave44_twoblock_d9_2_151.json_face12",
+        "N": 12,
+        "anf_degree": 9,
+        "symplectic_rank_quad": 12,
+        "max_zero_subspace": 1,
+        "zero_subspace_exact": true,
+        "zero_count": 46
+      },
+      "symplectic_rank_quad_face12": 12,
+      "max_zero_subspace_face12": 1,
+      "symplectic_rank_quad": 152
+    },
+    {
+      "name": "squares_d0",
+      "N": 4,
+      "anf_degree": 0,
+      "symplectic_rank_quad": 0,
+      "max_zero_subspace": 4,
+      "zero_subspace_exact": true,
+      "zero_count": 16
+    },
+    {
+      "name": "squares_d1",
+      "N": 7,
+      "anf_degree": 1,
+      "symplectic_rank_quad": 0,
+      "max_zero_subspace": 6,
+      "zero_subspace_exact": true,
+      "zero_count": 64
+    },
+    {
+      "name": "squares_d2",
+      "N": 10,
+      "anf_degree": 2,
+      "symplectic_rank_quad": 8,
+      "max_zero_subspace": 6,
+      "zero_subspace_exact": true,
+      "zero_count": 544
+    }
+  ],
+  "symmetric_W": [
+    {
+      "d": 1,
+      "W": 5,
+      "N_over_d2": 5.0,
+      "h": [
+        0,
+        1
+      ],
+      "F": [
+        0,
+        1
+      ]
+    },
+    {
+      "d": 2,
+      "W": 8,
+      "N_over_d2": 2.0,
+      "h": [
+        0,
+        0,
+        1
+      ],
+      "F": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "d": 3,
+      "W": 27,
+      "N_over_d2": 3.0,
+      "h": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "F": [
+        0,
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "d": 4,
+      "W": 36,
+      "N_over_d2": 2.25,
+      "h": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "F": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "d": 5,
+      "W": 53,
+      "N_over_d2": 2.12,
+      "h": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "F": [
+        0,
+        1,
+        0,
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "d": 6,
+      "W": 62,
+      "N_over_d2": 1.7222222222222223,
+      "h": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "F": [
+        0,
+        1,
+        0,
+        1,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "d": 7,
+      "W": 71,
+      "N_over_d2": 1.4489795918367347,
+      "h": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "F": [
+        0,
+        1,
+        0,
+        1,
+        2,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "d": 8,
+      "W": 80,
+      "N_over_d2": 1.25,
+      "h": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "F": [
+        0,
+        1,
+        0,
+        1,
+        2,
+        1,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "bl": [
+    {
+      "N": 9,
+      "deg": 6,
+      "deg_bound_2ceil_sqrt": 6,
+      "covers": true,
+      "first_common_zero": null,
+      "h": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "F": [
+        0,
+        1,
+        2,
+        1,
+        0,
+        0,
+        2
+      ],
+      "N_over_deg2": 0.25
+    },
+    {
+      "N": 16,
+      "deg": 7,
+      "deg_bound_2ceil_sqrt": 8,
+      "covers": true,
+      "first_common_zero": null,
+      "h": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "F": [
+        0,
+        1,
+        2,
+        1,
+        0,
+        0,
+        2
+      ],
+      "N_over_deg2": 0.32653061224489793
+    },
+    {
+      "N": 25,
+      "deg": 7,
+      "deg_bound_2ceil_sqrt": 10,
+      "covers": true,
+      "first_common_zero": null,
+      "h": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "F": [
+        0,
+        1,
+        2,
+        1,
+        0,
+        0,
+        2
+      ],
+      "N_over_deg2": 0.5102040816326531
+    },
+    {
+      "N": 36,
+      "deg": 7,
+      "deg_bound_2ceil_sqrt": 12,
+      "covers": true,
+      "first_common_zero": null,
+      "h": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "F": [
+        0,
+        1,
+        2,
+        1,
+        0,
+        0,
+        2
+      ],
+      "N_over_deg2": 0.7346938775510204
+    },
+    {
+      "N": 49,
+      "deg": 7,
+      "deg_bound_2ceil_sqrt": 14,
+      "covers": true,
+      "first_common_zero": null,
+      "h": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "F": [
+        0,
+        1,
+        2,
+        1,
+        0,
+        0,
+        2
+      ],
+      "N_over_deg2": 1.0
+    },
+    {
+      "N": 64,
+      "deg": 15,
+      "deg_bound_2ceil_sqrt": 16,
+      "covers": true,
+      "first_common_zero": null,
+      "h": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "F": [
+        0,
+        1,
+        2,
+        1,
+        0,
+        0,
+        2
+      ],
+      "N_over_deg2": 0.28444444444444444
+    }
+  ],
+  "bbr": [
+    {
+      "N": 9,
+      "deg": 3,
+      "a": 2,
+      "b": 1,
+      "covers": true,
+      "first_common_zero": null,
+      "h": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "F": [
+        0,
+        1,
+        2
+      ],
+      "N_over_deg2": 1.0
+    },
+    {
+      "N": 16,
+      "deg": 7,
+      "a": 3,
+      "b": 1,
+      "covers": true,
+      "first_common_zero": null,
+      "h": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "F": [
+        0,
+        1,
+        2
+      ],
+      "N_over_deg2": 0.32653061224489793
+    },
+    {
+      "N": 25,
+      "deg": 8,
+      "a": 2,
+      "b": 2,
+      "covers": true,
+      "first_common_zero": null,
+      "h": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "F": [
+        0,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "N_over_deg2": 0.390625
+    },
+    {
+      "N": 36,
+      "deg": 8,
+      "a": 3,
+      "b": 2,
+      "covers": true,
+      "first_common_zero": null,
+      "h": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "F": [
+        0,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "N_over_deg2": 0.5625
+    },
+    {
+      "N": 49,
+      "deg": 8,
+      "a": 3,
+      "b": 2,
+      "covers": true,
+      "first_common_zero": null,
+      "h": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "F": [
+        0,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "N_over_deg2": 0.765625
+    },
+    {
+      "N": 64,
+      "deg": 8,
+      "a": 3,
+      "b": 2,
+      "covers": true,
+      "first_common_zero": null,
+      "h": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "F": [
+        0,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "N_over_deg2": 1.0
+    }
+  ],
+  "recursion": [
+    {
+      "name": "direct_sum_block4_x2",
+      "N": 8,
+      "degree_unchanged": 2,
+      "common_zero": 119,
+      "works": false
+    },
+    {
+      "name": "direct_sum_block8_x2",
+      "N": 16,
+      "degree_unchanged": 2,
+      "common_zero": 287,
+      "works": false
+    },
+    {
+      "name": "product_two_blocks",
+      "N": 16,
+      "degree": 4,
+      "common_zero_weights": [
+        0,
+        1
+      ],
+      "works": false
+    },
+    {
+      "name": "recursive_sum_inner4_copies3",
+      "N": 12,
+      "inner_degree": 2,
+      "outer_degree": 2,
+      "claimed_degree_if_sum": 2,
+      "common_zero": {
+        "weights": [
+          0,
+          3,
+          3
+        ],
+        "z": [
+          0,
+          1,
+          1
+        ],
+        "t": [
+          0,
+          0,
+          0
+        ]
+      },
+      "works": false,
+      "note": "sum of inner values cancels; recorded as the obstruction if works is false"
+    },
+    {
+      "name": "recursive_sum_inner6_copies4",
+      "N": 24,
+      "inner_degree": 3,
+      "outer_degree": 2,
+      "claimed_degree_if_sum": 3,
+      "common_zero": {
+        "weights": [
+          0,
+          0,
+          3,
+          3
+        ],
+        "z": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "t": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "works": false,
+      "note": "sum of inner values cancels; recorded as the obstruction if works is false"
+    }
+  ],
+  "mv": [
+    {
+      "name": "sym_d2_first_zero",
+      "W": 8,
+      "first_zero": 9,
+      "P_at_zero": 0,
+      "P_below": [
+        0,
+        4,
+        5,
+        3,
+        4,
+        2,
+        3,
+        1,
+        2
+      ],
+      "usable_slice": true
+    },
+    {
+      "name": "slice_h9_d2",
+      "found_poly": true,
+      "W": 5,
+      "usable_poly": true,
+      "P": [
+        2,
+        2,
+        3
+      ],
+      "M": 126,
+      "m": 46,
+      "verified_locally": true,
+      "finite_c": 0.4429347564987621,
+      "h": [
+        0,
+        0,
+        1
+      ],
+      "F": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "multislice_h9_d2",
+      "M": 252,
+      "m": 46,
+      "P_at_W_minus_1": 4,
+      "verified_locally": false
+    },
+    {
+      "name": "slice_h10_d2",
+      "found_poly": true,
+      "W": 6,
+      "usable_poly": true,
+      "P": [
+        3,
+        5,
+        3
+      ],
+      "M": 210,
+      "m": 56,
+      "verified_locally": true,
+      "finite_c": 0.45955921512064773,
+      "h": [
+        0,
+        0,
+        1
+      ],
+      "F": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "multislice_h10_d2",
+      "M": 462,
+      "m": 56,
+      "P_at_W_minus_1": 4,
+      "verified_locally": false
+    },
+    {
+      "name": "slice_h11_d2",
+      "found_poly": true,
+      "W": 6,
+      "usable_poly": true,
+      "P": [
+        3,
+        5,
+        3
+      ],
+      "M": 462,
+      "m": 67,
+      "verified_locally": true,
+      "finite_c": 0.49842673738010773,
+      "h": [
+        0,
+        0,
+        1
+      ],
+      "F": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "multislice_h11_d2",
+      "M": 924,
+      "m": 67,
+      "P_at_W_minus_1": 4,
+      "verified_locally": false
+    },
+    {
+      "name": "slice_h12_d3",
+      "found_poly": true,
+      "W": 5,
+      "usable_poly": true,
+      "P": [
+        3,
+        1,
+        2,
+        5
+      ],
+      "M": 792,
+      "m": 299,
+      "verified_locally": true,
+      "finite_c": 0.35751184408140496,
+      "h": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "F": [
+        0,
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "multislice_h12_d3",
+      "M": 1287,
+      "m": 299,
+      "P_at_W_minus_1": 3,
+      "verified_locally": false
+    },
+    {
+      "name": "product_slice_self",
+      "M": 15876,
+      "m": 92,
+      "verified_locally": false,
+      "obstruction": "off-diagonal residues of the two factors can sum to 0 mod 6"
+    },
+    {
+      "name": "asym_crt_m6",
+      "M": 0,
+      "m": 6,
+      "verified_locally": false,
+      "finite_c": null,
+      "published_yekhanin_shell": 21
+    },
+    {
+      "name": "asym_crt_m8",
+      "M": 0,
+      "m": 8,
+      "verified_locally": false,
+      "finite_c": null,
+      "published_yekhanin_shell": 63
+    },
+    {
+      "name": "asym_crt_m10",
+      "M": 0,
+      "m": 10,
+      "verified_locally": false,
+      "finite_c": null,
+      "published_yekhanin_shell": 198
+    },
+    {
+      "name": "asym_crt_m12",
+      "M": 0,
+      "m": 12,
+      "verified_locally": false,
+      "finite_c": null,
+      "published_yekhanin_shell": 572
+    },
+    {
+      "name": "lambda_note",
+      "c_record": 0.475,
+      "half": 0.5
+    }
+  ],
+  "matching_search": [
+    {
+      "N": 4,
+      "s": 2,
+      "h": "matching_quadratic",
+      "partner_found": true,
+      "partner": [
+        {
+          "mon": [
+            0
+          ],
+          "c": 1
+        },
+        {
+          "mon": [
+            1
+          ],
+          "c": 1
+        },
+        {
+          "mon": [
+            2
+          ],
+          "c": 1
+        },
+        {
+          "mon": [
+            3
+          ],
+          "c": 1
+        }
+      ],
+      "search": "exhaustive",
+      "ternary_monomials": 10,
+      "exhaustive": true
+    },
+    {
+      "N": 6,
+      "s": 2,
+      "h": "matching_quadratic",
+      "partner_found": false,
+      "partner": null,
+      "search": "skipped_too_wide",
+      "ternary_monomials": 21,
+      "exhaustive": false
+    },
+    {
+      "N": 6,
+      "s": 3,
+      "h": "matching_quadratic",
+      "partner_found": false,
+      "partner": null,
+      "search": "skipped_too_wide",
+      "ternary_monomials": 41,
+      "exhaustive": false
+    },
+    {
+      "N": 8,
+      "s": 2,
+      "h": "matching_quadratic",
+      "partner_found": false,
+      "partner": null,
+      "search": "skipped_too_wide",
+      "ternary_monomials": 36,
+      "exhaustive": false
+    },
+    {
+      "N": 8,
+      "s": 3,
+      "h": "matching_quadratic",
+      "partner_found": false,
+      "partner": null,
+      "search": "skipped_too_wide",
+      "ternary_monomials": 92,
+      "exhaustive": false
+    }
+  ],
+  "perturb": {
+    "N": 12,
+    "base_degree": 7,
+    "perturbed_degree": 7,
+    "perturbed_symplectic_rank": 6,
+    "perturbed_zero_subspace": 4,
+    "zero_subspace_exact": true,
+    "common_zeros_with_old_F": 720,
+    "still_covers": false,
+    "example_common_zero": 7
+  }
+}

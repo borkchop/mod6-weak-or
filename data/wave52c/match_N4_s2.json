@@ -1,0 +1,1 @@
+{"kind": "weak_or_cube", "name": "match_N4_s2", "N": 4, "d": 2, "s": 2, "h_monomials": [[0, 1], [2, 3]], "F_terms": [{"mon": [0], "c": 1}, {"mon": [1], "c": 1}, {"mon": [2], "c": 1}, {"mon": [3], "c": 1}]}

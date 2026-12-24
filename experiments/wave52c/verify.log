@@ -1,0 +1,37 @@
+OK bbr_N16.json kind=weak_or_symmetric
+OK bbr_N25.json kind=weak_or_symmetric
+OK bbr_N36.json kind=weak_or_symmetric
+OK bbr_N49.json kind=weak_or_symmetric
+OK bbr_N64.json kind=weak_or_symmetric
+OK bbr_N9.json kind=weak_or_symmetric
+OK bl_N16.json kind=weak_or_symmetric
+OK bl_N25.json kind=weak_or_symmetric
+OK bl_N36.json kind=weak_or_symmetric
+OK bl_N49.json kind=weak_or_symmetric
+OK bl_N64.json kind=weak_or_symmetric
+OK bl_N9.json kind=weak_or_symmetric
+OK block_wave33b_twoblock_d6.json kind=weak_or_blocks
+OK block_wave44_twoblock_d7_6_71.json kind=weak_or_blocks
+OK block_wave44_twoblock_d8_8_80.json kind=weak_or_blocks
+OK block_wave44_twoblock_d9_2_151.json kind=weak_or_blocks
+OK match_N4_s2.json kind=weak_or_cube
+OK mv_offorbit_h9_d2.json kind=mv
+OK mv_slice_h10_d2.json kind=mv
+OK mv_slice_h11_d2.json kind=mv
+OK mv_slice_h12_d3.json kind=mv
+OK mv_slice_h9_d2.json kind=mv
+OK squares_d0.json kind=weak_or_cube
+OK squares_d1.json kind=weak_or_cube
+OK squares_d2.json kind=weak_or_cube
+OK squares_d3.json kind=weak_or_cube
+OK squares_d4.json kind=weak_or_cube
+OK sym_d1.json kind=weak_or_symmetric
+OK sym_d2.json kind=weak_or_symmetric
+OK sym_d3.json kind=weak_or_symmetric
+OK sym_d4.json kind=weak_or_symmetric
+OK sym_d5.json kind=weak_or_symmetric
+OK sym_d6.json kind=weak_or_symmetric
+OK sym_d7.json kind=weak_or_symmetric
+OK sym_d8.json kind=weak_or_symmetric
+VERIFIED
+TAMPER_REJECTED

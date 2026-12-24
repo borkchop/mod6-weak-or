@@ -1,0 +1,16 @@
+joint N=14 D=3 seed=1 it=262144 best=2358 rank=14 t=4.6
+DONE joint N=14 D=3 seed=1 its=8555135 best_escapes=2358 rank=14 pf4=-1 supp=0
+hfirst N=14 D=3 seed=2 best=2595 rank=14 |Z|=8255 t=1.5
+hfirst N=14 D=3 seed=2 best=2533 rank=14 |Z|=8255 t=3.0
+hfirst N=14 D=3 seed=2 best=2495 rank=14 |Z|=8255 t=4.5
+hfirst N=14 D=3 seed=2 best=698 rank=14 |Z|=8255 t=7.5
+hfirst N=14 D=3 seed=2 best=686 rank=14 |Z|=8287 t=10.5
+hfirst N=14 D=3 seed=2 best=684 rank=14 |Z|=8383 t=28.6
+hfirst N=14 D=3 seed=2 best=677 rank=12 |Z|=8223 t=51.1
+hfirst N=14 D=3 seed=2 best=676 rank=12 |Z|=8143 t=63.2
+hfirst N=14 D=3 seed=2 best=674 rank=12 |Z|=8207 t=66.2
+hfirst N=14 D=3 seed=2 best=668 rank=12 |Z|=8191 t=69.2
+hfirst N=14 D=3 seed=2 best=662 rank=14 |Z|=8159 t=72.2
+hfirst N=14 D=3 seed=2 best=660 rank=14 |Z|=8127 t=75.2
+hfirst N=14 D=3 seed=2 best=659 rank=14 |Z|=8095 t=100.8
+DONE hfirst N=14 D=3 seed=2 best_escapes=659 rank=12

@@ -1,0 +1,2 @@
+{"phase": "built", "N": 14, "Z": 6079, "vars": 147723, "clauses": 645259, "secs": 0.55}
+{"N": 14, "d": 3, "rank": 12, "Z": 6079, "secs": 514.777, "nmasks": 245, "status": "UNSAT", "file": "data/hfam/n14_ext_squares_x13.txt"}

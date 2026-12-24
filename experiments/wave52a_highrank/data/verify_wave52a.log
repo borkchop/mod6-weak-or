@@ -1,0 +1,24 @@
+control_N10_fsolve.json: N=10 d=2 escapes=0 |Z(h)\0|=527 rank=10 pf4=137 suppF_subseteq_suppg=False deg_ok=True F(0)=0 h(0)=0 VALID=True
+  TAMPER F -> escapes=134; TAMPER drop g-monomial -> escapes=21; TAMPER_REJECTED
+VERIFIED
+nearmiss_N11_rank8_1escape.json: N=11 d=2 escapes=1 |Z(h)\0|=1087 rank=8 pf4=126 suppF_subseteq_suppg=False deg_ok=True F(0)=0 h(0)=0 VALID=False
+  first escapes: [511]
+NOT_A_WITNESS escapes=1 rank=8
+nearmiss_N17_sym_candidate.json: N=17 d=4 escapes=1 |Z(h)\0|=65535 rank=0 pf4=0 suppF_subseteq_suppg=False deg_ok=True F(0)=0 h(0)=0 VALID=False
+  first escapes: [32767]
+NOT_A_WITNESS escapes=1 rank=0
+n14_x13_ls.json: N=14 d=3 escapes=165 |Z(h)\0|=6079 rank=12 pf4=605 suppF_subseteq_suppg=False deg_ok=True F(0)=0 h(0)=0 VALID=False
+  first escapes: [2303, 2431, 2495, 2527, 2543, 2551, 2555, 2557]
+NOT_A_WITNESS escapes=165 rank=12
+sat_10_2_2.json: N=10 d=2 escapes=0 |Z(h)\0|=495 rank=10 pf4=50 suppF_subseteq_suppg=False deg_ok=True F(0)=0 h(0)=0 VALID=True
+  TAMPER F -> escapes=80; TAMPER drop g-monomial -> escapes=160; TAMPER_REJECTED
+VERIFIED
+squares_d2.json: N=10 d=2 escapes=0 |Z(h)\0|=543 rank=8 pf4=70 suppF_subseteq_suppg=False deg_ok=True F(0)=0 h(0)=0 VALID=True
+  TAMPER F -> escapes=216; TAMPER drop g-monomial -> escapes=21; TAMPER_REJECTED
+VERIFIED
+squares_d3.json: N=13 d=3 escapes=0 |Z(h)\0|=1983 rank=10 pf4=330 suppF_subseteq_suppg=False deg_ok=True F(0)=0 h(0)=0 VALID=True
+  TAMPER F -> escapes=720; TAMPER drop g-monomial -> escapes=342; TAMPER_REJECTED
+VERIFIED
+squares_d4.json: N=16 d=4 escapes=0 |Z(h)\0|=38175 rank=0 pf4=0 suppF_subseteq_suppg=False deg_ok=True F(0)=0 h(0)=0 VALID=True
+  TAMPER F -> escapes=14664; TAMPER drop g-monomial -> escapes=2730; TAMPER_REJECTED
+VERIFIED

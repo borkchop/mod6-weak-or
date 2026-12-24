@@ -1,0 +1,2 @@
+joint N=17 D=4 seed=1 it=262144 best=20745 rank=16 t=33.1
+DONE joint N=17 D=4 seed=1 its=952727 best_escapes=20745 rank=16 pf4=-1 supp=0

@@ -1,0 +1,44 @@
+{
+  "11": {
+    "families": 34,
+    "sat": {
+      "UNSAT": 34
+    },
+    "best_ls_escapes": 1,
+    "best_ls_name": "n11_K11"
+  },
+  "14": {
+    "families": 14,
+    "sat": {
+      "UNSAT": 14
+    },
+    "best_ls_escapes": 165,
+    "best_ls_name": "n14_ext_squares_plain"
+  },
+  "17": {
+    "families": 10,
+    "sat": {
+      "UNSAT": 10
+    },
+    "best_ls_escapes": 1,
+    "best_ls_name": "n17_sym_e1e4"
+  },
+  "random_N11": {
+    "n": 40,
+    "status": {
+      "UNSAT": 40
+    }
+  },
+  "random_N14": {
+    "n": 12,
+    "status": {
+      "UNSAT": 12
+    }
+  },
+  "sat_followup": {
+    "n14_ext_squares_x13": "UNSAT 514.8s cadical",
+    "n17_sym_e1e4": "UNSAT 427.5s cadical",
+    "n11_nearmiss_h": "UNSAT 0.75s",
+    "full_cell_N11_rank4_notsupp": "UNKNOWN 900s glucose4"
+  }
+}

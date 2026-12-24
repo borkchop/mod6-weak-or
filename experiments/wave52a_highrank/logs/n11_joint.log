@@ -1,0 +1,41 @@
+joint N=11 D=2 seed=1 it=262144 best=246 rank=10 t=0.5
+joint N=11 D=2 seed=1 it=524288 best=238 rank=8 t=1.1
+joint N=11 D=2 seed=1 it=6815744 best=236 rank=8 t=14.3
+joint N=11 D=2 seed=1 it=11010048 best=229 rank=8 t=22.9
+joint N=11 D=2 seed=1 it=11796480 best=225 rank=8 t=24.5
+joint N=11 D=2 seed=1 it=12582912 best=217 rank=8 t=26.1
+DONE joint N=11 D=2 seed=1 its=57618847 best_escapes=217 rank=8 pf4=1 supp=0
+hfirst N=11 D=2 seed=1 best=262 rank=10 |Z|=1055 t=1.5
+hfirst N=11 D=2 seed=1 best=259 rank=10 |Z|=1023 t=3.0
+hfirst N=11 D=2 seed=1 best=81 rank=8 |Z|=1023 t=6.0
+hfirst N=11 D=2 seed=1 best=80 rank=10 |Z|=1023 t=15.0
+hfirst N=11 D=2 seed=1 best=77 rank=10 |Z|=1023 t=46.5
+hfirst N=11 D=2 seed=1 best=76 rank=10 |Z|=1055 t=84.0
+DONE hfirst N=11 D=2 seed=1 best_escapes=76 rank=10
+joint N=11 D=2 seed=2 it=262144 best=224 rank=10 t=0.5
+joint N=11 D=2 seed=2 it=4718592 best=221 rank=8 t=9.5
+joint N=11 D=2 seed=2 it=6815744 best=217 rank=8 t=13.4
+joint N=11 D=2 seed=2 it=9437184 best=213 rank=8 t=18.5
+joint N=11 D=2 seed=2 it=57409536 best=209 rank=10 t=109.6
+joint N=11 D=2 seed=2 it=57933824 best=208 rank=10 t=110.7
+joint N=11 D=2 seed=2 it=58720256 best=203 rank=8 t=112.2
+DONE joint N=11 D=2 seed=2 its=62570894 best_escapes=203 rank=8 pf4=1 supp=0
+hfirst N=11 D=2 seed=2 best=274 rank=10 |Z|=1055 t=1.5
+hfirst N=11 D=2 seed=2 best=263 rank=10 |Z|=1055 t=3.0
+hfirst N=11 D=2 seed=2 best=86 rank=10 |Z|=1055 t=6.0
+hfirst N=11 D=2 seed=2 best=81 rank=8 |Z|=1023 t=12.0
+hfirst N=11 D=2 seed=2 best=76 rank=8 |Z|=1023 t=21.0
+DONE hfirst N=11 D=2 seed=2 best_escapes=76 rank=10
+joint N=11 D=2 seed=3 it=262144 best=50 rank=10 t=0.5
+joint N=11 D=2 seed=3 it=3670016 best=45 rank=8 t=6.4
+joint N=11 D=2 seed=3 it=8650752 best=43 rank=8 t=14.8
+joint N=11 D=2 seed=3 it=27787264 best=39 rank=8 t=47.4
+joint N=11 D=2 seed=3 it=56885248 best=37 rank=8 t=95.3
+DONE joint N=11 D=2 seed=3 its=71262880 best_escapes=37 rank=8 pf4=1 supp=0
+hfirst N=11 D=2 seed=3 best=252 rank=8 |Z|=1023 t=1.5
+hfirst N=11 D=2 seed=3 best=86 rank=10 |Z|=1023 t=4.5
+hfirst N=11 D=2 seed=3 best=82 rank=10 |Z|=1055 t=13.5
+hfirst N=11 D=2 seed=3 best=80 rank=10 |Z|=991 t=28.5
+hfirst N=11 D=2 seed=3 best=78 rank=10 |Z|=1023 t=31.5
+hfirst N=11 D=2 seed=3 best=77 rank=10 |Z|=991 t=54.0
+DONE hfirst N=11 D=2 seed=3 best_escapes=77 rank=10

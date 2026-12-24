@@ -1,0 +1,25 @@
+{"phase": "built", "N": 14, "Z": 8175, "vars": 147723, "clauses": 647355, "secs": 0.77}
+{"N": 14, "d": 3, "rank": 14, "Z": 8175, "secs": 1.821, "nmasks": 99, "status": "UNSAT", "i": 0, "seed": 3}
+{"phase": "built", "N": 14, "Z": 8223, "vars": 147723, "clauses": 647403, "secs": 0.75}
+{"N": 14, "d": 3, "rank": 14, "Z": 8223, "secs": 2.975, "nmasks": 119, "status": "UNSAT", "i": 1, "seed": 3}
+{"phase": "built", "N": 14, "Z": 8191, "vars": 147723, "clauses": 647371, "secs": 0.84}
+{"N": 14, "d": 3, "rank": 12, "Z": 8191, "secs": 4.058, "nmasks": 109, "status": "UNSAT", "i": 2, "seed": 3}
+{"phase": "built", "N": 14, "Z": 8175, "vars": 147723, "clauses": 647355, "secs": 0.81}
+{"N": 14, "d": 3, "rank": 14, "Z": 8175, "secs": 1.625, "nmasks": 105, "status": "UNSAT", "i": 3, "seed": 3}
+{"phase": "built", "N": 14, "Z": 8255, "vars": 147723, "clauses": 647435, "secs": 0.78}
+{"N": 14, "d": 3, "rank": 12, "Z": 8255, "secs": 2.195, "nmasks": 114, "status": "UNSAT", "i": 4, "seed": 3}
+{"phase": "built", "N": 14, "Z": 8143, "vars": 147723, "clauses": 647323, "secs": 0.6}
+{"N": 14, "d": 3, "rank": 12, "Z": 8143, "secs": 1.053, "nmasks": 94, "status": "UNSAT", "i": 5, "seed": 3}
+{"phase": "built", "N": 14, "Z": 8111, "vars": 147723, "clauses": 647291, "secs": 0.69}
+{"N": 14, "d": 3, "rank": 12, "Z": 8111, "secs": 1.154, "nmasks": 112, "status": "UNSAT", "i": 6, "seed": 3}
+{"phase": "built", "N": 14, "Z": 8207, "vars": 147723, "clauses": 647387, "secs": 0.74}
+{"N": 14, "d": 3, "rank": 14, "Z": 8207, "secs": 2.219, "nmasks": 122, "status": "UNSAT", "i": 7, "seed": 3}
+{"phase": "built", "N": 14, "Z": 8159, "vars": 147723, "clauses": 647339, "secs": 0.75}
+{"N": 14, "d": 3, "rank": 14, "Z": 8159, "secs": 1.454, "nmasks": 101, "status": "UNSAT", "i": 8, "seed": 3}
+{"phase": "built", "N": 14, "Z": 8303, "vars": 147723, "clauses": 647483, "secs": 0.62}
+{"N": 14, "d": 3, "rank": 10, "Z": 8303, "secs": 0.987, "nmasks": 103, "status": "UNSAT", "i": 9, "seed": 3}
+{"phase": "built", "N": 14, "Z": 8191, "vars": 147723, "clauses": 647371, "secs": 0.59}
+{"N": 14, "d": 3, "rank": 14, "Z": 8191, "secs": 1.399, "nmasks": 118, "status": "UNSAT", "i": 10, "seed": 3}
+{"phase": "built", "N": 14, "Z": 8111, "vars": 147723, "clauses": 647291, "secs": 0.67}
+{"N": 14, "d": 3, "rank": 14, "Z": 8111, "secs": 1.407, "nmasks": 106, "status": "UNSAT", "i": 11, "seed": 3}
+{"done": true, "N": 14, "d": 3, "n": 12, "hits": 0}

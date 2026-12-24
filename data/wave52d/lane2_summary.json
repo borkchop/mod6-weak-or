@@ -1,0 +1,423 @@
+{
+  "obstruction": {
+    "obstruction": "containment",
+    "examples": [
+      {
+        "universe": 6,
+        "weights": [
+          2,
+          3
+        ],
+        "contained": [
+          0,
+          1
+        ],
+        "container": [
+          0,
+          1,
+          2
+        ],
+        "intersection": 2,
+        "reason": "intersection equals the smaller weight, so the off-diagonal value equals the diagonal value of the smaller set"
+      },
+      {
+        "universe": 9,
+        "weights": [
+          4,
+          5
+        ],
+        "contained": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "container": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "intersection": 4,
+        "reason": "a weight-(w-1) set contained in a weight-w set has intersection w-1"
+      }
+    ],
+    "consequence": "a polynomial of intersection size cannot vanish on two weights and stay nonzero on every proper containment intersection"
+  },
+  "intersection_polynomial": {
+    "single_slice_patterns": 8,
+    "multi_weight_pairs_blocked": 28,
+    "blocked_examples": [
+      {
+        "weights": [
+          1,
+          2
+        ],
+        "forced_zero": 1,
+        "forced_nonzero": 1,
+        "ok": false
+      },
+      {
+        "weights": [
+          1,
+          3
+        ],
+        "forced_zero": 1,
+        "forced_nonzero": 1,
+        "ok": false
+      },
+      {
+        "weights": [
+          1,
+          4
+        ],
+        "forced_zero": 1,
+        "forced_nonzero": 1,
+        "ok": false
+      },
+      {
+        "weights": [
+          1,
+          5
+        ],
+        "forced_zero": 1,
+        "forced_nonzero": 1,
+        "ok": false
+      },
+      {
+        "weights": [
+          1,
+          6
+        ],
+        "forced_zero": 1,
+        "forced_nonzero": 1,
+        "ok": false
+      },
+      {
+        "weights": [
+          1,
+          7
+        ],
+        "forced_zero": 1,
+        "forced_nonzero": 1,
+        "ok": false
+      },
+      {
+        "weights": [
+          1,
+          8
+        ],
+        "forced_zero": 1,
+        "forced_nonzero": 1,
+        "ok": false
+      },
+      {
+        "weights": [
+          2,
+          3
+        ],
+        "forced_zero": 2,
+        "forced_nonzero": 2,
+        "ok": false
+      }
+    ]
+  },
+  "families": [
+    {
+      "m": 6,
+      "M": 16,
+      "alphabet": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "verified": true,
+      "message": "ok",
+      "finite_stat": 0.5036654050931718,
+      "name": "greedy_full_m6"
+    },
+    {
+      "m": 6,
+      "M": 5,
+      "alphabet": [
+        0,
+        1
+      ],
+      "verified": true,
+      "message": "ok",
+      "finite_stat": 0.292368713627165,
+      "name": "greedy_bits_m6"
+    },
+    {
+      "m": 6,
+      "M": 14,
+      "alphabet": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "verified": true,
+      "message": "ok",
+      "finite_stat": 0.47940823978790614,
+      "name": "greedy_low_m6"
+    },
+    {
+      "name": "crt_block",
+      "m": 6,
+      "M": 12,
+      "mixed_pairs": 12,
+      "verified": true,
+      "message": "ok",
+      "finite_stat": 0.4514053975423878
+    },
+    {
+      "m": 8,
+      "M": 18,
+      "alphabet": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "verified": true,
+      "message": "ok",
+      "finite_stat": 0.4893620710711977,
+      "name": "greedy_full_m8"
+    },
+    {
+      "m": 8,
+      "M": 9,
+      "alphabet": [
+        0,
+        1
+      ],
+      "verified": true,
+      "message": "ok",
+      "finite_stat": 0.37200694576272464,
+      "name": "greedy_bits_m8"
+    },
+    {
+      "m": 8,
+      "M": 15,
+      "alphabet": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "verified": true,
+      "message": "ok",
+      "finite_stat": 0.4584936354141331,
+      "name": "greedy_low_m8"
+    },
+    {
+      "name": "crt_block",
+      "m": 8,
+      "M": 13,
+      "mixed_pairs": 13,
+      "verified": true,
+      "message": "ok",
+      "finite_stat": 0.43426556681889905
+    },
+    {
+      "m": 10,
+      "M": 15,
+      "alphabet": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "verified": true,
+      "message": "ok",
+      "finite_stat": 0.42599870537227236,
+      "name": "greedy_full_m10"
+    },
+    {
+      "m": 10,
+      "M": 21,
+      "alphabet": [
+        0,
+        1
+      ],
+      "verified": true,
+      "message": "ok",
+      "finite_stat": 0.478928572453765,
+      "name": "greedy_bits_m10"
+    },
+    {
+      "m": 10,
+      "M": 18,
+      "alphabet": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "verified": true,
+      "message": "ok",
+      "finite_stat": 0.4546793949414944,
+      "name": "greedy_low_m10"
+    },
+    {
+      "name": "crt_block",
+      "m": 10,
+      "M": 16,
+      "mixed_pairs": 16,
+      "verified": true,
+      "message": "ok",
+      "finite_stat": 0.4361511487945015
+    },
+    {
+      "m": 12,
+      "M": 19,
+      "alphabet": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "verified": true,
+      "message": "ok",
+      "finite_stat": 0.4340462187711671,
+      "name": "greedy_full_m12"
+    },
+    {
+      "m": 12,
+      "M": 24,
+      "alphabet": [
+        0,
+        1
+      ],
+      "verified": true,
+      "message": "ok",
+      "finite_stat": 0.4684838972292982,
+      "name": "greedy_bits_m12"
+    },
+    {
+      "m": 12,
+      "M": 19,
+      "alphabet": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "verified": true,
+      "message": "ok",
+      "finite_stat": 0.4340462187711671,
+      "name": "greedy_low_m12"
+    },
+    {
+      "name": "crt_block",
+      "m": 12,
+      "M": 16,
+      "mixed_pairs": 16,
+      "verified": true,
+      "message": "ok",
+      "finite_stat": 0.4087133948472744
+    }
+  ],
+  "repairs": [
+    {
+      "name": "concatenation_repair",
+      "factor_m": 4,
+      "factor_sizes": [
+        9,
+        9
+      ],
+      "M": 4,
+      "dimension": 10,
+      "verified": true,
+      "message": "ok",
+      "finite_stat": 0.21807557439725075,
+      "note": "correction coordinates depending on one left coordinate do not separate every colliding residue pair"
+    },
+    {
+      "name": "concatenation_repair",
+      "factor_m": 5,
+      "factor_sizes": [
+        12,
+        13
+      ],
+      "M": 6,
+      "dimension": 12,
+      "verified": true,
+      "message": "ok",
+      "finite_stat": 0.26412719980566096,
+      "note": "correction coordinates depending on one left coordinate do not separate every colliding residue pair"
+    },
+    {
+      "name": "concatenation_repair",
+      "factor_m": 6,
+      "factor_sizes": [
+        12,
+        13
+      ],
+      "M": 6,
+      "dimension": 14,
+      "verified": true,
+      "message": "ok",
+      "finite_stat": 0.24965633727802444,
+      "note": "correction coordinates depending on one left coordinate do not separate every colliding residue pair"
+    }
+  ],
+  "slice_controls": [
+    {
+      "name": "raw_characteristic_slice",
+      "h": 8,
+      "w": 3,
+      "M": 56,
+      "dimension": 8,
+      "verified": false,
+      "message": "diagonal 0",
+      "finite_stat": 0.6815228645888488
+    },
+    {
+      "name": "raw_characteristic_slice",
+      "h": 9,
+      "w": 3,
+      "M": 84,
+      "dimension": 9,
+      "verified": false,
+      "message": "diagonal 0",
+      "finite_stat": 0.7224656923036797
+    },
+    {
+      "name": "raw_characteristic_slice",
+      "h": 10,
+      "w": 4,
+      "M": 210,
+      "dimension": 10,
+      "verified": false,
+      "message": "diagonal 0",
+      "finite_stat": 0.8411442611532282
+    },
+    {
+      "name": "raw_characteristic_slice",
+      "h": 12,
+      "w": 6,
+      "M": 924,
+      "dimension": 12,
+      "verified": false,
+      "message": "offdiag 0,923",
+      "finite_stat": 1.0066354489751346
+    }
+  ],
+  "best_verified_M": 24,
+  "best_verified_m": 12,
+  "asymptotic_c": 0.475,
+  "crossed_half": false,
+  "note": "Finite greedy sizes are not estimates of the asymptotic exponent. No verified family in this lane has a size formula beating c = 0.475 or crossing 1/2."
+}

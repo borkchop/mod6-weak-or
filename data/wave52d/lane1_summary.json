@@ -1,0 +1,1325 @@
+{
+  "quadratic_stats": [
+    {
+      "N": 10,
+      "samples": 24,
+      "min_zdim": 4,
+      "max_zdim": 6,
+      "floor": 4,
+      "below_floor": 0,
+      "best": {
+        "N": 10,
+        "i": 5,
+        "zdim": 4,
+        "exact": true,
+        "floor": 4,
+        "cover_s2": "UNSAT"
+      }
+    },
+    {
+      "N": 11,
+      "samples": 36,
+      "min_zdim": 5,
+      "max_zdim": 7,
+      "floor": 4,
+      "below_floor": 0,
+      "best": {
+        "N": 11,
+        "i": 2,
+        "zdim": 5,
+        "exact": true,
+        "floor": 4,
+        "cover_s2": "UNSAT"
+      }
+    },
+    {
+      "N": 12,
+      "samples": 16,
+      "min_zdim": 5,
+      "max_zdim": 6,
+      "floor": 5,
+      "below_floor": 0,
+      "best": {
+        "N": 12,
+        "i": 4,
+        "zdim": 5,
+        "exact": true,
+        "floor": 5
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "name": "squares_e2_N10",
+      "N": 10,
+      "d_target": 2,
+      "degree": 2,
+      "zeros": 544,
+      "zdim": 6,
+      "zdim_exact": true,
+      "zbasis": [
+        83,
+        489,
+        186,
+        230,
+        988,
+        399
+      ],
+      "covers": {
+        "2": {
+          "status": "SAT",
+          "escapes": 0,
+          "terms": [
+            {
+              "mon": 1,
+              "c": 2
+            },
+            {
+              "mon": 2,
+              "c": 2
+            },
+            {
+              "mon": 3,
+              "c": 1
+            },
+            {
+              "mon": 4,
+              "c": 2
+            },
+            {
+              "mon": 5,
+              "c": 1
+            },
+            {
+              "mon": 6,
+              "c": 1
+            },
+            {
+              "mon": 8,
+              "c": 2
+            },
+            {
+              "mon": 9,
+              "c": 1
+            },
+            {
+              "mon": 10,
+              "c": 1
+            },
+            {
+              "mon": 12,
+              "c": 1
+            },
+            {
+              "mon": 16,
+              "c": 2
+            },
+            {
+              "mon": 17,
+              "c": 1
+            },
+            {
+              "mon": 18,
+              "c": 1
+            },
+            {
+              "mon": 20,
+              "c": 1
+            },
+            {
+              "mon": 24,
+              "c": 1
+            },
+            {
+              "mon": 32,
+              "c": 2
+            },
+            {
+              "mon": 33,
+              "c": 1
+            },
+            {
+              "mon": 34,
+              "c": 1
+            },
+            {
+              "mon": 36,
+              "c": 1
+            },
+            {
+              "mon": 40,
+              "c": 1
+            },
+            {
+              "mon": 48,
+              "c": 1
+            },
+            {
+              "mon": 64,
+              "c": 2
+            },
+            {
+              "mon": 65,
+              "c": 1
+            },
+            {
+              "mon": 66,
+              "c": 1
+            },
+            {
+              "mon": 68,
+              "c": 1
+            },
+            {
+              "mon": 72,
+              "c": 1
+            },
+            {
+              "mon": 80,
+              "c": 1
+            },
+            {
+              "mon": 96,
+              "c": 1
+            },
+            {
+              "mon": 128,
+              "c": 1
+            },
+            {
+              "mon": 129,
+              "c": 2
+            },
+            {
+              "mon": 130,
+              "c": 2
+            },
+            {
+              "mon": 132,
+              "c": 2
+            },
+            {
+              "mon": 136,
+              "c": 2
+            },
+            {
+              "mon": 144,
+              "c": 2
+            },
+            {
+              "mon": 160,
+              "c": 2
+            },
+            {
+              "mon": 192,
+              "c": 2
+            },
+            {
+              "mon": 256,
+              "c": 1
+            },
+            {
+              "mon": 257,
+              "c": 2
+            },
+            {
+              "mon": 258,
+              "c": 2
+            },
+            {
+              "mon": 260,
+              "c": 2
+            },
+            {
+              "mon": 264,
+              "c": 2
+            },
+            {
+              "mon": 272,
+              "c": 2
+            },
+            {
+              "mon": 288,
+              "c": 2
+            },
+            {
+              "mon": 320,
+              "c": 2
+            },
+            {
+              "mon": 384,
+              "c": 2
+            },
+            {
+              "mon": 512,
+              "c": 2
+            },
+            {
+              "mon": 640,
+              "c": 1
+            },
+            {
+              "mon": 768,
+              "c": 1
+            }
+          ],
+          "F_degree": 2
+        }
+      }
+    },
+    {
+      "name": "e3_N12",
+      "N": 12,
+      "d_target": 3,
+      "degree": 3,
+      "zeros": 3072,
+      "zdim": 11,
+      "zdim_exact": true,
+      "zbasis": [
+        691,
+        3369,
+        2203,
+        1520,
+        1421,
+        2132,
+        221,
+        1565,
+        2938,
+        965,
+        2695
+      ],
+      "covers": {
+        "2": {
+          "status": "COUNTING_OBSTRUCTION",
+          "limit": 794
+        },
+        "3": {
+          "status": "TIMEOUT"
+        }
+      }
+    },
+    {
+      "name": "mm_N12",
+      "N": 12,
+      "d_target": 3,
+      "degree": 3,
+      "zeros": 2696,
+      "zdim": 8,
+      "zdim_exact": true,
+      "zbasis": [
+        851,
+        1822,
+        3,
+        69,
+        536,
+        1878,
+        776,
+        78
+      ],
+      "covers": {
+        "2": {
+          "status": "UNSAT"
+        },
+        "3": {
+          "status": "TIMEOUT"
+        }
+      }
+    },
+    {
+      "name": "prod3_N12",
+      "N": 12,
+      "d_target": 3,
+      "degree": 3,
+      "zeros": 3584,
+      "zdim": 11,
+      "zdim_exact": true,
+      "zbasis": [
+        2431,
+        996,
+        1660,
+        3124,
+        1572,
+        144,
+        3869,
+        3310,
+        1287,
+        4002,
+        1637
+      ],
+      "covers": {
+        "2": {
+          "status": "COUNTING_OBSTRUCTION",
+          "limit": 794
+        },
+        "3": {
+          "status": "TIMEOUT"
+        }
+      }
+    },
+    {
+      "name": "e4_N12",
+      "N": 12,
+      "d_target": 4,
+      "degree": 4,
+      "zeros": 1092,
+      "zdim": 4,
+      "zdim_exact": true,
+      "zbasis": [
+        1120,
+        1439,
+        1056,
+        3136
+      ],
+      "covers": {
+        "2": {
+          "status": "UNSAT"
+        },
+        "3": {
+          "status": "TIMEOUT"
+        }
+      }
+    },
+    {
+      "name": "randcubic_N12_0",
+      "N": 12,
+      "d_target": 3,
+      "degree": 3,
+      "zeros": 2016,
+      "zdim": 5,
+      "zdim_exact": true,
+      "zbasis": [
+        1242,
+        3375,
+        2785,
+        862,
+        3458
+      ],
+      "covers": {
+        "2": {
+          "status": "UNSAT"
+        },
+        "3": {
+          "status": "TIMEOUT"
+        }
+      }
+    },
+    {
+      "name": "randcubic_N12_1",
+      "N": 12,
+      "d_target": 3,
+      "degree": 3,
+      "zeros": 2080,
+      "zdim": 5,
+      "zdim_exact": true,
+      "zbasis": [
+        601,
+        1424,
+        2245,
+        785,
+        3226
+      ],
+      "covers": {
+        "2": {
+          "status": "UNSAT"
+        },
+        "3": {
+          "status": "TIMEOUT"
+        }
+      }
+    },
+    {
+      "name": "randcubic_N12_2",
+      "N": 12,
+      "d_target": 3,
+      "degree": 3,
+      "zeros": 2024,
+      "zdim": 5,
+      "zdim_exact": true,
+      "zbasis": [
+        1361,
+        2506,
+        2222,
+        1169,
+        1017
+      ],
+      "covers": {
+        "2": {
+          "status": "UNSAT"
+        },
+        "3": {
+          "status": "TIMEOUT"
+        }
+      }
+    },
+    {
+      "name": "randcubic_N12_3",
+      "N": 12,
+      "d_target": 3,
+      "degree": 3,
+      "zeros": 2112,
+      "zdim": 5,
+      "zdim_exact": true,
+      "zbasis": [
+        363,
+        234,
+        2717,
+        3837,
+        317
+      ],
+      "covers": {
+        "2": {
+          "status": "UNSAT"
+        },
+        "3": {
+          "status": "TIMEOUT"
+        }
+      }
+    },
+    {
+      "name": "e3_N14",
+      "N": 14,
+      "d_target": 3,
+      "degree": 3,
+      "zeros": 12224,
+      "zdim": 13,
+      "zdim_exact": true,
+      "zbasis": [
+        8193,
+        8194,
+        8196,
+        8200,
+        8208,
+        8224,
+        8256,
+        8320,
+        8448,
+        8704,
+        9216,
+        10240,
+        12288
+      ],
+      "covers": {
+        "2": {
+          "status": "COUNTING_OBSTRUCTION",
+          "limit": 1471
+        }
+      }
+    },
+    {
+      "name": "mm_N14",
+      "N": 14,
+      "d_target": 3,
+      "degree": 3,
+      "zeros": 10784,
+      "zdim": 10,
+      "zdim_exact": true,
+      "zbasis": [
+        17,
+        6387,
+        12464,
+        14896,
+        6723,
+        13025,
+        12848,
+        8931,
+        2739,
+        4849
+      ],
+      "covers": {
+        "2": {
+          "status": "UNSAT"
+        }
+      }
+    },
+    {
+      "name": "prod3_N14",
+      "N": 14,
+      "d_target": 3,
+      "degree": 3,
+      "zeros": 14336,
+      "zdim": 13,
+      "zdim_exact": true,
+      "zbasis": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        8448,
+        8704,
+        9216,
+        10240,
+        12288
+      ],
+      "covers": {
+        "2": {
+          "status": "COUNTING_OBSTRUCTION",
+          "limit": 1471
+        }
+      }
+    },
+    {
+      "name": "e4_N14",
+      "N": 14,
+      "d_target": 4,
+      "degree": 4,
+      "zeros": 6840,
+      "zdim": 4,
+      "zdim_exact": true,
+      "zbasis": [
+        6043,
+        12070,
+        14829,
+        11878
+      ],
+      "covers": {
+        "2": {
+          "status": "UNSAT"
+        }
+      }
+    },
+    {
+      "name": "randcubic_N14_0",
+      "N": 14,
+      "d_target": 3,
+      "degree": 3,
+      "zeros": 8256,
+      "zdim": 6,
+      "zdim_exact": false,
+      "zbasis": [
+        8495,
+        15093,
+        13453,
+        15277,
+        8711,
+        5106
+      ],
+      "covers": {
+        "2": {
+          "status": "UNSAT"
+        }
+      }
+    },
+    {
+      "name": "randcubic_N14_1",
+      "N": 14,
+      "d_target": 3,
+      "degree": 3,
+      "zeros": 8192,
+      "zdim": 6,
+      "zdim_exact": false,
+      "zbasis": [
+        1,
+        14914,
+        452,
+        2888,
+        10640,
+        11232
+      ],
+      "covers": {
+        "2": {
+          "status": "UNSAT"
+        }
+      }
+    },
+    {
+      "name": "randcubic_N14_2",
+      "N": 14,
+      "d_target": 3,
+      "degree": 3,
+      "zeros": 8208,
+      "zdim": 6,
+      "zdim_exact": false,
+      "zbasis": [
+        8193,
+        9090,
+        15428,
+        6664,
+        8592,
+        3360
+      ],
+      "covers": {
+        "2": {
+          "status": "UNSAT"
+        }
+      }
+    },
+    {
+      "name": "randcubic_N14_3",
+      "N": 14,
+      "d_target": 3,
+      "degree": 3,
+      "zeros": 8080,
+      "zdim": 6,
+      "zdim_exact": false,
+      "zbasis": [
+        10241,
+        6786,
+        12100,
+        12552,
+        15632,
+        6368
+      ],
+      "covers": {
+        "2": {
+          "status": "UNSAT"
+        }
+      }
+    },
+    {
+      "name": "e3_N15",
+      "N": 15,
+      "d_target": 3,
+      "degree": 3,
+      "zeros": 24512,
+      "zdim": 14,
+      "zdim_exact": true,
+      "zbasis": [
+        16385,
+        16386,
+        16388,
+        16392,
+        16400,
+        16416,
+        16448,
+        16512,
+        16640,
+        16896,
+        17408,
+        18432,
+        20480,
+        24576
+      ],
+      "covers": {
+        "2": {
+          "status": "COUNTING_OBSTRUCTION",
+          "limit": 1941
+        }
+      }
+    },
+    {
+      "name": "mm_N15",
+      "N": 15,
+      "d_target": 3,
+      "degree": 3,
+      "zeros": 20272,
+      "zdim": 10,
+      "zdim_exact": true,
+      "zbasis": [
+        404,
+        19294,
+        2946,
+        21380,
+        6556,
+        6168,
+        18756,
+        4440,
+        2380,
+        2078
+      ],
+      "covers": {
+        "2": {
+          "status": "UNSAT"
+        }
+      }
+    },
+    {
+      "name": "prod3_N15",
+      "N": 15,
+      "d_target": 3,
+      "degree": 3,
+      "zeros": 28672,
+      "zdim": 14,
+      "zdim_exact": true,
+      "zbasis": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        256,
+        512,
+        17408,
+        18432,
+        20480,
+        24576
+      ],
+      "covers": {
+        "2": {
+          "status": "COUNTING_OBSTRUCTION",
+          "limit": 1941
+        }
+      }
+    },
+    {
+      "name": "e4_N15",
+      "N": 15,
+      "d_target": 4,
+      "degree": 4,
+      "zeros": 16384,
+      "zdim": 5,
+      "zdim_exact": false,
+      "zbasis": [
+        6963,
+        9963,
+        23355,
+        26287,
+        32144
+      ],
+      "covers": {
+        "2": {
+          "status": "UNSAT"
+        }
+      }
+    },
+    {
+      "name": "randcubic_N15_0",
+      "N": 15,
+      "d_target": 3,
+      "degree": 3,
+      "zeros": 16288,
+      "zdim": 6,
+      "zdim_exact": false,
+      "zbasis": [
+        1,
+        29186,
+        17284,
+        24456,
+        2896,
+        18848
+      ],
+      "covers": {
+        "2": {
+          "status": "UNSAT"
+        }
+      }
+    },
+    {
+      "name": "randcubic_N15_1",
+      "N": 15,
+      "d_target": 3,
+      "degree": 3,
+      "zeros": 16432,
+      "zdim": 6,
+      "zdim_exact": false,
+      "zbasis": [
+        21100,
+        17816,
+        10544,
+        3735,
+        19472,
+        1507
+      ],
+      "covers": {
+        "2": {
+          "status": "UNSAT"
+        }
+      }
+    },
+    {
+      "name": "e3_N16",
+      "N": 16,
+      "d_target": 3,
+      "degree": 3,
+      "zeros": 49152,
+      "zdim": 15,
+      "zdim_exact": true,
+      "zbasis": [
+        32769,
+        32770,
+        32772,
+        32776,
+        32784,
+        32800,
+        32832,
+        32896,
+        33024,
+        33280,
+        33792,
+        34816,
+        36864,
+        40960,
+        49152
+      ],
+      "covers": {
+        "2": {
+          "status": "COUNTING_OBSTRUCTION",
+          "limit": 2517
+        }
+      }
+    },
+    {
+      "name": "mm_N16",
+      "N": 16,
+      "d_target": 3,
+      "degree": 3,
+      "zeros": 40544,
+      "zdim": 11,
+      "zdim_exact": true,
+      "zbasis": [
+        32964,
+        37697,
+        34825,
+        41825,
+        43712,
+        35532,
+        12676,
+        9121,
+        740,
+        837,
+        717
+      ],
+      "covers": {
+        "2": {
+          "status": "UNSAT"
+        }
+      }
+    },
+    {
+      "name": "prod3_N16",
+      "N": 16,
+      "d_target": 3,
+      "degree": 3,
+      "zeros": 57344,
+      "zdim": 15,
+      "zdim_exact": true,
+      "zbasis": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        256,
+        512,
+        33792,
+        34816,
+        36864,
+        40960,
+        49152
+      ],
+      "covers": {
+        "2": {
+          "status": "COUNTING_OBSTRUCTION",
+          "limit": 2517
+        }
+      }
+    },
+    {
+      "name": "e4_N16",
+      "N": 16,
+      "d_target": 4,
+      "degree": 4,
+      "zeros": 37384,
+      "zdim": 5,
+      "zdim_exact": false,
+      "zbasis": [
+        50025,
+        56242,
+        32046,
+        51051,
+        41884
+      ],
+      "covers": {
+        "2": {
+          "status": "UNSAT"
+        }
+      }
+    },
+    {
+      "name": "randcubic_N16_0",
+      "N": 16,
+      "d_target": 3,
+      "degree": 3,
+      "zeros": 32832,
+      "zdim": 6,
+      "zdim_exact": false,
+      "zbasis": [
+        22501,
+        8175,
+        29561,
+        17661,
+        973,
+        22345
+      ],
+      "covers": {
+        "2": {
+          "status": "UNSAT"
+        }
+      }
+    },
+    {
+      "name": "randcubic_N16_1",
+      "N": 16,
+      "d_target": 3,
+      "degree": 3,
+      "zeros": 32960,
+      "zdim": 6,
+      "zdim_exact": false,
+      "zbasis": [
+        18033,
+        59687,
+        33203,
+        26342,
+        551,
+        24297
+      ],
+      "covers": {
+        "2": {
+          "status": "UNSAT"
+        }
+      }
+    }
+  ],
+  "gap": [
+    {
+      "N": 10,
+      "d": 2,
+      "s": 2,
+      "zdim": 5,
+      "zdim_exact": true,
+      "cover": "UNSAT",
+      "origin_degree": -1,
+      "zeros": 480
+    },
+    {
+      "N": 10,
+      "d": 2,
+      "s": 2,
+      "zdim": 5,
+      "zdim_exact": true,
+      "cover": "UNSAT",
+      "origin_degree": 5,
+      "zeros": 512
+    },
+    {
+      "N": 10,
+      "d": 2,
+      "s": 2,
+      "zdim": 4,
+      "zdim_exact": true,
+      "cover": "UNSAT",
+      "origin_degree": 5,
+      "zeros": 496
+    },
+    {
+      "N": 10,
+      "d": 2,
+      "s": 2,
+      "zdim": 4,
+      "zdim_exact": true,
+      "cover": "UNSAT",
+      "origin_degree": 5,
+      "zeros": 496
+    },
+    {
+      "N": 10,
+      "d": 2,
+      "s": 2,
+      "zdim": 5,
+      "zdim_exact": true,
+      "cover": "UNSAT",
+      "origin_degree": 5,
+      "zeros": 512
+    },
+    {
+      "N": 10,
+      "d": 2,
+      "s": 2,
+      "zdim": 6,
+      "zdim_exact": true,
+      "cover": "UNSAT",
+      "origin_degree": -1,
+      "zeros": 544
+    },
+    {
+      "N": 10,
+      "d": 2,
+      "s": 2,
+      "zdim": 5,
+      "zdim_exact": true,
+      "cover": "UNSAT",
+      "origin_degree": 5,
+      "zeros": 528
+    },
+    {
+      "N": 10,
+      "d": 2,
+      "s": 2,
+      "zdim": 5,
+      "zdim_exact": true,
+      "cover": "UNSAT",
+      "origin_degree": 5,
+      "zeros": 512
+    },
+    {
+      "N": 10,
+      "d": 2,
+      "s": 2,
+      "zdim": 5,
+      "zdim_exact": true,
+      "cover": "UNSAT",
+      "origin_degree": 5,
+      "zeros": 512
+    },
+    {
+      "N": 10,
+      "d": 2,
+      "s": 2,
+      "zdim": 5,
+      "zdim_exact": true,
+      "cover": "UNSAT",
+      "origin_degree": 5,
+      "zeros": 512
+    },
+    {
+      "N": 10,
+      "d": 2,
+      "s": 2,
+      "zdim": 5,
+      "zdim_exact": true,
+      "cover": "UNSAT",
+      "origin_degree": 5,
+      "zeros": 512
+    },
+    {
+      "N": 10,
+      "d": 2,
+      "s": 2,
+      "zdim": 5,
+      "zdim_exact": true,
+      "cover": "UNSAT",
+      "origin_degree": 5,
+      "zeros": 528
+    },
+    {
+      "N": 10,
+      "d": 2,
+      "s": 2,
+      "zdim": 5,
+      "zdim_exact": true,
+      "cover": "UNSAT",
+      "origin_degree": 5,
+      "zeros": 480
+    },
+    {
+      "N": 10,
+      "d": 2,
+      "s": 2,
+      "zdim": 5,
+      "zdim_exact": true,
+      "cover": "UNSAT",
+      "origin_degree": 5,
+      "zeros": 528
+    },
+    {
+      "N": 10,
+      "d": 2,
+      "s": 2,
+      "zdim": 5,
+      "zdim_exact": true,
+      "cover": "UNSAT",
+      "origin_degree": 5,
+      "zeros": 528
+    },
+    {
+      "N": 10,
+      "d": 2,
+      "s": 2,
+      "zdim": 5,
+      "zdim_exact": true,
+      "cover": "UNSAT",
+      "origin_degree": 5,
+      "zeros": 512
+    },
+    {
+      "N": 10,
+      "d": 3,
+      "s": 2,
+      "zdim": 5,
+      "zdim_exact": true,
+      "cover": "UNSAT",
+      "origin_degree": 5,
+      "zeros": 488
+    },
+    {
+      "N": 10,
+      "d": 3,
+      "s": 2,
+      "zdim": 5,
+      "zdim_exact": true,
+      "cover": "UNSAT",
+      "origin_degree": 5,
+      "zeros": 504
+    },
+    {
+      "N": 10,
+      "d": 3,
+      "s": 2,
+      "zdim": 5,
+      "zdim_exact": true,
+      "cover": "UNSAT",
+      "origin_degree": 5,
+      "zeros": 512
+    },
+    {
+      "N": 10,
+      "d": 3,
+      "s": 2,
+      "zdim": 5,
+      "zdim_exact": true,
+      "cover": "UNSAT",
+      "origin_degree": 5,
+      "zeros": 520
+    },
+    {
+      "N": 10,
+      "d": 3,
+      "s": 2,
+      "zdim": 4,
+      "zdim_exact": true,
+      "cover": "UNSAT",
+      "origin_degree": 5,
+      "zeros": 512
+    },
+    {
+      "N": 10,
+      "d": 3,
+      "s": 2,
+      "zdim": 4,
+      "zdim_exact": true,
+      "cover": "UNSAT",
+      "origin_degree": 5,
+      "zeros": 504
+    },
+    {
+      "N": 10,
+      "d": 3,
+      "s": 2,
+      "zdim": 5,
+      "zdim_exact": true,
+      "cover": "UNSAT",
+      "origin_degree": 5,
+      "zeros": 528
+    },
+    {
+      "N": 10,
+      "d": 3,
+      "s": 2,
+      "zdim": 5,
+      "zdim_exact": true,
+      "cover": "UNSAT",
+      "origin_degree": 5,
+      "zeros": 512
+    },
+    {
+      "N": 10,
+      "d": 3,
+      "s": 2,
+      "zdim": 5,
+      "zdim_exact": true,
+      "cover": "UNSAT",
+      "origin_degree": 5,
+      "zeros": 544
+    },
+    {
+      "N": 10,
+      "d": 3,
+      "s": 2,
+      "zdim": 5,
+      "zdim_exact": true,
+      "cover": "UNSAT",
+      "origin_degree": 5,
+      "zeros": 496
+    },
+    {
+      "N": 12,
+      "d": 3,
+      "s": 2,
+      "zdim": 5,
+      "zdim_exact": true,
+      "cover": "UNSAT",
+      "origin_degree": null,
+      "zeros": 2096
+    },
+    {
+      "N": 12,
+      "d": 3,
+      "s": 2,
+      "zdim": 5,
+      "zdim_exact": true,
+      "cover": "UNSAT",
+      "origin_degree": null,
+      "zeros": 2000
+    },
+    {
+      "N": 12,
+      "d": 3,
+      "s": 2,
+      "zdim": 5,
+      "zdim_exact": true,
+      "cover": "UNSAT",
+      "origin_degree": null,
+      "zeros": 2016
+    },
+    {
+      "N": 12,
+      "d": 3,
+      "s": 2,
+      "zdim": 6,
+      "zdim_exact": true,
+      "cover": "UNSAT",
+      "origin_degree": null,
+      "zeros": 2064
+    },
+    {
+      "N": 12,
+      "d": 3,
+      "s": 2,
+      "zdim": 5,
+      "zdim_exact": true,
+      "cover": "UNSAT",
+      "origin_degree": null,
+      "zeros": 2048
+    },
+    {
+      "N": 12,
+      "d": 3,
+      "s": 2,
+      "zdim": 5,
+      "zdim_exact": true,
+      "cover": "UNSAT",
+      "origin_degree": null,
+      "zeros": 2040
+    },
+    {
+      "N": 12,
+      "d": 3,
+      "s": 2,
+      "zdim": 5,
+      "zdim_exact": true,
+      "cover": "UNSAT",
+      "origin_degree": null,
+      "zeros": 2024
+    },
+    {
+      "N": 12,
+      "d": 3,
+      "s": 2,
+      "zdim": 5,
+      "zdim_exact": true,
+      "cover": "UNSAT",
+      "origin_degree": null,
+      "zeros": 2032
+    }
+  ],
+  "witness_names": []
+}

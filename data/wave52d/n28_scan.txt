@@ -1,0 +1,2 @@
+E3_N16 zeros 49152 greedy_zdim 10
+E3_FREEBIT_N28 zeros 201334784

@@ -1,0 +1,2272 @@
+{
+  "canonical_S": [
+    1,
+    3,
+    4
+  ],
+  "ssets": [
+    {
+      "S": [
+        1
+      ],
+      "mod2": [
+        1
+      ],
+      "mod3": [
+        1
+      ],
+      "contains_even": false,
+      "contains_multiple_of_3": false,
+      "units_only": true,
+      "sum_free": true,
+      "product_closed_nonzero": true,
+      "canonical": false,
+      "decoding_degree": 1,
+      "grolmusz_pipeline": true,
+      "weakOR_degree_from_S_alone": null
+    },
+    {
+      "S": [
+        2
+      ],
+      "mod2": [
+        0
+      ],
+      "mod3": [
+        2
+      ],
+      "contains_even": true,
+      "contains_multiple_of_3": false,
+      "units_only": false,
+      "sum_free": true,
+      "product_closed_nonzero": true,
+      "canonical": false,
+      "decoding_degree": 1,
+      "grolmusz_pipeline": true,
+      "weakOR_degree_from_S_alone": null
+    },
+    {
+      "S": [
+        3
+      ],
+      "mod2": [
+        1
+      ],
+      "mod3": [
+        0
+      ],
+      "contains_even": false,
+      "contains_multiple_of_3": true,
+      "units_only": false,
+      "sum_free": false,
+      "product_closed_nonzero": true,
+      "canonical": false,
+      "decoding_degree": 1,
+      "grolmusz_pipeline": true,
+      "weakOR_degree_from_S_alone": null
+    },
+    {
+      "S": [
+        4
+      ],
+      "mod2": [
+        0
+      ],
+      "mod3": [
+        1
+      ],
+      "contains_even": true,
+      "contains_multiple_of_3": false,
+      "units_only": false,
+      "sum_free": true,
+      "product_closed_nonzero": true,
+      "canonical": false,
+      "decoding_degree": 1,
+      "grolmusz_pipeline": true,
+      "weakOR_degree_from_S_alone": null
+    },
+    {
+      "S": [
+        5
+      ],
+      "mod2": [
+        1
+      ],
+      "mod3": [
+        2
+      ],
+      "contains_even": false,
+      "contains_multiple_of_3": false,
+      "units_only": true,
+      "sum_free": true,
+      "product_closed_nonzero": true,
+      "canonical": false,
+      "decoding_degree": 1,
+      "grolmusz_pipeline": true,
+      "weakOR_degree_from_S_alone": null
+    },
+    {
+      "S": [
+        1,
+        2
+      ],
+      "mod2": [
+        0,
+        1
+      ],
+      "mod3": [
+        1,
+        2
+      ],
+      "contains_even": true,
+      "contains_multiple_of_3": false,
+      "units_only": false,
+      "sum_free": true,
+      "product_closed_nonzero": true,
+      "canonical": false,
+      "decoding_degree": 2,
+      "grolmusz_pipeline": true,
+      "weakOR_degree_from_S_alone": null
+    },
+    {
+      "S": [
+        1,
+        3
+      ],
+      "mod2": [
+        1
+      ],
+      "mod3": [
+        0,
+        1
+      ],
+      "contains_even": false,
+      "contains_multiple_of_3": true,
+      "units_only": false,
+      "sum_free": false,
+      "product_closed_nonzero": true,
+      "canonical": false,
+      "decoding_degree": 2,
+      "grolmusz_pipeline": true,
+      "weakOR_degree_from_S_alone": null
+    },
+    {
+      "S": [
+        1,
+        4
+      ],
+      "mod2": [
+        0,
+        1
+      ],
+      "mod3": [
+        1
+      ],
+      "contains_even": true,
+      "contains_multiple_of_3": false,
+      "units_only": false,
+      "sum_free": true,
+      "product_closed_nonzero": true,
+      "canonical": false,
+      "decoding_degree": 2,
+      "grolmusz_pipeline": true,
+      "weakOR_degree_from_S_alone": null
+    },
+    {
+      "S": [
+        1,
+        5
+      ],
+      "mod2": [
+        1
+      ],
+      "mod3": [
+        1,
+        2
+      ],
+      "contains_even": false,
+      "contains_multiple_of_3": false,
+      "units_only": true,
+      "sum_free": false,
+      "product_closed_nonzero": true,
+      "canonical": false,
+      "decoding_degree": 2,
+      "grolmusz_pipeline": true,
+      "weakOR_degree_from_S_alone": null
+    },
+    {
+      "S": [
+        2,
+        3
+      ],
+      "mod2": [
+        0,
+        1
+      ],
+      "mod3": [
+        0,
+        2
+      ],
+      "contains_even": true,
+      "contains_multiple_of_3": true,
+      "units_only": false,
+      "sum_free": false,
+      "product_closed_nonzero": false,
+      "canonical": false,
+      "decoding_degree": 2,
+      "grolmusz_pipeline": true,
+      "weakOR_degree_from_S_alone": null
+    },
+    {
+      "S": [
+        2,
+        4
+      ],
+      "mod2": [
+        0
+      ],
+      "mod3": [
+        1,
+        2
+      ],
+      "contains_even": true,
+      "contains_multiple_of_3": false,
+      "units_only": false,
+      "sum_free": false,
+      "product_closed_nonzero": true,
+      "canonical": false,
+      "decoding_degree": 2,
+      "grolmusz_pipeline": true,
+      "weakOR_degree_from_S_alone": null
+    },
+    {
+      "S": [
+        2,
+        5
+      ],
+      "mod2": [
+        0,
+        1
+      ],
+      "mod3": [
+        2
+      ],
+      "contains_even": true,
+      "contains_multiple_of_3": false,
+      "units_only": false,
+      "sum_free": true,
+      "product_closed_nonzero": true,
+      "canonical": false,
+      "decoding_degree": 2,
+      "grolmusz_pipeline": true,
+      "weakOR_degree_from_S_alone": null
+    },
+    {
+      "S": [
+        3,
+        4
+      ],
+      "mod2": [
+        0,
+        1
+      ],
+      "mod3": [
+        0,
+        1
+      ],
+      "contains_even": true,
+      "contains_multiple_of_3": true,
+      "units_only": false,
+      "sum_free": false,
+      "product_closed_nonzero": false,
+      "canonical": false,
+      "decoding_degree": 2,
+      "grolmusz_pipeline": true,
+      "weakOR_degree_from_S_alone": null
+    },
+    {
+      "S": [
+        3,
+        5
+      ],
+      "mod2": [
+        1
+      ],
+      "mod3": [
+        0,
+        2
+      ],
+      "contains_even": false,
+      "contains_multiple_of_3": true,
+      "units_only": false,
+      "sum_free": false,
+      "product_closed_nonzero": true,
+      "canonical": false,
+      "decoding_degree": 2,
+      "grolmusz_pipeline": true,
+      "weakOR_degree_from_S_alone": null
+    },
+    {
+      "S": [
+        4,
+        5
+      ],
+      "mod2": [
+        0,
+        1
+      ],
+      "mod3": [
+        1,
+        2
+      ],
+      "contains_even": true,
+      "contains_multiple_of_3": false,
+      "units_only": false,
+      "sum_free": true,
+      "product_closed_nonzero": true,
+      "canonical": false,
+      "decoding_degree": 2,
+      "grolmusz_pipeline": true,
+      "weakOR_degree_from_S_alone": null
+    },
+    {
+      "S": [
+        1,
+        2,
+        3
+      ],
+      "mod2": [
+        0,
+        1
+      ],
+      "mod3": [
+        0,
+        1,
+        2
+      ],
+      "contains_even": true,
+      "contains_multiple_of_3": true,
+      "units_only": false,
+      "sum_free": false,
+      "product_closed_nonzero": false,
+      "canonical": false,
+      "decoding_degree": 3,
+      "grolmusz_pipeline": true,
+      "weakOR_degree_from_S_alone": null
+    },
+    {
+      "S": [
+        1,
+        2,
+        4
+      ],
+      "mod2": [
+        0,
+        1
+      ],
+      "mod3": [
+        1,
+        2
+      ],
+      "contains_even": true,
+      "contains_multiple_of_3": false,
+      "units_only": false,
+      "sum_free": false,
+      "product_closed_nonzero": true,
+      "canonical": false,
+      "decoding_degree": 3,
+      "grolmusz_pipeline": true,
+      "weakOR_degree_from_S_alone": null
+    },
+    {
+      "S": [
+        1,
+        2,
+        5
+      ],
+      "mod2": [
+        0,
+        1
+      ],
+      "mod3": [
+        1,
+        2
+      ],
+      "contains_even": true,
+      "contains_multiple_of_3": false,
+      "units_only": false,
+      "sum_free": false,
+      "product_closed_nonzero": true,
+      "canonical": false,
+      "decoding_degree": 3,
+      "grolmusz_pipeline": true,
+      "weakOR_degree_from_S_alone": null
+    },
+    {
+      "S": [
+        1,
+        3,
+        4
+      ],
+      "mod2": [
+        0,
+        1
+      ],
+      "mod3": [
+        0,
+        1
+      ],
+      "contains_even": true,
+      "contains_multiple_of_3": true,
+      "units_only": false,
+      "sum_free": false,
+      "product_closed_nonzero": false,
+      "canonical": true,
+      "decoding_degree": 3,
+      "grolmusz_pipeline": true,
+      "weakOR_degree_from_S_alone": null
+    },
+    {
+      "S": [
+        1,
+        3,
+        5
+      ],
+      "mod2": [
+        1
+      ],
+      "mod3": [
+        0,
+        1,
+        2
+      ],
+      "contains_even": false,
+      "contains_multiple_of_3": true,
+      "units_only": false,
+      "sum_free": false,
+      "product_closed_nonzero": true,
+      "canonical": false,
+      "decoding_degree": 3,
+      "grolmusz_pipeline": true,
+      "weakOR_degree_from_S_alone": null
+    },
+    {
+      "S": [
+        1,
+        4,
+        5
+      ],
+      "mod2": [
+        0,
+        1
+      ],
+      "mod3": [
+        1,
+        2
+      ],
+      "contains_even": true,
+      "contains_multiple_of_3": false,
+      "units_only": false,
+      "sum_free": false,
+      "product_closed_nonzero": true,
+      "canonical": false,
+      "decoding_degree": 3,
+      "grolmusz_pipeline": true,
+      "weakOR_degree_from_S_alone": null
+    },
+    {
+      "S": [
+        2,
+        3,
+        4
+      ],
+      "mod2": [
+        0,
+        1
+      ],
+      "mod3": [
+        0,
+        1,
+        2
+      ],
+      "contains_even": true,
+      "contains_multiple_of_3": true,
+      "units_only": false,
+      "sum_free": false,
+      "product_closed_nonzero": false,
+      "canonical": false,
+      "decoding_degree": 3,
+      "grolmusz_pipeline": true,
+      "weakOR_degree_from_S_alone": null
+    },
+    {
+      "S": [
+        2,
+        3,
+        5
+      ],
+      "mod2": [
+        0,
+        1
+      ],
+      "mod3": [
+        0,
+        2
+      ],
+      "contains_even": true,
+      "contains_multiple_of_3": true,
+      "units_only": false,
+      "sum_free": false,
+      "product_closed_nonzero": false,
+      "canonical": false,
+      "decoding_degree": 3,
+      "grolmusz_pipeline": true,
+      "weakOR_degree_from_S_alone": null
+    },
+    {
+      "S": [
+        2,
+        4,
+        5
+      ],
+      "mod2": [
+        0,
+        1
+      ],
+      "mod3": [
+        1,
+        2
+      ],
+      "contains_even": true,
+      "contains_multiple_of_3": false,
+      "units_only": false,
+      "sum_free": false,
+      "product_closed_nonzero": true,
+      "canonical": false,
+      "decoding_degree": 3,
+      "grolmusz_pipeline": true,
+      "weakOR_degree_from_S_alone": null
+    },
+    {
+      "S": [
+        3,
+        4,
+        5
+      ],
+      "mod2": [
+        0,
+        1
+      ],
+      "mod3": [
+        0,
+        1,
+        2
+      ],
+      "contains_even": true,
+      "contains_multiple_of_3": true,
+      "units_only": false,
+      "sum_free": false,
+      "product_closed_nonzero": false,
+      "canonical": false,
+      "decoding_degree": 3,
+      "grolmusz_pipeline": true,
+      "weakOR_degree_from_S_alone": null
+    },
+    {
+      "S": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "mod2": [
+        0,
+        1
+      ],
+      "mod3": [
+        0,
+        1,
+        2
+      ],
+      "contains_even": true,
+      "contains_multiple_of_3": true,
+      "units_only": false,
+      "sum_free": false,
+      "product_closed_nonzero": false,
+      "canonical": false,
+      "decoding_degree": 4,
+      "grolmusz_pipeline": true,
+      "weakOR_degree_from_S_alone": null
+    },
+    {
+      "S": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "mod2": [
+        0,
+        1
+      ],
+      "mod3": [
+        0,
+        1,
+        2
+      ],
+      "contains_even": true,
+      "contains_multiple_of_3": true,
+      "units_only": false,
+      "sum_free": false,
+      "product_closed_nonzero": false,
+      "canonical": false,
+      "decoding_degree": 4,
+      "grolmusz_pipeline": true,
+      "weakOR_degree_from_S_alone": null
+    },
+    {
+      "S": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "mod2": [
+        0,
+        1
+      ],
+      "mod3": [
+        1,
+        2
+      ],
+      "contains_even": true,
+      "contains_multiple_of_3": false,
+      "units_only": false,
+      "sum_free": false,
+      "product_closed_nonzero": true,
+      "canonical": false,
+      "decoding_degree": 4,
+      "grolmusz_pipeline": true,
+      "weakOR_degree_from_S_alone": null
+    },
+    {
+      "S": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "mod2": [
+        0,
+        1
+      ],
+      "mod3": [
+        0,
+        1,
+        2
+      ],
+      "contains_even": true,
+      "contains_multiple_of_3": true,
+      "units_only": false,
+      "sum_free": false,
+      "product_closed_nonzero": false,
+      "canonical": false,
+      "decoding_degree": 4,
+      "grolmusz_pipeline": true,
+      "weakOR_degree_from_S_alone": null
+    },
+    {
+      "S": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "mod2": [
+        0,
+        1
+      ],
+      "mod3": [
+        0,
+        1,
+        2
+      ],
+      "contains_even": true,
+      "contains_multiple_of_3": true,
+      "units_only": false,
+      "sum_free": false,
+      "product_closed_nonzero": false,
+      "canonical": false,
+      "decoding_degree": 4,
+      "grolmusz_pipeline": true,
+      "weakOR_degree_from_S_alone": null
+    },
+    {
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "mod2": [
+        0,
+        1
+      ],
+      "mod3": [
+        0,
+        1,
+        2
+      ],
+      "contains_even": true,
+      "contains_multiple_of_3": true,
+      "units_only": false,
+      "sum_free": false,
+      "product_closed_nonzero": false,
+      "canonical": false,
+      "decoding_degree": 5,
+      "grolmusz_pipeline": true,
+      "weakOR_degree_from_S_alone": null
+    }
+  ],
+  "tensor_obstruction": {
+    "left_residues": [
+      2,
+      3
+    ],
+    "product": 0,
+    "consequence": "tensoring over Z/6Z preserves matching only when every product of admissible off-diagonal residues is nonzero"
+  },
+  "direct_sum_obstruction": {
+    "residues": [
+      2,
+      4
+    ],
+    "sum": 0,
+    "consequence": "concatenating two families adds residues, and 2+4=0 mod 6"
+  },
+  "standing": {
+    "6": 124,
+    "7": 196,
+    "8": 266,
+    "9": 387,
+    "10": 605,
+    "11": 957,
+    "12": 1211,
+    "13": 2158,
+    "14": 3185,
+    "15": 4383,
+    "16": 6188
+  },
+  "exact": {
+    "1": {
+      "name": "exact_n1",
+      "m": 1,
+      "M": 2,
+      "verified": true,
+      "message": "ok",
+      "S": [
+        3,
+        4
+      ],
+      "alphabet": [
+        2,
+        3
+      ],
+      "binary": false,
+      "exact": true
+    },
+    "2": {
+      "name": "exact_n2",
+      "m": 2,
+      "M": 12,
+      "verified": true,
+      "message": "ok",
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "alphabet": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "binary": false,
+      "exact": true
+    },
+    "2_binary": {
+      "name": "exact_n2_binary",
+      "m": 2,
+      "M": 2,
+      "verified": true,
+      "message": "ok",
+      "S": [
+        1
+      ],
+      "alphabet": [
+        0,
+        1
+      ],
+      "binary": true,
+      "exact": true,
+      "alphabet_cap": 2
+    }
+  },
+  "search": [
+    {
+      "name": "greedy_n4",
+      "m": 4,
+      "M": 19,
+      "verified": true,
+      "message": "ok",
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "alphabet": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "binary": false,
+      "standing": null,
+      "beats_standing": false
+    },
+    {
+      "name": "greedy_n5",
+      "m": 5,
+      "M": 19,
+      "verified": true,
+      "message": "ok",
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "alphabet": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "binary": false,
+      "standing": null,
+      "beats_standing": false
+    },
+    {
+      "name": "greedy_n6",
+      "m": 6,
+      "M": 22,
+      "verified": true,
+      "message": "ok",
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "alphabet": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "binary": false,
+      "standing": 124,
+      "beats_standing": false
+    },
+    {
+      "name": "greedy_n7",
+      "m": 7,
+      "M": 22,
+      "verified": true,
+      "message": "ok",
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "alphabet": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "binary": false,
+      "standing": 196,
+      "beats_standing": false
+    },
+    {
+      "name": "greedy_n8",
+      "m": 8,
+      "M": 23,
+      "verified": true,
+      "message": "ok",
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "alphabet": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "binary": false,
+      "standing": 266,
+      "beats_standing": false
+    },
+    {
+      "name": "greedy_n9",
+      "m": 9,
+      "M": 23,
+      "verified": true,
+      "message": "ok",
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "alphabet": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "binary": false,
+      "standing": 387,
+      "beats_standing": false
+    },
+    {
+      "name": "greedy_n10",
+      "m": 10,
+      "M": 24,
+      "verified": true,
+      "message": "ok",
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "alphabet": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "binary": false,
+      "standing": 605,
+      "beats_standing": false
+    },
+    {
+      "name": "greedy_n11",
+      "m": 11,
+      "M": 25,
+      "verified": true,
+      "message": "ok",
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "alphabet": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "binary": false,
+      "standing": 957,
+      "beats_standing": false
+    },
+    {
+      "name": "greedy_n12",
+      "m": 12,
+      "M": 28,
+      "verified": true,
+      "message": "ok",
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "alphabet": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "binary": false,
+      "standing": 1211,
+      "beats_standing": false
+    },
+    {
+      "name": "greedy_n13",
+      "m": 13,
+      "M": 26,
+      "verified": true,
+      "message": "ok",
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "alphabet": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "binary": false,
+      "standing": 2158,
+      "beats_standing": false
+    },
+    {
+      "name": "greedy_n14",
+      "m": 14,
+      "M": 26,
+      "verified": true,
+      "message": "ok",
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "alphabet": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "binary": false,
+      "standing": 3185,
+      "beats_standing": false
+    },
+    {
+      "name": "greedy_n15",
+      "m": 15,
+      "M": 26,
+      "verified": true,
+      "message": "ok",
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "alphabet": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "binary": false,
+      "standing": 4383,
+      "beats_standing": false
+    },
+    {
+      "name": "greedy_n16",
+      "m": 16,
+      "M": 27,
+      "verified": true,
+      "message": "ok",
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "alphabet": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "binary": false,
+      "standing": 6188,
+      "beats_standing": false
+    },
+    {
+      "name": "greedy_n6_binary",
+      "m": 6,
+      "M": 11,
+      "verified": true,
+      "message": "ok",
+      "S": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "alphabet": [
+        0,
+        1
+      ],
+      "binary": true,
+      "alpha": 2
+    },
+    {
+      "name": "greedy_n6_ternary012",
+      "m": 6,
+      "M": 18,
+      "verified": true,
+      "message": "ok",
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "alphabet": [
+        0,
+        1,
+        2
+      ],
+      "binary": false,
+      "alpha": 3
+    },
+    {
+      "name": "greedy_n8_ternary012",
+      "m": 8,
+      "M": 20,
+      "verified": true,
+      "message": "ok",
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "alphabet": [
+        0,
+        1,
+        2
+      ],
+      "binary": false,
+      "alpha": 3
+    },
+    {
+      "name": "greedy_n6_full",
+      "m": 6,
+      "M": 22,
+      "verified": true,
+      "message": "ok",
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "alphabet": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "binary": false,
+      "alpha": 6
+    },
+    {
+      "M": 8,
+      "verified": true,
+      "message": "ok",
+      "name": "alphabet_01_n6",
+      "n": 6,
+      "m": 6,
+      "alphabet": [
+        0,
+        1
+      ],
+      "S": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "M": 15,
+      "verified": true,
+      "message": "ok",
+      "name": "alphabet_01_n8",
+      "n": 8,
+      "m": 8,
+      "alphabet": [
+        0,
+        1
+      ],
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "M": 13,
+      "verified": true,
+      "message": "ok",
+      "name": "alphabet_012_n6",
+      "n": 6,
+      "m": 6,
+      "alphabet": [
+        0,
+        1,
+        2
+      ],
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "M": 15,
+      "verified": true,
+      "message": "ok",
+      "name": "alphabet_012_n8",
+      "n": 8,
+      "m": 8,
+      "alphabet": [
+        0,
+        1,
+        2
+      ],
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "M": 13,
+      "verified": true,
+      "message": "ok",
+      "name": "alphabet_015_n6",
+      "n": 6,
+      "m": 6,
+      "alphabet": [
+        0,
+        1,
+        5
+      ],
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "M": 15,
+      "verified": true,
+      "message": "ok",
+      "name": "alphabet_015_n8",
+      "n": 8,
+      "m": 8,
+      "alphabet": [
+        0,
+        1,
+        5
+      ],
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "M": 14,
+      "verified": true,
+      "message": "ok",
+      "name": "alphabet_0123_n6",
+      "n": 6,
+      "m": 6,
+      "alphabet": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "M": 16,
+      "verified": true,
+      "message": "ok",
+      "name": "alphabet_0123_n8",
+      "n": 8,
+      "m": 8,
+      "alphabet": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "M": 5,
+      "verified": true,
+      "message": "ok",
+      "name": "S_134_n4",
+      "n": 4,
+      "m": 4,
+      "S_target": [
+        1,
+        3,
+        4
+      ],
+      "S": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "M": 5,
+      "verified": true,
+      "message": "ok",
+      "name": "S_134_n6",
+      "n": 6,
+      "m": 6,
+      "S_target": [
+        1,
+        3,
+        4
+      ],
+      "S": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "M": 6,
+      "verified": true,
+      "message": "ok",
+      "name": "S_134_n8",
+      "n": 8,
+      "m": 8,
+      "S_target": [
+        1,
+        3,
+        4
+      ],
+      "S": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "M": 8,
+      "verified": true,
+      "message": "ok",
+      "name": "S_1234_n4",
+      "n": 4,
+      "m": 4,
+      "S_target": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "S": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "M": 10,
+      "verified": true,
+      "message": "ok",
+      "name": "S_1234_n6",
+      "n": 6,
+      "m": 6,
+      "S_target": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "S": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "M": 11,
+      "verified": true,
+      "message": "ok",
+      "name": "S_1234_n8",
+      "n": 8,
+      "m": 8,
+      "S_target": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "S": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "M": 2,
+      "verified": true,
+      "message": "ok",
+      "name": "S_1_n4",
+      "n": 4,
+      "m": 4,
+      "S_target": [
+        1
+      ],
+      "S": [
+        1
+      ]
+    },
+    {
+      "M": 3,
+      "verified": true,
+      "message": "ok",
+      "name": "S_1_n6",
+      "n": 6,
+      "m": 6,
+      "S_target": [
+        1
+      ],
+      "S": [
+        1
+      ]
+    },
+    {
+      "M": 3,
+      "verified": true,
+      "message": "ok",
+      "name": "S_1_n8",
+      "n": 8,
+      "m": 8,
+      "S_target": [
+        1
+      ],
+      "S": [
+        1
+      ]
+    },
+    {
+      "M": 3,
+      "verified": true,
+      "message": "ok",
+      "name": "S_15_n4",
+      "n": 4,
+      "m": 4,
+      "S_target": [
+        1,
+        5
+      ],
+      "S": [
+        1,
+        5
+      ]
+    },
+    {
+      "M": 4,
+      "verified": true,
+      "message": "ok",
+      "name": "S_15_n6",
+      "n": 6,
+      "m": 6,
+      "S_target": [
+        1,
+        5
+      ],
+      "S": [
+        1,
+        5
+      ]
+    },
+    {
+      "M": 5,
+      "verified": true,
+      "message": "ok",
+      "name": "S_15_n8",
+      "n": 8,
+      "m": 8,
+      "S_target": [
+        1,
+        5
+      ],
+      "S": [
+        1,
+        5
+      ]
+    }
+  ],
+  "algebraic": [
+    {
+      "name": "grolmusz_veronese_h4_d2",
+      "h": 4,
+      "deg": 2,
+      "m": 11,
+      "M": 16,
+      "verified": true,
+      "message": "ok",
+      "S": [
+        1,
+        3,
+        4
+      ],
+      "alphabet": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "name": "grolmusz_veronese_h5_d2",
+      "h": 5,
+      "deg": 2,
+      "m": 16,
+      "M": 32,
+      "verified": true,
+      "message": "ok",
+      "S": [
+        1,
+        3,
+        4
+      ],
+      "alphabet": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "name": "grolmusz_veronese_h6_d3",
+      "h": 6,
+      "deg": 3,
+      "m": 42,
+      "M": 64,
+      "verified": true,
+      "message": "ok",
+      "S": [
+        1,
+        3,
+        4
+      ],
+      "alphabet": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "name": "crt_product_n4",
+      "n": 4,
+      "m": 4,
+      "mod2_M": 5,
+      "mod3_M": 8,
+      "product_raw": 40,
+      "M": 40,
+      "verified": true,
+      "message": "ok",
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "name": "crt_product_n6",
+      "n": 6,
+      "m": 6,
+      "mod2_M": 6,
+      "mod3_M": 10,
+      "product_raw": 60,
+      "M": 60,
+      "verified": true,
+      "message": "ok",
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "name": "crt_product_n8",
+      "n": 8,
+      "m": 8,
+      "mod2_M": 7,
+      "mod3_M": 10,
+      "product_raw": 70,
+      "M": 70,
+      "verified": true,
+      "message": "ok",
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "name": "crt_product_n10",
+      "n": 10,
+      "m": 10,
+      "mod2_M": 8,
+      "mod3_M": 11,
+      "product_raw": 88,
+      "M": 88,
+      "verified": true,
+      "message": "ok",
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "name": "crt_product_n12",
+      "n": 12,
+      "m": 12,
+      "mod2_M": 7,
+      "mod3_M": 11,
+      "product_raw": 77,
+      "M": 77,
+      "verified": true,
+      "message": "ok",
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "name": "skew_n4",
+      "m": 4,
+      "M": 12,
+      "verified": true,
+      "message": "ok",
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "name": "skew_n6",
+      "m": 6,
+      "M": 25,
+      "verified": true,
+      "message": "ok",
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "name": "skew_n8",
+      "m": 8,
+      "M": 47,
+      "verified": true,
+      "message": "ok",
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "h": 2,
+      "domain": 9,
+      "f3": {
+        "f3_origin_zeros": 8,
+        "f3_origin_only_nonzero_at_0": true,
+        "f3_degree_bound": 4
+      },
+      "random_hit": {
+        "degree": 2,
+        "nterms": 3
+      },
+      "linear_sum_vanishes_off_origin": false
+    },
+    {
+      "h": 3,
+      "domain": 27,
+      "f3": {
+        "f3_origin_zeros": 26,
+        "f3_origin_only_nonzero_at_0": true,
+        "f3_degree_bound": 6
+      },
+      "random_hit": null,
+      "linear_sum_vanishes_off_origin": true
+    },
+    {
+      "h": 4,
+      "domain": 81,
+      "f3": {
+        "f3_origin_zeros": 80,
+        "f3_origin_only_nonzero_at_0": true,
+        "f3_degree_bound": 8
+      },
+      "random_hit": null,
+      "linear_sum_vanishes_off_origin": true
+    },
+    {
+      "h": 2,
+      "degree": 1,
+      "formula": "x + y",
+      "domain": 9,
+      "zeros": [
+        [
+          0,
+          0
+        ]
+      ],
+      "only_origin": true,
+      "residues": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "f3_degree_bound": 4,
+      "beats_f3_degree": true
+    },
+    {
+      "name": "ternary_lagrange_h2",
+      "h": 2,
+      "deg": 1,
+      "m": 9,
+      "M": 9,
+      "verified": true,
+      "message": "ok",
+      "S": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "alphabet": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "note": "dimension equals 3^h; the family is a control for non-binary evaluation"
+    },
+    {
+      "h": 3,
+      "degree": 3,
+      "formula": "2z + 5yz + 2y^2 + x + xz + 4xz^2 + 2x^2 z",
+      "domain": 27,
+      "zeros": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "only_origin": true,
+      "residues": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "f3_degree_bound": 6,
+      "beats_f3_degree": true
+    },
+    {
+      "name": "ternary_lagrange_h3",
+      "h": 3,
+      "deg": 3,
+      "m": 27,
+      "M": 27,
+      "verified": true,
+      "message": "ok",
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "alphabet": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "note": "dimension equals 3^h; the family is a control for non-binary evaluation"
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "domain": 36,
+      "forced_degree_lower_bound": 4,
+      "reason": "restriction to the binary axis needs degree a over F2; restriction to the ternary axis needs degree 2b over F3"
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "domain": 72,
+      "forced_degree_lower_bound": 4,
+      "reason": "restriction to the binary axis needs degree a over F2; restriction to the ternary axis needs degree 2b over F3"
+    },
+    {
+      "a": 4,
+      "b": 3,
+      "domain": 432,
+      "forced_degree_lower_bound": 6,
+      "reason": "restriction to the binary axis needs degree a over F2; restriction to the ternary axis needs degree 2b over F3"
+    },
+    {
+      "a": 6,
+      "b": 3,
+      "domain": 1728,
+      "forced_degree_lower_bound": 6,
+      "reason": "restriction to the binary axis needs degree a over F2; restriction to the ternary axis needs degree 2b over F3"
+    },
+    {
+      "name": "tensor_exact_n2",
+      "M": 144,
+      "m": 4,
+      "verified": false,
+      "message": "offdiag 0,1"
+    },
+    {
+      "name": "direct_sum_exact_n2",
+      "M": 144,
+      "m": 4,
+      "verified": false,
+      "collision": {
+        "i": 0,
+        "j": 15,
+        "ip": 0
+      }
+    }
+  ],
+  "bbr": [
+    {
+      "n": 6,
+      "e2": 2,
+      "e3": 1,
+      "deg2": 3,
+      "deg3": 2,
+      "deg": 3,
+      "mod": 12,
+      "escapes": [],
+      "covers": true,
+      "sqrt_n": 2.449489742783178,
+      "deg_over_sqrt": 1.2247448713915892,
+      "nonzero_residues": [
+        1,
+        3,
+        4
+      ],
+      "canonical_subset": true
+    },
+    {
+      "n": 8,
+      "e2": 2,
+      "e3": 1,
+      "deg2": 3,
+      "deg3": 2,
+      "deg": 3,
+      "mod": 12,
+      "escapes": [],
+      "covers": true,
+      "sqrt_n": 2.8284271247461903,
+      "deg_over_sqrt": 1.0606601717798212,
+      "nonzero_residues": [
+        1,
+        3,
+        4
+      ],
+      "canonical_subset": true
+    },
+    {
+      "n": 9,
+      "e2": 2,
+      "e3": 1,
+      "deg2": 3,
+      "deg3": 2,
+      "deg": 3,
+      "mod": 12,
+      "escapes": [],
+      "covers": true,
+      "sqrt_n": 3.0,
+      "deg_over_sqrt": 1.0,
+      "nonzero_residues": [
+        1,
+        3,
+        4
+      ],
+      "canonical_subset": true
+    },
+    {
+      "n": 10,
+      "e2": 2,
+      "e3": 1,
+      "deg2": 3,
+      "deg3": 2,
+      "deg": 3,
+      "mod": 12,
+      "escapes": [],
+      "covers": true,
+      "sqrt_n": 3.1622776601683795,
+      "deg_over_sqrt": 0.9486832980505138,
+      "nonzero_residues": [
+        1,
+        3,
+        4
+      ],
+      "canonical_subset": true
+    },
+    {
+      "n": 12,
+      "e2": 3,
+      "e3": 1,
+      "deg2": 7,
+      "deg3": 2,
+      "deg": 7,
+      "mod": 24,
+      "escapes": [],
+      "covers": true,
+      "sqrt_n": 3.4641016151377544,
+      "deg_over_sqrt": 2.0207259421636903,
+      "nonzero_residues": [
+        1,
+        3,
+        4
+      ],
+      "canonical_subset": true
+    },
+    {
+      "n": 16,
+      "e2": 3,
+      "e3": 1,
+      "deg2": 7,
+      "deg3": 2,
+      "deg": 7,
+      "mod": 24,
+      "escapes": [],
+      "covers": true,
+      "sqrt_n": 4.0,
+      "deg_over_sqrt": 1.75,
+      "nonzero_residues": [
+        1,
+        3,
+        4
+      ],
+      "canonical_subset": true
+    },
+    {
+      "n": 25,
+      "e2": 2,
+      "e3": 2,
+      "deg2": 3,
+      "deg3": 8,
+      "deg": 8,
+      "mod": 36,
+      "escapes": [],
+      "covers": true,
+      "sqrt_n": 5.0,
+      "deg_over_sqrt": 1.6,
+      "nonzero_residues": [
+        1,
+        3,
+        4
+      ],
+      "canonical_subset": true
+    },
+    {
+      "n": 36,
+      "e2": 3,
+      "e3": 2,
+      "deg2": 7,
+      "deg3": 8,
+      "deg": 8,
+      "mod": 72,
+      "escapes": [],
+      "covers": true,
+      "sqrt_n": 6.0,
+      "deg_over_sqrt": 1.3333333333333333,
+      "nonzero_residues": [
+        1,
+        3,
+        4
+      ],
+      "canonical_subset": true
+    }
+  ],
+  "obstructions": [
+    {
+      "name": "hadamard_n4",
+      "diag": [
+        4
+      ],
+      "off_residues": [
+        0
+      ],
+      "off_zeros": 12,
+      "matching": false,
+      "reason": "Hadamard rows are orthogonal, so off-diagonal inner products vanish"
+    },
+    {
+      "name": "hadamard_n8",
+      "diag": [
+        2
+      ],
+      "off_residues": [
+        0
+      ],
+      "off_zeros": 56,
+      "matching": false,
+      "reason": "Hadamard rows are orthogonal, so off-diagonal inner products vanish"
+    },
+    {
+      "name": "hadamard_n16",
+      "diag": [
+        4
+      ],
+      "off_residues": [
+        0
+      ],
+      "off_zeros": 240,
+      "matching": false,
+      "reason": "Hadamard rows are orthogonal, so off-diagonal inner products vanish"
+    },
+    {
+      "name": "conference_n6",
+      "diag": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "off_residues": [
+        0
+      ],
+      "off_zeros": 30,
+      "matching": false,
+      "reason": "conference rows satisfy C C^T = (n-1)I, so distinct rows are orthogonal"
+    }
+  ],
+  "insert_m6": "INSERT n=6 start=124 M=124 added=0 verified=1",
+  "insert_m16": "INSERT n=16 start=6188 M=6188 added=0 verified=1",
+  "standing_m6": {
+    "name": "standing_m6_M124",
+    "m": 6,
+    "M": 124,
+    "verified": true,
+    "message": "ok",
+    "S": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "alphabet": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "binary": false,
+    "intersection": {
+      "checked": 15376,
+      "support_intersection_collisions": 12000,
+      "depends_only_on_support_intersection": false,
+      "bucket_values": {
+        "1": 0,
+        "2": 2,
+        "3": 4,
+        "4": 3,
+        "5": 0,
+        "6": 1
+      }
+    }
+  },
+  "standing_m16": {
+    "name": "standing_m16_M6188",
+    "m": 16,
+    "M": 6188,
+    "verified": true,
+    "message": "ok",
+    "S": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "alphabet": [
+      0,
+      1,
+      5
+    ],
+    "binary": false,
+    "intersection": {
+      "checked": 160000,
+      "support_intersection_collisions": 0,
+      "depends_only_on_support_intersection": true,
+      "bucket_values": {
+        "0": 0,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2
+      }
+    }
+  },
+  "best_wave_family": {
+    "name": "crt_product_n10",
+    "n": 10,
+    "m": 10,
+    "mod2_M": 8,
+    "mod3_M": 11,
+    "product_raw": 88,
+    "M": 88,
+    "verified": true,
+    "message": "ok",
+    "S": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "beat_m6": false,
+  "beat_m16": false,
+  "c": 0.475,
+  "crossed_half": false,
+  "verdict": "No verified family beats M=124 at dimension 6 or M=6188 at dimension 16. No construction has a size formula with exponent above c=0.475 or above 1/2."
+}

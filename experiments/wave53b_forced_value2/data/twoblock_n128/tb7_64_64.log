@@ -1,0 +1,14 @@
+BEST d=7 N=128 blocks=64,64 escapes=195 restart=0 step=0
+BEST d=7 N=128 blocks=64,64 escapes=178 restart=0 step=1
+BEST d=7 N=128 blocks=64,64 escapes=160 restart=0 step=2
+BEST d=7 N=128 blocks=64,64 escapes=136 restart=0 step=3
+BEST d=7 N=128 blocks=64,64 escapes=117 restart=0 step=37
+BEST d=7 N=128 blocks=64,64 escapes=81 restart=0 step=49
+BEST d=7 N=128 blocks=64,64 escapes=78 restart=2 step=30829
+BEST d=7 N=128 blocks=64,64 escapes=74 restart=2 step=30860
+BEST d=7 N=128 blocks=64,64 escapes=73 restart=2 step=30866
+BEST d=7 N=128 blocks=64,64 escapes=71 restart=2 step=30888
+BEST d=7 N=128 blocks=64,64 escapes=59 restart=2 step=31336
+BEST d=7 N=128 blocks=64,64 escapes=58 restart=2 step=31360
+BEST d=7 N=128 blocks=64,64 escapes=54 restart=2 step=31465
+BEST d=7 N=128 blocks=64,64 escapes=28 restart=2 step=31470

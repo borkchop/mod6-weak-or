@@ -1,0 +1,13 @@
+BEST d=7 N=128 blocks=16,112 escapes=86 restart=0 step=0
+BEST d=7 N=128 blocks=16,112 escapes=77 restart=0 step=1
+BEST d=7 N=128 blocks=16,112 escapes=71 restart=0 step=2
+BEST d=7 N=128 blocks=16,112 escapes=63 restart=0 step=3
+BEST d=7 N=128 blocks=16,112 escapes=60 restart=0 step=13
+BEST d=7 N=128 blocks=16,112 escapes=57 restart=0 step=30
+BEST d=7 N=128 blocks=16,112 escapes=47 restart=0 step=42
+BEST d=7 N=128 blocks=16,112 escapes=33 restart=0 step=48
+BEST d=7 N=128 blocks=16,112 escapes=30 restart=1 step=75038
+BEST d=7 N=128 blocks=16,112 escapes=29 restart=7 step=29861
+BEST d=7 N=128 blocks=16,112 escapes=26 restart=7 step=29863
+BEST d=7 N=128 blocks=16,112 escapes=15 restart=13 step=41162
+BEST d=7 N=128 blocks=16,112 escapes=13 restart=13 step=41204

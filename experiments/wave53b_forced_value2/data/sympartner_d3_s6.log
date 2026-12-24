@@ -1,0 +1,11 @@
+BEST d=3 s=6 N=1 qmask=1 F=000000
+BEST d=3 s=6 N=2 qmask=3 F=000000
+BEST d=3 s=6 N=3 qmask=7 F=000000
+BEST d=3 s=6 N=5 qmask=1 F=100000
+BEST d=3 s=6 N=8 qmask=2 F=100000
+BEST d=3 s=6 N=11 qmask=7 F=100000
+BEST d=3 s=6 N=19 qmask=7 F=001000
+BEST d=3 s=6 N=27 qmask=7 F=021000
+BEST d=3 s=6 N=31 qmask=7 F=102100
+BEST d=3 s=6 N=35 qmask=7 F=101210
+FINAL d=3 s=6 bestN=35 qmask=7

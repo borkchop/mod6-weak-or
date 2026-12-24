@@ -1,0 +1,9 @@
+BEST d=2 s=4 N=1 qmask=1 F=0000
+BEST d=2 s=4 N=2 qmask=3 F=0000
+BEST d=2 s=4 N=5 qmask=1 F=1000
+BEST d=2 s=4 N=8 qmask=2 F=1000
+BEST d=2 s=4 N=10 qmask=3 F=0010
+BEST d=2 s=4 N=13 qmask=1 F=1010
+BEST d=2 s=4 N=18 qmask=3 F=0210
+BEST d=2 s=4 N=22 qmask=3 F=1021
+FINAL d=2 s=4 bestN=22 qmask=3

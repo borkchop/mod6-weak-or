@@ -1,0 +1,963 @@
+{
+  "c_record": 0.475,
+  "canonical": [
+    {
+      "N": 6,
+      "S": [
+        1,
+        3,
+        4
+      ],
+      "bound": 14.0,
+      "elapsed_s": 0.234,
+      "residues": [
+        1,
+        3,
+        4
+      ],
+      "status": "OPTIMAL",
+      "union": 14
+    },
+    {
+      "N": 7,
+      "S": [
+        1,
+        3,
+        4
+      ],
+      "bound": 22.0,
+      "elapsed_s": 52.417,
+      "residues": [
+        1,
+        3,
+        4
+      ],
+      "status": "OPTIMAL",
+      "union": 22
+    },
+    {
+      "N": 8,
+      "S": [
+        1,
+        3,
+        4
+      ],
+      "bound": 26.0,
+      "elapsed_s": 90.041,
+      "residues": [
+        1,
+        3,
+        4
+      ],
+      "status": "FEASIBLE",
+      "union": 110
+    }
+  ],
+  "composition": {
+    "direct_sum_common_zero": 63,
+    "direct_sum_weak_or": false,
+    "linear_layer_w6_collides_with_origin": true,
+    "product_common_zero": 1,
+    "product_weak_or": false,
+    "seed": "linear N=5 pair, q=F=sum x_i"
+  },
+  "decoders": [
+    {
+      "S": [
+        1,
+        2,
+        3
+      ],
+      "found": null,
+      "min_sparsity_upper": 4,
+      "searched_degree": 16,
+      "searched_sparsity": 3,
+      "trivial_sparsity_cap": 4
+    },
+    {
+      "S": [
+        1,
+        2,
+        4
+      ],
+      "found": {
+        "coefficients": [
+          {
+            "im_zeta": "0",
+            "re": "1/3"
+          },
+          {
+            "im_zeta": "0",
+            "re": "1/3"
+          },
+          {
+            "im_zeta": "0",
+            "re": "1/3"
+          }
+        ],
+        "degree": 4,
+        "exponents": [
+          0,
+          2,
+          4
+        ],
+        "sparsity": 3
+      },
+      "min_sparsity_upper": 3,
+      "searched_degree": 16,
+      "searched_sparsity": 3,
+      "trivial_sparsity_cap": 4
+    },
+    {
+      "S": [
+        1,
+        2,
+        5
+      ],
+      "found": {
+        "coefficients": [
+          {
+            "im_zeta": "0",
+            "re": "1/3"
+          },
+          {
+            "im_zeta": "0",
+            "re": "1/3"
+          },
+          {
+            "im_zeta": "0",
+            "re": "1/3"
+          }
+        ],
+        "degree": 4,
+        "exponents": [
+          0,
+          2,
+          4
+        ],
+        "sparsity": 3
+      },
+      "min_sparsity_upper": 3,
+      "searched_degree": 16,
+      "searched_sparsity": 3,
+      "trivial_sparsity_cap": 4
+    },
+    {
+      "S": [
+        1,
+        3,
+        4
+      ],
+      "found": null,
+      "min_sparsity_upper": 4,
+      "searched_degree": 30,
+      "searched_sparsity": 3,
+      "trivial_sparsity_cap": 4
+    },
+    {
+      "S": [
+        1,
+        3,
+        5
+      ],
+      "found": {
+        "coefficients": [
+          {
+            "im_zeta": "0",
+            "re": "1/2"
+          },
+          {
+            "im_zeta": "0",
+            "re": "1/2"
+          }
+        ],
+        "degree": 3,
+        "exponents": [
+          0,
+          3
+        ],
+        "sparsity": 2
+      },
+      "min_sparsity_upper": 2,
+      "searched_degree": 16,
+      "searched_sparsity": 3,
+      "trivial_sparsity_cap": 4
+    },
+    {
+      "S": [
+        1,
+        4,
+        5
+      ],
+      "found": {
+        "coefficients": [
+          {
+            "im_zeta": "0",
+            "re": "1/3"
+          },
+          {
+            "im_zeta": "0",
+            "re": "1/3"
+          },
+          {
+            "im_zeta": "0",
+            "re": "1/3"
+          }
+        ],
+        "degree": 4,
+        "exponents": [
+          0,
+          2,
+          4
+        ],
+        "sparsity": 3
+      },
+      "min_sparsity_upper": 3,
+      "searched_degree": 16,
+      "searched_sparsity": 3,
+      "trivial_sparsity_cap": 4
+    },
+    {
+      "S": [
+        2,
+        3,
+        4
+      ],
+      "found": null,
+      "min_sparsity_upper": 4,
+      "searched_degree": 16,
+      "searched_sparsity": 3,
+      "trivial_sparsity_cap": 4
+    },
+    {
+      "S": [
+        2,
+        3,
+        5
+      ],
+      "found": null,
+      "min_sparsity_upper": 4,
+      "searched_degree": 16,
+      "searched_sparsity": 3,
+      "trivial_sparsity_cap": 4
+    },
+    {
+      "S": [
+        2,
+        4,
+        5
+      ],
+      "found": {
+        "coefficients": [
+          {
+            "im_zeta": "0",
+            "re": "1/3"
+          },
+          {
+            "im_zeta": "0",
+            "re": "1/3"
+          },
+          {
+            "im_zeta": "0",
+            "re": "1/3"
+          }
+        ],
+        "degree": 4,
+        "exponents": [
+          0,
+          2,
+          4
+        ],
+        "sparsity": 3
+      },
+      "min_sparsity_upper": 3,
+      "searched_degree": 16,
+      "searched_sparsity": 3,
+      "trivial_sparsity_cap": 4
+    },
+    {
+      "S": [
+        3,
+        4,
+        5
+      ],
+      "found": null,
+      "min_sparsity_upper": 4,
+      "searched_degree": 16,
+      "searched_sparsity": 3,
+      "trivial_sparsity_cap": 4
+    },
+    {
+      "S": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "found": null,
+      "min_sparsity_upper": 5,
+      "searched_degree": 16,
+      "searched_sparsity": 3,
+      "trivial_sparsity_cap": 5
+    },
+    {
+      "S": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "found": null,
+      "min_sparsity_upper": 5,
+      "searched_degree": 16,
+      "searched_sparsity": 3,
+      "trivial_sparsity_cap": 5
+    },
+    {
+      "S": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "found": {
+        "coefficients": [
+          {
+            "im_zeta": "0",
+            "re": "1/3"
+          },
+          {
+            "im_zeta": "0",
+            "re": "1/3"
+          },
+          {
+            "im_zeta": "0",
+            "re": "1/3"
+          }
+        ],
+        "degree": 4,
+        "exponents": [
+          0,
+          2,
+          4
+        ],
+        "sparsity": 3
+      },
+      "min_sparsity_upper": 3,
+      "searched_degree": 16,
+      "searched_sparsity": 3,
+      "trivial_sparsity_cap": 5
+    },
+    {
+      "S": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "found": null,
+      "min_sparsity_upper": 5,
+      "searched_degree": 16,
+      "searched_sparsity": 3,
+      "trivial_sparsity_cap": 5
+    },
+    {
+      "S": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "found": null,
+      "min_sparsity_upper": 5,
+      "searched_degree": 16,
+      "searched_sparsity": 3,
+      "trivial_sparsity_cap": 5
+    },
+    {
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "found": null,
+      "min_sparsity_upper": 6,
+      "searched_degree": 16,
+      "searched_sparsity": 4,
+      "trivial_sparsity_cap": 6
+    }
+  ],
+  "elapsed_s": 942.219,
+  "exact_weak_or": [
+    {
+      "M": 16,
+      "N": 4,
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "degree": 1,
+      "elapsed_s": 0.015,
+      "min_union": 4,
+      "n_F": 4,
+      "n_q": 3,
+      "rank_F": 4,
+      "rank_q": 3,
+      "residues": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "status": "OPTIMAL",
+      "xor_dim": 5
+    },
+    {
+      "M": 32,
+      "N": 5,
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "degree": 1,
+      "elapsed_s": 0.02,
+      "min_union": 5,
+      "n_F": 5,
+      "n_q": 5,
+      "rank_F": 5,
+      "rank_q": 5,
+      "residues": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "status": "OPTIMAL",
+      "xor_dim": 6
+    },
+    {
+      "M": 64,
+      "N": 6,
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "degree": 2,
+      "elapsed_s": 0.285,
+      "min_union": 7,
+      "n_F": 7,
+      "n_q": 7,
+      "rank_F": 7,
+      "rank_q": 7,
+      "residues": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "status": "OPTIMAL",
+      "xor_dim": 8
+    },
+    {
+      "M": 128,
+      "N": 7,
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "degree": 4,
+      "elapsed_s": 0.725,
+      "min_union": 9,
+      "n_F": 8,
+      "n_q": 8,
+      "rank_F": 8,
+      "rank_q": 8,
+      "residues": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "status": "OPTIMAL",
+      "xor_dim": 23
+    },
+    {
+      "M": 256,
+      "N": 8,
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "degree": 3,
+      "elapsed_s": 8.622,
+      "min_union": 11,
+      "n_F": 11,
+      "n_q": 10,
+      "rank_F": 11,
+      "rank_q": 10,
+      "residues": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "status": "OPTIMAL",
+      "xor_dim": 18
+    },
+    {
+      "M": 512,
+      "N": 9,
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "degree": 3,
+      "elapsed_s": 43.121,
+      "min_union": 13,
+      "n_F": 13,
+      "n_q": 12,
+      "rank_F": 13,
+      "rank_q": 12,
+      "residues": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "status": "OPTIMAL",
+      "xor_dim": 17
+    }
+  ],
+  "feasible_weak_or": [
+    {
+      "M": 1024,
+      "N": 10,
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "bound": 14.0,
+      "c_stat": 0.7097071713918166,
+      "degree_cap": 4,
+      "elapsed_s": 180.034,
+      "matching": true,
+      "optimal": false,
+      "status": "FEASIBLE",
+      "union": 22,
+      "union_cap": null,
+      "xor_dim": 33
+    },
+    {
+      "N": 11,
+      "bound": null,
+      "degree_cap": 4,
+      "elapsed_s": 240.068,
+      "optimal": false,
+      "status": "UNKNOWN",
+      "union": null,
+      "union_cap": null
+    },
+    {
+      "N": 12,
+      "bound": null,
+      "degree_cap": 5,
+      "elapsed_s": 180.096,
+      "optimal": false,
+      "status": "UNKNOWN",
+      "union": null,
+      "union_cap": 40
+    }
+  ],
+  "layers": [
+    {
+      "M": 8,
+      "S": [
+        5
+      ],
+      "a": 5,
+      "b": 1,
+      "dim": 9,
+      "h": 8,
+      "kind": "linear",
+      "matching": true,
+      "union": 9,
+      "w": 1
+    },
+    {
+      "M": 28,
+      "S": [
+        2,
+        4
+      ],
+      "a": 2,
+      "b": 2,
+      "dim": 9,
+      "h": 8,
+      "kind": "linear",
+      "matching": true,
+      "union": 9,
+      "w": 2
+    },
+    {
+      "M": 56,
+      "S": [
+        3,
+        4,
+        5
+      ],
+      "a": 3,
+      "b": 1,
+      "dim": 9,
+      "h": 8,
+      "kind": "linear",
+      "matching": true,
+      "union": 9,
+      "w": 3
+    },
+    {
+      "M": 70,
+      "S": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "a": 2,
+      "b": 1,
+      "dim": 9,
+      "h": 8,
+      "kind": "linear",
+      "matching": true,
+      "union": 9,
+      "w": 4
+    },
+    {
+      "M": 56,
+      "S": [
+        3,
+        4,
+        5
+      ],
+      "a": 1,
+      "b": 1,
+      "dim": 9,
+      "h": 8,
+      "kind": "linear",
+      "matching": true,
+      "union": 9,
+      "w": 5
+    },
+    {
+      "M": 28,
+      "S": [
+        1,
+        2,
+        3
+      ],
+      "bound": 5.0,
+      "dim": 21,
+      "h": 8,
+      "kind": "search",
+      "matching": true,
+      "status": "FEASIBLE",
+      "union": 21,
+      "w": 6
+    }
+  ],
+  "symmetric_baseline": [
+    {
+      "N": 6,
+      "W": 8,
+      "d": 2,
+      "n_F": 6,
+      "n_q": 15,
+      "rank_F": 6,
+      "rank_q": 15,
+      "union": 21
+    },
+    {
+      "N": 7,
+      "W": 8,
+      "d": 2,
+      "n_F": 7,
+      "n_q": 21,
+      "rank_F": 7,
+      "rank_q": 21,
+      "union": 28
+    },
+    {
+      "N": 8,
+      "W": 8,
+      "d": 2,
+      "n_F": 8,
+      "n_q": 28,
+      "rank_F": 8,
+      "rank_q": 28,
+      "union": 36
+    },
+    {
+      "N": 9,
+      "W": 27,
+      "d": 3,
+      "n_F": 120,
+      "n_q": 129,
+      "rank_F": 120,
+      "rank_q": 129,
+      "union": 129
+    },
+    {
+      "N": 10,
+      "W": 27,
+      "d": 3,
+      "n_F": 165,
+      "n_q": 175,
+      "rank_F": 165,
+      "rank_q": 175,
+      "union": 175
+    },
+    {
+      "N": 11,
+      "W": 27,
+      "d": 3,
+      "n_F": 220,
+      "n_q": 231,
+      "rank_F": 220,
+      "rank_q": 231,
+      "union": 231
+    },
+    {
+      "N": 12,
+      "W": 27,
+      "d": 3,
+      "n_F": 286,
+      "n_q": 298,
+      "rank_F": 286,
+      "rank_q": 298,
+      "union": 298
+    }
+  ],
+  "symmetric_layers": [
+    {
+      "F": [
+        1,
+        2
+      ],
+      "degree": 1,
+      "h": 12,
+      "q": [
+        0,
+        0
+      ],
+      "symmetric_expansion": 13,
+      "w": 1
+    },
+    {
+      "F": [
+        1,
+        1
+      ],
+      "degree": 1,
+      "h": 12,
+      "q": [
+        0,
+        0
+      ],
+      "symmetric_expansion": 13,
+      "w": 2
+    },
+    {
+      "F": [
+        0,
+        1
+      ],
+      "degree": 1,
+      "h": 12,
+      "q": [
+        1,
+        1
+      ],
+      "symmetric_expansion": 13,
+      "w": 3
+    },
+    {
+      "F": [
+        1,
+        2
+      ],
+      "degree": 1,
+      "h": 12,
+      "q": [
+        0,
+        1
+      ],
+      "symmetric_expansion": 13,
+      "w": 4
+    },
+    {
+      "F": [
+        1,
+        1
+      ],
+      "degree": 1,
+      "h": 12,
+      "q": [
+        1,
+        1
+      ],
+      "symmetric_expansion": 13,
+      "w": 5
+    },
+    {
+      "F": [
+        0,
+        1,
+        0
+      ],
+      "degree": 2,
+      "h": 12,
+      "q": [
+        1,
+        1,
+        1
+      ],
+      "symmetric_expansion": 79,
+      "w": 6
+    },
+    {
+      "F": [
+        1,
+        2,
+        0
+      ],
+      "degree": 2,
+      "h": 12,
+      "q": [
+        1,
+        0,
+        1
+      ],
+      "symmetric_expansion": 79,
+      "w": 7
+    },
+    {
+      "F": [
+        1,
+        0,
+        2
+      ],
+      "degree": 2,
+      "h": 12,
+      "q": [
+        0,
+        1,
+        1
+      ],
+      "symmetric_expansion": 79,
+      "w": 8
+    },
+    {
+      "F": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "degree": 3,
+      "h": 12,
+      "q": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "symmetric_expansion": 233,
+      "w": 9
+    },
+    {
+      "F": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "degree": 3,
+      "h": 12,
+      "q": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "symmetric_expansion": 299,
+      "w": 10
+    },
+    {
+      "F": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "degree": 3,
+      "h": 12,
+      "q": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "symmetric_expansion": 299,
+      "w": 11
+    },
+    {
+      "F": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "degree": 3,
+      "h": 12,
+      "q": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "symmetric_expansion": 299,
+      "w": 12
+    }
+  ],
+  "verdict": "PROMISING",
+  "wall2": "open",
+  "wave": "59C"
+}

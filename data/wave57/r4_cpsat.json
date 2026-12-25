@@ -1,0 +1,42 @@
+[
+  {
+    "id2": 0,
+    "id3": 4,
+    "product": 60,
+    "theta_product": 83.99999999999996,
+    "incumbent": 60,
+    "exact": true,
+    "status": "OPTIMAL",
+    "time_limit": 45
+  },
+  {
+    "id2": 2,
+    "id3": 4,
+    "product": 60,
+    "theta_product": 83.99999999999996,
+    "incumbent": 60,
+    "exact": false,
+    "status": "FEASIBLE",
+    "time_limit": 45
+  },
+  {
+    "id2": 3,
+    "id3": 4,
+    "product": 75,
+    "theta_product": 125.99999999999994,
+    "incumbent": 75,
+    "exact": false,
+    "status": "FEASIBLE",
+    "time_limit": 90
+  },
+  {
+    "id2": 5,
+    "id3": 4,
+    "product": 60,
+    "theta_product": 83.99999999999996,
+    "incumbent": 60,
+    "exact": false,
+    "status": "FEASIBLE",
+    "time_limit": 45
+  }
+]

@@ -1,0 +1,376 @@
+{
+  "standing_comparison_curve": {
+    "4": 50,
+    "5": 66,
+    "6": 126,
+    "7": 196,
+    "8": 270,
+    "9": 390,
+    "10": 605,
+    "11": 960,
+    "12": 1213,
+    "13": 2158,
+    "16": 6188
+  },
+  "main_curve": {
+    "4": 50,
+    "5": 66,
+    "6": 124,
+    "7": 196,
+    "8": 266,
+    "9": 387,
+    "10": 605,
+    "11": 957,
+    "12": 1211,
+    "13": 2158,
+    "16": 6188
+  },
+  "n_families_found": 1133,
+  "best_by_n": {
+    "2": {
+      "construction": "eval_sym_H16_m16__H9_m6_trace",
+      "M": 6,
+      "n": 2,
+      "n_packed": 2,
+      "rank2": 2,
+      "rank3": 2,
+      "standing": null,
+      "beats_standing": false
+    },
+    "3": {
+      "construction": "eval_sym_GS3_F16__NT27_m24_trace",
+      "M": 12,
+      "n": 3,
+      "n_packed": 3,
+      "rank2": 2,
+      "rank3": 3,
+      "standing": null,
+      "beats_standing": false
+    },
+    "4": {
+      "construction": "subset_sym_Suz_r10_w2_expand__H9_m6_w2_trace",
+      "M": 18,
+      "n": 4,
+      "n_packed": 4,
+      "rank2": 4,
+      "rank3": 4,
+      "standing": 50,
+      "beats_standing": false
+    },
+    "5": {
+      "construction": "eval_bip_H16_m16__GS3_F9_trace",
+      "M": 11,
+      "n": 5,
+      "n_packed": 5,
+      "rank2": 5,
+      "rank3": 4,
+      "standing": 66,
+      "beats_standing": false
+    },
+    "6": {
+      "construction": "subset_sym_Klein_d2_w2_expand__H9_m6_w2_trace",
+      "M": 17,
+      "n": 6,
+      "n_packed": 6,
+      "rank2": 6,
+      "rank3": 4,
+      "standing": 126,
+      "beats_standing": false
+    },
+    "7": {
+      "construction": "subset_sym_Klein_d2_w3_expand__H9_m6_w2_expand",
+      "M": 21,
+      "n": 7,
+      "n_packed": 7,
+      "rank2": 6,
+      "rank3": 7,
+      "standing": 196,
+      "beats_standing": false
+    },
+    "8": {
+      "construction": "eval_sym_H16_m6__GS3_F9_expand",
+      "M": 16,
+      "n": 8,
+      "n_packed": 8,
+      "rank2": 8,
+      "rank3": 7,
+      "standing": 270,
+      "beats_standing": false
+    },
+    "9": {
+      "construction": "eval_sym_Suz_r20__NT27_m18_expand",
+      "M": 14,
+      "n": 9,
+      "n_packed": 9,
+      "rank2": 6,
+      "rank3": 9,
+      "standing": 390,
+      "beats_standing": false
+    },
+    "10": {
+      "construction": "eval_sym_H16_m6__NT27_m18_expand",
+      "M": 16,
+      "n": 10,
+      "n_packed": 10,
+      "rank2": 8,
+      "rank3": 10,
+      "standing": 605,
+      "beats_standing": false
+    },
+    "11": {
+      "construction": "eval_sym_Suz_r20__NT27_m24_expand",
+      "M": 14,
+      "n": 11,
+      "n_packed": 11,
+      "rank2": 6,
+      "rank3": 11,
+      "standing": 960,
+      "beats_standing": false
+    },
+    "12": {
+      "construction": "eval_sym_GS3_F16__NT27_m18_expand",
+      "M": 20,
+      "n": 12,
+      "n_packed": 12,
+      "rank2": 12,
+      "rank3": 10,
+      "standing": 1213,
+      "beats_standing": false
+    },
+    "13": {
+      "construction": "eval_sym_GS3_F16__NT27_m24_expand",
+      "M": 21,
+      "n": 13,
+      "n_packed": 13,
+      "rank2": 12,
+      "rank3": 13,
+      "standing": 2158,
+      "beats_standing": false
+    },
+    "14": {
+      "construction": "eval_sym_H16_m12__GS3_F9_expand",
+      "M": 17,
+      "n": 14,
+      "n_packed": 14,
+      "rank2": 14,
+      "rank3": 7,
+      "standing": 2158,
+      "beats_standing": false
+    }
+  },
+  "any_beats_standing": false,
+  "best_M": 21,
+  "stored_families": [
+    "family_00.json",
+    "family_01.json",
+    "family_02.json",
+    "family_03.json",
+    "family_04.json",
+    "family_05.json",
+    "family_06.json",
+    "family_07.json",
+    "family_08.json",
+    "family_09.json",
+    "family_10.json",
+    "family_11.json",
+    "family_12.json",
+    "family_13.json",
+    "family_14.json"
+  ],
+  "stored_best_per_n": [
+    "best_n2.json",
+    "best_n3.json",
+    "best_n4.json",
+    "best_n5.json",
+    "best_n6.json",
+    "best_n7.json",
+    "best_n8.json",
+    "best_n9.json",
+    "best_n10.json",
+    "best_n11.json",
+    "best_n12.json",
+    "best_n13.json",
+    "best_n14.json"
+  ],
+  "catalog": [
+    {
+      "name": "Hermitian_F4",
+      "q": 4,
+      "genus": 1,
+      "N": 9,
+      "equation": "y^2+y=x^3"
+    },
+    {
+      "name": "Hermitian_F16",
+      "q": 16,
+      "genus": 6,
+      "N": 65,
+      "equation": "y^4+y=x^5"
+    },
+    {
+      "name": "Hermitian_F9",
+      "q": 9,
+      "genus": 3,
+      "N": 28,
+      "equation": "y^3+y=x^4"
+    },
+    {
+      "name": "Suzuki_F8",
+      "q": 8,
+      "genus": 14,
+      "N": 65,
+      "equation": "y^8+y=x^2(x^8+x)"
+    },
+    {
+      "name": "Klein_F8",
+      "q": 8,
+      "genus": 3,
+      "N": 24,
+      "equation": "X^3Y+Y^3Z+Z^3X=0"
+    },
+    {
+      "name": "NormTrace_F9",
+      "q": 9,
+      "genus": 3,
+      "N": 28,
+      "equation": "y^3+y=x^4"
+    },
+    {
+      "name": "NormTrace_F27",
+      "q": 27,
+      "genus": 48,
+      "N": 244,
+      "equation": "y^9+y^3+y=x^13"
+    },
+    {
+      "name": "GS3_affine_F4",
+      "q": 4,
+      "genus": null,
+      "N": 12,
+      "equation": "GS level 3 affine"
+    },
+    {
+      "name": "GS3_affine_F9",
+      "q": 9,
+      "genus": null,
+      "N": 72,
+      "equation": "GS level 3 affine"
+    },
+    {
+      "name": "GS3_affine_F16",
+      "q": 16,
+      "genus": null,
+      "N": 240,
+      "equation": "GS level 3 affine"
+    },
+    {
+      "name": "HermitianSurface_F4",
+      "q": 4,
+      "genus": null,
+      "N": 45,
+      "equation": "sum x_i^3=0 in P3"
+    },
+    {
+      "name": "HermitianSurface_F9",
+      "q": 9,
+      "genus": null,
+      "N": 280,
+      "equation": "sum x_i^4=0 in P3"
+    },
+    {
+      "name": "Gr24_F2",
+      "q": 2,
+      "genus": null,
+      "N": 35,
+      "equation": "Gr(2,4)"
+    },
+    {
+      "name": "Gr24_F3",
+      "q": 3,
+      "genus": null,
+      "N": 130,
+      "equation": "Gr(2,4)"
+    },
+    {
+      "name": "Gr25_F2",
+      "q": 2,
+      "genus": null,
+      "N": 155,
+      "equation": "Gr(2,5)"
+    }
+  ],
+  "modelF_stats": [
+    {
+      "name": "H4_m4",
+      "p": 2,
+      "N": 8,
+      "rank": 3,
+      "diag_zero": 8,
+      "mean_zeros": 3.5
+    },
+    {
+      "name": "H16_m12",
+      "p": 2,
+      "N": 64,
+      "rank": 5,
+      "diag_zero": 64,
+      "mean_zeros": 24.0
+    },
+    {
+      "name": "Suz_r16",
+      "p": 2,
+      "N": 64,
+      "rank": 2,
+      "diag_zero": 64,
+      "mean_zeros": 32.0
+    },
+    {
+      "name": "Klein_d2",
+      "p": 2,
+      "N": 22,
+      "rank": 4,
+      "diag_zero": 22,
+      "mean_zeros": 10.272727272727273
+    },
+    {
+      "name": "Klein_d3",
+      "p": 2,
+      "N": 22,
+      "rank": 3,
+      "diag_zero": 22,
+      "mean_zeros": 10.0
+    },
+    {
+      "name": "H9_m6",
+      "p": 3,
+      "N": 27,
+      "rank": 4,
+      "diag_zero": 27,
+      "mean_zeros": 7.0
+    },
+    {
+      "name": "H9_m8",
+      "p": 3,
+      "N": 27,
+      "rank": 5,
+      "diag_zero": 27,
+      "mean_zeros": 6.777777777777778
+    },
+    {
+      "name": "NT27_m18",
+      "p": 3,
+      "N": 243,
+      "rank": 4,
+      "diag_zero": 243,
+      "mean_zeros": 72.33333333333333
+    },
+    {
+      "name": "NT27_m24",
+      "p": 3,
+      "N": 243,
+      "rank": 5,
+      "diag_zero": 243,
+      "mean_zeros": 70.33333333333333
+    }
+  ]
+}

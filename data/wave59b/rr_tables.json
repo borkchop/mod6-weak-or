@@ -1,0 +1,2022 @@
+[
+  {
+    "curve": "Hermitian_F4",
+    "m": 0,
+    "g": 1,
+    "N": 9,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": 1,
+    "zero_bound": 0,
+    "direct_M_ceiling": 9
+  },
+  {
+    "curve": "Hermitian_F4",
+    "m": 1,
+    "g": 1,
+    "N": 9,
+    "ell_rr_exact_if_nonspecial": 1,
+    "hermitian_basis": 1,
+    "zero_bound": 1,
+    "direct_M_ceiling": 9
+  },
+  {
+    "curve": "Hermitian_F4",
+    "m": 2,
+    "g": 1,
+    "N": 9,
+    "ell_rr_exact_if_nonspecial": 2,
+    "hermitian_basis": 2,
+    "zero_bound": 2,
+    "direct_M_ceiling": 9
+  },
+  {
+    "curve": "Hermitian_F4",
+    "m": 3,
+    "g": 1,
+    "N": 9,
+    "ell_rr_exact_if_nonspecial": 3,
+    "hermitian_basis": 3,
+    "zero_bound": 3,
+    "direct_M_ceiling": 9
+  },
+  {
+    "curve": "Hermitian_F4",
+    "m": 4,
+    "g": 1,
+    "N": 9,
+    "ell_rr_exact_if_nonspecial": 4,
+    "hermitian_basis": 4,
+    "zero_bound": 4,
+    "direct_M_ceiling": 9
+  },
+  {
+    "curve": "Hermitian_F4",
+    "m": 5,
+    "g": 1,
+    "N": 9,
+    "ell_rr_exact_if_nonspecial": 5,
+    "hermitian_basis": 5,
+    "zero_bound": 5,
+    "direct_M_ceiling": 9
+  },
+  {
+    "curve": "Hermitian_F4",
+    "m": 6,
+    "g": 1,
+    "N": 9,
+    "ell_rr_exact_if_nonspecial": 6,
+    "hermitian_basis": 6,
+    "zero_bound": 6,
+    "direct_M_ceiling": 9
+  },
+  {
+    "curve": "Hermitian_F4",
+    "m": 7,
+    "g": 1,
+    "N": 9,
+    "ell_rr_exact_if_nonspecial": 7,
+    "hermitian_basis": 7,
+    "zero_bound": 7,
+    "direct_M_ceiling": 9
+  },
+  {
+    "curve": "Hermitian_F4",
+    "m": 8,
+    "g": 1,
+    "N": 9,
+    "ell_rr_exact_if_nonspecial": 8,
+    "hermitian_basis": 8,
+    "zero_bound": 8,
+    "direct_M_ceiling": 9
+  },
+  {
+    "curve": "Hermitian_F16",
+    "m": 0,
+    "g": 6,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": 1,
+    "zero_bound": 0,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Hermitian_F16",
+    "m": 1,
+    "g": 6,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": 1,
+    "zero_bound": 1,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Hermitian_F16",
+    "m": 2,
+    "g": 6,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": 1,
+    "zero_bound": 2,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Hermitian_F16",
+    "m": 3,
+    "g": 6,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": 1,
+    "zero_bound": 3,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Hermitian_F16",
+    "m": 4,
+    "g": 6,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": 2,
+    "zero_bound": 4,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Hermitian_F16",
+    "m": 5,
+    "g": 6,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": 3,
+    "zero_bound": 5,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Hermitian_F16",
+    "m": 6,
+    "g": 6,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": 3,
+    "zero_bound": 6,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Hermitian_F16",
+    "m": 7,
+    "g": 6,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": 3,
+    "zero_bound": 7,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Hermitian_F16",
+    "m": 8,
+    "g": 6,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": 4,
+    "zero_bound": 8,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Hermitian_F16",
+    "m": 9,
+    "g": 6,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": 5,
+    "zero_bound": 9,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Hermitian_F16",
+    "m": 10,
+    "g": 6,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": 6,
+    "zero_bound": 10,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Hermitian_F16",
+    "m": 11,
+    "g": 6,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": 6,
+    "hermitian_basis": 6,
+    "zero_bound": 11,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Hermitian_F16",
+    "m": 12,
+    "g": 6,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": 7,
+    "hermitian_basis": 7,
+    "zero_bound": 12,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Hermitian_F16",
+    "m": 13,
+    "g": 6,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": 8,
+    "hermitian_basis": 8,
+    "zero_bound": 13,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Hermitian_F16",
+    "m": 14,
+    "g": 6,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": 9,
+    "hermitian_basis": 9,
+    "zero_bound": 14,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Hermitian_F16",
+    "m": 15,
+    "g": 6,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": 10,
+    "hermitian_basis": 10,
+    "zero_bound": 15,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Hermitian_F16",
+    "m": 16,
+    "g": 6,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": 11,
+    "hermitian_basis": 11,
+    "zero_bound": 16,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Hermitian_F16",
+    "m": 17,
+    "g": 6,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": 12,
+    "hermitian_basis": 12,
+    "zero_bound": 17,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Hermitian_F16",
+    "m": 18,
+    "g": 6,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": 13,
+    "hermitian_basis": 13,
+    "zero_bound": 18,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Hermitian_F16",
+    "m": 19,
+    "g": 6,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": 14,
+    "hermitian_basis": 14,
+    "zero_bound": 19,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Hermitian_F16",
+    "m": 20,
+    "g": 6,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": 15,
+    "hermitian_basis": 15,
+    "zero_bound": 20,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Hermitian_F9",
+    "m": 0,
+    "g": 3,
+    "N": 28,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": 1,
+    "zero_bound": 0,
+    "direct_M_ceiling": 28
+  },
+  {
+    "curve": "Hermitian_F9",
+    "m": 1,
+    "g": 3,
+    "N": 28,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": 1,
+    "zero_bound": 1,
+    "direct_M_ceiling": 28
+  },
+  {
+    "curve": "Hermitian_F9",
+    "m": 2,
+    "g": 3,
+    "N": 28,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": 1,
+    "zero_bound": 2,
+    "direct_M_ceiling": 28
+  },
+  {
+    "curve": "Hermitian_F9",
+    "m": 3,
+    "g": 3,
+    "N": 28,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": 2,
+    "zero_bound": 3,
+    "direct_M_ceiling": 28
+  },
+  {
+    "curve": "Hermitian_F9",
+    "m": 4,
+    "g": 3,
+    "N": 28,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": 3,
+    "zero_bound": 4,
+    "direct_M_ceiling": 28
+  },
+  {
+    "curve": "Hermitian_F9",
+    "m": 5,
+    "g": 3,
+    "N": 28,
+    "ell_rr_exact_if_nonspecial": 3,
+    "hermitian_basis": 3,
+    "zero_bound": 5,
+    "direct_M_ceiling": 28
+  },
+  {
+    "curve": "Hermitian_F9",
+    "m": 6,
+    "g": 3,
+    "N": 28,
+    "ell_rr_exact_if_nonspecial": 4,
+    "hermitian_basis": 4,
+    "zero_bound": 6,
+    "direct_M_ceiling": 28
+  },
+  {
+    "curve": "Hermitian_F9",
+    "m": 7,
+    "g": 3,
+    "N": 28,
+    "ell_rr_exact_if_nonspecial": 5,
+    "hermitian_basis": 5,
+    "zero_bound": 7,
+    "direct_M_ceiling": 28
+  },
+  {
+    "curve": "Hermitian_F9",
+    "m": 8,
+    "g": 3,
+    "N": 28,
+    "ell_rr_exact_if_nonspecial": 6,
+    "hermitian_basis": 6,
+    "zero_bound": 8,
+    "direct_M_ceiling": 28
+  },
+  {
+    "curve": "Hermitian_F9",
+    "m": 9,
+    "g": 3,
+    "N": 28,
+    "ell_rr_exact_if_nonspecial": 7,
+    "hermitian_basis": 7,
+    "zero_bound": 9,
+    "direct_M_ceiling": 28
+  },
+  {
+    "curve": "Hermitian_F9",
+    "m": 10,
+    "g": 3,
+    "N": 28,
+    "ell_rr_exact_if_nonspecial": 8,
+    "hermitian_basis": 8,
+    "zero_bound": 10,
+    "direct_M_ceiling": 28
+  },
+  {
+    "curve": "Hermitian_F9",
+    "m": 11,
+    "g": 3,
+    "N": 28,
+    "ell_rr_exact_if_nonspecial": 9,
+    "hermitian_basis": 9,
+    "zero_bound": 11,
+    "direct_M_ceiling": 28
+  },
+  {
+    "curve": "Hermitian_F9",
+    "m": 12,
+    "g": 3,
+    "N": 28,
+    "ell_rr_exact_if_nonspecial": 10,
+    "hermitian_basis": 10,
+    "zero_bound": 12,
+    "direct_M_ceiling": 28
+  },
+  {
+    "curve": "Hermitian_F9",
+    "m": 13,
+    "g": 3,
+    "N": 28,
+    "ell_rr_exact_if_nonspecial": 11,
+    "hermitian_basis": 11,
+    "zero_bound": 13,
+    "direct_M_ceiling": 28
+  },
+  {
+    "curve": "Hermitian_F9",
+    "m": 14,
+    "g": 3,
+    "N": 28,
+    "ell_rr_exact_if_nonspecial": 12,
+    "hermitian_basis": 12,
+    "zero_bound": 14,
+    "direct_M_ceiling": 28
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 0,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 0,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 1,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 1,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 2,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 2,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 3,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 3,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 4,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 4,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 5,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 5,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 6,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 6,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 7,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 7,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 8,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 8,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 9,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 9,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 10,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 10,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 11,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 11,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 12,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 12,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 13,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 13,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 14,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 14,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 15,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 15,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 16,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 16,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 17,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 17,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 18,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 18,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 19,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 19,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 20,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 20,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 21,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 21,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 22,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 22,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 23,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 23,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 24,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 24,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 25,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 25,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 26,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 26,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 27,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": 14,
+    "hermitian_basis": null,
+    "zero_bound": 27,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 28,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": 15,
+    "hermitian_basis": null,
+    "zero_bound": 28,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 29,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": 16,
+    "hermitian_basis": null,
+    "zero_bound": 29,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 30,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": 17,
+    "hermitian_basis": null,
+    "zero_bound": 30,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 31,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": 18,
+    "hermitian_basis": null,
+    "zero_bound": 31,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 32,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": 19,
+    "hermitian_basis": null,
+    "zero_bound": 32,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 33,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": 20,
+    "hermitian_basis": null,
+    "zero_bound": 33,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 34,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": 21,
+    "hermitian_basis": null,
+    "zero_bound": 34,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 35,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": 22,
+    "hermitian_basis": null,
+    "zero_bound": 35,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Suzuki_F8",
+    "m": 36,
+    "g": 14,
+    "N": 65,
+    "ell_rr_exact_if_nonspecial": 23,
+    "hermitian_basis": null,
+    "zero_bound": 36,
+    "direct_M_ceiling": 65
+  },
+  {
+    "curve": "Klein_F8",
+    "m": 0,
+    "g": 3,
+    "N": 24,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 0,
+    "direct_M_ceiling": 24
+  },
+  {
+    "curve": "Klein_F8",
+    "m": 1,
+    "g": 3,
+    "N": 24,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 1,
+    "direct_M_ceiling": 24
+  },
+  {
+    "curve": "Klein_F8",
+    "m": 2,
+    "g": 3,
+    "N": 24,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 2,
+    "direct_M_ceiling": 24
+  },
+  {
+    "curve": "Klein_F8",
+    "m": 3,
+    "g": 3,
+    "N": 24,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 3,
+    "direct_M_ceiling": 24
+  },
+  {
+    "curve": "Klein_F8",
+    "m": 4,
+    "g": 3,
+    "N": 24,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 4,
+    "direct_M_ceiling": 24
+  },
+  {
+    "curve": "Klein_F8",
+    "m": 5,
+    "g": 3,
+    "N": 24,
+    "ell_rr_exact_if_nonspecial": 3,
+    "hermitian_basis": null,
+    "zero_bound": 5,
+    "direct_M_ceiling": 24
+  },
+  {
+    "curve": "Klein_F8",
+    "m": 6,
+    "g": 3,
+    "N": 24,
+    "ell_rr_exact_if_nonspecial": 4,
+    "hermitian_basis": null,
+    "zero_bound": 6,
+    "direct_M_ceiling": 24
+  },
+  {
+    "curve": "Klein_F8",
+    "m": 7,
+    "g": 3,
+    "N": 24,
+    "ell_rr_exact_if_nonspecial": 5,
+    "hermitian_basis": null,
+    "zero_bound": 7,
+    "direct_M_ceiling": 24
+  },
+  {
+    "curve": "Klein_F8",
+    "m": 8,
+    "g": 3,
+    "N": 24,
+    "ell_rr_exact_if_nonspecial": 6,
+    "hermitian_basis": null,
+    "zero_bound": 8,
+    "direct_M_ceiling": 24
+  },
+  {
+    "curve": "Klein_F8",
+    "m": 9,
+    "g": 3,
+    "N": 24,
+    "ell_rr_exact_if_nonspecial": 7,
+    "hermitian_basis": null,
+    "zero_bound": 9,
+    "direct_M_ceiling": 24
+  },
+  {
+    "curve": "Klein_F8",
+    "m": 10,
+    "g": 3,
+    "N": 24,
+    "ell_rr_exact_if_nonspecial": 8,
+    "hermitian_basis": null,
+    "zero_bound": 10,
+    "direct_M_ceiling": 24
+  },
+  {
+    "curve": "Klein_F8",
+    "m": 11,
+    "g": 3,
+    "N": 24,
+    "ell_rr_exact_if_nonspecial": 9,
+    "hermitian_basis": null,
+    "zero_bound": 11,
+    "direct_M_ceiling": 24
+  },
+  {
+    "curve": "Klein_F8",
+    "m": 12,
+    "g": 3,
+    "N": 24,
+    "ell_rr_exact_if_nonspecial": 10,
+    "hermitian_basis": null,
+    "zero_bound": 12,
+    "direct_M_ceiling": 24
+  },
+  {
+    "curve": "Klein_F8",
+    "m": 13,
+    "g": 3,
+    "N": 24,
+    "ell_rr_exact_if_nonspecial": 11,
+    "hermitian_basis": null,
+    "zero_bound": 13,
+    "direct_M_ceiling": 24
+  },
+  {
+    "curve": "Klein_F8",
+    "m": 14,
+    "g": 3,
+    "N": 24,
+    "ell_rr_exact_if_nonspecial": 12,
+    "hermitian_basis": null,
+    "zero_bound": 14,
+    "direct_M_ceiling": 24
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 0,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 0,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 1,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 1,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 2,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 2,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 3,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 3,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 4,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 4,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 5,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 5,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 6,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 6,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 7,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 7,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 8,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 8,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 9,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 9,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 10,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 10,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 11,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 11,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 12,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 12,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 13,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 13,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 14,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 14,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 15,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 15,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 16,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 16,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 17,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 17,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 18,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 18,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 19,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 19,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 20,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 20,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 21,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 21,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 22,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 22,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 23,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 23,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 24,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 24,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 25,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 25,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 26,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 26,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 27,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 27,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 28,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 28,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 29,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 29,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 30,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 30,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 31,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 31,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 32,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 32,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 33,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 33,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 34,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 34,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 35,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 35,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 36,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 36,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 37,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 37,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 38,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 38,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 39,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 39,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 40,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 40,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 41,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 41,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 42,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 42,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 43,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 43,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 44,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 44,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 45,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 45,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 46,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 46,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 47,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 47,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 48,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 48,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 49,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 49,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 50,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 50,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 51,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 51,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 52,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 52,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 53,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 53,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 54,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 54,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 55,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 55,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 56,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 56,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 57,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 57,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 58,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 58,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 59,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 59,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 60,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 60,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 61,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 61,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 62,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 62,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 63,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 63,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 64,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 64,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 65,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 65,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 66,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 66,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 67,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 67,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 68,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 68,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 69,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 69,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 70,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 70,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 71,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 71,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 72,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 72,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 73,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 73,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 74,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 74,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 75,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 75,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 76,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 76,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 77,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 77,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 78,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 78,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 79,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 79,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 80,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 80,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 81,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 81,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 82,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 82,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 83,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 83,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 84,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 84,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 85,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 85,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 86,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 86,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 87,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 87,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 88,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 88,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 89,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 89,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 90,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 90,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 91,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 91,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 92,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 92,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 93,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 93,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 94,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": null,
+    "hermitian_basis": null,
+    "zero_bound": 94,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 95,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": 48,
+    "hermitian_basis": null,
+    "zero_bound": 95,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 96,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": 49,
+    "hermitian_basis": null,
+    "zero_bound": 96,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 97,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": 50,
+    "hermitian_basis": null,
+    "zero_bound": 97,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 98,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": 51,
+    "hermitian_basis": null,
+    "zero_bound": 98,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 99,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": 52,
+    "hermitian_basis": null,
+    "zero_bound": 99,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 100,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": 53,
+    "hermitian_basis": null,
+    "zero_bound": 100,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 101,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": 54,
+    "hermitian_basis": null,
+    "zero_bound": 101,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 102,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": 55,
+    "hermitian_basis": null,
+    "zero_bound": 102,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 103,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": 56,
+    "hermitian_basis": null,
+    "zero_bound": 103,
+    "direct_M_ceiling": 244
+  },
+  {
+    "curve": "NormTrace_F27",
+    "m": 104,
+    "g": 48,
+    "N": 244,
+    "ell_rr_exact_if_nonspecial": 57,
+    "hermitian_basis": null,
+    "zero_bound": 104,
+    "direct_M_ceiling": 244
+  }
+]

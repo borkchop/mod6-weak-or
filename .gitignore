@@ -10,6 +10,7 @@ experiments/**/__pycache__/
 experiments/wave52a_highrank/engine
 experiments/wave52a_highrank/engine_asan
 experiments/wave53a/engine
+experiments/wave54a/engine
 experiments/unrestricted_derivative_n28/cube_dual
 experiments/unrestricted_derivative_n28/even_product_sep
 experiments/unrestricted_derivative_n28/unrestricted_degree

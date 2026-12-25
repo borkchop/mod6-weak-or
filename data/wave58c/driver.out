@@ -1,0 +1,114 @@
+atlas export present: /agent/repos/mod6-weak-or/data/wave58c/atlas_export.jsonl
+loaded 39 atlas rows
+SL2(Z/6) order 144; GL2(Z/6) order 288
+Shannon sample {'SL2': {'label': 'SL2(Z/6Z)', 'order': 144, 'tried': 300, 'beat_product': 0, 'best_M': 5, 'best_gain': 0.625, 'best_alpha2': 2, 'best_alpha3': 4, 'mean_gain': 0.1315277777777778, 'max_gain': 0.6666666666666666, 'n_ambient': 2}, 'GL2': {'label': 'GL2(Z/6Z)', 'order': 288, 'tried': 300, 'beat_product': 0, 'best_M': 5, 'best_gain': 0.625, 'best_alpha2': 2, 'best_alpha3': 4, 'mean_gain': 0.15125, 'max_gain': 0.6666666666666666, 'n_ambient': 2}}
+scan L3(2)_3x7 p=2,3 n=3x7 order=168
+  best M=24 gain=1.0 theta=None hoffman=37.33316516678205 standing=126 beats=False
+scan L3(2)_8x6 p=2,3 n=8x6 order=168
+  best M=21 gain=0.75 theta=21.001830760300283 hoffman=None standing=270 beats=False
+scan L3(2)_8x7 p=2,3 n=8x7 order=168
+  best M=17 gain=0.37777777777777777 theta=17.000815128680223 hoffman=None standing=126 beats=False
+scan L2(8)_6x7 p=2,3 n=6x7 order=504
+  best M=21 gain=0.35 theta=None hoffman=67.41416951318494 standing=196 beats=False
+scan L2(8)_8x7 p=2,3 n=8x7 order=504
+  best M=22 gain=0.39285714285714285 theta=None hoffman=81.72385875956465 standing=196 beats=False
+scan L2(11)_10x5 p=2,3 n=10x5 order=660
+  best M=24 gain=0.4897959183673469 theta=None hoffman=None standing=605 beats=False
+scan L2(11)_10x10 p=2,3 n=10x10 order=660
+  best M=20 gain=0.23809523809523808 theta=None hoffman=72.9154610752869 standing=605 beats=False
+scan L2(13)_14x13 p=2,3 n=14x13 order=1092
+  best M=25 gain=0.3472222222222222 theta=None hoffman=None standing=3185 beats=False
+scan A6_4x4 p=2,3 n=4x4 order=360
+  best M=15 gain=0.6 theta=None hoffman=None standing=50 beats=False
+scan A6_4x6 p=2,3 n=4x6 order=360
+  best M=22 gain=0.55 theta=None hoffman=67.6544429737163 standing=126 beats=False
+scan A6_4x9 p=2,3 n=4x9 order=360
+  best M=22 gain=0.55 theta=None hoffman=60.61126704523213 standing=387 beats=False
+scan A7_4x6 p=2,3 n=4x6 order=2520
+  best M=23 gain=0.46 theta=None hoffman=None standing=126 beats=False
+scan A7_6x6 p=2,3 n=6x6 order=2520
+  best M=26 gain=0.5416666666666666 theta=None hoffman=None standing=126 beats=False
+scan A7_6x13 p=2,3 n=6x13 order=2520
+  best M=25 gain=0.3246753246753247 theta=None hoffman=None standing=2158 beats=False
+scan M11_10x5 p=2,3 n=10x5 order=7920
+  best M=19 gain=0.3392857142857143 theta=None hoffman=None standing=605 beats=False
+scan M11_10x10 p=2,3 n=10x10 order=7920
+  best M=22 gain=0.3492063492063492 theta=None hoffman=None standing=387 beats=False
+scan U3(3)_6x7 p=2,3 n=6x7 order=6048
+  best M=24 gain=0.4 theta=None hoffman=None standing=196 beats=False
+scan L3(3)_12x7 p=2,3 n=12x7 order=5616
+  best M=20 gain=0.2777777777777778 theta=None hoffman=None standing=957 beats=False
+scan L3(3)_12x6 p=2,3 n=12x6 order=5616
+  best M=19 gain=0.2375 theta=None hoffman=None standing=1211 beats=False
+scan L3(3)_12x15 p=2,3 n=12x15 order=5616
+  best M=20 gain=0.25 theta=None hoffman=None standing=4383 beats=False
+scan A8_4x7 p=2,3 n=4x7 order=20160
+  best M=22 gain=0.4 theta=None hoffman=None standing=196 beats=False
+scan A8_6x7 p=2,3 n=6x7 order=20160
+  best M=17 gain=0.3541666666666667 theta=None hoffman=None standing=126 beats=False
+scan A8_14x14 p=2,3 n=14x14 order=20160
+  best M=27 gain=0.32142857142857145 theta=None hoffman=None standing=3185 beats=False
+scan L2(16)_16x16 p=2,3 n=16x16 order=4080
+  best M=24 gain=0.2727272727272727 theta=None hoffman=None standing=6188 beats=False
+scan L2(17)_8x16 p=2,3 n=8x16 order=2448
+  best M=24 gain=0.2727272727272727 theta=None hoffman=None standing=6188 beats=False
+scan L2(17)_16x16 p=2,3 n=16x16 order=2448
+  best M=24 gain=0.25 theta=None hoffman=None standing=6188 beats=False
+scan L2(19)_20x19 p=2,3 n=20x19 order=3420
+  best M=22 gain=0.2619047619047619 theta=None hoffman=None standing=14554 beats=False
+scan L2(23)_11x22 p=2,3 n=11x22 order=6072
+  best M=24 gain=0.2727272727272727 theta=None hoffman=None standing=33649 beats=False
+scan L2(23)_22x22 p=2,3 n=22x22 order=6072
+  best M=23 gain=0.27380952380952384 theta=None hoffman=None standing=33649 beats=False
+scan L2(27)_27x27 p=2,3 n=27x27 order=9828
+  best M=14 gain=0.42424242424242425 theta=None hoffman=None standing=3185 beats=False
+scan A9_8x7 p=2,3 n=8x7 order=181440
+  best M=15 gain=0.46875 theta=None hoffman=None standing=196 beats=False
+scan A9_8x21 p=2,3 n=8x21 order=181440
+  best M=29 gain=0.4142857142857143 theta=None hoffman=None standing=24360 beats=False
+scan M12_10x10 p=2,3 n=10x10 order=95040
+  best M=27 gain=0.32142857142857145 theta=None hoffman=None standing=605 beats=False
+scan M12_10x15 p=2,3 n=10x15 order=95040
+  best M=24 gain=0.3116883116883117 theta=None hoffman=None standing=4383 beats=False
+skip 3A6_6x6: characteristics 2,2
+skip 2A6_4x4: characteristics 3,3
+skip 2A7_8x8: characteristics 3,3
+skip S4(3)_5x10: characteristics 3,3
+skip J1_20x20: characteristics 2,2
+SL3 product scans
+SL3(F2) order 168; SL3(F3) order 5616
+  SL3xSL3_split_nat: M=12 theta=11.999994979895476 hoffman=None clique=4 gain=1.0
+  SL3xSL3_dualpair_nat: M=17 theta=18.301182872928756 hoffman=None clique=5 gain=0.9444444444444444
+  SL3xSL3_twistF2_nat: M=17 theta=17.26915557889879 hoffman=None clique=6 gain=0.9444444444444444
+  SL3xSL3_twistF3_nat: M=16 theta=16.33333436687802 hoffman=None clique=6 gain=0.8888888888888888
+  SL3xSL3_twistboth_nat: M=17 theta=17.000154221052945 hoffman=None clique=6 gain=0.9444444444444444
+  SL3xSL3_sum_6x6: M=9 n2=6 n3=6 gain=0.75
+  SL3xSL3_tensor_9x9: M=10 n2=9 n3=9 gain=1.0
+  SL3xSL3_sum_nat_dual_6x6: M=18 n2=6 n3=6 gain=1.0
+Muse scaling
+Muse SL2(F2) order 6 enum 0.0s
+  {'group': 'SL2(F2)', 'r': 2, 'q': 2, 'order': 6, 'natural_dim': 2, 'adjoint_dim': 3, 'tensor_dim': 4, 'projective_points': 3, 'max_natural_orbit': 3, 'order_over_adj': 2.0, 'log2_order_over_adj': 0.861654166907052, 'log2_order_over_natural': 1.292481250360578}
+  control SL2(F2) natural dim=2 M=2
+  control SL2(F2) tensor dim=4 M=4
+  control SL2(F2) sum_dual dim=4 M=2
+Muse SL3(F2) order 168 enum 0.0s
+  {'group': 'SL3(F2)', 'r': 3, 'q': 2, 'order': 168, 'natural_dim': 3, 'adjoint_dim': 8, 'tensor_dim': 9, 'projective_points': 7, 'max_natural_orbit': 7, 'order_over_adj': 21.0, 'log2_order_over_adj': 0.9240396778473451, 'log2_order_over_natural': 2.46410580759292}
+  control SL3(F2) natural dim=3 M=2
+  control SL3(F2) tensor dim=9 M=6
+  control SL3(F2) sum_dual dim=6 M=3
+Muse SL4(F2) order 20160 enum 0.5s
+  {'group': 'SL4(F2)', 'r': 4, 'q': 2, 'order': 20160, 'natural_dim': 4, 'adjoint_dim': 15, 'tensor_dim': 16, 'projective_points': 15, 'max_natural_orbit': 15, 'order_over_adj': 1344.0, 'log2_order_over_adj': 0.953280534559152, 'log2_order_over_natural': 3.57480200459682}
+  control SL4(F2) natural dim=4 M=3
+  control SL4(F2) tensor dim=16 M=8
+  control SL4(F2) sum_dual dim=8 M=3
+Muse SL2(F3) order 24 enum 0.0s
+  {'group': 'SL2(F3)', 'r': 2, 'q': 3, 'order': 24, 'natural_dim': 2, 'adjoint_dim': 3, 'tensor_dim': 4, 'projective_points': 4, 'max_natural_orbit': 8, 'order_over_adj': 8.0, 'log2_order_over_adj': 1.5283208335737186, 'log2_order_over_natural': 2.292481250360578}
+  control SL2(F3) natural dim=2 M=4
+  control SL2(F3) tensor dim=4 M=4
+  control SL2(F3) sum_dual dim=4 M=4
+Muse SL3(F3) order 5616 enum 0.1s
+  {'group': 'SL3(F3)', 'r': 3, 'q': 3, 'order': 5616, 'natural_dim': 3, 'adjoint_dim': 8, 'tensor_dim': 9, 'projective_points': 13, 'max_natural_orbit': 26, 'order_over_adj': 702.0, 'log2_order_over_adj': 1.55691590253807, 'log2_order_over_natural': 4.15177574010152}
+  control SL3(F3) natural dim=3 M=6
+  control SL3(F3) tensor dim=9 M=10
+  control SL3(F3) sum_dual dim=6 M=15
+wrote /agent/repos/mod6-weak-or/data/wave58c/summary.json

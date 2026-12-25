@@ -1,0 +1,52 @@
+{
+  "candidates": 360,
+  "diag0": 360,
+  "n_ambient": 4,
+  "alpha2": 5,
+  "alpha3": 5,
+  "alpha2_exact": false,
+  "alpha3_exact": false,
+  "product": 25,
+  "M": 20,
+  "M_exact": false,
+  "gain": 0.8,
+  "hoffman": 95.32916650389367,
+  "theta": null,
+  "clique": 16,
+  "regular": true,
+  "lambda_min": -32.77638883463124,
+  "lambda_max": 91.00000000000003,
+  "degree": 91.0,
+  "rank2": 4,
+  "rank3": 4,
+  "n_compressed": 4,
+  "standing": 50,
+  "beats_standing": false,
+  "n_compare": 4,
+  "label": "A6outer_4x4",
+  "dual": true,
+  "u2": [
+    0,
+    1,
+    1,
+    1
+  ],
+  "v2": [
+    1,
+    1,
+    0,
+    1
+  ],
+  "u3": [
+    0,
+    0,
+    1,
+    0
+  ],
+  "v3": [
+    0,
+    0,
+    0,
+    1
+  ]
+}

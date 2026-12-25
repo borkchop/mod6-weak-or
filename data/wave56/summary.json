@@ -1,0 +1,697 @@
+{
+  "standing": {
+    "4": 50,
+    "5": 66,
+    "6": 126,
+    "7": 196,
+    "8": 270
+  },
+  "families": {
+    "2": {
+      "r": 2,
+      "coeffs": [
+        1,
+        3,
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1
+      ],
+      "f3": [
+        1,
+        0,
+        1
+      ],
+      "alpha2": 4,
+      "alpha3": 9,
+      "alpha2_exact_claim": 4,
+      "alpha3_exact_claim": 9,
+      "alpha2_timeout": false,
+      "alpha3_timeout": false,
+      "M": 36,
+      "rank2": 4,
+      "rank3": 4,
+      "n": 4,
+      "standing": 50,
+      "beats_standing": false,
+      "residues": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "3": {
+      "r": 3,
+      "coeffs": [
+        0,
+        0,
+        0,
+        1,
+        3,
+        1
+      ],
+      "f2": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "f3": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "alpha2": 4,
+      "alpha3": 9,
+      "alpha2_exact_claim": 4,
+      "alpha3_exact_claim": 9,
+      "alpha2_timeout": false,
+      "alpha3_timeout": false,
+      "M": 36,
+      "rank2": 4,
+      "rank3": 4,
+      "n": 4,
+      "standing": 50,
+      "beats_standing": false,
+      "residues": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "4": {
+      "r": 4,
+      "coeffs": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        3,
+        0,
+        1,
+        0,
+        0
+      ],
+      "f2": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "f3": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "alpha2": 5,
+      "alpha3": 15,
+      "alpha2_exact_claim": 5,
+      "alpha3_exact_claim": 15,
+      "alpha2_timeout": false,
+      "alpha3_timeout": false,
+      "M": 75,
+      "rank2": 4,
+      "rank3": 6,
+      "n": 6,
+      "standing": 126,
+      "beats_standing": false,
+      "residues": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "5": {
+      "r": 5,
+      "coeffs": [
+        4,
+        0,
+        0,
+        0,
+        3,
+        4,
+        0,
+        3,
+        0,
+        1,
+        0,
+        0,
+        4,
+        0,
+        4
+      ],
+      "f2": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "f3": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "alpha2": 6,
+      "alpha3": 27,
+      "alpha2_exact_claim": 6,
+      "alpha3_exact_claim": 27,
+      "alpha2_timeout": false,
+      "alpha3_timeout": false,
+      "M": 162,
+      "rank2": 6,
+      "rank3": 7,
+      "n": 7,
+      "standing": 196,
+      "beats_standing": false,
+      "residues": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "6": {
+      "r": 6,
+      "coeffs": [
+        2,
+        2,
+        0,
+        2,
+        4,
+        1,
+        4,
+        0,
+        2,
+        3,
+        0,
+        4,
+        1,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      "f2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "f3": [
+        2,
+        2,
+        0,
+        2,
+        1,
+        1,
+        1,
+        0,
+        2,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      "alpha2": 8,
+      "alpha3": 27,
+      "alpha2_exact_claim": 8,
+      "alpha3_exact_claim": 27,
+      "alpha2_timeout": false,
+      "alpha3_timeout": false,
+      "M": 216,
+      "rank2": 8,
+      "rank3": 7,
+      "n": 8,
+      "standing": 270,
+      "beats_standing": false,
+      "residues": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  },
+  "symmetric": {
+    "2": {
+      "M": 18,
+      "A": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "rank2": 2,
+      "rank3": 4,
+      "zeros": 2,
+      "f2_mismatch_forms": 0,
+      "forms_checked": 216,
+      "n": 4
+    },
+    "3": {
+      "M": 18,
+      "A": [
+        [
+          5,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          0,
+          4,
+          2
+        ]
+      ],
+      "rank2": 2,
+      "rank3": 4,
+      "zeros": 36,
+      "f2_mismatch_forms": 0,
+      "forms_checked": 45,
+      "n": 4
+    },
+    "4": {
+      "M": 30,
+      "A": [
+        [
+          2,
+          3,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          3,
+          0
+        ],
+        [
+          3,
+          3,
+          5,
+          3
+        ],
+        [
+          2,
+          0,
+          3,
+          4
+        ]
+      ],
+      "rank2": 2,
+      "rank3": 6,
+      "zeros": 168,
+      "f2_mismatch_forms": 0,
+      "forms_checked": 29,
+      "n": 6
+    }
+  },
+  "spectra": {
+    "2": {
+      "N": 36,
+      "zeros": 1,
+      "degree": 0,
+      "lam_min": 0.0,
+      "lam_max": 0.0,
+      "hoffman": 36,
+      "n_eigs_rounded": 1,
+      "clique_lb": 1,
+      "clique_coclique": 36.0
+    },
+    "3": {
+      "N": 216,
+      "zeros": 6,
+      "degree": 5,
+      "lam_min": -1.0000000000000004,
+      "lam_max": 5.0,
+      "hoffman": 36.000000000000014,
+      "n_eigs_rounded": 2,
+      "clique_lb": 6,
+      "clique_coclique": 36.0
+    },
+    "4": {
+      "N": 1296,
+      "zeros": 126,
+      "degree": 125,
+      "lam_min": -43.0,
+      "lam_max": 125.0,
+      "hoffman": 331.7142857142857,
+      "n_eigs_rounded": 9,
+      "clique_lb": 6,
+      "clique_coclique": 216.0
+    }
+  },
+  "prime": {
+    "2": {
+      "alpha2": 4,
+      "alpha3": 9,
+      "f2": [
+        1,
+        1,
+        1
+      ],
+      "f3": [
+        1,
+        0,
+        1
+      ]
+    },
+    "3": {
+      "alpha2": 4,
+      "alpha3": 9,
+      "f2": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "f3": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    "4": {
+      "alpha2": 5,
+      "alpha3": 15,
+      "f2": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "f3": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    "5": {
+      "alpha2": 6,
+      "alpha3": 27,
+      "f2": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "f3": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    "6": {
+      "alpha2": 8,
+      "alpha3": 27,
+      "f2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "f3": [
+        2,
+        2,
+        0,
+        2,
+        1,
+        1,
+        1,
+        0,
+        2,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ]
+    }
+  },
+  "r2_max_M": 36,
+  "r2_best": {
+    "coeffs": [
+      1,
+      1,
+      5
+    ],
+    "M": 36,
+    "rank2": 4,
+    "rank3": 4,
+    "n": 4,
+    "zeros": 1
+  },
+  "r3_product_sample": {
+    "checked": 30,
+    "agree": 30
+  },
+  "verdict": {
+    "c_above_half": false,
+    "record_beaten": false,
+    "best_family": {
+      "r": 6,
+      "coeffs": [
+        2,
+        2,
+        0,
+        2,
+        4,
+        1,
+        4,
+        0,
+        2,
+        3,
+        0,
+        4,
+        1,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      "f2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "f3": [
+        2,
+        2,
+        0,
+        2,
+        1,
+        1,
+        1,
+        0,
+        2,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      "alpha2": 8,
+      "alpha3": 27,
+      "alpha2_exact_claim": 8,
+      "alpha3_exact_claim": 27,
+      "alpha2_timeout": false,
+      "alpha3_timeout": false,
+      "M": 216,
+      "rank2": 8,
+      "rank3": 7,
+      "n": 8,
+      "standing": 270,
+      "beats_standing": false,
+      "residues": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  }
+}

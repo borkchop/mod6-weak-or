@@ -11,6 +11,12 @@ experiments/wave52a_highrank/engine
 experiments/wave52a_highrank/engine_asan
 experiments/wave53a/engine
 experiments/wave54a/engine
+experiments/wave54b/engine
+experiments/wave54b/sat_decide
+experiments/wave54b/localsearch
+experiments/wave54b/residue_search
+experiments/wave54b/wd
+experiments/wave54b/cadical_bin
 experiments/unrestricted_derivative_n28/cube_dual
 experiments/unrestricted_derivative_n28/even_product_sep
 experiments/unrestricted_derivative_n28/unrestricted_degree

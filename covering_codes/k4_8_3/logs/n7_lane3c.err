@@ -1,0 +1,23 @@
+direct greedy cover M=46 unc=0
+start M=46 uncovered=0
+progress M=46 unc=0 bestM=46 best_unc=0 t=0.000853675
+COVER M=46 t=0.000870495s
+step down to M=45 uncovered=2
+progress M=45 unc=0 bestM=45 best_unc=0 t=0.448167
+COVER M=45 t=0.448176s
+step down to M=44 uncovered=8
+progress M=44 unc=0 bestM=44 best_unc=0 t=1.08358
+COVER M=44 t=1.08359s
+step down to M=43 uncovered=4
+progress M=43 unc=0 bestM=43 best_unc=0 t=1.89845
+COVER M=43 t=1.89846s
+step down to M=42 uncovered=5
+progress M=42 unc=0 bestM=42 best_unc=0 t=92.2671
+COVER M=42 t=92.2671s
+step down to M=41 uncovered=7
+progress M=41 unc=10 bestM=42 best_unc=0 t=173.792
+progress M=41 unc=4 bestM=42 best_unc=0 t=210.986
+progress M=41 unc=5 bestM=42 best_unc=0 t=226.972
+progress M=41 unc=4 bestM=42 best_unc=0 t=234.133
+progress M=41 unc=11 bestM=42 best_unc=0 t=238.019
+progress M=41 unc=9 bestM=42 best_unc=0 t=239.129

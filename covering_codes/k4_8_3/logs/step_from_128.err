@@ -1,0 +1,11 @@
+start M=128 uncovered=0
+progress M=128 unc=0 bestM=128 best_unc=0 t=0.0040654
+COVER M=128 t=0.00408208s
+step down to M=127 uncovered=2
+progress M=127 unc=10 bestM=128 best_unc=0 t=166.309
+progress M=127 unc=5 bestM=128 best_unc=0 t=240.115
+progress M=127 unc=8 bestM=128 best_unc=0 t=273.18
+progress M=127 unc=9 bestM=128 best_unc=0 t=287.994
+progress M=127 unc=17 bestM=128 best_unc=0 t=294.63
+progress M=127 unc=22 bestM=128 best_unc=0 t=298.613
+progress M=127 unc=17 bestM=128 best_unc=0 t=299.728

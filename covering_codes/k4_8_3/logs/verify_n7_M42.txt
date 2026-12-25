@@ -1,0 +1,4 @@
+n=7 R=3 M=42 space=16384
+ball-marking: covered=16384 uncovered=0 time=0.1344s
+exact-distance: covered=16384 uncovered=0 covering_radius=3 time=0.0203s
+PASS: covering radius 3 <= 3 with M=42

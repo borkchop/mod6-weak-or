@@ -1,0 +1,6 @@
+n=8 R=3 M=130 space=65536
+ball-marking: covered=65536 uncovered=0 time=0.5179s
+exact-distance: covered=65536 uncovered=0 covering_radius=3 time=0.2451s
+PASS: covering radius 3 <= 3 with M=130
+negative-control: deleting each codeword
+PASS: negative control; every single-word deletion leaves uncovered words

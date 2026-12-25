@@ -1,0 +1,60 @@
+{
+  "compare_curve": {
+    "4": 50,
+    "5": 66,
+    "6": 126,
+    "7": 196,
+    "8": 270,
+    "9": 387,
+    "10": 605,
+    "11": 957,
+    "12": 1211,
+    "13": 2158,
+    "16": 6188
+  },
+  "main_seeds": {
+    "8": 266,
+    "9": 387,
+    "10": 605,
+    "11": 957,
+    "12": 1211
+  },
+  "exact_insertion": {
+    "6": {"seed_M": 126, "final_M": 126, "maximal": true},
+    "7": {"seed_M": 196, "final_M": 196, "maximal": true},
+    "8": {"seed_M": 266, "final_M": 266, "maximal": true, "one_deletion_rigid": true},
+    "9": {"seed_M": 387, "final_M": 390, "maximal": true, "inserted": 3},
+    "10": {"seed_M": 605, "final_M": 605, "maximal": true},
+    "11": {"seed_M": 957, "final_M": 960, "maximal": true, "inserted": 3},
+    "12": {"seed_M": 1211, "final_M": 1213, "maximal": true, "inserted": 2}
+  },
+  "sa_n8": {
+    "best_bad_at_M267": 2,
+    "T0": 0.40,
+    "exact_two_pair_completion_M": 266,
+    "note": "Cool SA reached two ordered bad pairs at (n,M)=(8,267). Exact survivor completion of the two conflicting pairs recovers only M=266."
+  },
+  "hits": [
+    {
+      "n": 9,
+      "M": 390,
+      "witness": "data/wave58b/witnesses/hit_n9_M390.txt",
+      "json": "data/wave58b/witnesses/hit_n9_M390.json"
+    },
+    {
+      "n": 11,
+      "M": 960,
+      "witness": "data/wave58b/witnesses/hit_n11_M960.txt",
+      "json": "data/wave58b/witnesses/hit_n11_M960.json"
+    },
+    {
+      "n": 12,
+      "M": 1213,
+      "witness": "data/wave58b/witnesses/hit_n12_M1213.txt",
+      "json": "data/wave58b/witnesses/hit_n12_M1213.json"
+    }
+  ],
+  "lift_hits": [],
+  "c_above_half": false,
+  "wall2_open": true
+}

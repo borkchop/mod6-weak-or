@@ -1,0 +1,11 @@
+WEIGHT_DUAL
+N 8
+d 3
+K 3
+family e_d
+origin 1
+support 107
+LAYER 0 1
+LAYER 1 2
+LAYER 4 2
+LAYER 6 2

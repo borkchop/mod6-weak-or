@@ -1,0 +1,10 @@
+DUAL 8
+# N=9 K=2 family=two_block_parity_or d=2 kind=left_kernel origin=2
+0 2
+6 1
+9 1
+15 2
+48 1
+54 2
+57 2
+63 1

@@ -1,0 +1,16 @@
+DUAL 14
+# N=12 K=2 family=two_block_parity_or d=2 kind=left_kernel origin=2
+0 2
+15 1
+23 1
+24 2
+27 2
+29 2
+30 2
+33 1
+34 1
+36 1
+39 1
+40 2
+48 2
+63 1

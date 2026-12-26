@@ -21,3 +21,8 @@ experiments/unrestricted_derivative_n28/cube_dual
 experiments/unrestricted_derivative_n28/even_product_sep
 experiments/unrestricted_derivative_n28/unrestricted_degree
 experiments/unrestricted_derivative_n28/__pycache__/
+experiments/wave22a_tb_crt_rank/tb_audit
+experiments/wave22a_tb_crt_rank/dual_engine
+experiments/wave22a_tb_crt_rank/verify_duals_c
+experiments/wave22a_tb_crt_rank/common_zero
+experiments/wave22a_tb_crt_rank/certificates/.keep

@@ -1,0 +1,859 @@
+{
+  "constants": {
+    "normalization": "|F| = exp(c (log n)^2 / log log n), exp and log inverse",
+    "grolmusz_2000_remark": "c roughly 3^{-2} = 1/9 for modulus 6",
+    "kutin_attribution_of_grolmusz_all_n": "1/648",
+    "best_published": "Kutin 2002: every c < 1/4 for infinitely many dimensions",
+    "bdl_efremenko": "no improvement of the construction constant"
+  },
+  "grolmusz_lemma": [
+    {
+      "or_n": 2,
+      "degree": 2,
+      "universe": 24,
+      "family": 4
+    },
+    {
+      "or_n": 3,
+      "degree": 2,
+      "universe": 66,
+      "family": 27
+    },
+    {
+      "or_n": 4,
+      "degree": 2,
+      "universe": 276,
+      "family": 256
+    },
+    {
+      "or_n": 5,
+      "degree": 2,
+      "universe": 576,
+      "family": 3125
+    },
+    {
+      "or_n": 6,
+      "degree": 3,
+      "universe": 15807,
+      "family": 46656
+    },
+    {
+      "or_n": 7,
+      "degree": 3,
+      "universe": 38172,
+      "family": 823543
+    },
+    {
+      "or_n": 8,
+      "degree": 3,
+      "universe": 95172,
+      "family": 16777216
+    },
+    {
+      "or_n": 9,
+      "degree": 3,
+      "universe": 189624,
+      "family": 387420489
+    },
+    {
+      "or_n": 10,
+      "degree": 3,
+      "universe": 382701,
+      "family": 10000000000
+    },
+    {
+      "or_n": 11,
+      "degree": 3,
+      "universe": 672882,
+      "family": 285311670611
+    },
+    {
+      "or_n": 12,
+      "degree": 7,
+      "universe": 94037841795,
+      "family": 8916100448256
+    },
+    {
+      "or_n": 13,
+      "degree": 7,
+      "universe": 374286076698,
+      "family": 302875106592253
+    },
+    {
+      "or_n": 14,
+      "degree": 7,
+      "universe": 1159868125137,
+      "family": 11112006825558016
+    },
+    {
+      "or_n": 15,
+      "degree": 7,
+      "universe": 3654607002528,
+      "family": 437893890380859375
+    }
+  ],
+  "curve": [
+    {
+      "m": 6,
+      "M_G": null,
+      "M_G_universe": null,
+      "M_G_or_n": null,
+      "M_Kutin_collapsed": 1,
+      "M_Kutin_log10": null,
+      "M_Kutin_dimension": 1,
+      "M_Kutin_params": null,
+      "M_Veronese": 4,
+      "M_Veronese_dimension": 4
+    },
+    {
+      "m": 7,
+      "M_G": null,
+      "M_G_universe": null,
+      "M_G_or_n": null,
+      "M_Kutin_collapsed": 1,
+      "M_Kutin_log10": null,
+      "M_Kutin_dimension": 1,
+      "M_Kutin_params": null,
+      "M_Veronese": 8,
+      "M_Veronese_dimension": 7
+    },
+    {
+      "m": 8,
+      "M_G": null,
+      "M_G_universe": null,
+      "M_G_or_n": null,
+      "M_Kutin_collapsed": 1,
+      "M_Kutin_log10": null,
+      "M_Kutin_dimension": 1,
+      "M_Kutin_params": null,
+      "M_Veronese": 8,
+      "M_Veronese_dimension": 7
+    },
+    {
+      "m": 9,
+      "M_G": null,
+      "M_G_universe": null,
+      "M_G_or_n": null,
+      "M_Kutin_collapsed": 1,
+      "M_Kutin_log10": null,
+      "M_Kutin_dimension": 1,
+      "M_Kutin_params": null,
+      "M_Veronese": 8,
+      "M_Veronese_dimension": 7
+    },
+    {
+      "m": 10,
+      "M_G": null,
+      "M_G_universe": null,
+      "M_G_or_n": null,
+      "M_Kutin_collapsed": 1,
+      "M_Kutin_log10": null,
+      "M_Kutin_dimension": 1,
+      "M_Kutin_params": null,
+      "M_Veronese": 8,
+      "M_Veronese_dimension": 7
+    },
+    {
+      "m": 11,
+      "M_G": null,
+      "M_G_universe": null,
+      "M_G_or_n": null,
+      "M_Kutin_collapsed": 1,
+      "M_Kutin_log10": null,
+      "M_Kutin_dimension": 1,
+      "M_Kutin_params": null,
+      "M_Veronese": 16,
+      "M_Veronese_dimension": 11
+    },
+    {
+      "m": 12,
+      "M_G": null,
+      "M_G_universe": null,
+      "M_G_or_n": null,
+      "M_Kutin_collapsed": 1,
+      "M_Kutin_log10": null,
+      "M_Kutin_dimension": 1,
+      "M_Kutin_params": null,
+      "M_Veronese": 16,
+      "M_Veronese_dimension": 11
+    },
+    {
+      "m": 13,
+      "M_G": null,
+      "M_G_universe": null,
+      "M_G_or_n": null,
+      "M_Kutin_collapsed": 1,
+      "M_Kutin_log10": null,
+      "M_Kutin_dimension": 1,
+      "M_Kutin_params": null,
+      "M_Veronese": 16,
+      "M_Veronese_dimension": 11
+    },
+    {
+      "m": 14,
+      "M_G": null,
+      "M_G_universe": null,
+      "M_G_or_n": null,
+      "M_Kutin_collapsed": 1,
+      "M_Kutin_log10": null,
+      "M_Kutin_dimension": 1,
+      "M_Kutin_params": null,
+      "M_Veronese": 16,
+      "M_Veronese_dimension": 11
+    },
+    {
+      "m": 15,
+      "M_G": null,
+      "M_G_universe": null,
+      "M_G_or_n": null,
+      "M_Kutin_collapsed": 1,
+      "M_Kutin_log10": null,
+      "M_Kutin_dimension": 1,
+      "M_Kutin_params": null,
+      "M_Veronese": 16,
+      "M_Veronese_dimension": 11
+    },
+    {
+      "m": 16,
+      "M_G": null,
+      "M_G_universe": null,
+      "M_G_or_n": null,
+      "M_Kutin_collapsed": 1,
+      "M_Kutin_log10": null,
+      "M_Kutin_dimension": 1,
+      "M_Kutin_params": null,
+      "M_Veronese": 32,
+      "M_Veronese_dimension": 16
+    },
+    {
+      "m": 17,
+      "M_G": null,
+      "M_G_universe": null,
+      "M_G_or_n": null,
+      "M_Kutin_collapsed": 1,
+      "M_Kutin_log10": null,
+      "M_Kutin_dimension": 1,
+      "M_Kutin_params": null,
+      "M_Veronese": 32,
+      "M_Veronese_dimension": 16
+    },
+    {
+      "m": 18,
+      "M_G": null,
+      "M_G_universe": null,
+      "M_G_or_n": null,
+      "M_Kutin_collapsed": 1,
+      "M_Kutin_log10": null,
+      "M_Kutin_dimension": 1,
+      "M_Kutin_params": null,
+      "M_Veronese": 32,
+      "M_Veronese_dimension": 16
+    },
+    {
+      "m": 19,
+      "M_G": null,
+      "M_G_universe": null,
+      "M_G_or_n": null,
+      "M_Kutin_collapsed": 1,
+      "M_Kutin_log10": null,
+      "M_Kutin_dimension": 1,
+      "M_Kutin_params": null,
+      "M_Veronese": 32,
+      "M_Veronese_dimension": 16
+    },
+    {
+      "m": 20,
+      "M_G": null,
+      "M_G_universe": null,
+      "M_G_or_n": null,
+      "M_Kutin_collapsed": 1,
+      "M_Kutin_log10": null,
+      "M_Kutin_dimension": 1,
+      "M_Kutin_params": null,
+      "M_Veronese": 32,
+      "M_Veronese_dimension": 16
+    },
+    {
+      "m": 21,
+      "M_G": null,
+      "M_G_universe": null,
+      "M_G_or_n": null,
+      "M_Kutin_collapsed": 1,
+      "M_Kutin_log10": null,
+      "M_Kutin_dimension": 1,
+      "M_Kutin_params": null,
+      "M_Veronese": 32,
+      "M_Veronese_dimension": 16
+    },
+    {
+      "m": 22,
+      "M_G": null,
+      "M_G_universe": null,
+      "M_G_or_n": null,
+      "M_Kutin_collapsed": 6,
+      "M_Kutin_log10": 0.7781512503836437,
+      "M_Kutin_dimension": 22,
+      "M_Kutin_params": {
+        "t": 6,
+        "e2": 1,
+        "e3": 1,
+        "N": 6,
+        "a": 1.0,
+        "deg": 2
+      },
+      "M_Veronese": 32,
+      "M_Veronese_dimension": 16
+    },
+    {
+      "m": 23,
+      "M_G": null,
+      "M_G_universe": null,
+      "M_G_or_n": null,
+      "M_Kutin_collapsed": 6,
+      "M_Kutin_log10": 0.7781512503836437,
+      "M_Kutin_dimension": 22,
+      "M_Kutin_params": {
+        "t": 6,
+        "e2": 1,
+        "e3": 1,
+        "N": 6,
+        "a": 1.0,
+        "deg": 2
+      },
+      "M_Veronese": 32,
+      "M_Veronese_dimension": 16
+    },
+    {
+      "m": 24,
+      "M_G": 4,
+      "M_G_universe": 24,
+      "M_G_or_n": 2,
+      "M_Kutin_collapsed": 6,
+      "M_Kutin_log10": 0.7781512503836437,
+      "M_Kutin_dimension": 22,
+      "M_Kutin_params": {
+        "t": 6,
+        "e2": 1,
+        "e3": 1,
+        "N": 6,
+        "a": 1.0,
+        "deg": 2
+      },
+      "M_Veronese": 32,
+      "M_Veronese_dimension": 16
+    },
+    {
+      "m": 25,
+      "M_G": 4,
+      "M_G_universe": 24,
+      "M_G_or_n": 2,
+      "M_Kutin_collapsed": 6,
+      "M_Kutin_log10": 0.7781512503836437,
+      "M_Kutin_dimension": 22,
+      "M_Kutin_params": {
+        "t": 6,
+        "e2": 1,
+        "e3": 1,
+        "N": 6,
+        "a": 1.0,
+        "deg": 2
+      },
+      "M_Veronese": 32,
+      "M_Veronese_dimension": 16
+    },
+    {
+      "m": 26,
+      "M_G": 4,
+      "M_G_universe": 24,
+      "M_G_or_n": 2,
+      "M_Kutin_collapsed": 6,
+      "M_Kutin_log10": 0.7781512503836437,
+      "M_Kutin_dimension": 22,
+      "M_Kutin_params": {
+        "t": 6,
+        "e2": 1,
+        "e3": 1,
+        "N": 6,
+        "a": 1.0,
+        "deg": 2
+      },
+      "M_Veronese": 32,
+      "M_Veronese_dimension": 16
+    },
+    {
+      "m": 27,
+      "M_G": 4,
+      "M_G_universe": 24,
+      "M_G_or_n": 2,
+      "M_Kutin_collapsed": 6,
+      "M_Kutin_log10": 0.7781512503836437,
+      "M_Kutin_dimension": 22,
+      "M_Kutin_params": {
+        "t": 6,
+        "e2": 1,
+        "e3": 1,
+        "N": 6,
+        "a": 1.0,
+        "deg": 2
+      },
+      "M_Veronese": 32,
+      "M_Veronese_dimension": 16
+    },
+    {
+      "m": 28,
+      "M_G": 4,
+      "M_G_universe": 24,
+      "M_G_or_n": 2,
+      "M_Kutin_collapsed": 6,
+      "M_Kutin_log10": 0.7781512503836437,
+      "M_Kutin_dimension": 22,
+      "M_Kutin_params": {
+        "t": 6,
+        "e2": 1,
+        "e3": 1,
+        "N": 6,
+        "a": 1.0,
+        "deg": 2
+      },
+      "M_Veronese": 32,
+      "M_Veronese_dimension": 16
+    },
+    {
+      "m": 29,
+      "M_G": 4,
+      "M_G_universe": 24,
+      "M_G_or_n": 2,
+      "M_Kutin_collapsed": 21,
+      "M_Kutin_log10": 1.322219294733919,
+      "M_Kutin_dimension": 29,
+      "M_Kutin_params": {
+        "t": 6,
+        "e2": 1,
+        "e3": 1,
+        "N": 7,
+        "a": 1.0860331325016919,
+        "deg": 2
+      },
+      "M_Veronese": 32,
+      "M_Veronese_dimension": 16
+    },
+    {
+      "m": 30,
+      "M_G": 4,
+      "M_G_universe": 24,
+      "M_G_or_n": 2,
+      "M_Kutin_collapsed": 21,
+      "M_Kutin_log10": 1.322219294733919,
+      "M_Kutin_dimension": 29,
+      "M_Kutin_params": {
+        "t": 6,
+        "e2": 1,
+        "e3": 1,
+        "N": 7,
+        "a": 1.0860331325016919,
+        "deg": 2
+      },
+      "M_Veronese": 32,
+      "M_Veronese_dimension": 16
+    },
+    {
+      "m": 31,
+      "M_G": 4,
+      "M_G_universe": 24,
+      "M_G_or_n": 2,
+      "M_Kutin_collapsed": 21,
+      "M_Kutin_log10": 1.322219294733919,
+      "M_Kutin_dimension": 29,
+      "M_Kutin_params": {
+        "t": 6,
+        "e2": 1,
+        "e3": 1,
+        "N": 7,
+        "a": 1.0860331325016919,
+        "deg": 2
+      },
+      "M_Veronese": 32,
+      "M_Veronese_dimension": 16
+    },
+    {
+      "m": 32,
+      "M_G": 4,
+      "M_G_universe": 24,
+      "M_G_or_n": 2,
+      "M_Kutin_collapsed": 21,
+      "M_Kutin_log10": 1.322219294733919,
+      "M_Kutin_dimension": 29,
+      "M_Kutin_params": {
+        "t": 6,
+        "e2": 1,
+        "e3": 1,
+        "N": 7,
+        "a": 1.0860331325016919,
+        "deg": 2
+      },
+      "M_Veronese": 32,
+      "M_Veronese_dimension": 16
+    },
+    {
+      "m": 33,
+      "M_G": 4,
+      "M_G_universe": 24,
+      "M_G_or_n": 2,
+      "M_Kutin_collapsed": 21,
+      "M_Kutin_log10": 1.322219294733919,
+      "M_Kutin_dimension": 29,
+      "M_Kutin_params": {
+        "t": 6,
+        "e2": 1,
+        "e3": 1,
+        "N": 7,
+        "a": 1.0860331325016919,
+        "deg": 2
+      },
+      "M_Veronese": 32,
+      "M_Veronese_dimension": 16
+    },
+    {
+      "m": 34,
+      "M_G": 4,
+      "M_G_universe": 24,
+      "M_G_or_n": 2,
+      "M_Kutin_collapsed": 21,
+      "M_Kutin_log10": 1.322219294733919,
+      "M_Kutin_dimension": 29,
+      "M_Kutin_params": {
+        "t": 6,
+        "e2": 1,
+        "e3": 1,
+        "N": 7,
+        "a": 1.0860331325016919,
+        "deg": 2
+      },
+      "M_Veronese": 32,
+      "M_Veronese_dimension": 16
+    },
+    {
+      "m": 35,
+      "M_G": 4,
+      "M_G_universe": 24,
+      "M_G_or_n": 2,
+      "M_Kutin_collapsed": 21,
+      "M_Kutin_log10": 1.322219294733919,
+      "M_Kutin_dimension": 29,
+      "M_Kutin_params": {
+        "t": 6,
+        "e2": 1,
+        "e3": 1,
+        "N": 7,
+        "a": 1.0860331325016919,
+        "deg": 2
+      },
+      "M_Veronese": 32,
+      "M_Veronese_dimension": 16
+    },
+    {
+      "m": 36,
+      "M_G": 4,
+      "M_G_universe": 24,
+      "M_G_or_n": 2,
+      "M_Kutin_collapsed": 21,
+      "M_Kutin_log10": 1.322219294733919,
+      "M_Kutin_dimension": 29,
+      "M_Kutin_params": {
+        "t": 6,
+        "e2": 1,
+        "e3": 1,
+        "N": 7,
+        "a": 1.0860331325016919,
+        "deg": 2
+      },
+      "M_Veronese": 32,
+      "M_Veronese_dimension": 16
+    },
+    {
+      "m": 37,
+      "M_G": 4,
+      "M_G_universe": 24,
+      "M_G_or_n": 2,
+      "M_Kutin_collapsed": 56,
+      "M_Kutin_log10": 1.7481880270061994,
+      "M_Kutin_dimension": 37,
+      "M_Kutin_params": {
+        "t": 6,
+        "e2": 1,
+        "e3": 1,
+        "N": 8,
+        "a": 1.1605584217036247,
+        "deg": 2
+      },
+      "M_Veronese": 32,
+      "M_Veronese_dimension": 16
+    },
+    {
+      "m": 38,
+      "M_G": 4,
+      "M_G_universe": 24,
+      "M_G_or_n": 2,
+      "M_Kutin_collapsed": 56,
+      "M_Kutin_log10": 1.7481880270061994,
+      "M_Kutin_dimension": 37,
+      "M_Kutin_params": {
+        "t": 6,
+        "e2": 1,
+        "e3": 1,
+        "N": 8,
+        "a": 1.1605584217036247,
+        "deg": 2
+      },
+      "M_Veronese": 32,
+      "M_Veronese_dimension": 16
+    },
+    {
+      "m": 39,
+      "M_G": 4,
+      "M_G_universe": 24,
+      "M_G_or_n": 2,
+      "M_Kutin_collapsed": 56,
+      "M_Kutin_log10": 1.7481880270061994,
+      "M_Kutin_dimension": 37,
+      "M_Kutin_params": {
+        "t": 6,
+        "e2": 1,
+        "e3": 1,
+        "N": 8,
+        "a": 1.1605584217036247,
+        "deg": 2
+      },
+      "M_Veronese": 32,
+      "M_Veronese_dimension": 16
+    },
+    {
+      "m": 40,
+      "M_G": 4,
+      "M_G_universe": 24,
+      "M_G_or_n": 2,
+      "M_Kutin_collapsed": 56,
+      "M_Kutin_log10": 1.7481880270061994,
+      "M_Kutin_dimension": 37,
+      "M_Kutin_params": {
+        "t": 6,
+        "e2": 1,
+        "e3": 1,
+        "N": 8,
+        "a": 1.1605584217036247,
+        "deg": 2
+      },
+      "M_Veronese": 32,
+      "M_Veronese_dimension": 16
+    },
+    {
+      "m": 50,
+      "M_G": 4,
+      "M_G_universe": 24,
+      "M_G_or_n": 2,
+      "M_Kutin_collapsed": 126,
+      "M_Kutin_log10": 2.1003705451175616,
+      "M_Kutin_dimension": 46,
+      "M_Kutin_params": {
+        "t": 6,
+        "e2": 1,
+        "e3": 1,
+        "N": 9,
+        "a": 1.226294385530917,
+        "deg": 2
+      },
+      "M_Veronese": 64,
+      "M_Veronese_dimension": 42
+    },
+    {
+      "m": 80,
+      "M_G": 27,
+      "M_G_universe": 66,
+      "M_G_or_n": 3,
+      "M_Kutin_collapsed": 792,
+      "M_Kutin_log10": 2.898725181589492,
+      "M_Kutin_dimension": 79,
+      "M_Kutin_params": {
+        "t": 6,
+        "e2": 1,
+        "e3": 1,
+        "N": 12,
+        "a": 1.3868528072345416,
+        "deg": 2
+      },
+      "M_Veronese": 128,
+      "M_Veronese_dimension": 64
+    },
+    {
+      "m": 100,
+      "M_G": 27,
+      "M_G_universe": 66,
+      "M_G_or_n": 3,
+      "M_Kutin_collapsed": 1287,
+      "M_Kutin_log10": 3.109578546904385,
+      "M_Kutin_dimension": 92,
+      "M_Kutin_params": {
+        "t": 6,
+        "e2": 1,
+        "e3": 1,
+        "N": 13,
+        "a": 1.4315254929650774,
+        "deg": 2
+      },
+      "M_Veronese": 256,
+      "M_Veronese_dimension": 93
+    },
+    {
+      "m": 150,
+      "M_G": 27,
+      "M_G_universe": 66,
+      "M_G_or_n": 3,
+      "M_Kutin_collapsed": 4368,
+      "M_Kutin_log10": 3.64028262969668,
+      "M_Kutin_dimension": 137,
+      "M_Kutin_params": {
+        "t": 6,
+        "e2": 1,
+        "e3": 1,
+        "N": 16,
+        "a": 1.5474112289381663,
+        "deg": 2
+      },
+      "M_Veronese": 512,
+      "M_Veronese_dimension": 130
+    },
+    {
+      "m": 200,
+      "M_G": 27,
+      "M_G_universe": 66,
+      "M_G_or_n": 3,
+      "M_Kutin_collapsed": 11628,
+      "M_Kutin_log10": 4.06550502309839,
+      "M_Kutin_dimension": 191,
+      "M_Kutin_params": {
+        "t": 6,
+        "e2": 1,
+        "e3": 1,
+        "N": 19,
+        "a": 1.643322683504497,
+        "deg": 2
+      },
+      "M_Veronese": 1024,
+      "M_Veronese_dimension": 176
+    },
+    {
+      "m": 300,
+      "M_G": 256,
+      "M_G_universe": 276,
+      "M_G_or_n": 4,
+      "M_Kutin_collapsed": 33649,
+      "M_Kutin_log10": 4.526972162142906,
+      "M_Kutin_dimension": 277,
+      "M_Kutin_params": {
+        "t": 6,
+        "e2": 1,
+        "e3": 1,
+        "N": 23,
+        "a": 1.7499526414000295,
+        "deg": 2
+      },
+      "M_Veronese": 2048,
+      "M_Veronese_dimension": 232
+    },
+    {
+      "m": 500,
+      "M_G": 256,
+      "M_G_universe": 276,
+      "M_G_or_n": 4,
+      "M_Kutin_collapsed": 169911,
+      "M_Kutin_log10": 5.2302214959064655,
+      "M_Kutin_dimension": 497,
+      "M_Kutin_params": {
+        "t": 6,
+        "e2": 1,
+        "e3": 1,
+        "N": 31,
+        "a": 1.916544750264171,
+        "deg": 2
+      },
+      "M_Veronese": 2048,
+      "M_Veronese_dimension": 232
+    },
+    {
+      "m": 1000,
+      "M_G": 3125,
+      "M_G_universe": 576,
+      "M_G_or_n": 5,
+      "M_Kutin_collapsed": 1086008,
+      "M_Kutin_log10": 6.035833024463745,
+      "M_Kutin_dimension": 991,
+      "M_Kutin_params": {
+        "t": 6,
+        "e2": 1,
+        "e3": 1,
+        "N": 44,
+        "a": 2.111996447574856,
+        "deg": 2
+      },
+      "M_Veronese": 2048,
+      "M_Veronese_dimension": 232
+    },
+    {
+      "m": 10000,
+      "M_G": 3125,
+      "M_G_universe": 576,
+      "M_G_or_n": 5,
+      "M_Kutin_collapsed": 1676056044,
+      "M_Kutin_log10": 9.224288536485792,
+      "M_Kutin_dimension": 9881,
+      "M_Kutin_params": {
+        "t": 12,
+        "e2": 2,
+        "e3": 1,
+        "N": 39,
+        "a": 1.4743256638804532,
+        "deg": 3
+      },
+      "M_Veronese": 16384,
+      "M_Veronese_dimension": 9908
+    },
+    {
+      "m": 100000,
+      "M_G": 16777216,
+      "M_G_universe": 95172,
+      "M_G_or_n": 8,
+      "M_Kutin_collapsed": 18574174153080,
+      "M_Kutin_log10": 13.268909513214117,
+      "M_Kutin_dimension": 98771,
+      "M_Kutin_params": {
+        "t": 12,
+        "e2": 2,
+        "e3": 1,
+        "N": 84,
+        "a": 1.783091851446946,
+        "deg": 3
+      },
+      "M_Veronese": 524288,
+      "M_Veronese_dimension": 94184
+    },
+    {
+      "m": 1000000,
+      "M_G": 285311670611,
+      "M_G_universe": 672882,
+      "M_G_or_n": 11,
+      "M_Kutin_collapsed": 125519813934742980,
+      "M_Kutin_log10": 17.09871228679961,
+      "M_Kutin_dimension": 988261,
+      "M_Kutin_params": {
+        "t": 12,
+        "e2": 2,
+        "e3": 1,
+        "N": 181,
+        "a": 2.0920291036725005,
+        "deg": 3
+      },
+      "M_Veronese": 8388608,
+      "M_Veronese_dimension": 390656
+    }
+  ]
+}

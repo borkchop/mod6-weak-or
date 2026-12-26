@@ -1,0 +1,63 @@
+{
+  "two_block_K3": {
+    "N_range": [18, 30],
+    "tested": 2004071,
+    "hits_K3": 0,
+    "hits_deg4_K3": 0,
+    "per_N": {
+      "18": 108791,
+      "19": 108791,
+      "20": 125174,
+      "21": 125174,
+      "22": 141557,
+      "23": 141557,
+      "24": 157940,
+      "25": 157940,
+      "26": 174323,
+      "27": 174323,
+      "28": 190706,
+      "29": 190706,
+      "30": 207089
+    },
+    "meaning": "No 2-block F2 polynomial of degree <= 4 on these N admits a block-symmetric F3 separator of degree <= 3. This does not rule out a non-block-symmetric separator."
+  },
+  "two_block_smaller_N": {
+    "N12_hits_K3": 467,
+    "N13_hits_K3": 164,
+    "N14_hits_K3": 123,
+    "N15_hits_K3": 55,
+    "N16_hits_K3": 5,
+    "N17_hits_K3": 0,
+    "best_ratio_in_that_run": "N=14 d=4 K=2"
+  },
+  "three_block_additive_K3": {
+    "N_range": [18, 28],
+    "tested": 2018835,
+    "hits_K3": 0,
+    "hits_deg4_K3": 0,
+    "per_N_tested": {
+      "18": 110565,
+      "19": 122850,
+      "20": 135135,
+      "21": 151515,
+      "22": 163800,
+      "23": 180180,
+      "24": 196560,
+      "25": 212940,
+      "26": 229320,
+      "27": 249795,
+      "28": 266175
+    }
+  },
+  "exact_mask15_N18": {
+    "K3": "SEP_NONE",
+    "K4": "SEP_NONE",
+    "K5_symmetric_separator": [1, 2, 1, 1, 2, 1],
+    "origin_degree": 5
+  },
+  "not_completed": [
+    "exhaustive 3-block cross-term sweep",
+    "mod 36 and mod 72 graded lift",
+    "unrestricted non-block-symmetric separators for every 2-block q"
+  ]
+}

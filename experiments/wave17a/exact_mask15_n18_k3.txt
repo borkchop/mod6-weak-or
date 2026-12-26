@@ -1,0 +1,3 @@
+N=18 K=3 mask=15 D=988 q0=0
+INCONSISTENT zeros_seen=93 rank=92 D=988
+SEP_NONE

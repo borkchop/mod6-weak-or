@@ -1,53 +1,44 @@
 # Covering code \(K_4(10,5)\)
 
-Search and verification for a quaternary covering code of length 10 and radius 5.
+Search for an original quaternary covering code of length 10, radius 5, and
+size 51. The literature upper bound is \(K_4(10,5) \le 54\).
 
-The standing literature upper bound is \(K_4(10,5) \le 54\) (Rivas–Soriano, 2006).
-This directory contains a verified 52-word covering, which gives
-\(K_4(10,5) \le 52\).
+A 52-word covering is recorded here only as an audited reference construction.
+It matches a previously posted certificate and is **not** the submission target.
 
-## Witness
+## Best \(M = 51\) near-miss
 
-`witness_q4_n10_R5_M52.txt` lists 52 distinct words over `{0,1,2,3}`.
-The code is the union of 13 cosets of the quaternary repetition code
-`{0000000000, 1111111111, 2222222222, 3333333333}`.
+`near_miss_q4_n10_R5_M51_holes4.txt` is a 51-word code with covering radius 6
+and exactly 4 uncovered words:
 
-The same 52 words were previously posted as an \(F_2\)-additive coset-union
-certificate in [nondoli11/covering-code-records](https://github.com/nondoli11/covering-code-records)
-(`codes/k4/K4_10_5_M52.json`). The files here are an independent expansion and
-audit of that construction, together with the search programs used to look for
-a smaller code.
-
-Exact covering data for the 52-word code:
-
-- space size \(4^{10} = 1{,}048{,}576\)
-- covering radius 5
-- distance histogram: 52, 1560, 21012, 164464, 599216, 262272
-- every codeword is essential: deleting any one word leaves 178 to 445 holes
-
-## Verification
-
-Three independent checks:
-
-```bash
-bash verify_all.sh witness_q4_n10_R5_M52.txt
+```
+1213032230
+2311022301
+2311022311
+2311022321
 ```
 
-1. C++ ball-marking and BFS (`solver verify`)
-2. Python tuple BFS and all-pairs Hamming scan (`verify_independent.py`)
-3. 1-word deletion sensitivity (`verify_deletion.py`)
+The search path was:
 
-## Search for \(M = 51\)
+1. Start from the earlier 7-hole code. Those 7 holes form a tight cluster.
+2. Patch the cluster, delete a low-unique word, and re-anneal.
+3. Cooler simulated annealing then reached 6, 5, and 4 holes.
 
-The programs in this directory also search for a 51-word covering:
+No verified 51-word covering was found. CP-SAT LNS, WalkSAT-style weighted
+search, \(Z_3\) orbit seeds, and \(12 \times 4 + 3\) coset seeds did not beat
+4 holes.
 
-- `solver.cpp`: simulated annealing, tabu, drop-repair, coset search
-- `focus.cpp`: focused local search
-- `repair.cpp`: reverse-voting 1-opt / 2-opt
-- `lns.cpp`: ruin-and-recreate
+## Search programs
 
-The best 51-word code found is `near_miss_q4_n10_R5_M51_holes7.txt`.
-It has covering radius 6 and exactly 7 uncovered words. Exact 1-opt and
-greedy 2-opt from that code did not reach 0 holes.
+- `solver.cpp`: verifier, simulated annealing, drop-repair
+- `attack51.cpp`: weighted search with 2-word moves and ruin-and-recreate
+- `lns_export.cpp` + `cpsat_refill.py` + `run_cpsat_lns.py`: CP-SAT LNS
+- `walksat.cpp`: earlier weighted prototype
+- `struct_seed.cpp`: \(Z_3\) and coset-plus-patch seeds
+- `focus.cpp`, `repair.cpp`, `lns.cpp`: additional local search
 
-Leaps in Bounds certificate: `covering-code-4-10-5-upper-52.yml`.
+## Reference 52-word audit
+
+`witness_q4_n10_R5_M52.txt` is the union of 13 cosets of the quaternary
+repetition code. Independent checks confirmed radius 5. The same 52 words
+appear in `nondoli11/covering-code-records`.

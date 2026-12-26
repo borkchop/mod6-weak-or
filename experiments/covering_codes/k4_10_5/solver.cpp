@@ -638,7 +638,7 @@ static int cmd_search(int M, int steps, int restarts, uint64_t seed,
                           << "\n";
                 std::cout.flush();
             }
-            local_search(S, steps, rng, 4.0, 0.02, 12, &global_best, tid);
+            local_search(S, steps, rng, 0.8, 0.01, 12, &global_best, tid);
             if (S.best_unc == 0) found.store(true);
 #pragma omp critical
             {

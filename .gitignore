@@ -17,6 +17,7 @@ experiments/wave54b/localsearch
 experiments/wave54b/residue_search
 experiments/wave54b/wd
 experiments/wave54b/cadical_bin
+experiments/covering_codes/k4_9_4/cover_engine
 experiments/unrestricted_derivative_n28/cube_dual
 experiments/unrestricted_derivative_n28/even_product_sep
 experiments/unrestricted_derivative_n28/unrestricted_degree

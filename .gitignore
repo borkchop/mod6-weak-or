@@ -21,3 +21,6 @@ experiments/unrestricted_derivative_n28/cube_dual
 experiments/unrestricted_derivative_n28/even_product_sep
 experiments/unrestricted_derivative_n28/unrestricted_degree
 experiments/unrestricted_derivative_n28/__pycache__/
+experiments/wave22b_fourier_gowers/slice_census
+experiments/wave22b_fourier_gowers/verify_records
+experiments/wave22b_fourier_gowers/__pycache__/

@@ -1,0 +1,849 @@
+{
+  "witnesses": [
+    {
+      "file": "bbr_compact_m10.json",
+      "name": "bbr_compact_m10",
+      "M": 8,
+      "m": 10,
+      "rank_F2_B": 2,
+      "rank_F3_A": 4
+    },
+    {
+      "file": "bbr_compact_m12.json",
+      "name": "bbr_compact_m12",
+      "M": 16,
+      "m": 12,
+      "rank_F2_B": 2,
+      "rank_F3_A": 11
+    },
+    {
+      "file": "bbr_compact_m15.json",
+      "name": "bbr_compact_m15",
+      "M": 16,
+      "m": 15,
+      "rank_F2_B": 2,
+      "rank_F3_A": 11
+    },
+    {
+      "file": "bbr_compact_m16.json",
+      "name": "bbr_compact_m16",
+      "M": 32,
+      "m": 16,
+      "rank_F2_B": 2,
+      "rank_F3_A": 16
+    },
+    {
+      "file": "bbr_compact_m18.json",
+      "name": "bbr_compact_m18",
+      "M": 32,
+      "m": 18,
+      "rank_F2_B": 2,
+      "rank_F3_A": 16
+    },
+    {
+      "file": "bbr_compact_m20.json",
+      "name": "bbr_compact_m20",
+      "M": 32,
+      "m": 20,
+      "rank_F2_B": 2,
+      "rank_F3_A": 16
+    },
+    {
+      "file": "bbr_compact_m24.json",
+      "name": "bbr_compact_m24",
+      "M": 32,
+      "m": 24,
+      "rank_F2_B": 2,
+      "rank_F3_A": 16
+    },
+    {
+      "file": "bbr_compact_m30.json",
+      "name": "bbr_compact_m30",
+      "M": 32,
+      "m": 30,
+      "rank_F2_B": 2,
+      "rank_F3_A": 16
+    },
+    {
+      "file": "bbr_compact_m4.json",
+      "name": "bbr_compact_m4",
+      "M": 4,
+      "m": 4,
+      "rank_F2_B": 2,
+      "rank_F3_A": 4
+    },
+    {
+      "file": "bbr_compact_m6.json",
+      "name": "bbr_compact_m6",
+      "M": 4,
+      "m": 6,
+      "rank_F2_B": 2,
+      "rank_F3_A": 4
+    },
+    {
+      "file": "bbr_compact_m8.json",
+      "name": "bbr_compact_m8",
+      "M": 8,
+      "m": 8,
+      "rank_F2_B": 2,
+      "rank_F3_A": 4
+    },
+    {
+      "file": "bbr_compact_m9.json",
+      "name": "bbr_compact_m9",
+      "M": 8,
+      "m": 9,
+      "rank_F2_B": 2,
+      "rank_F3_A": 4
+    },
+    {
+      "file": "best_m10.json",
+      "name": "sym_sample_m10",
+      "M": 43,
+      "m": 10,
+      "rank_F2_B": 9,
+      "rank_F3_A": 43
+    },
+    {
+      "file": "best_m12.json",
+      "name": "sym_sample_m12",
+      "M": 41,
+      "m": 12,
+      "rank_F2_B": 11,
+      "rank_F3_A": 41
+    },
+    {
+      "file": "best_m14.json",
+      "name": "poly_compact_m14",
+      "M": 32,
+      "m": 14,
+      "rank_F2_B": 2,
+      "rank_F3_A": 16
+    },
+    {
+      "file": "best_m16.json",
+      "name": "poly_compact_m16",
+      "M": 32,
+      "m": 16,
+      "rank_F2_B": 2,
+      "rank_F3_A": 16
+    },
+    {
+      "file": "best_m4.json",
+      "name": "sym_clique_m4",
+      "M": 12,
+      "m": 4,
+      "rank_F2_B": 3,
+      "rank_F3_A": 9
+    },
+    {
+      "file": "best_m6.json",
+      "name": "sym_clique_m6",
+      "M": 68,
+      "m": 6,
+      "rank_F2_B": 5,
+      "rank_F3_A": 20
+    },
+    {
+      "file": "best_m8.json",
+      "name": "sym_sample_m8",
+      "M": 45,
+      "m": 8,
+      "rank_F2_B": 7,
+      "rank_F3_A": 36
+    },
+    {
+      "file": "best_m9.json",
+      "name": "sym_sample_m9",
+      "M": 44,
+      "m": 9,
+      "rank_F2_B": 9,
+      "rank_F3_A": 44
+    },
+    {
+      "file": "poly_compact_m10.json",
+      "name": "poly_compact_m10",
+      "M": 32,
+      "m": 10,
+      "rank_F2_B": 2,
+      "rank_F3_A": 16
+    },
+    {
+      "file": "poly_compact_m12.json",
+      "name": "poly_compact_m12",
+      "M": 32,
+      "m": 12,
+      "rank_F2_B": 2,
+      "rank_F3_A": 16
+    },
+    {
+      "file": "poly_compact_m14.json",
+      "name": "poly_compact_m14",
+      "M": 32,
+      "m": 14,
+      "rank_F2_B": 2,
+      "rank_F3_A": 16
+    },
+    {
+      "file": "poly_compact_m15.json",
+      "name": "poly_compact_m15",
+      "M": 32,
+      "m": 15,
+      "rank_F2_B": 2,
+      "rank_F3_A": 16
+    },
+    {
+      "file": "poly_compact_m16.json",
+      "name": "poly_compact_m16",
+      "M": 32,
+      "m": 16,
+      "rank_F2_B": 2,
+      "rank_F3_A": 16
+    },
+    {
+      "file": "poly_compact_m18.json",
+      "name": "poly_compact_m18",
+      "M": 32,
+      "m": 18,
+      "rank_F2_B": 2,
+      "rank_F3_A": 16
+    },
+    {
+      "file": "poly_compact_m20.json",
+      "name": "poly_compact_m20",
+      "M": 32,
+      "m": 20,
+      "rank_F2_B": 2,
+      "rank_F3_A": 16
+    },
+    {
+      "file": "poly_compact_m24.json",
+      "name": "poly_compact_m24",
+      "M": 64,
+      "m": 24,
+      "rank_F2_B": 4,
+      "rank_F3_A": 26
+    },
+    {
+      "file": "poly_compact_m30.json",
+      "name": "poly_compact_m30",
+      "M": 128,
+      "m": 30,
+      "rank_F2_B": 6,
+      "rank_F3_A": 37
+    },
+    {
+      "file": "poly_compact_m4.json",
+      "name": "poly_compact_m4",
+      "M": 8,
+      "m": 4,
+      "rank_F2_B": 2,
+      "rank_F3_A": 4
+    },
+    {
+      "file": "poly_compact_m6.json",
+      "name": "poly_compact_m6",
+      "M": 32,
+      "m": 6,
+      "rank_F2_B": 2,
+      "rank_F3_A": 16
+    },
+    {
+      "file": "poly_compact_m8.json",
+      "name": "poly_compact_m8",
+      "M": 32,
+      "m": 8,
+      "rank_F2_B": 2,
+      "rank_F3_A": 16
+    },
+    {
+      "file": "poly_compact_m9.json",
+      "name": "poly_compact_m9",
+      "M": 32,
+      "m": 9,
+      "rank_F2_B": 2,
+      "rank_F3_A": 16
+    },
+    {
+      "file": "sym_clique_m4.json",
+      "name": "sym_clique_m4",
+      "M": 12,
+      "m": 4,
+      "rank_F2_B": 3,
+      "rank_F3_A": 9
+    },
+    {
+      "file": "sym_clique_m5.json",
+      "name": "sym_clique_m5",
+      "M": 50,
+      "m": 5,
+      "rank_F2_B": 5,
+      "rank_F3_A": 15
+    },
+    {
+      "file": "sym_clique_m6.json",
+      "name": "sym_clique_m6",
+      "M": 68,
+      "m": 6,
+      "rank_F2_B": 5,
+      "rank_F3_A": 20
+    },
+    {
+      "file": "sym_sample_m10.json",
+      "name": "sym_sample_m10",
+      "M": 43,
+      "m": 10,
+      "rank_F2_B": 9,
+      "rank_F3_A": 43
+    },
+    {
+      "file": "sym_sample_m12.json",
+      "name": "sym_sample_m12",
+      "M": 41,
+      "m": 12,
+      "rank_F2_B": 11,
+      "rank_F3_A": 41
+    },
+    {
+      "file": "sym_sample_m8.json",
+      "name": "sym_sample_m8",
+      "M": 45,
+      "m": 8,
+      "rank_F2_B": 7,
+      "rank_F3_A": 36
+    },
+    {
+      "file": "sym_sample_m9.json",
+      "name": "sym_sample_m9",
+      "M": 44,
+      "m": 9,
+      "rank_F2_B": 9,
+      "rank_F3_A": 44
+    }
+  ],
+  "table": [
+    {
+      "m": 4,
+      "M_BBR_compact": 4,
+      "BBR_construction": {
+        "n": 2,
+        "d": 2,
+        "kind": "bbr_symmetric",
+        "M": 4,
+        "compact_dim": 4,
+        "grolmusz_binary_dim": 9
+      },
+      "M_linear_or_BBR": 8,
+      "M_best_lowdegree_compact": 8,
+      "best_poly_construction": {
+        "n": 3,
+        "d": 1,
+        "kind": "linear_weight",
+        "M": 8,
+        "compact_dim": 4,
+        "grolmusz_binary_dim": 7
+      },
+      "upper_trivial_6m": 1296,
+      "upper_DGY": 1247,
+      "upper_DH13": 1296,
+      "upper_min": 1247,
+      "upper_notes": "DGY Thm 30: min over p|6 of floor(5*6^m / p^{(m-1)/2}). DH13 Thm 1.1: floor(100*6^{m/2+8.47}), then min with 6^m. The square-free 4+o(1) form is not used as a finite bound."
+    },
+    {
+      "m": 6,
+      "M_BBR_compact": 4,
+      "BBR_construction": {
+        "n": 2,
+        "d": 2,
+        "kind": "bbr_symmetric",
+        "M": 4,
+        "compact_dim": 4,
+        "grolmusz_binary_dim": 9
+      },
+      "M_linear_or_BBR": 32,
+      "M_best_lowdegree_compact": 32,
+      "best_poly_construction": {
+        "n": 5,
+        "d": 1,
+        "kind": "linear_weight",
+        "M": 32,
+        "compact_dim": 6,
+        "grolmusz_binary_dim": 11
+      },
+      "upper_trivial_6m": 46656,
+      "upper_DGY": 14964,
+      "upper_DH13": 46656,
+      "upper_min": 14964,
+      "upper_notes": "DGY Thm 30: min over p|6 of floor(5*6^m / p^{(m-1)/2}). DH13 Thm 1.1: floor(100*6^{m/2+8.47}), then min with 6^m. The square-free 4+o(1) form is not used as a finite bound."
+    },
+    {
+      "m": 8,
+      "M_BBR_compact": 8,
+      "BBR_construction": {
+        "n": 3,
+        "d": 2,
+        "kind": "bbr_symmetric",
+        "M": 8,
+        "compact_dim": 7,
+        "grolmusz_binary_dim": 19
+      },
+      "M_linear_or_BBR": 32,
+      "M_best_lowdegree_compact": 32,
+      "best_poly_construction": {
+        "n": 5,
+        "d": 1,
+        "kind": "linear_weight",
+        "M": 32,
+        "compact_dim": 6,
+        "grolmusz_binary_dim": 11
+      },
+      "upper_trivial_6m": 1679616,
+      "upper_DGY": 179579,
+      "upper_DH13": 1679616,
+      "upper_min": 179579,
+      "upper_notes": "DGY Thm 30: min over p|6 of floor(5*6^m / p^{(m-1)/2}). DH13 Thm 1.1: floor(100*6^{m/2+8.47}), then min with 6^m. The square-free 4+o(1) form is not used as a finite bound."
+    },
+    {
+      "m": 9,
+      "M_BBR_compact": 8,
+      "BBR_construction": {
+        "n": 3,
+        "d": 2,
+        "kind": "bbr_symmetric",
+        "M": 8,
+        "compact_dim": 7,
+        "grolmusz_binary_dim": 19
+      },
+      "M_linear_or_BBR": 32,
+      "M_best_lowdegree_compact": 32,
+      "best_poly_construction": {
+        "n": 5,
+        "d": 1,
+        "kind": "linear_weight",
+        "M": 32,
+        "compact_dim": 6,
+        "grolmusz_binary_dim": 11
+      },
+      "upper_trivial_6m": 10077696,
+      "upper_DGY": 622080,
+      "upper_DH13": 10077696,
+      "upper_min": 622080,
+      "upper_notes": "DGY Thm 30: min over p|6 of floor(5*6^m / p^{(m-1)/2}). DH13 Thm 1.1: floor(100*6^{m/2+8.47}), then min with 6^m. The square-free 4+o(1) form is not used as a finite bound."
+    },
+    {
+      "m": 10,
+      "M_BBR_compact": 8,
+      "BBR_construction": {
+        "n": 3,
+        "d": 2,
+        "kind": "bbr_symmetric",
+        "M": 8,
+        "compact_dim": 7,
+        "grolmusz_binary_dim": 19
+      },
+      "M_linear_or_BBR": 32,
+      "M_best_lowdegree_compact": 32,
+      "best_poly_construction": {
+        "n": 5,
+        "d": 1,
+        "kind": "linear_weight",
+        "M": 32,
+        "compact_dim": 6,
+        "grolmusz_binary_dim": 11
+      },
+      "upper_trivial_6m": 60466176,
+      "upper_DGY": 2154948,
+      "upper_DH13": 60466176,
+      "upper_min": 2154948,
+      "upper_notes": "DGY Thm 30: min over p|6 of floor(5*6^m / p^{(m-1)/2}). DH13 Thm 1.1: floor(100*6^{m/2+8.47}), then min with 6^m. The square-free 4+o(1) form is not used as a finite bound."
+    },
+    {
+      "m": 12,
+      "M_BBR_compact": 16,
+      "BBR_construction": {
+        "n": 4,
+        "d": 2,
+        "kind": "bbr_symmetric",
+        "M": 16,
+        "compact_dim": 11,
+        "grolmusz_binary_dim": 33
+      },
+      "M_linear_or_BBR": 32,
+      "M_best_lowdegree_compact": 32,
+      "best_poly_construction": {
+        "n": 5,
+        "d": 1,
+        "kind": "linear_weight",
+        "M": 32,
+        "compact_dim": 6,
+        "grolmusz_binary_dim": 11
+      },
+      "upper_trivial_6m": 2176782336,
+      "upper_DGY": 25859379,
+      "upper_DH13": 2176782336,
+      "upper_min": 25859379,
+      "upper_notes": "DGY Thm 30: min over p|6 of floor(5*6^m / p^{(m-1)/2}). DH13 Thm 1.1: floor(100*6^{m/2+8.47}), then min with 6^m. The square-free 4+o(1) form is not used as a finite bound."
+    },
+    {
+      "m": 15,
+      "M_BBR_compact": 16,
+      "BBR_construction": {
+        "n": 4,
+        "d": 2,
+        "kind": "bbr_symmetric",
+        "M": 16,
+        "compact_dim": 11,
+        "grolmusz_binary_dim": 33
+      },
+      "M_linear_or_BBR": 32,
+      "M_best_lowdegree_compact": 32,
+      "best_poly_construction": {
+        "n": 5,
+        "d": 1,
+        "kind": "linear_weight",
+        "M": 32,
+        "compact_dim": 6,
+        "grolmusz_binary_dim": 11
+      },
+      "upper_trivial_6m": 470184984576,
+      "upper_DGY": 1074954240,
+      "upper_DH13": 470184984576,
+      "upper_min": 1074954240,
+      "upper_notes": "DGY Thm 30: min over p|6 of floor(5*6^m / p^{(m-1)/2}). DH13 Thm 1.1: floor(100*6^{m/2+8.47}), then min with 6^m. The square-free 4+o(1) form is not used as a finite bound."
+    },
+    {
+      "m": 16,
+      "M_BBR_compact": 32,
+      "BBR_construction": {
+        "n": 5,
+        "d": 2,
+        "kind": "bbr_symmetric",
+        "M": 32,
+        "compact_dim": 16,
+        "grolmusz_binary_dim": 51
+      },
+      "M_linear_or_BBR": 32,
+      "M_best_lowdegree_compact": 32,
+      "best_poly_construction": {
+        "n": 5,
+        "d": 1,
+        "kind": "linear_weight",
+        "M": 32,
+        "compact_dim": 6,
+        "grolmusz_binary_dim": 11
+      },
+      "upper_trivial_6m": 2821109907456,
+      "upper_DGY": 3723750718,
+      "upper_DH13": 2821109907456,
+      "upper_min": 3723750718,
+      "upper_notes": "DGY Thm 30: min over p|6 of floor(5*6^m / p^{(m-1)/2}). DH13 Thm 1.1: floor(100*6^{m/2+8.47}), then min with 6^m. The square-free 4+o(1) form is not used as a finite bound."
+    },
+    {
+      "m": 18,
+      "M_BBR_compact": 32,
+      "BBR_construction": {
+        "n": 5,
+        "d": 2,
+        "kind": "bbr_symmetric",
+        "M": 32,
+        "compact_dim": 16,
+        "grolmusz_binary_dim": 51
+      },
+      "M_linear_or_BBR": 32,
+      "M_best_lowdegree_compact": 32,
+      "best_poly_construction": {
+        "n": 5,
+        "d": 1,
+        "kind": "linear_weight",
+        "M": 32,
+        "compact_dim": 6,
+        "grolmusz_binary_dim": 11
+      },
+      "upper_trivial_6m": 101559956668416,
+      "upper_DGY": 44685008627,
+      "upper_DH13": 101559956668416,
+      "upper_min": 44685008627,
+      "upper_notes": "DGY Thm 30: min over p|6 of floor(5*6^m / p^{(m-1)/2}). DH13 Thm 1.1: floor(100*6^{m/2+8.47}), then min with 6^m. The square-free 4+o(1) form is not used as a finite bound."
+    },
+    {
+      "m": 20,
+      "M_BBR_compact": 32,
+      "BBR_construction": {
+        "n": 5,
+        "d": 2,
+        "kind": "bbr_symmetric",
+        "M": 32,
+        "compact_dim": 16,
+        "grolmusz_binary_dim": 51
+      },
+      "M_linear_or_BBR": 32,
+      "M_best_lowdegree_compact": 32,
+      "best_poly_construction": {
+        "n": 5,
+        "d": 1,
+        "kind": "linear_weight",
+        "M": 32,
+        "compact_dim": 6,
+        "grolmusz_binary_dim": 11
+      },
+      "upper_trivial_6m": 3656158440062976,
+      "upper_DGY": 536220103533,
+      "upper_DH13": 3656158440062976,
+      "upper_min": 536220103533,
+      "upper_notes": "DGY Thm 30: min over p|6 of floor(5*6^m / p^{(m-1)/2}). DH13 Thm 1.1: floor(100*6^{m/2+8.47}), then min with 6^m. The square-free 4+o(1) form is not used as a finite bound."
+    },
+    {
+      "m": 24,
+      "M_BBR_compact": 32,
+      "BBR_construction": {
+        "n": 5,
+        "d": 2,
+        "kind": "bbr_symmetric",
+        "M": 32,
+        "compact_dim": 16,
+        "grolmusz_binary_dim": 51
+      },
+      "M_linear_or_BBR": 32,
+      "M_best_lowdegree_compact": 64,
+      "best_poly_construction": {
+        "n": 6,
+        "d": 2,
+        "kind": "cpsat_deg2",
+        "M": 64,
+        "compact_dim": 22,
+        "grolmusz_binary_dim": 73
+      },
+      "upper_trivial_6m": 4738381338321616896,
+      "upper_DGY": 77215694908835,
+      "upper_DH13": 848703699661153536,
+      "upper_min": 77215694908835,
+      "upper_notes": "DGY Thm 30: min over p|6 of floor(5*6^m / p^{(m-1)/2}). DH13 Thm 1.1: floor(100*6^{m/2+8.47}), then min with 6^m. The square-free 4+o(1) form is not used as a finite bound."
+    },
+    {
+      "m": 30,
+      "M_BBR_compact": 32,
+      "BBR_construction": {
+        "n": 5,
+        "d": 2,
+        "kind": "bbr_symmetric",
+        "M": 32,
+        "compact_dim": 16,
+        "grolmusz_binary_dim": 51
+      },
+      "M_linear_or_BBR": 32,
+      "M_best_lowdegree_compact": 128,
+      "best_poly_construction": {
+        "n": 7,
+        "d": 2,
+        "kind": "cpsat_deg2",
+        "M": 128,
+        "compact_dim": 29,
+        "grolmusz_binary_dim": 99
+      },
+      "upper_trivial_6m": 221073919720733357899776,
+      "upper_DGY": 133428720802467184,
+      "upper_DH13": 183319999126809182208,
+      "upper_min": 133428720802467184,
+      "upper_notes": "DGY Thm 30: min over p|6 of floor(5*6^m / p^{(m-1)/2}). DH13 Thm 1.1: floor(100*6^{m/2+8.47}), then min with 6^m. The square-free 4+o(1) form is not used as a finite bound."
+    }
+  ],
+  "hunt": [
+    {
+      "m": 4,
+      "M_BBR_compact": 4,
+      "M_poly_compact": 8,
+      "best_M": 12,
+      "method": "symmetric_clique",
+      "beat_BBR": true,
+      "beat_poly": true,
+      "rank_F2_B": 3,
+      "rank_F3_A": 9,
+      "offdiag_S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "symmetric": true,
+      "logM_over_m": 0.6212266624470001,
+      "units_only": false
+    },
+    {
+      "m": 5,
+      "M_BBR_compact": 4,
+      "M_poly_compact": 16,
+      "best_M": 50,
+      "method": "symmetric_clique",
+      "beat_BBR": true,
+      "beat_poly": true,
+      "rank_F2_B": 5,
+      "rank_F3_A": 15,
+      "offdiag_S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "symmetric": true,
+      "logM_over_m": 0.7824046010856291,
+      "units_only": false
+    },
+    {
+      "m": 6,
+      "M_BBR_compact": 4,
+      "M_poly_compact": 32,
+      "best_M": 68,
+      "method": "symmetric_clique",
+      "beat_BBR": true,
+      "beat_poly": true,
+      "rank_F2_B": 5,
+      "rank_F3_A": 20,
+      "offdiag_S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "symmetric": true,
+      "logM_over_m": 0.7032512841960178,
+      "units_only": false
+    },
+    {
+      "m": 8,
+      "M_BBR_compact": 8,
+      "M_poly_compact": 32,
+      "best_M": 45,
+      "method": "sampled_isotropic_greedy",
+      "beat_BBR": true,
+      "beat_poly": true,
+      "rank_F2_B": 7,
+      "rank_F3_A": 36,
+      "offdiag_S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "symmetric": true,
+      "logM_over_m": 0.47583281122128995,
+      "units_only": false
+    },
+    {
+      "m": 9,
+      "M_BBR_compact": 8,
+      "M_poly_compact": 32,
+      "best_M": 44,
+      "method": "sampled_isotropic_greedy",
+      "beat_BBR": true,
+      "beat_poly": true,
+      "rank_F2_B": 9,
+      "rank_F3_A": 44,
+      "offdiag_S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "symmetric": true,
+      "logM_over_m": 0.42046551487980677,
+      "units_only": false
+    },
+    {
+      "m": 10,
+      "M_BBR_compact": 8,
+      "M_poly_compact": 32,
+      "best_M": 43,
+      "method": "sampled_isotropic_greedy",
+      "beat_BBR": true,
+      "beat_poly": true,
+      "rank_F2_B": 9,
+      "rank_F3_A": 43,
+      "offdiag_S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "symmetric": true,
+      "logM_over_m": 0.37612001156935626,
+      "units_only": false
+    },
+    {
+      "m": 12,
+      "M_BBR_compact": 16,
+      "M_poly_compact": 32,
+      "best_M": 41,
+      "method": "sampled_isotropic_greedy",
+      "beat_BBR": true,
+      "beat_poly": true,
+      "rank_F2_B": 11,
+      "rank_F3_A": 41,
+      "offdiag_S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "symmetric": true,
+      "logM_over_m": 0.3094643388920257,
+      "units_only": false
+    },
+    {
+      "m": 14,
+      "M_BBR_compact": 16,
+      "M_poly_compact": 32,
+      "best_M": 32,
+      "method": "pad of linear-weight n=5 compact family",
+      "beat_BBR": true,
+      "beat_poly": false,
+      "rank_F2_B": 2,
+      "rank_F3_A": 16,
+      "offdiag_S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "symmetric": false,
+      "logM_over_m": 0.24755256448569476,
+      "units_only": false
+    },
+    {
+      "m": 16,
+      "M_BBR_compact": 32,
+      "M_poly_compact": 32,
+      "best_M": 32,
+      "method": "compact_from_weak_or",
+      "beat_BBR": false,
+      "beat_poly": false,
+      "rank_F2_B": 2,
+      "rank_F3_A": 16,
+      "offdiag_S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "symmetric": false,
+      "logM_over_m": 0.2166084939249829,
+      "units_only": false
+    }
+  ],
+  "tensor": {
+    "m6_symmetric_kronecker_sample_zeros": 4624,
+    "m6_symmetric_kronecker_sample_checked": 20592,
+    "naive_kronecker_is_matching_vector_family": false,
+    "reason": "Off-diagonal residues are {1,2,3,4,5}. A product of one factor divisible by 2 and one divisible by 3 is 0 mod 6, so the Kronecker inner product is not a matching-vector family.",
+    "units_only": false,
+    "polynomial_lift": "Compact map from a weak-OR polynomial is the polynomial lift. Certified: degree 1 for n<=5; degree 2 for n=6..10 (largest certified: n=10, M=1024, compact dimension 56). CP-SAT status UNKNOWN for (n,d) in {(11,2),(11,3),(12,3),(12,4)}."
+  }
+}

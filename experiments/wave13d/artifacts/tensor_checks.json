@@ -1,0 +1,8 @@
+{
+  "m6_symmetric_kronecker_sample_zeros": 4624,
+  "m6_symmetric_kronecker_sample_checked": 20592,
+  "naive_kronecker_is_matching_vector_family": false,
+  "reason": "Off-diagonal residues are {1,2,3,4,5}. A product of one factor divisible by 2 and one divisible by 3 is 0 mod 6, so the Kronecker inner product is not a matching-vector family.",
+  "units_only": false,
+  "polynomial_lift": "Compact map from a weak-OR polynomial is the polynomial lift. Certified: degree 1 for n<=5; degree 2 for n=6..10 (largest certified: n=10, M=1024, compact dimension 56). CP-SAT status UNKNOWN for (n,d) in {(11,2),(11,3),(12,3),(12,4)}."
+}

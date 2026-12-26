@@ -1,0 +1,73 @@
+constant: covering-code-4-10-5
+bound: upper
+value: 52
+kind: witness
+witness:
+  format: codewords
+  data: |
+    0210020100
+    2303003100
+    2011111200
+    3313230300
+    3021032010
+    0333122210
+    2220312310
+    1001323310
+    1122100220
+    1230201030
+    0102213030
+    3132331130
+    2311122230
+    2130123101
+    0110232201
+    3331203201
+    1222033301
+    1301131011
+    3212112011
+    2202321211
+    3100000311
+    2023220021
+    0321310121
+    1013302121
+    3200033321
+    0033011331
+    3300322002
+    0133300012
+    2320031212
+    3012023212
+    1310113312
+    0233333022
+    1131012122
+    0121221322
+    2032202322
+    2111300032
+    0002130132
+    3223101132
+    1203210232
+    1022211103
+    0201002203
+    3231120303
+    2103132303
+    2211233113
+    2332010023
+    1113021023
+    3000211123
+    0312301323
+    0020103033
+    1322222133
+    1030330233
+    3123313233
+submitted_by:
+  github: borkchop
+  name: Dan Borkhus
+  affiliation: Independent
+date: 2026-12-25
+notes: >
+  Union of 13 cosets of the length-10 quaternary repetition code
+  {0000000000, 1111111111, 2222222222, 3333333333}, equivalently an
+  F2-additive coset union with a 4-word subcode. Independently checked
+  by C++ ball-marking, Python BFS and all-pairs Hamming distance over
+  all 4^10 words, and a 1-word deletion sensitivity audit. Search and
+  verification by a Grok 4.7 AI agent. The same 52-word covering was
+  previously posted as an explicit coset-union certificate in
+  nondoli11/covering-code-records (K4_10_5_M52.json).

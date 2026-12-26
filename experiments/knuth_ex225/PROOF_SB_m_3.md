@@ -75,7 +75,19 @@ Several of those traces are routine, including the rows `y = 0` and `z = 0`, the
 
 ## Finite cases checked in Lean
 
-The Lean file `lean/KnuthEx225.lean` defines the same rule and checks, by kernel evaluation, that the walk from `(0, 0, 0)` has period `m^3` and visits `m^3` distinct vertices for `m = 2, 3, 4, 5`. Those four theorems depend on no axioms. They do not replace a proof for arbitrary `m`.
+The Lean development checks, by kernel evaluation, that the walk from `(0, 0, 0)` has period `m^3` and visits `m^3` distinct vertices for `m = 2, 3, 4, 5`. Those four theorems depend on no axioms. They do not replace a proof for arbitrary `m`.
+
+## Lean progress on the return map
+
+The files under `lean/KnuthEx225/` now prove, for every `m > 1`, that every vertex reaches the section `x = 0`. They also prove the first-return formula on several regions of that section:
+
+- the row `y = 0`;
+- the column `z = 0`;
+- the column `z = 1` on rows where the rule saves;
+- the high block `y ≥ k`, `1 ≤ z < k`, when the first step saves;
+- the diagonal return from `(0, 1, 1)` to `(0, m-1, m-1)`, for `m ≥ 3`.
+
+The remaining return regions, the second cross-section, and the single-cycle theorem for arbitrary `m` are not yet formalized.
 
 ## What remains for Exercise 225
 

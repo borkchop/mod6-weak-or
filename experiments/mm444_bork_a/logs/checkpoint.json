@@ -1,0 +1,18 @@
+{
+  "t": 604.017,
+  "best_rank": 47,
+  "pool": 117056,
+  "new47": 0,
+  "w1_schemes": 33455,
+  "w2_schemes": 40002,
+  "w3_schemes": 11995,
+  "rank_sigs": 18,
+  "pop_sigs": 77878,
+  "hops": 31974,
+  "plus": 76562,
+  "flips": 37571,
+  "gl": 15968,
+  "repairs": 5414,
+  "brent_fail": 39,
+  "hits46": 0
+}

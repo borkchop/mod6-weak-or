@@ -1,0 +1,278 @@
+selftest: rank tables, diagonal 4, and 4-to-3 reconstruction passed
+selftest: NR1_333=343 NR1_444=3375
+seeds r47=75 r48=240 r49=77 seconds=3600.0
+phase A: exhaustive 4/5/6 collapse on 75 rank-47 seeds
+NEW BEST rank 47 from seeds/r47/r47_0002.sch
+[ckpt] t=60.2s phase=scan_r47 best=47 scanned=10 4to3=0/713460 5to4=0/6135756 5to3=0/6135756 6to4=0/42950292
+[ckpt] t=122.9s phase=scan_r47 best=47 scanned=23 4to3=0/1248555 5to4=0/10737573 5to3=0/10737573 6to4=0/75163011
+[ckpt] t=192.0s phase=scan_r47 best=47 scanned=33 4to3=0/2675475 5to4=0/23009085 5to3=0/23009085 6to4=0/161063595
+[ckpt] t=259.0s phase=scan_r47 best=47 scanned=44 4to3=0/3032205 5to4=0/26076963 5to3=0/26076963 6to4=0/182538741
+[ckpt] t=334.9s phase=scan_r47 best=47 scanned=51 4to3=0/4637490 5to4=0/39882414 5to3=0/39882414 6to4=0/279176898
+[ckpt] t=405.1s phase=scan_r47 best=47 scanned=65 4to3=0/7848060 5to4=0/67493316 5to3=0/67493316 6to4=0/472453212
+[ckpt] t=466.2s phase=scan_r47 best=47 scanned=75 4to3=0/8383155 5to4=0/72095133 5to3=0/72095133 6to4=0/504665931
+[ckpt] t=466.3s phase=scan_r47_done best=47 scanned=75 4to3=0/13377375 5to4=0/115045425 5to3=0/115045425 6to4=0/805317975
+phase B: exhaustive 4/5/6 collapse on 240 rank-48 seeds
+scan drop 48 -> 47 seeds/r48/r48_0002.sch
+scan drop 48 -> 47 seeds/r48/r48_0001.sch
+scan drop 48 -> 47 seeds/r48/r48_0000.sch
+scan drop 48 -> 47 seeds/r48/r48_0003.sch
+scan drop 48 -> 47 seeds/r48/r48_0006.sch
+scan drop 48 -> 47 seeds/r48/r48_0005.sch
+scan drop 48 -> 47 seeds/r48/r48_0004.sch
+scan drop 48 -> 47 seeds/r48/r48_0009.sch
+scan drop 48 -> 47 seeds/r48/r48_0007.sch
+scan drop 48 -> 47 seeds/r48/r48_0010.sch
+scan drop 48 -> 47 seeds/r48/r48_0008.sch
+scan drop 48 -> 47 seeds/r48/r48_0014.sch
+scan drop 48 -> 47 seeds/r48/r48_0011.sch
+scan drop 48 -> 47 seeds/r48/r48_0012.sch
+scan drop 48 -> 47 seeds/r48/r48_0013.sch
+scan drop 48 -> 47 seeds/r48/r48_0016.sch
+[ckpt] t=526.6s phase=scan_r48 best=47 scanned=91 4to3=0/14269200 5to4=0/122715120 5to3=0/122715120 6to4=0/859005840
+scan drop 48 -> 47 seeds/r48/r48_0018.sch
+scan drop 48 -> 47 seeds/r48/r48_0019.sch
+scan drop 48 -> 47 seeds/r48/r48_0020.sch
+scan drop 48 -> 47 seeds/r48/r48_0015.sch
+scan drop 48 -> 47 seeds/r48/r48_0017.sch
+scan drop 48 -> 47 seeds/r48/r48_0021.sch
+scan drop 48 -> 47 seeds/r48/r48_0022.sch
+scan drop 48 -> 47 seeds/r48/r48_0024.sch
+scan drop 48 -> 47 seeds/r48/r48_0025.sch
+scan drop 48 -> 47 seeds/r48/r48_0028.sch
+scan drop 48 -> 47 seeds/r48/r48_0027.sch
+scan drop 48 -> 47 seeds/r48/r48_0023.sch
+scan drop 48 -> 47 seeds/r48/r48_0029.sch
+[ckpt] t=587.6s phase=scan_r48 best=47 scanned=104 4to3=0/15161025 5to4=0/130384815 5to3=0/130384815 6to4=0/912693705
+scan drop 48 -> 47 seeds/r48/r48_0030.sch
+scan drop 48 -> 47 seeds/r48/r48_0031.sch
+scan drop 48 -> 47 seeds/r48/r48_0026.sch
+scan drop 48 -> 47 seeds/r48/r48_0033.sch
+scan drop 48 -> 47 seeds/r48/r48_0032.sch
+scan drop 48 -> 47 seeds/r48/r48_0035.sch
+scan drop 48 -> 47 seeds/r48/r48_0037.sch
+scan drop 48 -> 47 seeds/r48/r48_0038.sch
+scan drop 48 -> 47 seeds/r48/r48_0034.sch
+scan drop 48 -> 47 seeds/r48/r48_0040.sch
+scan drop 48 -> 47 seeds/r48/r48_0036.sch
+scan drop 48 -> 47 seeds/r48/r48_0039.sch
+scan drop 48 -> 47 seeds/r48/r48_0042.sch
+scan drop 48 -> 47 seeds/r48/r48_0043.sch
+[ckpt] t=648.1s phase=scan_r48 best=47 scanned=118 4to3=0/16944675 5to4=0/145724205 5to3=0/145724205 6to4=0/1020069435
+scan drop 48 -> 47 seeds/r48/r48_0041.sch
+scan drop 48 -> 47 seeds/r48/r48_0044.sch
+scan drop 48 -> 47 seeds/r48/r48_0045.sch
+scan drop 48 -> 47 seeds/r48/r48_0047.sch
+scan drop 48 -> 47 seeds/r48/r48_0046.sch
+scan drop 48 -> 47 seeds/r48/r48_0049.sch
+scan drop 48 -> 47 seeds/r48/r48_0050.sch
+scan drop 48 -> 47 seeds/r48/r48_0048.sch
+scan drop 48 -> 47 seeds/r48/r48_0051.sch
+scan drop 48 -> 47 seeds/r48/r48_0052.sch
+scan drop 48 -> 47 seeds/r48/r48_0053.sch
+scan drop 48 -> 47 seeds/r48/r48_0056.sch
+scan drop 48 -> 47 seeds/r48/r48_0057.sch
+[ckpt] t=708.2s phase=scan_r48 best=47 scanned=131 4to3=0/19263420 5to4=0/165665412 5to3=0/165665412 6to4=0/1159657884
+scan drop 48 -> 47 seeds/r48/r48_0054.sch
+scan drop 48 -> 47 seeds/r48/r48_0058.sch
+scan drop 48 -> 47 seeds/r48/r48_0059.sch
+scan drop 48 -> 47 seeds/r48/r48_0055.sch
+scan drop 48 -> 47 seeds/r48/r48_0060.sch
+scan drop 48 -> 47 seeds/r48/r48_0063.sch
+scan drop 48 -> 47 seeds/r48/r48_0061.sch
+scan drop 48 -> 47 seeds/r48/r48_0064.sch
+scan drop 48 -> 47 seeds/r48/r48_0062.sch
+scan drop 48 -> 47 seeds/r48/r48_0066.sch
+scan drop 48 -> 47 seeds/r48/r48_0065.sch
+scan drop 48 -> 47 seeds/r48/r48_0067.sch
+scan drop 48 -> 47 seeds/r48/r48_0070.sch
+scan drop 48 -> 47 seeds/r48/r48_0069.sch
+scan drop 48 -> 47 seeds/r48/r48_0072.sch
+[ckpt] t=769.1s phase=scan_r48 best=47 scanned=146 4to3=0/20511975 5to4=0/176402985 5to3=0/176402985 6to4=0/1234820895
+scan drop 48 -> 47 seeds/r48/r48_0071.sch
+scan drop 48 -> 47 seeds/r48/r48_0068.sch
+scan drop 48 -> 47 seeds/r48/r48_0073.sch
+scan drop 48 -> 47 seeds/r48/r48_0074.sch
+scan drop 48 -> 47 seeds/r48/r48_0076.sch
+scan drop 48 -> 47 seeds/r48/r48_0075.sch
+scan drop 48 -> 47 seeds/r48/r48_0078.sch
+scan drop 48 -> 47 seeds/r48/r48_0077.sch
+scan drop 48 -> 47 seeds/r48/r48_0079.sch
+scan drop 48 -> 47 seeds/r48/r48_0080.sch
+scan drop 48 -> 47 seeds/r48/r48_0081.sch
+scan drop 48 -> 47 seeds/r48/r48_0083.sch
+scan drop 48 -> 47 seeds/r48/r48_0082.sch
+scan drop 48 -> 47 seeds/r48/r48_0084.sch
+[ckpt] t=846.8s phase=scan_r48 best=47 scanned=160 4to3=1/22873086 5to4=0/196344192 5to3=0/196344192 6to4=0/1374409344
+scan drop 48 -> 47 seeds/r48/r48_0087.sch
+scan drop 48 -> 47 seeds/r48/r48_0086.sch
+scan drop 48 -> 47 seeds/r48/r48_0085.sch
+scan drop 48 -> 47 seeds/r48/r48_0088.sch
+scan drop 48 -> 47 seeds/r48/r48_0090.sch
+scan drop 48 -> 47 seeds/r48/r48_0091.sch
+scan drop 48 -> 47 seeds/r48/r48_0089.sch
+scan drop 48 -> 47 seeds/r48/r48_0093.sch
+scan drop 48 -> 47 seeds/r48/r48_0094.sch
+scan drop 48 -> 47 seeds/r48/r48_0092.sch
+scan drop 48 -> 47 seeds/r48/r48_0096.sch
+[ckpt] t=913.8s phase=scan_r48 best=47 scanned=171 4to3=1/24656736 5to4=0/211683582 5to3=0/211683582 6to4=0/1481785074
+scan drop 48 -> 47 seeds/r48/r48_0095.sch
+scan drop 48 -> 47 seeds/r48/r48_0097.sch
+scan drop 48 -> 47 seeds/r48/r48_0098.sch
+scan drop 48 -> 47 seeds/r48/r48_0099.sch
+scan drop 48 -> 47 seeds/r48/r48_0100.sch
+scan drop 48 -> 47 seeds/r48/r48_0102.sch
+scan drop 48 -> 47 seeds/r48/r48_0104.sch
+scan drop 48 -> 47 seeds/r48/r48_0103.sch
+scan drop 48 -> 47 seeds/r48/r48_0101.sch
+scan drop 48 -> 47 seeds/r48/r48_0106.sch
+[ckpt] t=974.5s phase=scan_r48 best=47 scanned=181 4to3=2/29927068 5to4=0/256167813 5to3=0/256167813 6to4=0/1793174691
+scan drop 48 -> 47 seeds/r48/r48_0108.sch
+scan drop 48 -> 47 seeds/r48/r48_0105.sch
+scan drop 48 -> 47 seeds/r48/r48_0109.sch
+scan drop 48 -> 47 seeds/r48/r48_0107.sch
+scan drop 48 -> 47 seeds/r48/r48_0111.sch
+scan drop 48 -> 47 seeds/r48/r48_0112.sch
+scan drop 48 -> 47 seeds/r48/r48_0110.sch
+scan drop 48 -> 47 seeds/r48/r48_0113.sch
+scan drop 48 -> 47 seeds/r48/r48_0114.sch
+scan drop 48 -> 47 seeds/r48/r48_0115.sch
+[ckpt] t=1036.3s phase=scan_r48 best=47 scanned=191 4to3=2/30462163 5to4=0/260769630 5to3=0/260769630 6to4=0/1825387410
+scan drop 48 -> 47 seeds/r48/r48_0117.sch
+scan drop 48 -> 47 seeds/r48/r48_0116.sch
+scan drop 48 -> 47 seeds/r48/r48_0119.sch
+scan drop 48 -> 47 seeds/r48/r48_0118.sch
+scan drop 48 -> 47 seeds/r48/r48_0120.sch
+scan drop 48 -> 47 seeds/r48/r48_0122.sch
+scan drop 48 -> 47 seeds/r48/r48_0121.sch
+scan drop 48 -> 47 seeds/r48/r48_0124.sch
+scan drop 48 -> 47 seeds/r48/r48_0123.sch
+scan drop 48 -> 47 seeds/r48/r48_0125.sch
+scan drop 48 -> 47 seeds/r48/r48_0126.sch
+scan drop 48 -> 47 seeds/r48/r48_0127.sch
+[ckpt] t=1098.9s phase=scan_r48 best=47 scanned=203 4to3=2/31889083 5to4=0/273041142 5to3=0/273041142 6to4=0/1911287994
+scan drop 48 -> 47 seeds/r48/r48_0130.sch
+scan drop 48 -> 47 seeds/r48/r48_0128.sch
+scan drop 48 -> 47 seeds/r48/r48_0131.sch
+scan drop 48 -> 47 seeds/r48/r48_0129.sch
+scan drop 48 -> 47 seeds/r48/r48_0133.sch
+scan drop 48 -> 47 seeds/r48/r48_0132.sch
+scan drop 48 -> 47 seeds/r48/r48_0134.sch
+scan drop 48 -> 47 seeds/r48/r48_0135.sch
+scan drop 48 -> 47 seeds/r48/r48_0137.sch
+[ckpt] t=1161.1s phase=scan_r48 best=47 scanned=212 4to3=2/34742923 5to4=0/297584166 5to3=0/297584166 6to4=0/2083089162
+scan drop 48 -> 47 seeds/r48/r48_0140.sch
+scan drop 48 -> 47 seeds/r48/r48_0139.sch
+scan drop 48 -> 47 seeds/r48/r48_0138.sch
+scan drop 48 -> 47 seeds/r48/r48_0136.sch
+scan drop 48 -> 47 seeds/r48/r48_0141.sch
+scan drop 48 -> 47 seeds/r48/r48_0144.sch
+scan drop 48 -> 47 seeds/r48/r48_0145.sch
+scan drop 48 -> 47 seeds/r48/r48_0142.sch
+scan drop 48 -> 47 seeds/r48/r48_0146.sch
+scan drop 48 -> 47 seeds/r48/r48_0143.sch
+scan drop 48 -> 47 seeds/r48/r48_0147.sch
+[ckpt] t=1228.3s phase=scan_r48 best=47 scanned=223 4to3=2/35456383 5to4=0/303719922 5to3=0/303719922 6to4=0/2126039454
+scan drop 48 -> 47 seeds/r48/r48_0148.sch
+scan drop 48 -> 47 seeds/r48/r48_0150.sch
+scan drop 48 -> 47 seeds/r48/r48_0151.sch
+scan drop 48 -> 47 seeds/r48/r48_0152.sch
+scan drop 48 -> 47 seeds/r48/r48_0149.sch
+scan drop 48 -> 47 seeds/r48/r48_0154.sch
+scan drop 48 -> 47 seeds/r48/r48_0153.sch
+scan drop 48 -> 47 seeds/r48/r48_0158.sch
+scan drop 48 -> 47 seeds/r48/r48_0157.sch
+scan drop 48 -> 47 seeds/r48/r48_0155.sch
+[ckpt] t=1291.2s phase=scan_r48 best=47 scanned=233 4to3=2/37240033 5to4=0/319059312 5to3=0/319059312 6to4=0/2233415184
+scan drop 48 -> 47 seeds/r48/r48_0159.sch
+scan drop 48 -> 47 seeds/r48/r48_0156.sch
+scan drop 48 -> 47 seeds/r48/r48_0163.sch
+scan drop 48 -> 47 seeds/r48/r48_0162.sch
+scan drop 48 -> 47 seeds/r48/r48_0160.sch
+scan drop 48 -> 47 seeds/r48/r48_0165.sch
+scan drop 48 -> 47 seeds/r48/r48_0164.sch
+scan drop 48 -> 47 seeds/r48/r48_0166.sch
+scan drop 48 -> 47 seeds/r48/r48_0161.sch
+scan drop 48 -> 47 seeds/r48/r48_0170.sch
+[ckpt] t=1358.3s phase=scan_r48 best=47 scanned=243 4to3=2/37596763 5to4=0/322127190 5to3=0/322127190 6to4=0/2254890330
+scan drop 48 -> 47 seeds/r48/r48_0169.sch
+scan drop 48 -> 47 seeds/r48/r48_0167.sch
+scan drop 48 -> 47 seeds/r48/r48_0168.sch
+scan drop 48 -> 47 seeds/r48/r48_0172.sch
+scan drop 48 -> 47 seeds/r48/r48_0173.sch
+scan drop 48 -> 47 seeds/r48/r48_0171.sch
+scan drop 48 -> 47 seeds/r48/r48_0175.sch
+scan drop 48 -> 47 seeds/r48/r48_0177.sch
+scan drop 48 -> 47 seeds/r48/r48_0176.sch
+scan drop 48 -> 47 seeds/r48/r48_0178.sch
+scan drop 48 -> 47 seeds/r48/r48_0174.sch
+scan drop 48 -> 47 seeds/r48/r48_0179.sch
+scan drop 48 -> 47 seeds/r48/r48_0183.sch
+[ckpt] t=1428.6s phase=scan_r48 best=47 scanned=256 4to3=2/38310223 5to4=0/328262946 5to3=0/328262946 6to4=0/2297840622
+scan drop 48 -> 47 seeds/r48/r48_0180.sch
+scan drop 48 -> 47 seeds/r48/r48_0182.sch
+scan drop 48 -> 47 seeds/r48/r48_0181.sch
+scan drop 48 -> 47 seeds/r48/r48_0185.sch
+scan drop 48 -> 47 seeds/r48/r48_0184.sch
+scan drop 48 -> 47 seeds/r48/r48_0186.sch
+scan drop 48 -> 47 seeds/r48/r48_0187.sch
+scan drop 48 -> 47 seeds/r48/r48_0189.sch
+scan drop 48 -> 47 seeds/r48/r48_0188.sch
+scan drop 48 -> 47 seeds/r48/r48_0190.sch
+scan drop 48 -> 47 seeds/r48/r48_0191.sch
+scan drop 48 -> 47 seeds/r48/r48_0192.sch
+scan drop 48 -> 47 seeds/r48/r48_0194.sch
+scan drop 48 -> 47 seeds/r48/r48_0193.sch
+scan drop 48 -> 47 seeds/r48/r48_0195.sch
+[ckpt] t=1488.7s phase=scan_r48 best=47 scanned=271 4to3=2/40628968 5to4=0/348204153 5to3=0/348204153 6to4=0/2437429071
+scan drop 48 -> 47 seeds/r48/r48_0197.sch
+scan drop 48 -> 47 seeds/r48/r48_0196.sch
+scan drop 48 -> 47 seeds/r48/r48_0199.sch
+scan drop 48 -> 47 seeds/r48/r48_0198.sch
+scan drop 48 -> 47 seeds/r48/r48_0200.sch
+scan drop 48 -> 47 seeds/r48/r48_0203.sch
+scan drop 48 -> 47 seeds/r48/r48_0201.sch
+scan drop 48 -> 47 seeds/r48/r48_0202.sch
+scan drop 48 -> 47 seeds/r48/r48_0206.sch
+scan drop 48 -> 47 seeds/r48/r48_0205.sch
+scan drop 48 -> 47 seeds/r48/r48_0204.sch
+scan drop 48 -> 47 seeds/r48/r48_0207.sch
+scan drop 48 -> 47 seeds/r48/r48_0210.sch
+[ckpt] t=1552.3s phase=scan_r48 best=47 scanned=284 4to3=3/45886609 5to4=1/391637426 5to3=0/391637426 6to4=0/2738081115
+scan drop 48 -> 47 seeds/r48/r48_0211.sch
+scan drop 48 -> 47 seeds/r48/r48_0213.sch
+scan drop 48 -> 47 seeds/r48/r48_0208.sch
+scan drop 48 -> 47 seeds/r48/r48_0214.sch
+scan drop 48 -> 47 seeds/r48/r48_0215.sch
+scan drop 48 -> 47 seeds/r48/r48_0218.sch
+scan drop 48 -> 47 seeds/r48/r48_0217.sch
+[ckpt] t=1614.3s phase=scan_r48 best=47 scanned=294 4to3=4/47431745 5to4=3/403280821 5to3=0/403280821 6to4=0/2804040492
+scan drop 48 -> 47 seeds/r48/r48_0220.sch
+scan drop 48 -> 47 seeds/r48/r48_0223.sch
+scan drop 48 -> 47 seeds/r48/r48_0221.sch
+scan drop 48 -> 47 seeds/r48/r48_0224.sch
+scan drop 48 -> 47 seeds/r48/r48_0225.sch
+scan drop 48 -> 47 seeds/r48/r48_0227.sch
+scan drop 48 -> 47 seeds/r48/r48_0228.sch
+scan drop 48 -> 47 seeds/r48/r48_0229.sch
+scan drop 48 -> 47 seeds/r48/r48_0230.sch
+scan drop 48 -> 47 seeds/r48/r48_0231.sch
+scan drop 48 -> 47 seeds/r48/r48_0232.sch
+[ckpt] t=1677.9s phase=scan_r48 best=47 scanned=308 4to3=6/49114225 5to4=5/414363718 5to3=0/414363718 6to4=0/2871533808
+scan drop 48 -> 47 seeds/r48/r48_0234.sch
+scan drop 48 -> 47 seeds/r48/r48_0233.sch
+scan drop 48 -> 47 seeds/r48/r48_0235.sch
+scan drop 48 -> 47 seeds/r48/r48_0238.sch
+scan drop 48 -> 47 seeds/r48/r48_0237.sch
+scan drop 48 -> 47 seeds/r48/r48_0239.sch
+[ckpt] t=1713.6s phase=scan_r48_done best=47 scanned=315 4to3=15/60070998 5to4=14/497566088 5to3=0/497566088 6to4=0/3393073068
+phase C: rank-49 collapse on 77 seeds
+[ckpt] t=1741.3s phase=scan_r49 best=47 scanned=319 4to3=15/60494750 5to4=14/501379856 5to3=0/501379856 6to4=0/3421040700
+[ckpt] t=1805.9s phase=scan_r49 best=47 scanned=334 4to3=15/61554130 5to4=14/510914276 5to3=0/510914276 6to4=0/3490959780
+[ckpt] t=1869.3s phase=scan_r49 best=47 scanned=349 4to3=15/63461014 5to4=14/528076232 5to3=0/528076232 6to4=0/3616814124
+[ckpt] t=1932.7s phase=scan_r49 best=47 scanned=363 4to3=15/65791650 5to4=14/549051956 5to3=0/549051956 6to4=0/3770636100
+[ckpt] t=1996.0s phase=scan_r49 best=47 scanned=379 4to3=15/68122286 5to4=14/570027680 5to3=0/570027680 6to4=0/3924458076
+[ckpt] t=2056.5s phase=scan_r49 best=47 scanned=392 4to3=15/68757914 5to4=14/575748332 5to3=0/575748332 6to4=0/3966409524
+[ckpt] t=2056.5s phase=scan_r49_done best=47 scanned=392 4to3=15/76385450 5to4=14/644396156 5to3=0/644396156 6to4=0/4469826900
+phase D: plus/flip walks from 126 seeds
+[ckpt] t=3600.0s phase=walk best=47 scanned=392 4to3=15/197495285 5to4=14/1685160858 5to3=0/1685160858 6to4=0/4470097700
+[ckpt] t=3600.0s phase=done best=47 scanned=392 4to3=15/316046776 5to4=14/2702856534 5to3=0/2702856534 6to4=0/4470362900

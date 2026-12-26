@@ -1,0 +1,11 @@
+{
+  "valid": true,
+  "rank": 47,
+  "brent_ok": true,
+  "brent_residual": 0,
+  "brent_checked": 4096,
+  "random_products_ok": true,
+  "random_product_fails": 0,
+  "n_random_products": 10000,
+  "path": "certificates/best_rank47.sch"
+}

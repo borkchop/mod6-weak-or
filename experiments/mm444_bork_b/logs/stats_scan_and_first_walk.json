@@ -1,0 +1,21 @@
+{
+  "phase": "done",
+  "elapsed_sec": 3600.04,
+  "best_rank": 47,
+  "best_source": "seeds/r47/r47_0002.sch",
+  "seeds_scanned": 392,
+  "walks": 1819,
+  "plus": 1250,
+  "flips": 0,
+  "splits": 248,
+  "isotropy": 321,
+  "tested_3to2": 43611816, "triggered_3to2": 1456,
+  "tested_4to3": 316046776, "triggered_4to3": 15,
+  "tested_5to4": 2702856534, "triggered_5to4": 14,
+  "tested_5to3": 2702856534, "triggered_5to3": 0,
+  "tested_6to4": 4470362900, "triggered_6to4": 0,
+  "tested_6to3": 1882071807, "triggered_6to3": 0,
+  "tested_7to4": 1540000, "triggered_7to4": 0,
+  "flatten_pass": 39013,
+  "exact_rank_calls": 39013
+}

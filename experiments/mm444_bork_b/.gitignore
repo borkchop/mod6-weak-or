@@ -1,0 +1,5 @@
+collapse_engine
+collapse_engine_asan
+collapse_engine_dbg
+__pycache__/
+*.o

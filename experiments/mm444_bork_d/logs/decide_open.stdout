@@ -1,0 +1,135 @@
+ALS tried 1894 hits 0 in 424.1s
+SAT jobs 64 on open cores; koszul-proved 2842
+open-free-1 TIMEOUT k=11 7x8x7 lb=10 24.62s
+open-free-0 TIMEOUT k=11 7x8x7 lb=10 29.65s
+open-modeU-0 TIMEOUT k=11 7x8x7 lb=10 34.84s
+open-modeU-1 TIMEOUT k=11 7x8x7 lb=10 35.24s
+open-modeU-3 TIMEOUT k=11 8x7x7 lb=10 23.26s
+open-modeU-2 TIMEOUT k=11 7x7x8 lb=10 30.19s
+open-free-2 TIMEOUT k=11 7x7x8 lb=10 44.43s
+open-free-3 TIMEOUT k=11 8x7x7 lb=10 36.12s
+open-modeU-4 TIMEOUT k=11 7x8x7 lb=10 30.78s
+open-free-5 TIMEOUT k=11 7x7x8 lb=10 22.71s
+open-modeU-5 TIMEOUT k=11 7x7x8 lb=10 25.23s
+open-free-4 TIMEOUT k=11 7x8x7 lb=10 42.78s
+open-modeU-6 TIMEOUT k=11 7x7x8 lb=10 20.67s
+open-free-6 TIMEOUT k=11 7x7x8 lb=10 23.19s
+open-modeU-7 TIMEOUT k=11 7x8x7 lb=10 29.43s
+open-modeU-8 TIMEOUT k=11 7x8x7 lb=10 19.93s
+open-free-7 TIMEOUT k=11 7x8x7 lb=10 41.65s
+open-free-8 TIMEOUT k=11 7x8x7 lb=10 37.13s
+open-free-9 TIMEOUT k=11 8x7x7 lb=10 36.77s
+open-free-10 TIMEOUT k=12 7x8x8 lb=11 30.73s
+open-modeU-10 TIMEOUT k=12 7x8x8 lb=11 21.14s
+open-modeU-9 TIMEOUT k=11 8x7x7 lb=10 50.39s
+open-modeU-11 TIMEOUT k=12 8x8x7 lb=11 21.58s
+open-modeU-12 TIMEOUT k=12 8x7x8 lb=11 19.55s
+open-free-13 TIMEOUT k=12 8x7x8 lb=11 23.30s
+open-free-11 TIMEOUT k=12 8x8x7 lb=11 49.80s
+open-modeU-13 TIMEOUT k=12 8x7x8 lb=11 23.30s
+open-free-12 TIMEOUT k=12 8x7x8 lb=11 71.15s
+open-free-14 TIMEOUT k=12 8x7x8 lb=11 37.48s
+open-modeU-14 TIMEOUT k=12 8x7x8 lb=11 37.82s
+open-free-15 TIMEOUT k=12 8x7x8 lb=11 48.99s
+open-free-16 TIMEOUT k=12 8x7x8 lb=11 36.16s
+open-modeU-16 TIMEOUT k=12 8x7x8 lb=11 36.94s
+open-modeU-15 TIMEOUT k=12 8x7x8 lb=11 53.14s
+open-free-17 TIMEOUT k=12 8x7x8 lb=11 30.44s
+open-modeU-17 TIMEOUT k=12 8x7x8 lb=11 38.85s
+open-modeU-18 TIMEOUT k=12 7x8x8 lb=11 34.56s
+open-free-19 TIMEOUT k=12 8x8x7 lb=11 26.22s
+open-free-18 TIMEOUT k=12 7x8x8 lb=11 54.00s
+open-modeU-20 TIMEOUT k=13 8x8x8 lb=12 16.32s
+open-free-20 TIMEOUT k=13 8x8x8 lb=12 22.36s
+open-free-21 TIMEOUT k=13 8x8x8 lb=12 12.52s
+open-free-22 TIMEOUT k=13 8x8x8 lb=12 17.88s
+open-modeU-19 TIMEOUT k=12 8x8x7 lb=11 43.77s
+open-modeU-21 TIMEOUT k=13 8x8x8 lb=12 28.09s
+open-modeU-22 TIMEOUT k=13 8x8x8 lb=12 20.23s
+open-free-25 TIMEOUT k=13 8x8x8 lb=12 16.07s
+open-free-23 TIMEOUT k=13 8x8x8 lb=12 29.30s
+open-modeU-23 TIMEOUT k=13 8x8x8 lb=12 32.84s
+open-free-24 TIMEOUT k=13 8x8x8 lb=12 27.97s
+open-free-26 TIMEOUT k=13 8x8x8 lb=12 13.68s
+open-free-28 TIMEOUT k=13 8x8x8 lb=12 13.23s
+open-free-27 TIMEOUT k=13 8x8x8 lb=12 17.68s
+open-free-29 TIMEOUT k=13 8x8x8 lb=12 14.71s
+open-free-30 TIMEOUT k=14 8x9x8 lb=12 23.78s
+open-free-31 TIMEOUT k=14 8x9x8 lb=12 19.44s
+open-free-35 TIMEOUT k=14 8x8x9 lb=12 12.80s
+open-free-34 TIMEOUT k=14 9x8x8 lb=12 35.74s
+open-free-32 TIMEOUT k=14 8x8x9 lb=12 54.94s
+open-free-36 TIMEOUT k=14 8x8x9 lb=12 26.75s
+open-free-37 TIMEOUT k=14 8x9x8 lb=12 14.68s
+open-free-38 TIMEOUT k=14 9x8x8 lb=12 14.16s
+open-free-33 TIMEOUT k=14 8x9x8 lb=12 70.26s
+open-free-39 TIMEOUT k=14 8x9x8 lb=12 16.86s
+{
+  "koszul_proved_cannot_drop": 2842,
+  "open_cores": 1894,
+  "als_tried": 1894,
+  "als_hits": 0,
+  "free_sat": {
+    "SAT": 0,
+    "UNSAT": 0,
+    "TIMEOUT": 40,
+    "OTHER": 0,
+    "n": 40,
+    "by_k": {
+      "11": {
+        "SAT": 0,
+        "UNSAT": 0,
+        "TIMEOUT": 10,
+        "OTHER": 0
+      },
+      "12": {
+        "SAT": 0,
+        "UNSAT": 0,
+        "TIMEOUT": 10,
+        "OTHER": 0
+      },
+      "13": {
+        "SAT": 0,
+        "UNSAT": 0,
+        "TIMEOUT": 10,
+        "OTHER": 0
+      },
+      "14": {
+        "SAT": 0,
+        "UNSAT": 0,
+        "TIMEOUT": 10,
+        "OTHER": 0
+      }
+    }
+  },
+  "mode_fixed_sat": {
+    "SAT": 0,
+    "UNSAT": 0,
+    "TIMEOUT": 24,
+    "OTHER": 0,
+    "n": 24,
+    "by_k": {
+      "11": {
+        "SAT": 0,
+        "UNSAT": 0,
+        "TIMEOUT": 10,
+        "OTHER": 0
+      },
+      "12": {
+        "SAT": 0,
+        "UNSAT": 0,
+        "TIMEOUT": 10,
+        "OTHER": 0
+      },
+      "13": {
+        "SAT": 0,
+        "UNSAT": 0,
+        "TIMEOUT": 4,
+        "OTHER": 0
+      }
+    }
+  },
+  "cross_checks": [],
+  "best_rank": 47,
+  "certificate": null
+}

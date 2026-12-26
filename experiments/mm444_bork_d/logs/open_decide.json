@@ -1,0 +1,70 @@
+{
+  "koszul_proved_cannot_drop": 2842,
+  "open_cores": 1894,
+  "als_tried": 1894,
+  "als_hits": 0,
+  "free_sat": {
+    "SAT": 0,
+    "UNSAT": 0,
+    "TIMEOUT": 40,
+    "OTHER": 0,
+    "n": 40,
+    "by_k": {
+      "11": {
+        "SAT": 0,
+        "UNSAT": 0,
+        "TIMEOUT": 10,
+        "OTHER": 0
+      },
+      "12": {
+        "SAT": 0,
+        "UNSAT": 0,
+        "TIMEOUT": 10,
+        "OTHER": 0
+      },
+      "13": {
+        "SAT": 0,
+        "UNSAT": 0,
+        "TIMEOUT": 10,
+        "OTHER": 0
+      },
+      "14": {
+        "SAT": 0,
+        "UNSAT": 0,
+        "TIMEOUT": 10,
+        "OTHER": 0
+      }
+    }
+  },
+  "mode_fixed_sat": {
+    "SAT": 0,
+    "UNSAT": 0,
+    "TIMEOUT": 24,
+    "OTHER": 0,
+    "n": 24,
+    "by_k": {
+      "11": {
+        "SAT": 0,
+        "UNSAT": 0,
+        "TIMEOUT": 10,
+        "OTHER": 0
+      },
+      "12": {
+        "SAT": 0,
+        "UNSAT": 0,
+        "TIMEOUT": 10,
+        "OTHER": 0
+      },
+      "13": {
+        "SAT": 0,
+        "UNSAT": 0,
+        "TIMEOUT": 4,
+        "OTHER": 0
+      }
+    }
+  },
+  "cross_checks": [],
+  "best_rank": 47,
+  "certificate": null,
+  "verified_hits": []
+}

@@ -1,0 +1,159 @@
+{
+  "raw_loaded": 89,
+  "invalid": 0,
+  "unique_rank47": 74,
+  "names": [
+    "alphatensor_r47",
+    "pr226_best_rank47",
+    "C2_kauers_moosbauer",
+    "C3_plinopt_mod2",
+    "C3b_plinopt_mod2_167",
+    "C4_sym_d12a",
+    "C5_flipfree",
+    "gamma47B_via_chen",
+    "chen_r47_far_1",
+    "chen_r47_far_2",
+    "pr226_rank47_discovered_1",
+    "pr226_rank47_discovered_2",
+    "pr226_rank47_discovered_3",
+    "pr226_rank47_discovered_4",
+    "pr226_rank47_discovered_5",
+    "pr226_rank47_discovered_6",
+    "pr226_rank47_discovered_7",
+    "pr226_rank47_discovered_8",
+    "pr226_rank47_discovered_9",
+    "pr226_rank47_discovered_10",
+    "pr226_rank47_discovered_11",
+    "pr226_rank47_discovered_12",
+    "pr226_rank47_discovered_13",
+    "pr226_rank47_discovered_14",
+    "pr226_rank47_discovered_15",
+    "pr226_rank47_discovered_16",
+    "pr226_rank47_discovered_17",
+    "pr226_rank47_discovered_18",
+    "pr226_rank47_discovered_19",
+    "pr226_rank47_discovered_20",
+    "pr226_rank47_discovered_21",
+    "pr226_rank47_discovered_22",
+    "pr226_rank47_discovered_23",
+    "pr226_rank47_discovered_24",
+    "pr226_rank47_discovered_25",
+    "pr226_rank47_discovered_26",
+    "pr226_rank47_discovered_27",
+    "pr226_rank47_discovered_28",
+    "pr226_rank47_discovered_29",
+    "pr226_rank47_discovered_30",
+    "pr226_rank47_discovered_31",
+    "pr226_rank47_discovered_32",
+    "pr226_rank47_discovered_33",
+    "pr226_rank47_discovered_34",
+    "pr226_rank47_discovered_35",
+    "pr226_rank47_discovered_36",
+    "pr226_rank47_discovered_37",
+    "pr226_rank47_discovered_38",
+    "pr226_rank47_discovered_39",
+    "pr226_rank47_discovered_40",
+    "pr226_rank47_discovered_41",
+    "pr226_rank47_discovered_42",
+    "pr226_rank47_discovered_43",
+    "pr226_rank47_discovered_44",
+    "pr226_rank47_discovered_45",
+    "pr226_rank47_discovered_46",
+    "pr226_rank47_discovered_47",
+    "pr226_rank47_discovered_48",
+    "pr226_rank47_discovered_49",
+    "pr226_rank47_discovered_50",
+    "pr226_rank47_discovered_51",
+    "pr226_rank47_discovered_52",
+    "pr226_rank47_discovered_53",
+    "pr226_rank47_discovered_54",
+    "pr226_rank47_discovered_55",
+    "pr226_rank47_discovered_56",
+    "pr226_rank47_discovered_57",
+    "pr226_rank47_discovered_58",
+    "pr226_rank47_discovered_59",
+    "pr226_rank47_discovered_60",
+    "pr226_rank47_discovered_61",
+    "pr226_rank47_discovered_62",
+    "pr226_rank47_discovered_63",
+    "pr227_r48_0000_collapsed_r47"
+  ]
+}
+alphatensor_full {'valid': True, 'rank': 47, 'brent_bad': 0, 'brent_total': 4096, 'random_products': 10000, 'random_fails': 0, 'used_transpose_w': False}
+loaded 74 schemes from seeds/pool_rank47.txt
+selftest ok scheme=alphatensor_r47 rank=47 sample_core=8x8x10
+flip-walk new rank-47 schemes: 0
+repair23 pairs=79994 triples=1199910 pair_flat_lt2=0 triple_flat_le2=0 improved=0 best=47
+mined cores: 4736
+  k=11 count=1184 best_vol=384 best_min_flat=6 le7=961 le6=246
+  k=12 count=1184 best_vol=448 best_min_flat=6 le7=621 le6=81
+  k=13 count=1184 best_vol=512 best_min_flat=6 le7=335 le6=13
+  k=14 count=1184 best_vol=576 best_min_flat=7 le7=74 le6=0
+SAT free jobs: 96 (flattening-UNSAT skipped cores: 0)
+free-3 TIMEOUT k=11 core=8x6x8 target=10 9.19s scheme=C3_plinopt_mod2
+free-1 TIMEOUT k=11 core=8x6x8 target=10 9.24s scheme=C3_plinopt_mod2
+free-0 TIMEOUT k=11 core=8x6x8 target=10 10.57s scheme=C3_plinopt_mod2
+free-2 TIMEOUT k=11 core=8x6x8 target=10 16.85s scheme=C3_plinopt_mod2
+free-6 TIMEOUT k=11 core=8x8x6 target=10 9.02s scheme=C2_kauers_moosbauer
+free-5 TIMEOUT k=11 core=6x8x8 target=10 10.90s scheme=C2_kauers_moosbauer
+free-4 TIMEOUT k=11 core=8x8x6 target=10 11.48s scheme=C2_kauers_moosbauer
+free-7 TIMEOUT k=11 core=8x8x6 target=10 8.25s scheme=C2_kauers_moosbauer
+free-8 TIMEOUT k=11 core=6x8x8 target=10 8.76s scheme=C2_kauers_moosbauer
+free-10 TIMEOUT k=11 core=8x8x6 target=10 11.08s scheme=C3b_plinopt_mod2_167
+free-11 TIMEOUT k=11 core=8x8x6 target=10 12.83s scheme=C3b_plinopt_mod2_167
+free-9 TIMEOUT k=11 core=6x8x8 target=10 18.14s scheme=C3b_plinopt_mod2_167
+free-12 TIMEOUT k=11 core=8x8x6 target=10 10.33s scheme=C3b_plinopt_mod2_167
+free-15 TIMEOUT k=11 core=8x6x8 target=10 9.53s scheme=C4_sym_d12a
+free-13 TIMEOUT k=11 core=8x8x6 target=10 18.29s scheme=C3b_plinopt_mod2_167
+free-16 TIMEOUT k=11 core=8x6x8 target=10 13.49s scheme=C4_sym_d12a
+free-17 TIMEOUT k=11 core=8x6x8 target=10 13.78s scheme=C4_sym_d12a
+free-14 TIMEOUT k=11 core=8x6x8 target=10 26.56s scheme=C4_sym_d12a
+free-18 TIMEOUT k=11 core=8x6x8 target=10 16.13s scheme=C4_sym_d12a
+free-19 TIMEOUT k=11 core=8x6x8 target=10 19.40s scheme=C4_sym_d12a
+free-20 TIMEOUT k=11 core=8x6x8 target=10 10.29s scheme=chen_r47_far_1
+free-21 TIMEOUT k=11 core=8x8x6 target=10 8.45s scheme=chen_r47_far_1
+free-22 TIMEOUT k=11 core=6x8x8 target=10 8.33s scheme=gamma47B_via_chen
+free-23 TIMEOUT k=11 core=6x8x8 target=10 9.55s scheme=pr226_rank47_discovered_3
+free-25 TIMEOUT k=11 core=8x6x8 target=10 8.27s scheme=pr226_rank47_discovered_4
+free-24 TIMEOUT k=11 core=8x8x6 target=10 15.19s scheme=pr226_rank47_discovered_4
+free-28 TIMEOUT k=11 core=8x6x8 target=10 8.38s scheme=pr226_rank47_discovered_6
+free-26 TIMEOUT k=11 core=8x8x6 target=10 15.10s scheme=pr226_rank47_discovered_6
+free-27 TIMEOUT k=11 core=8x8x6 target=10 8.95s scheme=pr226_rank47_discovered_6
+free-30 TIMEOUT k=11 core=8x6x8 target=10 10.31s scheme=pr226_rank47_discovered_9
+free-31 TIMEOUT k=11 core=6x8x8 target=10 11.45s scheme=pr226_rank47_discovered_10
+free-32 TIMEOUT k=11 core=6x8x8 target=10 11.40s scheme=pr226_rank47_discovered_11
+free-29 TIMEOUT k=11 core=8x8x6 target=10 15.79s scheme=pr226_rank47_discovered_9
+free-33 TIMEOUT k=11 core=6x8x8 target=10 11.91s scheme=pr226_rank47_discovered_11
+free-34 TIMEOUT k=11 core=8x8x6 target=10 14.30s scheme=pr226_rank47_discovered_11
+free-36 TIMEOUT k=11 core=8x8x6 target=10 12.53s scheme=pr226_rank47_discovered_16
+free-35 TIMEOUT k=11 core=8x6x8 target=10 13.93s scheme=pr226_rank47_discovered_15
+free-37 TIMEOUT k=11 core=8x8x6 target=10 11.80s scheme=pr226_rank47_discovered_17
+free-40 TIMEOUT k=11 core=8x6x8 target=10 12.55s scheme=pr226_rank47_discovered_17
+free-38 TIMEOUT k=11 core=6x8x8 target=10 17.93s scheme=pr226_rank47_discovered_17
+free-39 TIMEOUT k=11 core=8x8x6 target=10 18.85s scheme=pr226_rank47_discovered_17
+free-41 TIMEOUT k=11 core=8x6x8 target=10 14.82s scheme=pr226_rank47_discovered_19
+free-42 TIMEOUT k=11 core=8x8x6 target=10 14.60s scheme=pr226_rank47_discovered_19
+free-44 TIMEOUT k=11 core=8x8x6 target=10 11.03s scheme=pr226_rank47_discovered_19
+free-45 TIMEOUT k=11 core=8x8x6 target=10 9.42s scheme=pr226_rank47_discovered_12
+free-46 TIMEOUT k=11 core=8x8x6 target=10 10.51s scheme=pr226_rank47_discovered_12
+free-43 TIMEOUT k=11 core=8x6x8 target=10 20.92s scheme=pr226_rank47_discovered_19
+free-47 TIMEOUT k=11 core=8x8x6 target=10 17.44s scheme=pr226_rank47_discovered_20
+free-49 TIMEOUT k=11 core=6x8x8 target=10 12.65s scheme=pr226_rank47_discovered_20
+free-48 TIMEOUT k=11 core=8x8x6 target=10 23.76s scheme=pr226_rank47_discovered_20
+free-50 TIMEOUT k=11 core=8x8x6 target=10 18.92s scheme=pr226_rank47_discovered_21
+free-52 TIMEOUT k=11 core=8x6x8 target=10 26.06s scheme=pr226_rank47_discovered_21
+free-53 TIMEOUT k=11 core=8x8x6 target=10 22.41s scheme=pr226_rank47_discovered_21
+free-54 TIMEOUT k=11 core=8x6x8 target=10 23.34s scheme=pr226_rank47_discovered_21
+free-51 TIMEOUT k=11 core=8x8x6 target=10 34.86s scheme=pr226_rank47_discovered_21
+free-55 TIMEOUT k=11 core=8x6x8 target=10 17.35s scheme=pr226_rank47_discovered_23
+free-57 TIMEOUT k=11 core=6x8x8 target=10 16.22s scheme=pr226_rank47_discovered_23
+free-56 TIMEOUT k=11 core=8x6x8 target=10 24.26s scheme=pr226_rank47_discovered_23
+free-59 TIMEOUT k=11 core=8x6x8 target=10 16.31s scheme=pr226_rank47_discovered_25
+free-60 TIMEOUT k=11 core=8x8x6 target=10 18.08s scheme=pr226_rank47_discovered_27
+free-58 TIMEOUT k=11 core=8x6x8 target=10 40.65s scheme=pr226_rank47_discovered_25
+free-61 TIMEOUT k=11 core=8x8x6 target=10 23.98s scheme=pr226_rank47_discovered_27
+free-62 TIMEOUT k=11 core=8x8x6 target=10 19.56s scheme=pr226_rank47_discovered_26
+free-63 TIMEOUT k=11 core=8x8x6 target=10 20.67s scheme=pr226_rank47_discovered_28
+free-64 TIMEOUT k=11 core=8x8x6 target=10 23.91s scheme=pr226_rank47_discovered_28
+free-66 TIMEOUT k=11 core=8x6x8 target=10 19.27s scheme=pr226_rank47_discovered_30
+free-67 TIMEOUT k=11 core=8x8x6 target=10 18.94s scheme=pr226_rank47_discovered_33

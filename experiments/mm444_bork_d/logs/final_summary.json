@@ -1,0 +1,33 @@
+{
+  "best_rank": 47,
+  "rank_46_found": false,
+  "primary_pool_rank47": 74,
+  "sandwich_seeds": 36,
+  "descent_seeds": 7,
+  "repair23": {
+    "pairs": 79994,
+    "triples": 1199910,
+    "improved": 0
+  },
+  "cores": {
+    "primary": 4736,
+    "sandwich": 1152,
+    "descent": 336,
+    "best_primary": {
+      "11": {"flat": [8, 6, 8], "vol": 384},
+      "12": {"flat": [9, 6, 9], "vol": 486},
+      "13": {"flat": [12, 6, 10], "vol": 720},
+      "14": {"flat": [11, 7, 10], "vol": 770}
+    }
+  },
+  "koszul_cannot_drop": {
+    "primary": 2842,
+    "sandwich": 634,
+    "descent": 322,
+    "total": 3798
+  },
+  "sat": {
+    "free": {"SAT": 0, "UNSAT": 0, "TIMEOUT": 40},
+    "mode_fixed": {"SAT": 0, "UNSAT": 0, "TIMEOUT": 24}
+  }
+}

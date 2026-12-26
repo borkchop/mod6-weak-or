@@ -1,0 +1,5 @@
+repair start rank=46 residual=16
+after 2-flip residual=16
+after atom replace residual=16 atoms=16
+after 3-flip samples residual=16
+repair done residual=16 brent=16 rank=46

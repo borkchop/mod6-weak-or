@@ -1,0 +1,17 @@
+{
+  "seconds": 398.697,
+  "trajectories": 727,
+  "best_rank": 49,
+  "hits46": 0,
+  "final_rank_le46": 0,
+  "final_rank_47": 0,
+  "final_rank_48": 0,
+  "final_rank_ge49": 727,
+  "known5_classes_hit": 0,
+  "new_rank47_classes": 0,
+  "rank47_in_known5": 0,
+  "rank47_in_new_classes": 0,
+  "rank_hist": {"49": 387, "50": 17, "51": 4, "53": 15, "54": 10, "55": 3, "58": 1, "59": 2, "60": 5, "61": 24, "62": 97, "63": 90, "64": 72},
+  "seed_trajectories": {"strassen_split52": 145, "naive442x2_64": 145, "strassen442x2_56": 145, "strassen49": 146, "schoolbook64": 146},
+  "seed_rank47": {}
+}

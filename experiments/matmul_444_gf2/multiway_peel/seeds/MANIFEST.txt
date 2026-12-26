@@ -1,0 +1,16 @@
+strassen2_r49	valid=True	rank=49
+naive_r64	valid=True	rank=64
+alphatensor_r47	valid=True	rank=47
+moosbauer_r47	valid=True	rank=47
+chen_C5_r47	valid=True	rank=47
+chen_C4_r47	valid=True	rank=47
+chen_AT47	valid=True	rank=47
+chen_KM47	valid=True	rank=47
+chen_plinopt_r47	valid=True	rank=47
+chen_plinopt167_r47	valid=True	rank=47
+chen_strassen2_r49	valid=True	rank=49
+chen_r47_far_0	valid=True	rank=47
+chen_r47_far_1	valid=True	rank=47
+chen_r47_far_2	valid=True	rank=47
+r48_sample	600
+sym_sample	60

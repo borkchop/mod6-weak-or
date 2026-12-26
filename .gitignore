@@ -21,3 +21,8 @@ experiments/unrestricted_derivative_n28/cube_dual
 experiments/unrestricted_derivative_n28/even_product_sep
 experiments/unrestricted_derivative_n28/unrestricted_degree
 experiments/unrestricted_derivative_n28/__pycache__/
+experiments/matmul_444_gf2/multiway_peel/multiway_collapse
+experiments/matmul_444_gf2/multiway_peel/peel_siege
+experiments/matmul_444_gf2/multiway_peel/logs/
+experiments/matmul_444_gf2/multiway_peel/seeds/r48/
+experiments/matmul_444_gf2/multiway_peel/seeds/sym/

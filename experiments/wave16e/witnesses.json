@@ -1,0 +1,11 @@
+{
+  "wave": "16E",
+  "repo": "borkchop/mod6-weak-or",
+  "base": "08f772ab2feb0364dfe5addfb2e2bfa7e1a2b9f3",
+  "status": "INCOMPLETE",
+  "reason": "The 18-minute wall-clock cap expired before any folding, gluing, or composition search was run. No (H_2, H_3, q, P) witness and no composed gadget was captured.",
+  "witnesses": [],
+  "folding_census": [],
+  "glue_census": [],
+  "claimed_ratio_break": false
+}

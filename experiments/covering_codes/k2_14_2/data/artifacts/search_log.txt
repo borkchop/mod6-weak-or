@@ -1,0 +1,21 @@
+K_2(14,2) search log
+date: 2026-12-26 UTC
+target: M<=247, R=2, n=14
+result: no covering of size <=247 found
+best near-cover: 247 words, 30 holes, covering radius 3
+verified 248-cover: 0 holes, both checkers PASS
+
+seed_248: size 248 holes 0 radius 2
+near_247_drop1: size 247 holes 30 radius 3
+greedy_247: size 247 holes 261
+sa_greedy_det_180s: size 247 holes 252
+sa_random_247_240s: size 247 holes 695
+ils_kicks_from_30_holes: returned to 30 holes on every trial
+2-for-1 switches from 248: 30628 pairs, 0 successes
+3-for-2 low-unique triples: 1140 checked, 0 successes
+direct_sum_256 drop1: 50 holes, 90s SA stayed at 50
+matrix_k10_m16: covering M=256
+matrix_k10_m15: best 19 syndrome holes (M=240)
+matrix_k12_m62_known: covering rediscovered by CP-SAT with hint
+matrix_k12_m61_known: CP-SAT UNKNOWN after 180s
+matrix_k12_drop_one_syndrome: 36 holes, local search stuck

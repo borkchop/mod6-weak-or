@@ -1,0 +1,7 @@
+verifier: cpp-bfs-hypercube
+file: data/artifacts/seed_248.txt
+size: 248
+covering_radius: 2
+uncovered: 0
+distance_histogram: 248 3296 12840 0 0 0 0 0 0 0 0 0 0 0 0
+PASS

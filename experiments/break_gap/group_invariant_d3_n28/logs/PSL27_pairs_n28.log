@@ -1,0 +1,7 @@
+group=PSL27_pairs n=28 orbits=[1, 5, 29] M=35 gens=2
+seed weight<=3: 35 distinct profiles
+enumerated subset_orbits=1606431 unique_profiles=347
+forced q=0 or b=0 profiles added: 347
+UNSAT at iter=1 profiles=382 vars=90561 clauses=324400
+wrote unsat profile certificate /agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/proofs/PSL27_pairs_n28.unsat.json masks=382
+{"group": "PSL27_pairs", "n": 28, "M": 35, "orbits": [1, 5, 29], "seed_profiles": 35, "status": "UNSAT", "require_nonsymmetric": false, "iterations": 1, "profiles": 382, "vars": 90561, "clauses": 324400, "wall_s": 24.062, "log": "/agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/logs/PSL27_pairs_n28.log"}

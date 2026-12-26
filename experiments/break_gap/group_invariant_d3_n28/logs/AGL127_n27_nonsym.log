@@ -1,0 +1,8 @@
+group=AGL127 n=27 orbits=[1, 1, 5] M=7 gens=4
+seed weight<=3: 7 distinct profiles
+enumerated subset_orbits=191847 unique_profiles=15919
+forced q=0 or b=0 profiles added: 289
+require-nonsymmetric: 8 difference witnesses
+UNSAT at iter=1 profiles=296 vars=13366 clauses=47945
+wrote unsat profile certificate /agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/proofs/AGL127_n27_nonsym.unsat.json masks=296
+{"group": "AGL127", "n": 27, "M": 7, "orbits": [1, 1, 5], "seed_profiles": 7, "status": "UNSAT", "require_nonsymmetric": true, "iterations": 1, "profiles": 296, "vars": 13366, "clauses": 47945, "wall_s": 13.816, "log": "/agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/logs/AGL127_n27_nonsym.log"}

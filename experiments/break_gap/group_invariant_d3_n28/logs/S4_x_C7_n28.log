@@ -1,0 +1,7 @@
+group=S4_x_C7 n=28 orbits=[1, 7, 38] M=46 gens=3
+seed weight<=3: 46 distinct profiles
+enumerated subset_orbits=1673809 unique_profiles=689
+forced q=0 or b=0 profiles added: 689
+UNSAT at iter=1 profiles=735 vars=229366 clauses=821963
+wrote unsat profile certificate /agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/proofs/S4_x_C7_n28.unsat.json masks=735
+{"group": "S4_x_C7", "n": 28, "M": 46, "orbits": [1, 7, 38], "seed_profiles": 46, "status": "UNSAT", "require_nonsymmetric": false, "iterations": 1, "profiles": 735, "vars": 229366, "clauses": 821963, "wall_s": 30.385, "log": "/agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/logs/S4_x_C7_n28.log"}

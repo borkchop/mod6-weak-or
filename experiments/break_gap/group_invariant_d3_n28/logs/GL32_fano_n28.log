@@ -1,0 +1,6 @@
+group=GL32_fano n=28 orbits=[2, 8, 41] M=51 gens=2
+seed weight<=3: 51 distinct profiles
+enumerated subset_orbits=1631199 unique_profiles=2576
+enumerated seed profiles added: 2535
+  solve timeout after 90.451s
+{"group": "GL32_fano", "n": 28, "M": 51, "orbits": [2, 8, 41], "seed_profiles": 51, "status": "TIMEOUT", "require_nonsymmetric": false, "iterations": 1, "profiles": 2586, "vars": 175677, "clauses": 753498, "wall_s": 109.379, "log": "/agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/logs/GL32_fano_n28.log"}

@@ -1,0 +1,10 @@
+group=S26 n=26 orbits=[1, 1, 1] M=3 gens=2
+seed weight<=3: 3 distinct profiles
+iter=1 profiles=3 viol=16777215 sample=256 q=111 b=000
+  added 6 new profiles
+iter=2 profiles=9 viol=17192110 sample=256 q=101 b=021
+  added 5 new profiles
+iter=3 profiles=14 viol=0 sample=0 q=111 b=021
+checker reported 0 violations; independent: independent n=26 scanned=67108863 violations=0
+verified witness -> /agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/artifacts/WITNESS_S26_n26.json symmetric=True
+{"group": "S26", "n": 26, "M": 3, "orbits": [1, 1, 1], "seed_profiles": 3, "status": "SAT", "require_nonsymmetric": false, "symmetric": true, "independent": "independent n=26 scanned=67108863 violations=0", "iterations": 3, "profiles": 14, "vars": 298, "clauses": 1017, "wall_s": 1.96, "log": "/agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/logs/S26_n26.log"}

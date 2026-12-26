@@ -1,0 +1,25 @@
+group=S27_plus_fix n=28 orbits=[2, 2, 2] M=6 gens=2
+seed weight<=3: 6 distinct profiles
+enumerated subset_orbits=55 unique_profiles=9
+forced q=0 or b=0 profiles added: 9
+iter=1 profiles=15 viol=2223000 sample=256 q=101010 b=021120
+  added 2 new profiles
+iter=2 profiles=17 viol=33181410 sample=256 q=111110 b=002010
+  added 3 new profiles
+iter=3 profiles=20 viol=17401410 sample=256 q=111111 b=021220
+  added 2 new profiles
+iter=4 profiles=22 viol=33181410 sample=256 q=111011 b=001122
+  added 3 new profiles
+iter=5 profiles=25 viol=888031 sample=256 q=111111 b=001220
+  added 2 new profiles
+iter=6 profiles=27 viol=296037 sample=256 q=111110 b=021022
+  added 2 new profiles
+iter=7 profiles=29 viol=13040820 sample=256 q=111111 b=022012
+  added 2 new profiles
+iter=8 profiles=31 viol=351 sample=256 q=111011 b=012010
+  added 1 new profiles
+iter=9 profiles=32 viol=18271890 sample=256 q=101010 b=011220
+  added 2 new profiles
+UNSAT at iter=10 profiles=34 vars=1158 clauses=4016
+wrote unsat profile certificate /agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/proofs/S27_plus_fix_n28.unsat.json masks=34
+{"group": "S27_plus_fix", "n": 28, "M": 6, "orbits": [2, 2, 2], "seed_profiles": 6, "status": "UNSAT", "require_nonsymmetric": false, "iterations": 10, "profiles": 34, "vars": 1158, "clauses": 4016, "wall_s": 28.117, "log": "/agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/logs/S27_plus_fix_n28.log"}

@@ -1,0 +1,19 @@
+{
+  "group": "F3cubed_translations_apex",
+  "n": 28,
+  "M": 146,
+  "orbits": [
+    2,
+    14,
+    130
+  ],
+  "seed_profiles": 146,
+  "status": "TIMEOUT",
+  "require_nonsymmetric": false,
+  "iterations": 1,
+  "profiles": 2792,
+  "vars": 320950,
+  "clauses": 1367471,
+  "wall_s": 147.055,
+  "log": "/agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/logs/F3cubed_translations_apex_n28.log"
+}

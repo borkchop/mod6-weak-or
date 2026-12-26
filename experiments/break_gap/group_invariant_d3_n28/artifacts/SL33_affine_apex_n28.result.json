@@ -1,0 +1,19 @@
+{
+  "group": "SL33_affine_apex",
+  "n": 28,
+  "M": 7,
+  "orbits": [
+    2,
+    2,
+    3
+  ],
+  "seed_profiles": 7,
+  "status": "UNSAT",
+  "require_nonsymmetric": false,
+  "iterations": 6,
+  "profiles": 73,
+  "vars": 3017,
+  "clauses": 10595,
+  "wall_s": 93.511,
+  "log": "/agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/logs/SL33_affine_apex_n28.log"
+}

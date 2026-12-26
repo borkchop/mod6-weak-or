@@ -1,0 +1,7 @@
+group=TransFrob n=27 orbits=[1, 5, 41] M=47 gens=4
+seed weight<=3: 47 distinct profiles
+enumerated subset_orbits=1657631 unique_profiles=117
+forced q=0 or b=0 profiles added: 117
+require-nonsymmetric: 88 difference witnesses
+iter=1 profiles=164 viol=11162691 sample=256 q=11111111111111111111111111111111111111111111111 b=20202012101210210212121210101212102122100101012
+  added 60 new profiles

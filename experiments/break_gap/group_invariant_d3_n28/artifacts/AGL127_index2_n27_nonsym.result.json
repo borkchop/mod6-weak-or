@@ -1,0 +1,19 @@
+{
+  "group": "AGL127_index2",
+  "n": 27,
+  "M": 11,
+  "orbits": [
+    1,
+    1,
+    9
+  ],
+  "seed_profiles": 11,
+  "status": "UNSAT",
+  "require_nonsymmetric": true,
+  "iterations": 1,
+  "profiles": 550,
+  "vars": 38920,
+  "clauses": 139607,
+  "wall_s": 13.934,
+  "log": "/agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/logs/AGL127_index2_n27_nonsym.log"
+}

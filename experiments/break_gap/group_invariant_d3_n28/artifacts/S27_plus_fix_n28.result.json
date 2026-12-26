@@ -1,0 +1,19 @@
+{
+  "group": "S27_plus_fix",
+  "n": 28,
+  "M": 6,
+  "orbits": [
+    2,
+    2,
+    2
+  ],
+  "seed_profiles": 6,
+  "status": "UNSAT",
+  "require_nonsymmetric": false,
+  "iterations": 10,
+  "profiles": 34,
+  "vars": 1158,
+  "clauses": 4016,
+  "wall_s": 28.117,
+  "log": "/agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/logs/S27_plus_fix_n28.log"
+}

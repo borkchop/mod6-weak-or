@@ -1,0 +1,19 @@
+{
+  "group": "AGL127_apex",
+  "n": 28,
+  "M": 10,
+  "orbits": [
+    2,
+    2,
+    6
+  ],
+  "seed_profiles": 10,
+  "status": "UNSAT",
+  "require_nonsymmetric": false,
+  "iterations": 8,
+  "profiles": 872,
+  "vars": 56062,
+  "clauses": 199445,
+  "wall_s": 34.611,
+  "log": "/agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/logs/AGL127_apex_n28.log"
+}

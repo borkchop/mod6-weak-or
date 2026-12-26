@@ -1,0 +1,17 @@
+group=SL33_affine_apex n=28 orbits=[2, 2, 3] M=7 gens=9
+seed weight<=3: 7 distinct profiles
+enumerated subset_orbits=2659 unique_profiles=19
+forced q=0 or b=0 profiles added: 19
+iter=1 profiles=26 viol=45238986 sample=256 q=1011110 b=0120110
+  added 16 new profiles
+iter=2 profiles=42 viol=30263247 sample=256 q=1010111 b=0221111
+  added 13 new profiles
+iter=3 profiles=55 viol=20139030 sample=256 q=1111110 b=0110222
+  added 6 new profiles
+iter=4 profiles=61 viol=33181410 sample=256 q=1110111 b=0011222
+  added 9 new profiles
+iter=5 profiles=70 viol=17551 sample=256 q=1111111 b=0022112
+  added 3 new profiles
+UNSAT at iter=6 profiles=73 vars=3017 clauses=10595
+wrote unsat profile certificate /agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/proofs/SL33_affine_apex_n28.unsat.json masks=73
+{"group": "SL33_affine_apex", "n": 28, "M": 7, "orbits": [2, 2, 3], "seed_profiles": 7, "status": "UNSAT", "require_nonsymmetric": false, "iterations": 6, "profiles": 73, "vars": 3017, "clauses": 10595, "wall_s": 93.511, "log": "/agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/logs/SL33_affine_apex_n28.log"}

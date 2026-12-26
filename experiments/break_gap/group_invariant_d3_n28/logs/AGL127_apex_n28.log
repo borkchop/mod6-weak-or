@@ -1,0 +1,21 @@
+group=AGL127_apex n=28 orbits=[2, 2, 6] M=10 gens=4
+seed weight<=3: 10 distinct profiles
+enumerated subset_orbits=383695 unique_profiles=289
+forced q=0 or b=0 profiles added: 289
+iter=1 profiles=299 viol=905581 sample=256 q=1111111111 b=0021111111
+  added 85 new profiles
+iter=2 profiles=384 viol=51388560 sample=256 q=1011111110 b=0121111111
+  added 104 new profiles
+iter=3 profiles=488 viol=33181410 sample=256 q=1111111110 b=0010222220
+  added 151 new profiles
+iter=4 profiles=639 viol=376767 sample=256 q=1111111110 b=0212222221
+  added 55 new profiles
+iter=5 profiles=694 viol=2925 sample=256 q=1111111111 b=0110222220
+  added 5 new profiles
+iter=6 profiles=699 viol=8732646 sample=256 q=1110111111 b=0222111112
+  added 92 new profiles
+iter=7 profiles=791 viol=30421755 sample=256 q=1010111110 b=0111222220
+  added 81 new profiles
+UNSAT at iter=8 profiles=872 vars=56062 clauses=199445
+wrote unsat profile certificate /agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/proofs/AGL127_apex_n28.unsat.json masks=872
+{"group": "AGL127_apex", "n": 28, "M": 10, "orbits": [2, 2, 6], "seed_profiles": 10, "status": "UNSAT", "require_nonsymmetric": false, "iterations": 8, "profiles": 872, "vars": 56062, "clauses": 199445, "wall_s": 34.611, "log": "/agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/logs/AGL127_apex_n28.log"}

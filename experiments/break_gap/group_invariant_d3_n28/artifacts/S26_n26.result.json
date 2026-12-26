@@ -1,0 +1,31 @@
+{
+  "group": "S26",
+  "n": 26,
+  "M": 3,
+  "orbits": [
+    1,
+    1,
+    1
+  ],
+  "seed_profiles": 3,
+  "status": "SAT",
+  "require_nonsymmetric": false,
+  "q_orbit": [
+    1,
+    1,
+    1
+  ],
+  "b_orbit": [
+    0,
+    2,
+    1
+  ],
+  "symmetric": true,
+  "independent": "independent n=26 scanned=67108863 violations=0",
+  "iterations": 3,
+  "profiles": 14,
+  "vars": 298,
+  "clauses": 1017,
+  "wall_s": 1.96,
+  "log": "/agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/logs/S26_n26.log"
+}

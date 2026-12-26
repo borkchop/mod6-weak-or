@@ -1,0 +1,19 @@
+{
+  "group": "A7_pts_pairs",
+  "n": 28,
+  "M": 21,
+  "orbits": [
+    2,
+    5,
+    14
+  ],
+  "seed_profiles": 21,
+  "status": "UNSAT",
+  "require_nonsymmetric": false,
+  "iterations": 7,
+  "profiles": 376,
+  "vars": 47565,
+  "clauses": 169624,
+  "wall_s": 24.834,
+  "log": "/agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/logs/A7_pts_pairs_n28.log"
+}

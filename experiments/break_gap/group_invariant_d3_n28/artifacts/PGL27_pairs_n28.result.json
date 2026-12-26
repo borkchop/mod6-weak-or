@@ -1,0 +1,19 @@
+{
+  "group": "PGL27_pairs",
+  "n": 28,
+  "M": 24,
+  "orbits": [
+    1,
+    4,
+    19
+  ],
+  "seed_profiles": 24,
+  "status": "UNSAT",
+  "require_nonsymmetric": false,
+  "iterations": 1,
+  "profiles": 528,
+  "vars": 93447,
+  "clauses": 335037,
+  "wall_s": 25.639,
+  "log": "/agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/logs/PGL27_pairs_n28.log"
+}

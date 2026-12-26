@@ -1,0 +1,19 @@
+{
+  "group": "C4_x_C7",
+  "n": 28,
+  "M": 132,
+  "orbits": [
+    1,
+    14,
+    117
+  ],
+  "seed_profiles": 132,
+  "status": "TIMEOUT",
+  "require_nonsymmetric": false,
+  "iterations": 1,
+  "profiles": 3138,
+  "vars": 432401,
+  "clauses": 1856640,
+  "wall_s": 141.396,
+  "log": "/agent/repos/mod6-weak-or/experiments/break_gap/group_invariant_d3_n28/logs/C4_x_C7_n28.log"
+}

@@ -1,0 +1,15 @@
+ok d=4 K=2 N=1 mask=0 via=symmetric_P
+ok d=4 K=2 N=2 mask=0 via=symmetric_P
+ok d=4 K=2 N=3 mask=1 via=symmetric_P
+ok d=4 K=2 N=4 mask=1 via=symmetric_P
+ok d=4 K=2 N=5 mask=1 via=symmetric_P
+ok d=4 K=2 N=6 mask=2 via=symmetric_P
+ok d=4 K=2 N=7 mask=2 via=symmetric_P
+ok d=4 K=2 N=8 mask=2 via=symmetric_P
+ok d=4 K=2 N=9 mask=7 via=symmetric_P
+ok d=4 K=2 N=10 mask=7 via=symmetric_P
+ok d=4 K=2 N=11 mask=7 via=symmetric_P
+ok d=4 K=2 N=12 mask=9 via=symmetric_P
+ok d=4 K=2 N=13 mask=9 via=symmetric_P
+ok d=4 K=2 N=14 mask=9 via=symmetric_P
+{"d": 4, "K": 2, "N_sym": 14, "fail_at": 15, "witness": {"N": 14, "mask": 9, "via": "symmetric_P", "zeros": [0, 2, 5, 7, 8, 10, 13]}}

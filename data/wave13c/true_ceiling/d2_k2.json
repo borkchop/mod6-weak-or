@@ -1,0 +1,9 @@
+ok d=2 K=2 N=1 mask=0 via=symmetric_P
+ok d=2 K=2 N=2 mask=0 via=symmetric_P
+ok d=2 K=2 N=3 mask=1 via=symmetric_P
+ok d=2 K=2 N=4 mask=1 via=symmetric_P
+ok d=2 K=2 N=5 mask=1 via=symmetric_P
+ok d=2 K=2 N=6 mask=2 via=symmetric_P
+ok d=2 K=2 N=7 mask=2 via=symmetric_P
+ok d=2 K=2 N=8 mask=2 via=symmetric_P
+{"d": 2, "K": 2, "N_sym": 8, "fail_at": 9, "witness": {"N": 8, "mask": 2, "via": "symmetric_P", "zeros": [0, 1, 4, 5, 8]}}

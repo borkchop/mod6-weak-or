@@ -94,7 +94,9 @@ The files under `lean/KnuthEx225/` prove, for every `m > 1`, that every vertex r
 - the even middle rows on columns `z ≥ k`: the return is `(m - z + 1, y)`;
 - the even row `y = 1` on columns `k-1 ≤ z ≤ m-2`: the return is `(k-1, z+1)`.
 
-The even row `y = 1` on columns `2 ≤ z ≤ k-2` has its diagonal, hold, rise, and final-climb blocks proved, but the assembled return theorem is not yet written. The even middle rows with `2 ≤ z ≤ k-2` are also still open.
+- the even row `y = 1` on columns `2 ≤ z ≤ k-2`: the return is `(m-1, m-z)`.
+
+The even middle rows with `2 ≤ y < k` and `2 ≤ z ≤ k-2` have the first climb block proved, but the assembled return theorem is not yet written.
 
 The cycle argument is formalized far enough to use a section cover. If the first-return orbit on `x = 0` visits every section point, then the walk from `(0, 0, 0)` visits every vertex and has period `m^3`. Kernel evaluation checks that section cover for every `m` from `2` through `10`. The theorem `sb3_hamiltonian_small` records the resulting single cycle for those moduli.
 

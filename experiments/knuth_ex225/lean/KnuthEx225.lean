@@ -9,6 +9,7 @@ import KnuthEx225.Hamiltonian
 import KnuthEx225.EvenLoop
 import KnuthEx225.EvenY1Low
 import KnuthEx225.EvenY1Return
+import KnuthEx225.EvenMid
 
 #print axioms KnuthEx225.next_is_edge
 #print axioms KnuthEx225.next_bijective

@@ -1,0 +1,93 @@
+=== ternary zero-set checks ===
+  VERIFIED b=1 degree=1 period=3 weights=0..18
+  TAMPER_REJECTED b=1 leading-coeff cleared
+  VERIFIED b=2 degree=5 period=9 weights=0..54
+  TAMPER_REJECTED b=2 leading-coeff cleared
+  VERIFIED b=3 degree=17 period=27 weights=0..162
+  TAMPER_REJECTED b=3 leading-coeff cleared
+  VERIFIED b=4 degree=53 period=81 weights=0..486
+  TAMPER_REJECTED b=4 leading-coeff cleared
+  VERIFIED b=5 degree=161 period=243 weights=0..1458
+  TAMPER_REJECTED b=5 leading-coeff cleared
+=== binary zero-set checks ===
+  VERIFIED a=1 degree=1 period=2 weights=0..16
+  TAMPER_REJECTED a=1 leading-coeff flipped
+  VERIFIED a=2 degree=3 period=4 weights=0..32
+  TAMPER_REJECTED a=2 leading-coeff flipped
+  VERIFIED a=3 degree=7 period=8 weights=0..64
+  TAMPER_REJECTED a=3 leading-coeff flipped
+  VERIFIED a=4 degree=15 period=16 weights=0..128
+  TAMPER_REJECTED a=4 leading-coeff flipped
+  VERIFIED a=5 degree=31 period=32 weights=0..256
+  TAMPER_REJECTED a=5 leading-coeff flipped
+  VERIFIED a=6 degree=63 period=64 weights=0..512
+  TAMPER_REJECTED a=6 leading-coeff flipped
+  VERIFIED a=7 degree=127 period=128 weights=0..1024
+  TAMPER_REJECTED a=7 leading-coeff flipped
+  VERIFIED a=8 degree=255 period=256 weights=0..2048
+  TAMPER_REJECTED a=8 leading-coeff flipped
+=== mod-6 weak-OR family on all weights ===
+  VERIFIED a=1 b=1 N=5 d=1 d2=1 d3=1
+  TAMPER_REJECTED a=1 b=1 ternary leading coeff cleared
+  VERIFIED a=1 b=2 N=17 d=5 d2=1 d3=5
+  TAMPER_REJECTED a=1 b=2 ternary leading coeff cleared
+  VERIFIED a=1 b=3 N=53 d=17 d2=1 d3=17
+  TAMPER_REJECTED a=1 b=3 ternary leading coeff cleared
+  VERIFIED a=1 b=4 N=161 d=53 d2=1 d3=53
+  TAMPER_REJECTED a=1 b=4 ternary leading coeff cleared
+  VERIFIED a=2 b=1 N=11 d=3 d2=3 d3=1
+  TAMPER_REJECTED a=2 b=1 ternary leading coeff cleared
+  VERIFIED a=2 b=2 N=35 d=5 d2=3 d3=5
+  TAMPER_REJECTED a=2 b=2 ternary leading coeff cleared
+  VERIFIED a=2 b=3 N=107 d=17 d2=3 d3=17
+  TAMPER_REJECTED a=2 b=3 ternary leading coeff cleared
+  VERIFIED a=2 b=4 N=323 d=53 d2=3 d3=53
+  TAMPER_REJECTED a=2 b=4 ternary leading coeff cleared
+  VERIFIED a=3 b=1 N=23 d=7 d2=7 d3=1
+  TAMPER_REJECTED a=3 b=1 ternary leading coeff cleared
+  VERIFIED a=3 b=2 N=71 d=7 d2=7 d3=5
+  TAMPER_REJECTED a=3 b=2 ternary leading coeff cleared
+  VERIFIED a=3 b=3 N=215 d=17 d2=7 d3=17
+  TAMPER_REJECTED a=3 b=3 ternary leading coeff cleared
+  VERIFIED a=3 b=4 N=647 d=53 d2=7 d3=53
+  TAMPER_REJECTED a=3 b=4 ternary leading coeff cleared
+  VERIFIED a=4 b=1 N=47 d=15 d2=15 d3=1
+  TAMPER_REJECTED a=4 b=1 ternary leading coeff cleared
+  VERIFIED a=4 b=2 N=143 d=15 d2=15 d3=5
+  TAMPER_REJECTED a=4 b=2 ternary leading coeff cleared
+  VERIFIED a=4 b=3 N=431 d=17 d2=15 d3=17
+  TAMPER_REJECTED a=4 b=3 ternary leading coeff cleared
+  VERIFIED a=4 b=4 N=1295 d=53 d2=15 d3=53
+  TAMPER_REJECTED a=4 b=4 ternary leading coeff cleared
+  VERIFIED a=5 b=1 N=95 d=31 d2=31 d3=1
+  TAMPER_REJECTED a=5 b=1 ternary leading coeff cleared
+  VERIFIED a=5 b=2 N=287 d=31 d2=31 d3=5
+  TAMPER_REJECTED a=5 b=2 ternary leading coeff cleared
+  VERIFIED a=5 b=3 N=863 d=31 d2=31 d3=17
+  TAMPER_REJECTED a=5 b=3 ternary leading coeff cleared
+  VERIFIED a=5 b=4 N=2591 d=53 d2=31 d3=53
+  TAMPER_REJECTED a=5 b=4 ternary leading coeff cleared
+  VERIFIED a=6 b=1 N=191 d=63 d2=63 d3=1
+  TAMPER_REJECTED a=6 b=1 ternary leading coeff cleared
+  VERIFIED a=6 b=2 N=575 d=63 d2=63 d3=5
+  TAMPER_REJECTED a=6 b=2 ternary leading coeff cleared
+  VERIFIED a=6 b=3 N=1727 d=63 d2=63 d3=17
+  TAMPER_REJECTED a=6 b=3 ternary leading coeff cleared
+  VERIFIED a=6 b=4 N=5183 d=63 d2=63 d3=53
+  TAMPER_REJECTED a=6 b=4 ternary leading coeff cleared
+=== full Boolean cube for small N ===
+  VERIFIED full cube a=2 b=1 N=11 points=2047
+  TAMPER_REJECTED full cube binary coeff flipped
+=== seed covering rechecks ===
+  VERIFIED seed (3,3) W=27 lambda=3
+  TAMPER_REJECTED seed (3,3) W=3
+  VERIFIED seed (4,2) W=14 lambda=1.75
+  TAMPER_REJECTED seed (4,2) W=5
+=== functional equation spot check ===
+  VERIFIED lift identity b=1 -> 2
+  VERIFIED lift identity b=2 -> 3
+  VERIFIED lift identity b=3 -> 4
+  VERIFIED lift identity b=4 -> 5
+SUMMARY VERIFIED 44
+SUMMARY TAMPER_REJECTED 40/40
+SUMMARY FAIL 0

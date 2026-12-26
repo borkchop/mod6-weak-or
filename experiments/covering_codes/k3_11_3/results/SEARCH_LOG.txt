@@ -1,0 +1,31 @@
+K_3(11,3) search log
+====================
+
+Target: ternary covering code, n=11, R=3, M<=242.
+Published upper bound: 243 (Ericson 1974).
+Lower bound: 129.
+
+Best verified covering size: 243
+Best 242-word hole count: 272
+
+Baseline linear [11,5]_3 code
+- size 243, holes 0, covering radius 3
+- unique coverage per word: 272
+- deleting any one word leaves 272 holes
+
+242-word attempts
+- linear drop: 272 holes, covering radius 4
+- repair / plateau walk / 2-opt / large ruin: never below 272
+- random or greedy SA: about 5476 to 5800 holes
+- cyclic C_11 orbit SA: 6096 holes
+
+CP-SAT local replacement on the 272-hole code
+- free 2,3,4,6,8 lowest-unique words: INFEASIBLE
+- free 4 highest-unique words: INFEASIBLE
+- free 10 words, 600s: UNKNOWN
+- free 12 words, 180s: UNKNOWN
+
+Golay pools
+- any proper subset of the ternary Golay code fails radius 3,
+  because a missing Golay word is at distance at least 5 from the rest
+- CP-SAT: 242 words from one or two Golay cosets: INFEASIBLE

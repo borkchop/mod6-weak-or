@@ -21,3 +21,7 @@ experiments/unrestricted_derivative_n28/cube_dual
 experiments/unrestricted_derivative_n28/even_product_sep
 experiments/unrestricted_derivative_n28/unrestricted_degree
 experiments/unrestricted_derivative_n28/__pycache__/
+experiments/ramsey/r6_6/bin/
+experiments/ramsey/r6_6/data/*.cnf
+experiments/ramsey/r6_6/data/*.sol
+experiments/ramsey/r6_6/**/__pycache__/

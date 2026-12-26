@@ -1,0 +1,110 @@
+start mode=all seconds=900.000000 threads=4
+selftest Paley(101) n=101 edges=2525 K6=0 I6=0 score=0
+selftest incremental mismatches=0
+selftest ok
+BEST n=102 score=1408 K6=708 I6=700 edges=2576 tag=loaded
+Paley(101): K5=36360 I5=36360 K6=0 I6=0
+Paley 1-vertex extension UNSAT: no neighbourhood yields a (6,6)-graph on 102 vertices.
+Paley extension tabu remaining K5/I5 hits=1420 full score=1420 t=45.5966
+6x17 block-circulant orbit vars=303
+block6-v0 SA iter=5000 score=16150 best=16150
+block6-v0 SA iter=10000 score=20026 best=16150
+block6-v0 SA iter=15000 score=16184 best=16150
+block6-v0 SA iter=20000 score=16150 best=16150
+block6-v0 family SA best=16150 iters=20601 t=129.610661
+block6-v1 SA iter=5000 score=19227 best=17765
+block6-v1 SA iter=10000 score=17374 best=16966
+block6-v1 SA iter=15000 score=16490 best=16490
+block6-v1 family SA best=16490 iters=17178 t=213.709299
+block6-v2 SA iter=5000 score=17850 best=17527
+block6-v2 SA iter=10000 score=17493 best=17493
+block6-v2 SA iter=15000 score=16541 best=16541
+block6-v2 SA iter=20000 score=16201 best=16201
+block6-v2 family SA best=16201 iters=20167 t=297.733875
+block6-free-0 iter=2000 score=16568 local_best=16148 t=314.431
+block6-free-0 iter=4000 score=15974 local_best=15834 t=331.653
+block6-free-1 iter=2000 score=16755 local_best=16490 t=350.535
+block6-free-1 iter=4000 score=15957 local_best=15957 t=367.907
+block6-free-2 iter=2000 score=17566 local_best=15839 t=386.345
+block6-free-2 iter=4000 score=17648 local_best=15839 t=402.736
+cayley-D102 inverse-pair vars=76
+cayley-D102 SA iter=5000 score=24225 best=24225
+cayley-D102 family SA best=21063 iters=8668 t=439.348890
+cayley-Z17xS3 inverse-pair vars=52
+cayley-Z17xS3 SA iter=5000 score=26197 best=26197
+cayley-Z17xS3 family SA best=26197 iters=6440 t=472.960020
+cayley-Z3xD34 inverse-pair vars=59
+cayley-Z3xD34 SA iter=5000 score=22185 best=22185
+cayley-Z3xD34 family SA best=22185 iters=7497 t=506.564510
+BEST n=102 score=1407 K6=673 I6=734 edges=2574 tag=escape-sa-th1-k0
+BEST n=102 score=1402 K6=696 I6=706 edges=2575 tag=escape-sa-th1-k0
+escape-sa-th1-k0 iter=2000 score=1503 local_best=1402 t=565.985
+escape-sa-th3-k0 iter=2000 score=1424 local_best=1408 t=566.214
+escape-tabu-th2-k0 iter=2000 score=2582 local_best=1456 t=566.281
+escape-tabu-th0-k0 iter=2000 score=1515 local_best=1419 t=566.409
+escape-sa-th1-k0 iter=4000 score=1519 local_best=1402 t=582.314
+escape-sa-th3-k0 iter=4000 score=1526 local_best=1408 t=582.625
+escape-tabu-th2-k0 iter=4000 score=1539 local_best=1413 t=582.669
+escape-tabu-th0-k0 iter=4000 score=1494 local_best=1402 t=583.004
+escape-sa-th2-k1 iter=2000 score=1518 local_best=1402 t=605.866
+escape-tabu-th1-k1 iter=2000 score=3252 local_best=1424 t=606.35
+escape-sa-th0-k1 iter=2000 score=5002 local_best=1427 t=606.365
+escape-tabu-th3-k1 iter=2000 score=1520 local_best=1432 t=606.566
+escape-sa-th2-k1 iter=4000 score=1505 local_best=1402 t=622.293
+escape-tabu-th1-k1 iter=4000 score=1500 local_best=1402 t=623.144
+escape-tabu-th3-k1 iter=4000 score=1513 local_best=1413 t=623.188
+escape-sa-th0-k1 iter=4000 score=1478 local_best=1416 t=623.333
+escape-sa-th1-k2 iter=2000 score=6228 local_best=1402 t=645.731
+escape-tabu-th0-k2 iter=2000 score=1508 local_best=1413 t=646.326
+escape-sa-th3-k2 iter=2000 score=1498 local_best=1428 t=646.422
+escape-tabu-th2-k2 iter=2000 score=1534 local_best=1433 t=646.481
+escape-sa-th1-k2 iter=4000 score=5122 local_best=1402 t=662.302
+escape-tabu-th0-k2 iter=4000 score=1861 local_best=1413 t=662.768
+escape-sa-th3-k2 iter=4000 score=1511 local_best=1428 t=662.789
+escape-tabu-th2-k2 iter=4000 score=1451 local_best=1402 t=663.343
+BEST n=102 score=1400 K6=775 I6=625 edges=2575 tag=escape-tabu-th1-k3
+escape-sa-th2-k3 iter=2000 score=3570 local_best=1400 t=685.775
+escape-tabu-th3-k3 iter=2000 score=2948 local_best=1400 t=685.788
+escape-sa-th0-k3 iter=2000 score=3088 local_best=1430 t=685.934
+escape-tabu-th1-k3 iter=2000 score=2956 local_best=1400 t=686.424
+escape-tabu-th3-k3 iter=4000 score=3691 local_best=1400 t=702.237
+escape-sa-th2-k3 iter=4000 score=1506 local_best=1400 t=702.516
+escape-sa-th0-k3 iter=4000 score=1481 local_best=1426 t=702.646
+escape-tabu-th1-k3 iter=4000 score=1508 local_best=1400 t=703.382
+escape-sa-th3-k4 iter=2000 score=3170 local_best=1402 t=725.983
+escape-sa-th1-k4 iter=2000 score=1455 local_best=1402 t=726.187
+escape-tabu-th2-k4 iter=2000 score=1537 local_best=1422 t=726.371
+escape-tabu-th0-k4 iter=2000 score=1456 local_best=1416 t=726.585
+escape-sa-th3-k4 iter=4000 score=1497 local_best=1402 t=742.383
+escape-tabu-th2-k4 iter=4000 score=1504 local_best=1422 t=742.793
+escape-sa-th1-k4 iter=4000 score=1998 local_best=1402 t=742.867
+escape-tabu-th0-k4 iter=4000 score=1592 local_best=1416 t=743.048
+escape-tabu-th1-k5 iter=2000 score=1461 local_best=1416 t=765.837
+escape-sa-th0-k5 iter=2000 score=1486 local_best=1402 t=766.022
+escape-sa-th2-k5 iter=2000 score=1488 local_best=1421 t=766.147
+escape-tabu-th3-k5 iter=2000 score=1484 local_best=1424 t=766.522
+escape-tabu-th1-k5 iter=4000 score=1496 local_best=1416 t=782.271
+escape-sa-th0-k5 iter=4000 score=1521 local_best=1402 t=782.299
+escape-sa-th2-k5 iter=4000 score=3601 local_best=1417 t=782.544
+escape-tabu-th3-k5 iter=4000 score=1449 local_best=1402 t=783.07
+escape-sa-th3-k6 iter=2000 score=1455 local_best=1414 t=805.826
+escape-tabu-th0-k6 iter=2000 score=1454 local_best=1441 t=805.986
+escape-sa-th1-k6 iter=2000 score=2231 local_best=1436 t=806.097
+escape-tabu-th2-k6 iter=2000 score=1506 local_best=1417 t=806.49
+escape-sa-th3-k6 iter=4000 score=2511 local_best=1414 t=822.093
+escape-tabu-th0-k6 iter=4000 score=1441 local_best=1412 t=822.323
+escape-sa-th1-k6 iter=4000 score=1457 local_best=1413 t=822.521
+escape-tabu-th2-k6 iter=4000 score=1605 local_best=1417 t=823.273
+escape-sa-th2-k7 iter=2000 score=1475 local_best=1402 t=845.809
+escape-sa-th0-k7 iter=2000 score=1465 local_best=1407 t=846.159
+escape-tabu-th3-k7 iter=2000 score=1428 local_best=1410 t=846.406
+escape-tabu-th1-k7 iter=2000 score=3726 local_best=1419 t=846.448
+escape-sa-th2-k7 iter=4000 score=2757 local_best=1402 t=862.062
+escape-sa-th0-k7 iter=4000 score=1459 local_best=1407 t=862.504
+escape-tabu-th3-k7 iter=4000 score=3179 local_best=1410 t=863.03
+escape-tabu-th1-k7 iter=4000 score=5625 local_best=1419 t=863.237
+escape-tabu-th2-k8 iter=2000 score=1486 local_best=1444 t=885.957
+escape-sa-th1-k8 iter=2000 score=1464 local_best=1402 t=886.17
+escape-sa-th3-k8 iter=2000 score=1463 local_best=1407 t=886.212
+escape-tabu-th0-k8 iter=2000 score=1441 local_best=1402 t=886.581
+FINAL best n=102 score=1400 K6=775 I6=625 edges=2575 tag=escape-tabu-th1-k3 elapsed=900.008

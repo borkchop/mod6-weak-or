@@ -1,0 +1,50 @@
+R(6,6) search on N=102
+=======================
+
+Standing bound: R(6,6) >= 102 from Paley(101) (Kalbfleisch 1966).
+This run did not find a 102-vertex graph with K6 = I6 = 0.
+No YAML certificate was written.
+
+Verified counts
+---------------
+Paley(101):
+  verify_bk: n=101 edges=2525 K6=0 I6=0  PASS
+  verify.py: n=101 edges=2525 K6=0 I6=0  PASS
+
+Best N=102 graph (data/best102.g6):
+  n=102 edges=2575 degrees 50-51
+  engine count:  K6=775 I6=625 score=1400
+  verify_bk:     K6=775 I6=625 score=1400
+  verify.py:     K6=775 I6=625 score=1400
+  Both independent checkers agree the graph still has monochromatic K6s.
+
+Paley(101) + 1 vertex
+---------------------
+Paley(101) has 36360 copies of K5 and 36360 independent 5-sets.
+SAT on the 101 neighbourhood bits of a new vertex: MiniSat UNSAT, CaDiCaL UNSAT.
+No 1-vertex extension of Paley(101) is a (6,6)-graph.
+Conference seed (join the new vertex to the quadratic residues): K6=0 I6=1800 score=1800.
+Tabu on the 101 extension bits reached score 1420-1431.
+Free-edge tabu/SA from that basin reached 1408, then 1402, then 1400.
+
+Structured families (pilot / campaign)
+--------------------------------------
+Pure Z_102 circulant LS:     best ~14926
+2-block 51+51 LS:            best ~15198
+3-block 34+34+34 LS:         best ~16592
+6x17 Z_17 block circulant:   SA best 16150; free-edge release best 15834
+Cayley D_102:                SA ~21063-32606
+Cayley S_3 x Z_17:           SA ~12818-27625; earlier LS 12818
+Cayley Z_3 x D_17:           SA ~22185-23596; free-edge ~18128
+These structured scores stayed about 10x above the Paley(101)+1 basin.
+
+Unstructured escape
+-------------------
+4 threads, tabu/SA, 2-opt, vertex-star descent, LNS ruin-and-recreate, reheats.
+900 s campaign best: 1400
+720 s continuation from the 1400 seed: no further improvement.
+
+Conclusion
+----------
+Best verified N=102 score is 1400 monochromatic K6 (775 red + 625 blue).
+R(6,6) >= 103 is not claimed.

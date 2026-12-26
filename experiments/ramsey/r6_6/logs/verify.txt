@@ -1,0 +1,15 @@
+verify_bk data/paley101.g6
+verify_bk n=101 edges=2525 K6=0 I6=0 score=0
+PASS: no K6 and no I6
+
+verify.py data/paley101.g6
+verify.py n=101 edges=2525 K6=0 I6=0 score=0
+PASS: no K6 and no I6
+
+verify_bk data/best102.g6
+verify_bk n=102 edges=2575 K6=775 I6=625 score=1400
+FAIL: monochromatic K6 present in some colour
+
+verify.py data/best102.g6
+verify.py n=102 edges=2575 K6=775 I6=625 score=1400
+FAIL: monochromatic K6 present in some colour

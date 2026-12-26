@@ -1,0 +1,121 @@
+{
+  "rows": [
+    {
+      "n": 3,
+      "s": 2,
+      "M": 8,
+      "d": 2,
+      "t": 6,
+      "construction_dim": 19,
+      "rank_F2": 2,
+      "rank_F3": 3,
+      "effective_dim": 3,
+      "c_eff_construction": 0.25901952312206916,
+      "c_eff_reduced": 0.16203415885891492
+    },
+    {
+      "n": 4,
+      "s": 2,
+      "M": 16,
+      "d": 2,
+      "t": 6,
+      "construction_dim": 33,
+      "rank_F2": 2,
+      "rank_F3": 11,
+      "effective_dim": 11,
+      "c_eff_construction": 0.2838828685567267,
+      "c_eff_reduced": 0.4217258511192962
+    },
+    {
+      "n": 5,
+      "s": 2,
+      "M": 32,
+      "d": 2,
+      "t": 6,
+      "construction_dim": 51,
+      "rank_F2": 2,
+      "rank_F3": 15,
+      "effective_dim": 15,
+      "c_eff_construction": 0.30693284122682657,
+      "c_eff_reduced": 0.4708051194813946
+    },
+    {
+      "n": 6,
+      "s": 2,
+      "M": 64,
+      "d": 3,
+      "t": 12,
+      "construction_dim": 233,
+      "rank_F2": 12,
+      "rank_F3": 15,
+      "effective_dim": 15,
+      "c_eff_construction": 0.23735283394076725,
+      "c_eff_reduced": 0.5649661433776735
+    },
+    {
+      "n": 3,
+      "s": 3,
+      "M": 27,
+      "d": 2,
+      "t": 6,
+      "construction_dim": 37,
+      "rank_F2": 6,
+      "rank_F3": 14,
+      "effective_dim": 14,
+      "c_eff_construction": 0.32455077439554925,
+      "c_eff_reduced": 0.4592282470743815
+    },
+    {
+      "n": 4,
+      "s": 3,
+      "M": 81,
+      "d": 2,
+      "t": 6,
+      "construction_dim": 67,
+      "rank_F2": 8,
+      "rank_F3": 19,
+      "effective_dim": 19,
+      "c_eff_construction": 0.356986030402816,
+      "c_eff_reduced": 0.5473816414708749
+    },
+    {
+      "n": 5,
+      "s": 3,
+      "M": 243,
+      "d": 2,
+      "t": 6,
+      "construction_dim": 106,
+      "rank_F2": 10,
+      "rank_F3": 27,
+      "effective_dim": 27,
+      "c_eff_construction": 0.3889134367691179,
+      "c_eff_reduced": 0.6031144565976434
+    },
+    {
+      "n": 3,
+      "s": 4,
+      "M": 64,
+      "d": 2,
+      "t": 6,
+      "construction_dim": 61,
+      "rank_F2": 8,
+      "rank_F3": 36,
+      "effective_dim": 36,
+      "c_eff_construction": 0.3478931599643404,
+      "c_eff_reduced": 0.4133571686078075
+    },
+    {
+      "n": 4,
+      "s": 4,
+      "M": 256,
+      "d": 2,
+      "t": 6,
+      "construction_dim": 113,
+      "rank_F2": 10,
+      "rank_F3": 66,
+      "effective_dim": 66,
+      "c_eff_construction": 0.38543280747571235,
+      "c_eff_reduced": 0.4525738752459681
+    }
+  ]
+}

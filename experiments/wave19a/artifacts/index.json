@@ -1,0 +1,190 @@
+{
+  "witnesses": [
+    {
+      "name": "best_m5",
+      "file": "best_m5.json",
+      "M": 56,
+      "m": 5,
+      "method": "nonsym",
+      "previous_M": 50,
+      "record_break": true,
+      "c_eff": 0.7395327083740443,
+      "rank_F2_B": 6,
+      "rank_F3_A": 16,
+      "gram_rank_F2": 5,
+      "gram_rank_F3": 5,
+      "offdiag": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "symmetric": false
+    },
+    {
+      "name": "best_m6",
+      "file": "best_m6.json",
+      "M": 84,
+      "m": 6,
+      "method": "nonsym",
+      "previous_M": 68,
+      "record_break": true,
+      "c_eff": 0.804897286057001,
+      "rank_F2_B": 5,
+      "rank_F3_A": 22,
+      "gram_rank_F2": 4,
+      "gram_rank_F3": 6,
+      "offdiag": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "symmetric": false
+    },
+    {
+      "name": "best_m7",
+      "file": "best_m7.json",
+      "M": 196,
+      "m": 7,
+      "method": "sym",
+      "previous_M": null,
+      "record_break": true,
+      "c_eff": 0.9279642785322214,
+      "rank_F2_B": 7,
+      "rank_F3_A": 28,
+      "gram_rank_F2": 6,
+      "gram_rank_F3": 7,
+      "offdiag": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "symmetric": true
+    },
+    {
+      "name": "best_m8",
+      "file": "best_m8.json",
+      "M": 170,
+      "m": 8,
+      "method": "onthefly",
+      "previous_M": 45,
+      "record_break": true,
+      "c_eff": 0.8695300017699055,
+      "rank_F2_B": 7,
+      "rank_F3_A": 36,
+      "gram_rank_F2": 6,
+      "gram_rank_F3": 8,
+      "offdiag": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "symmetric": true
+    },
+    {
+      "name": "best_m9",
+      "file": "best_m9.json",
+      "M": 280,
+      "m": 9,
+      "method": "onthefly",
+      "previous_M": 44,
+      "record_break": true,
+      "c_eff": 0.9187791679182014,
+      "rank_F2_B": 9,
+      "rank_F3_A": 44,
+      "gram_rank_F2": 8,
+      "gram_rank_F3": 9,
+      "offdiag": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "symmetric": true
+    },
+    {
+      "name": "best_m10",
+      "file": "best_m10.json",
+      "M": 255,
+      "m": 10,
+      "method": "nonsym",
+      "previous_M": 43,
+      "record_break": true,
+      "c_eff": 0.8716866088388153,
+      "rank_F2_B": 11,
+      "rank_F3_A": 48,
+      "gram_rank_F2": 10,
+      "gram_rank_F3": 10,
+      "offdiag": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "symmetric": false
+    },
+    {
+      "name": "best_m12",
+      "file": "best_m12.json",
+      "M": 792,
+      "m": 12,
+      "method": "weight_7_complement",
+      "previous_M": 41,
+      "record_break": true,
+      "c_eff": 0.9839117585969533,
+      "rank_F2_B": 12,
+      "rank_F3_A": 66,
+      "gram_rank_F2": 12,
+      "gram_rank_F3": 12,
+      "offdiag": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "symmetric": false
+    },
+    {
+      "name": "best_m16",
+      "file": "best_m16.json",
+      "M": 4368,
+      "m": 16,
+      "method": "weight_11_complement",
+      "previous_M": 32,
+      "record_break": true,
+      "c_eff": 1.1119544343457501,
+      "rank_F2_B": 16,
+      "rank_F3_A": 120,
+      "gram_rank_F2": 16,
+      "gram_rank_F3": 16,
+      "offdiag": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "symmetric": false
+    }
+  ],
+  "previous": {
+    "5": 50,
+    "6": 68,
+    "7": null,
+    "8": 45,
+    "9": 44,
+    "10": 43,
+    "12": 41,
+    "16": 32
+  }
+}

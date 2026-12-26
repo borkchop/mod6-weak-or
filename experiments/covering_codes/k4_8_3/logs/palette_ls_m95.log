@@ -1,0 +1,4 @@
+start M=95 uncovered=216 palette=1408
+improve step=2 uncovered=192
+improve step=17 uncovered=183
+BEST M=95 uncovered=183 out=candidates/palette_ls_m95.txt

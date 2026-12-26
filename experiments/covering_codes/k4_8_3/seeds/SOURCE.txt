@@ -1,0 +1,4 @@
+keri96.txt is the explicit 96-word covering listed by G. Kéri at
+https://old.sztaki.hu/~keri/codes-hu/lemez/General/K4_8_3.txt
+for the 1991 Östergård bound K_4(8,3) <= 96.
+It is included only as a verified search seed.

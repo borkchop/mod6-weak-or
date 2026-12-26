@@ -1,0 +1,62 @@
+{
+  "convention": "q over F2, P over F3, q(0)=0, P(0)=1, q(x)=0 implies P(x)=0 for nonzero Boolean x",
+  "record_ratio_before": 1.75,
+  "new_ratio_above_record": false,
+  "witnesses": [
+    {
+      "id": "e1e4_N14_d4_K2",
+      "N": 14,
+      "d": 4,
+      "K": 2,
+      "q_elementary": [1, 4],
+      "P": "1+2*e1+e2",
+      "zeros": 9544,
+      "ratio": 1.75,
+      "role": "standing_record"
+    },
+    {
+      "id": "e1e4e5_N17_d5_K2",
+      "N": 17,
+      "d": 5,
+      "K": 2,
+      "q_elementary": [1, 4, 5],
+      "P": "1+2*e1+e2",
+      "zeros": 43912,
+      "ratio": 1.7,
+      "role": "wave13f_quintic"
+    }
+  ],
+  "negative_extensions": [
+    {"id": "e1e4_N15_same_P", "N": 15, "q_elementary": [1, 4], "P": "1+2*e1+e2"},
+    {"id": "e1e4e5_N18_same_P", "N": 18, "q_elementary": [1, 4, 5], "P": "1+2*e1+e2"}
+  ],
+  "search": {
+    "symmetric_K2_or_K3_hits_above_record": 0,
+    "targets": [
+      "sym d=5 K=2 N=18,19,20 hits=0",
+      "sym d=6 K=2 N=22,23,24,25,26 hits=0",
+      "sym d=4 K=3 N=22,23,24 hits=0",
+      "sym d=7 K=2 N=25 hits=0; N=26 stopped at the 3-minute cap with hits=0",
+      "onebit d=5 K=2 N=18 tested=480 hits=0",
+      "onebit d=4 K=3 N=22 tested=112 hits=0",
+      "pair blocks d=4 K=2 N=15,16 hits=0",
+      "pair blocks d=5 K=2 N=18 tested=2592 hits=0",
+      "pad d=5 K=2 N=18 tested=4320 hits=0",
+      "pad d=4 K=2 N=15 tested=1920 hits=0",
+      "trace/MM/RM at N=18,22,24 hits=0",
+      "Golay generator candidate rejected before the separator test"
+    ]
+  },
+  "multimod": {
+    "family": "symmetric binomial Q(w)=sum_{k=1}^D c_k C(w,k) mod M",
+    "fold": "unit multiple reduced mod 6; a fold counts only when every nonzero weight stays nonzero mod 6",
+    "fold_degree_caps": {"12": 4, "18": 3, "30": 2},
+    "rows": [
+      {"N": 6, "deg6": 2, "deg12": 1, "deg18": 1, "deg30": 1, "best_fold_deg6": 2},
+      {"N": 12, "deg6": 3, "deg12": 2, "deg18": 1, "deg30": 1, "best_fold_deg6": 3},
+      {"N": 14, "deg6": 3, "deg12": 2, "deg18": 1, "deg30": 1, "best_fold_deg6": 3},
+      {"N": 18, "deg6": 3, "deg12": 2, "deg18": 2, "deg30": 1, "best_fold_deg6": 3},
+      {"N": 24, "deg6": 3, "deg12": 3, "deg18": 2, "deg30": 1, "best_fold_deg6": 3}
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Hermitian_F4",
+    "q": 4,
+    "genus": 1,
+    "N": 9,
+    "equation": "y^2+y=x^3"
+  },
+  {
+    "name": "Hermitian_F16",
+    "q": 16,
+    "genus": 6,
+    "N": 65,
+    "equation": "y^4+y=x^5"
+  },
+  {
+    "name": "Hermitian_F9",
+    "q": 9,
+    "genus": 3,
+    "N": 28,
+    "equation": "y^3+y=x^4"
+  },
+  {
+    "name": "Suzuki_F8",
+    "q": 8,
+    "genus": 14,
+    "N": 65,
+    "equation": "y^8+y=x^2(x^8+x)"
+  },
+  {
+    "name": "Klein_F8",
+    "q": 8,
+    "genus": 3,
+    "N": 24,
+    "equation": "X^3Y+Y^3Z+Z^3X=0"
+  },
+  {
+    "name": "NormTrace_F9",
+    "q": 9,
+    "genus": 3,
+    "N": 28,
+    "equation": "y^3+y=x^4"
+  },
+  {
+    "name": "NormTrace_F27",
+    "q": 27,
+    "genus": 48,
+    "N": 244,
+    "equation": "y^9+y^3+y=x^13"
+  },
+  {
+    "name": "GS3_affine_F4",
+    "q": 4,
+    "genus": null,
+    "N": 12,
+    "equation": "GS level 3 affine"
+  },
+  {
+    "name": "GS3_affine_F9",
+    "q": 9,
+    "genus": null,
+    "N": 72,
+    "equation": "GS level 3 affine"
+  },
+  {
+    "name": "GS3_affine_F16",
+    "q": 16,
+    "genus": null,
+    "N": 240,
+    "equation": "GS level 3 affine"
+  },
+  {
+    "name": "HermitianSurface_F4",
+    "q": 4,
+    "genus": null,
+    "N": 45,
+    "equation": "sum x_i^3=0 in P3"
+  },
+  {
+    "name": "HermitianSurface_F9",
+    "q": 9,
+    "genus": null,
+    "N": 280,
+    "equation": "sum x_i^4=0 in P3"
+  },
+  {
+    "name": "Gr24_F2",
+    "q": 2,
+    "genus": null,
+    "N": 35,
+    "equation": "Gr(2,4)"
+  },
+  {
+    "name": "Gr24_F3",
+    "q": 3,
+    "genus": null,
+    "N": 130,
+    "equation": "Gr(2,4)"
+  },
+  {
+    "name": "Gr25_F2",
+    "q": 2,
+    "genus": null,
+    "N": 155,
+    "equation": "Gr(2,5)"
+  }
+]

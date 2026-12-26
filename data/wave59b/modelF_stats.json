@@ -1,0 +1,74 @@
+[
+  {
+    "name": "H4_m4",
+    "p": 2,
+    "N": 8,
+    "rank": 3,
+    "diag_zero": 8,
+    "mean_zeros": 3.5
+  },
+  {
+    "name": "H16_m12",
+    "p": 2,
+    "N": 64,
+    "rank": 5,
+    "diag_zero": 64,
+    "mean_zeros": 24.0
+  },
+  {
+    "name": "Suz_r16",
+    "p": 2,
+    "N": 64,
+    "rank": 2,
+    "diag_zero": 64,
+    "mean_zeros": 32.0
+  },
+  {
+    "name": "Klein_d2",
+    "p": 2,
+    "N": 22,
+    "rank": 4,
+    "diag_zero": 22,
+    "mean_zeros": 10.272727272727273
+  },
+  {
+    "name": "Klein_d3",
+    "p": 2,
+    "N": 22,
+    "rank": 3,
+    "diag_zero": 22,
+    "mean_zeros": 10.0
+  },
+  {
+    "name": "H9_m6",
+    "p": 3,
+    "N": 27,
+    "rank": 4,
+    "diag_zero": 27,
+    "mean_zeros": 7.0
+  },
+  {
+    "name": "H9_m8",
+    "p": 3,
+    "N": 27,
+    "rank": 5,
+    "diag_zero": 27,
+    "mean_zeros": 6.777777777777778
+  },
+  {
+    "name": "NT27_m18",
+    "p": 3,
+    "N": 243,
+    "rank": 4,
+    "diag_zero": 243,
+    "mean_zeros": 72.33333333333333
+  },
+  {
+    "name": "NT27_m24",
+    "p": 3,
+    "N": 243,
+    "rank": 5,
+    "diag_zero": 243,
+    "mean_zeros": 70.33333333333333
+  }
+]

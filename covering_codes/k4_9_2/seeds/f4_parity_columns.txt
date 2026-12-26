@@ -1,0 +1,10 @@
+# columns of a 4 x 9 parity-check matrix over F_4
+1101
+1103
+0110
+0130
+1033
+1200
+1122
+1313
+0121

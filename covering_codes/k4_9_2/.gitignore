@@ -1,0 +1,4 @@
+search
+logs/
+__pycache__/
+*.pyc

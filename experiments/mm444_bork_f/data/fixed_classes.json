@@ -1,0 +1,73 @@
+{
+  "fixed_terms": 3375,
+  "normalizer_order": 60,
+  "normalizer_preserves_fixed": true,
+  "cyclic_preserves_fixed": true,
+  "classes_normalizer": 851,
+  "classes_normalizer_cyclic": 287,
+  "classes_normalizer_cyclic_scaling": 5,
+  "class_sizes": [
+    225,
+    900,
+    900,
+    900,
+    450
+  ],
+  "representatives": [
+    {
+      "id": 0,
+      "U": 33825,
+      "V": 33825,
+      "W": 33825,
+      "restricted": [
+        14,
+        14,
+        1
+      ]
+    },
+    {
+      "id": 1,
+      "U": 33825,
+      "V": 33825,
+      "W": 40034,
+      "restricted": [
+        14,
+        14,
+        2
+      ]
+    },
+    {
+      "id": 2,
+      "U": 33825,
+      "V": 33825,
+      "W": 6211,
+      "restricted": [
+        14,
+        14,
+        3
+      ]
+    },
+    {
+      "id": 5,
+      "U": 33825,
+      "V": 33825,
+      "W": 10692,
+      "restricted": [
+        14,
+        14,
+        6
+      ]
+    },
+    {
+      "id": 11,
+      "U": 33825,
+      "V": 33825,
+      "W": 27484,
+      "restricted": [
+        14,
+        14,
+        12
+      ]
+    }
+  ]
+}

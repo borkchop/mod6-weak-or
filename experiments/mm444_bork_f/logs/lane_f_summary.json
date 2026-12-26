@@ -1,0 +1,35 @@
+{
+  "positive_control": {
+    "rank": 61,
+    "brent_bad": 0,
+    "random_ok": 10000,
+    "sat_recovery": true
+  },
+  "fixed_term_classes": 5,
+  "rank9_decompositions": 2025,
+  "rank10_decompositions": 6300585,
+  "claimed_29021_reproduced": false,
+  "marked_skeletons": {
+    "0": 12286,
+    "1": 22805,
+    "2": 4580,
+    "5": 16711,
+    "11": 45678
+  },
+  "selection_filter_pruned": 0,
+  "survivors_after_selection_filter_incidence_sum": 102060,
+  "survivors_note": "The incidence sum counts a decomposition once for each class representative it contains.",
+  "c5_9x5_plus_1": {
+    "0": "UNKNOWN",
+    "1": "UNKNOWN",
+    "2": "UNKNOWN",
+    "5": "UNKNOWN",
+    "11": "UNKNOWN"
+  },
+  "c5_times_z2_profile_4x10_plus_6": "UNKNOWN",
+  "d5_profile_4x10_plus_6": "UNKNOWN",
+  "best_annealing_residual": 1798,
+  "best_annealing_residual_profile": "8*5+6",
+  "best_verified_rank": 61,
+  "rank46_certificate": null
+}

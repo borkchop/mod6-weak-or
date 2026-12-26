@@ -1,0 +1,11 @@
+{
+  "sat": null,
+  "status": "UNKNOWN",
+  "reason": "pycryptosat search of the C5 x Z2 profile 4 size-10 orbits + 6 fixed terms exceeded 180 seconds and was killed by timeout",
+  "profile": "4x10+6",
+  "group": "C5xZ2",
+  "Z": 4958,
+  "fixed_pool": 45,
+  "other_orbit_sizes_exist": [1, 2, 5, 10],
+  "note": "Size-2 and size-5 orbits occur on structured terms, so this profile is not the whole C5 x Z2 ansatz."
+}

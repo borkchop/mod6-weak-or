@@ -1,0 +1,9 @@
+{
+  "sat": null,
+  "status": "UNKNOWN",
+  "reason": "pycryptosat solve exceeded 420 seconds and was killed by timeout; no model and no UNSAT proof",
+  "skeleton_file": "/tmp/skel0.txt",
+  "fixed_term": [33825, 33825, 33825],
+  "symmetry_breaking": "5 orbit rotations lex-minimal and S9 lex order on representatives",
+  "solver": "pycryptosat"
+}

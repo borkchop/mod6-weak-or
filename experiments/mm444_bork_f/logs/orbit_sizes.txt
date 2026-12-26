@@ -1,0 +1,6 @@
+structured_terms 29791 pool 31
+structured_c5 5:26416 1:3375
+structured_c5z2 5:45 10:26371 2:3330 1:45
+structured_d5 5:30 10:26386 2:3348 1:27
+random_c5z2 10:200000
+random_d5 10:200000

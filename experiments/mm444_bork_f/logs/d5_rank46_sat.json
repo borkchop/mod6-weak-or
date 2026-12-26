@@ -1,0 +1,10 @@
+{
+  "sat": null,
+  "status": "UNKNOWN",
+  "reason": "pycryptosat solve of the D5 profile 4 size-10 orbits + 6 fixed terms exceeded 420 seconds and was killed by timeout; no model and no UNSAT proof",
+  "profile": "4x10+6",
+  "group": "D5",
+  "J": 29802,
+  "fixed_pool": 27,
+  "solver": "pycryptosat"
+}

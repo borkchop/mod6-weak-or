@@ -1,0 +1,136 @@
+{
+  "gm61_block_failures": [],
+  "nonzero_weight_blocks": [
+    {
+      "u": 0,
+      "v": 0,
+      "w_weights": [
+        0
+      ]
+    },
+    {
+      "u": 0,
+      "v": 1,
+      "w_weights": [
+        1
+      ]
+    },
+    {
+      "u": 0,
+      "v": 2,
+      "w_weights": [
+        2
+      ]
+    },
+    {
+      "u": 0,
+      "v": 3,
+      "w_weights": [
+        3
+      ]
+    },
+    {
+      "u": 1,
+      "v": 0,
+      "w_weights": [
+        1
+      ]
+    },
+    {
+      "u": 1,
+      "v": 1,
+      "w_weights": [
+        2
+      ]
+    },
+    {
+      "u": 1,
+      "v": 2,
+      "w_weights": [
+        3
+      ]
+    },
+    {
+      "u": 1,
+      "v": 3,
+      "w_weights": [
+        0
+      ]
+    },
+    {
+      "u": 2,
+      "v": 0,
+      "w_weights": [
+        2
+      ]
+    },
+    {
+      "u": 2,
+      "v": 1,
+      "w_weights": [
+        3
+      ]
+    },
+    {
+      "u": 2,
+      "v": 2,
+      "w_weights": [
+        0
+      ]
+    },
+    {
+      "u": 2,
+      "v": 3,
+      "w_weights": [
+        1
+      ]
+    },
+    {
+      "u": 3,
+      "v": 0,
+      "w_weights": [
+        3
+      ]
+    },
+    {
+      "u": 3,
+      "v": 1,
+      "w_weights": [
+        0
+      ]
+    },
+    {
+      "u": 3,
+      "v": 2,
+      "w_weights": [
+        1
+      ]
+    },
+    {
+      "u": 3,
+      "v": 3,
+      "w_weights": [
+        2
+      ]
+    }
+  ],
+  "free_orbits": 12,
+  "free_selection_sizes": [
+    12,
+    3,
+    9,
+    3,
+    9,
+    6,
+    6,
+    3,
+    9,
+    6,
+    6,
+    6,
+    6,
+    9,
+    3
+  ],
+  "min_free_selection": 3
+}

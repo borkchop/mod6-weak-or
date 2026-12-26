@@ -1,0 +1,9 @@
+{
+  "sat": null,
+  "status": "UNKNOWN",
+  "reason": "single-zero necessary system for the class-0 skeleton exceeded 180 seconds in pycryptosat and was killed by timeout",
+  "skeleton_file": "/tmp/skel0.txt",
+  "fixed_term": [33825, 33825, 33825],
+  "filter": "single_zero",
+  "solver": "pycryptosat"
+}

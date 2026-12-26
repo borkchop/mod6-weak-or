@@ -1,0 +1,14 @@
+{
+  "normalizer_order": 60,
+  "involution_kinds": {
+    "invert": 5
+  },
+  "gm": {
+    "rank": 61,
+    "brent_bad": 2016,
+    "brent_total": 4096,
+    "random_ok": 1,
+    "random_trials": 200,
+    "valid": false
+  }
+}

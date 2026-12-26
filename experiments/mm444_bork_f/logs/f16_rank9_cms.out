@@ -1,0 +1,860 @@
+c BreakID not compiled in, disabling
+c CryptoMiniSat version 5.11.15
+c CMS Copyright (C) 2009-2020 Authors of CryptoMiniSat, see AUTHORS file
+c CMS SHA revision 
+c Using VMTF code by Armin Biere from CaDiCaL
+c Using Yalsat by Armin Biere, see Balint et al. Improving implementation of SLS solvers [...], SAT'14
+c Using WalkSAT by Henry Kautz, see Kautz and Selman Pushing the envelope: planning, propositional logic, and stochastic search, AAAI'96,
+c CMS is MIT licensed
+c Using code from 'When Boolean Satisfiability Meets Gauss-E. in a Simplex Way'
+c       by C.-S. Han and J.-H. Roland Jiang in CAV 2012. Fixes by M. Soos
+c Using CCAnr from 'CCAnr: A Conf. Checking Based Local Search Solver [...]'
+c       by Shaowei Cai, Chuan Luo, and Kaile Su, SAT 2015
+c CMS compilation env CMAKE_CXX_COMPILER = /usr/bin/c++ | COMPILE_DEFINES =  -DRDB0_ONLY_FEATURES -DBOOST_TEST_DYN_LINK -DUSE_ZLIB -DYALSAT_FPU | STATICCOMPILE = OFF | ONLY_SIMPLE = OFF | Boost_FOUND = TRUE | STATS = OFF | SQLITE3_FOUND =  | ZLIB_FOUND = TRUE | VALGRIND_FOUND =  | ENABLE_TESTING = OFF | SLOW_DEBUG = OFF | ENABLE_ASSERTIONS = ON | PYTHON_EXECUTABLE =  | PYTHON_LIBRARY =  | PYTHON_INCLUDE_DIRS =  | MY_TARGETS =  | LARGEMEM = OFF | LIMITMEM = OFF | BREAKID_LIBRARIES =  | BREAKID-VER = . | BOSPHORUS_LIBRARIES =  | BOSPH-VER = . | compilation date time = Mar 31 2024 17:57:30
+c CMS compiled with gcc version 13.2.0
+c Executed with command line: cryptominisat5 --maxtime=180 --verb=1 /tmp/f16_rank9.cnf
+c Reading file '/tmp/f16_rank9.cnf'
+c -- header says num vars:          66454
+c -- header says num clauses:      252255
+c -- clauses added: 252255
+c -- xor clauses added: 0
+c -- vars added 66454
+c Parsing time: 0.07 s
+c [branch] adjusting to: vsid (from: vsid) var_decay:0.95 descr: VSIDS
+c rst  geom  stb   vs     1   128   66353  215K   37K    3.00    2.85    57    25    43     3   34.16   33.41
+c rst  geom  stb   vs     2   250   66353  215K   37K    3.00    2.85   106    59    79     6   22.55   22.06
+c  res  pol bran  nres  conf freevar  IrrL  IrrB l/longC  l/allC RedL0 RedL1 RedL2  RedB l/longC  l/allC
+c rst  geom  stb   vs     3   384   66353  215K   37K    3.00    2.85   124    86   164    10   25.79   25.17
+c rst  geom  stb   vs     4   531   66353  215K   37K    3.00    2.85   145   139   237    10   21.80   21.43
+c rst  geom  stb   vs     5   705   66353  215K   37K    3.00    2.85   162   182   346    15   24.29   23.82
+c rst  geom  stb   vs     6   902   66353  215K   37K    3.00    2.85   194   205   486    17   30.04   29.51
+c rst  geom  stb   vs     7  1108   66353  215K   37K    3.00    2.85   288   235   564    21   40.46   39.74
+c rst  geom  stb   vs     8  1323   66353  215K   37K    3.00    2.85   328   289   679    27   49.66   48.68
+c rst  geom  stb   vs     9  1559   66353  215K   37K    3.00    2.85   360   343   824    32   46.15   45.24
+c rst  geom  stb   vs    10  1819   66353  215K   37K    3.00    2.85   431   370   959    59   48.28   46.77
+c rst  geom  stb   vs    11  2107   66353  215K   37K    3.00    2.85   464   495  1085    63   44.33   43.07
+c rst  geom  stb   vs    12  2431   66353  215K   37K    3.00    2.85   521   584  1260    66   44.08   42.94
+c rst  geom  stb   vs    13  2771   66353  215K   37K    3.00    2.85   557   660  1484    70   45.33   44.23
+c rst  geom  stb   vs    14  3144   66353  215K   37K    3.00    2.85   640   734  1690    80   47.89   46.73
+c rst  geom  stb   vs    15  3561   66353  215K   37K    3.00    2.85   726   862  1890    83   44.83   43.83
+c rst  geom  stb   vs    16  4014   66353  215K   37K    3.00    2.85   757   938  2228    91   47.80   46.76
+c rst  geom  stb   vs    17  4510   66353  215K   37K    3.00    2.85   777  1104  2534    95   51.39   50.35
+c rst  geom  stb   vs    18  5053   66353  215K   37K    3.00    2.85   815  1219  2919   100   50.71   49.74
+c [distill-long-red0] cls tried: 815/815 T: 0.44 T-out: N T-r: 97.57%
+c [distill-long-red1] cls tried: 79/1218 T: 0.04 T-out: Y T-r: -6.72%
+c rst  geom ibes   vs    19  5650   64681  215K   37K    3.00    2.85   913  1406  3190   138   51.69   50.47
+c [branch] adjusting to: vmtf (from: vsid) var_decay:0.95 descr: VMTF
+c rst  luby ibes  vmt    20  5861   64681  215K   37K    3.00    2.85  1020  1407  3249   182   53.63   52.03
+c rst  luby ibes  vmt    21  5962   64681  215K   37K    3.00    2.85  1035  1451  3288   185   52.93   51.35
+c rst  luby ibes  vmt    22  6166   64681  215K   37K    3.00    2.85  1074  1591  3311   187   51.45   49.95
+c rst  luby ibes  vmt    23  6267   64681  215K   37K    3.00    2.85  1076  1602  3399   187   50.75   49.30
+c rst  luby ibes  vmt    24  6368   64681  215K   37K    3.00    2.85  1118  1650  3410   187   50.06   48.65
+c rst  luby ibes  vmt    25  6570   64681  215K   37K    3.00    2.85  1171  1727  3465   204   49.18   47.71
+c rst  luby ibes  vmt    26  6971   64681  215K   37K    3.00    2.85  1245  1902  3608   213   47.09   45.71
+c rst  luby ibes  vmt    27  7083   64681  215K   37K    3.00    2.85  1260  1928  3679   213   46.64   45.30
+c rst  luby ibes  vmt    28  7184   64681  215K   37K    3.00    2.85  1272  2012  3684   213   46.17   44.86
+c rst  luby ibes  vmt    29  7385   64681  215K   37K    3.00    2.85  1307  2163  3699   213   45.17   43.92
+c rst  luby ibes  vmt    30  7486   64681  215K   37K    3.00    2.85  1346  2219  3705   213   44.63   43.42
+c rst  luby ibes  vmt    31  7615   64681  215K   37K    3.00    2.85  1389  2282  3728   213   44.00   42.82
+c rst  luby ibes  vmt    32  7816   64681  215K   37K    3.00    2.85  1416  2410  3774   213   43.10   41.98
+c rst  luby ibes  vmt    33  8217   64681  215K   37K    3.00    2.85  1497  2592  3903   222   41.78   40.70
+c rst  luby ibes  vmt    34  9019   64681  215K   37K    3.00    2.85  1664  2777  4263   312   42.00   40.62
+c rst  luby ibes  vmt    35  9121   64681  215K   37K    3.00    2.85  1705  2809  4285   319   41.68   40.30
+c rst  luby ibes  vmt    36  9235   64681  215K   37K    3.00    2.85  1745  2838  4328   321   41.36   39.99
+c rst  luby ibes  vmt    37  9436   64681  215K   37K    3.00    2.85  1794  2914  4400   325   41.10   39.75
+c rst  luby ibes  vmt    38  9537   64681  215K   37K    3.00    2.85  1811  2957  4441   325   40.83   39.51
+c rst  luby ibes  vmt    39  9638   64681  215K   37K    3.00    2.85  1829  2982  4499   325   40.84   39.53
+c rst  luby ibes  vmt    40  9839   64681  215K   37K    3.00    2.85  1894  3082  4534   326   40.17   38.90
+c rst  luby ibes  vmt    41 10240   64681  215K   37K    3.00    2.85  3676  1475  4759   327   39.55   38.35
+c rst  luby  svd  vmt    42 10341   64681  215K   37K    3.00    2.85  3683  1530  4798   327   39.24   38.06
+c rst  luby  svd  vmt    43 10449   64681  215K   37K    3.00    2.85  3704  1583  4825   334   38.95   37.77
+c rst  luby  svd  vmt    44 10651   64681  215K   37K    3.00    2.85  3806  1672  4830   340   38.31   37.15
+c rst  luby  svd  vmt    45 10767   64681  215K   37K    3.00    2.85  3832  1707  4883   342   38.60   37.43
+c rst  luby  svd  vmt    46 10869   64681  215K   37K    3.00    2.85  3862  1762  4900   342   38.33   37.18
+c rst  luby  svd  vmt    47 11134   64681  215K   37K    3.00    2.85  3950  1799  5030   352   38.57   37.41
+c rst  luby  svd  vmt    48 11536   64681  215K   37K    3.00    2.85  3986  1930  5264   353   38.07   36.97
+c rst  luby  svd  vmt    49 12338   64681  215K   37K    3.00    2.85  4172  2219  5588   356   36.35   35.36
+c [branch] adjusting to: vsid (from: vmtf) var_decay:0.95 descr: VSIDS
+c [distill-bin] useful: 1/657/37088 lits-rem: 0 cl-rem: 1 0-depth-assigns: 0 T: 0.64 T-out: Y
+c rst  geom  svd   vs    50 12449   64681  215K   37K    3.00    2.85  4187  2234  5668   357   36.43   35.44
+c rst  geom  svd   vs    51 12578   64681  215K   37K    3.00    2.85  4188  2243  5787   357   42.51   41.36
+c rst  geom  svd   vs    52 12714   64681  215K   37K    3.00    2.85  4197  2267  5881   366   43.86   42.66
+c rst  geom  svd   vs    53 12861   64681  215K   37K    3.00    2.85  4220  2280  5978   380   44.52   43.26
+c rst  geom  svd   vs    54 13023   64681  215K   37K    3.00    2.85  4243  2311  6079   387   44.88   43.61
+c rst  geom  svd   vs    55 13200   64681  215K   37K    3.00    2.85  4254  2344  6212   387   44.73   43.47
+c rst  geom  svd   vs    56 13394   64681  215K   37K    3.00    2.85  4270  2379  6354   388   45.72   44.46
+c rst  geom  svd   vs    57 13608   64681  215K   37K    3.00    2.85  4288  2447  6475   395   45.40   44.14
+c rst  geom  svd   vs    58 13853   64681  215K   37K    3.00    2.85  4292  2478  6665   415   45.65   44.34
+c rst  geom  svd   vs    59 14110   64681  215K   37K    3.00    2.85  4332  2543  6816   416   45.02   43.75
+c rst  geom  svd   vs    60 14392   64681  215K   37K    3.00    2.85  4339  2591  7043   416   45.04   43.80
+c rst  geom  svd   vs    61 14709   64681  215K   37K    3.00    2.85  4369  2602  7318   417   47.57   46.28
+c rst  geom  svd   vs    62 15050   64681  215K   37K    3.00    2.85  4659  3338  6289   422   47.15   45.86
+c rst  geom  svd   vs    63 15428   64681  215K   37K    3.00    2.85  4692  3391  6577   426   47.96   46.67
+c rst  geom best   vs    64 15838   64681  215K   37K    3.00    2.85  4711  3571  6788   426   47.51   46.25
+c rst  geom best   vs    65 16289   64681  215K   37K    3.00    2.85  4797  3730  6984   436   46.48   45.26
+c rst  geom best   vs    66 16783   64681  215K   37K    3.00    2.85  4902  3956  7144   439   45.30   44.15
+c rst  geom best   vs    67 17326   64681  215K   37K    3.00    2.85  4948  4121  7475   440   44.24   43.14
+c rst  geom best   vs    68 17924   64681  215K   37K    3.00    2.85  5099  4373  7668   442   43.06   42.02
+c rst  geom best   vs    69 18585   64681  215K   37K    3.00    2.85  5284  4629  7888   442   41.92   40.95
+c [branch] adjusting to: vmtf (from: vsid) var_decay:0.95 descr: VMTF
+c rst  luby best  vmt    70 18688   64681  215K   37K    3.00    2.85  5291  4678  7935   442   41.73   40.77
+c rst  luby best  vmt    71 18789   64681  215K   37K    3.00    2.85  5297  4738  7970   442   41.58   40.63
+c rst  luby best  vmt    72 18990   64681  215K   37K    3.00    2.85  5297  4761  8148   442   41.24   40.31
+c rst  luby best  vmt    73 19093   64681  215K   37K    3.00    2.85  5311  4772  8222   446   41.20   40.26
+c rst  luby best  vmt    74 19194   64681  215K   37K    3.00    2.85  5317  4803  8286   446   41.03   40.11
+c rst  luby best  vmt    75 19395   64681  215K   37K    3.00    2.85  5336  4931  8338   448   40.68   39.77
+c rst  luby best  vmt    76 19798   64681  215K   37K    3.00    2.85  5463  5113  8428   452   40.01   39.13
+c rst  luby best  vmt    77 19901   64681  215K   37K    3.00    2.85  5485  5187  8434   453   39.84   38.96
+c rst  luby best  vmt    78   20K   64681  215K   37K    3.00    2.85  5527  5243  8439   453   39.65   38.78
+c [full-probe]  bin_only: 1 set: 0 repl: 0 T: 0.57 T-out: N T-r: 63.99%
+c rst  luby best  vmt    79   20K   64681  215K   37K    3.00    2.85  7174  3757  8479   475   39.33   38.44
+c [distill-long-red0] cls tried: 6364/6364 T: 11.23 T-out: N T-r: 49.02%
+c [distill-long-red1] cls tried: 32/3694 T: 0.05 T-out: Y T-r: -5.75%
+c rst  luby best  vmt    80   20K   62888  204K   33K    3.00    2.86  6537  3807  8482  1072   39.81   37.78
+c rst  luby best  vmt    81   20K   62888  204K   33K    3.00    2.86  6609  3834  8484  1072   39.63   37.62
+c rst  luby best  vmt    82   20K   62888  204K   33K    3.00    2.86  6629  3914  8586  1075   39.38   37.39
+c rst  luby best  vmt    83   21K   62888  204K   33K    3.00    2.86  6666  3991  8872  1076   39.09   37.15
+c rst  luby  stb  vmt    84   21K   62888  204K   33K    3.00    2.86  6763  4195  9371  1077   38.06   36.25
+c rst  luby  stb  vmt    85   21K   62888  204K   33K    3.00    2.86  6801  4240  9383  1084   37.91   36.10
+c rst  luby  stb  vmt    86   22K   62888  204K   33K    3.00    2.86  6806  4260  9475  1086   38.10   36.28
+c rst  luby  stb  vmt    87   22K   62888  204K   33K    3.00    2.86  6887  4361  9490  1090   37.81   36.02
+c rst  luby  stb  vmt    88   22K   62888  204K   33K    3.00    2.86  6932  4401  9506  1090   37.67   35.89
+c rst  luby  stb  vmt    89   22K   62888  204K   33K    3.00    2.86  6947  4447  9546  1090   37.53   35.78
+c rst  luby  stb  vmt    90   22K   62888  204K   33K    3.00    2.86  6968  4527  9651  1091   37.36   35.62
+c rst  luby  stb  vmt    91   23K   62888  204K   33K    3.00    2.86  7014  4672  9850  1102   37.06   35.36
+c rst  luby  stb  vmt    92   23K   62888  204K   33K    3.00    2.86  7017  4685  9935  1103   36.96   35.26
+c rst  luby  stb  vmt    93   23K   62888  204K   33K    3.00    2.86  7018  4693 10027  1103   36.83   35.15
+c rst  luby  stb  vmt    94   23K   62888  204K   33K    3.00    2.86  7018  4693 10229  1103   36.62   34.96
+c rst  luby  stb  vmt    95   23K   62888  204K   33K    3.00    2.86  7023  4699 10316  1106   36.50   34.85
+c rst  luby  stb  vmt    96   23K   62888  204K   33K    3.00    2.86  7025  4701 10412  1107   36.38   34.74
+c rst  luby  stb  vmt    97   23K   62888  204K   33K    3.00    2.86  7027  4706 10606  1108   36.13   34.52
+c rst  luby  stb  vmt    98   24K   62888  204K   33K    3.00    2.86  7027  4753 10960  1109   35.64   34.08
+c rst  luby  stb  vmt    99   25K   62888  204K   33K    3.00    2.86  7069  4969 11502  1111   35.10   33.61
+c [distill] watch-based irred--  cl tried   408826 cl-sh     0 cl-rem    2 lit-rem      0 T: 0.28 T-out: N
+c [distill] watch-based   red--  cl tried    13801 cl-sh   104 cl-rem  337 lit-rem    104 T: 0.01 T-out: N
+c rst  luby  stb  vmt   100   26K   62888  204K   33K    3.00    2.86  6971  5340 12496  1125   34.68   33.26
+c [branch] adjusting to: vsid (from: vmtf) var_decay:0.95 descr: VSIDS
+c rst  geom ibes   vs   101   26K   62888  204K   33K    3.00    2.86  7018  5392 12508  1125   34.58   33.18
+c rst  geom ibes   vs   102   26K   62888  204K   33K    3.00    2.86  7035  5454 12551  1125   34.76   33.35
+c rst  geom ibes   vs   103   27K   62888  204K   33K    3.00    2.86  7050  5481 12643  1125   34.85   33.44
+c rst  geom ibes   vs   104   27K   62888  204K   33K    3.00    2.86  7069  5557 12695  1125   34.76   33.37
+c rst  geom ibes   vs   105   27K   62888  204K   33K    3.00    2.86  7089  5618 12773  1127   34.66   33.28
+c rst  geom ibes   vs   106   27K   62888  204K   33K    3.00    2.86  7164  5700 12793  1127   34.52   33.15
+c rst  geom ibes   vs   107   27K   62888  204K   33K    3.00    2.86  7203  5784 12866  1127   34.36   33.00
+c rst  geom ibes   vs   108   27K   62888  204K   33K    3.00    2.86  7250  5888 12926  1129   34.21   32.88
+c rst  geom ibes   vs   109   28K   62888  204K   33K    3.00    2.86  7308  5970 13019  1132   34.19   32.86
+c rst  geom ibes   vs   110   28K   62888  204K   33K    3.00    2.86  7328  6073 13153  1132   33.94   32.63
+c rst  geom ibes   vs   111   28K   62888  204K   33K    3.00    2.86  7373  6186 13270  1139   34.16   32.85
+c rst  geom ibes   vs   112   29K   62888  204K   33K    3.00    2.86  7403  6321 13417  1139   34.06   32.77
+c rst  geom ibes   vs   113   29K   62888  204K   33K    3.00    2.86  7470  6481 13529  1140   34.49   33.20
+c rst  geom ibes   vs   114   29K   62888  204K   33K    3.00    2.86  7526  6628 13712  1140   34.28   33.01
+c rst  geom ibes   vs   115   30K   62888  204K   33K    3.00    2.86  9442  6462 10985  1140   31.50   30.30
+c rst  geom ibes   vs   116   30K   62888  204K   33K    3.00    2.86  9538  6575 11225  1141   31.72   30.53
+c rst  geom ibes   vs   117   31K   62888  204K   33K    3.00    2.86  9611  6759 11468  1141   31.55   30.38
+c rst  geom ibes   vs   118   31K   62888  204K   33K    3.00    2.86  9667  6999 11715  1141   31.27   30.14
+c rst  geom ibes   vs   119   32K   62888  204K   33K    3.00    2.86  9809  7250 11917  1143   31.86   30.73
+c rst  geom  svd   vs   120   32K   62888  204K   33K    3.00    2.86  9845  7343 12438  1149   37.69   36.35
+c [distill-bin] useful: 0/458/33753 lits-rem: 0 cl-rem: 0 0-depth-assigns: 0 T: 0.56 T-out: Y
+c rst  geom  svd   vs   121   33K   62888  204K   33K    3.00    2.86  9868  7467 13012  1151   40.04   38.65
+c [branch] adjusting to: vmtf (from: vsid) var_decay:0.95 descr: VMTF
+c rst  luby  svd  vmt   122   33K   62888  204K   33K    3.00    2.86  9877  7491 13078  1154   40.04   38.65
+c rst  luby  svd  vmt   123   33K   62888  204K   33K    3.00    2.86  9903  7494 13152  1156   40.26   38.87
+c rst  luby  svd  vmt   124   34K   62888  204K   33K    3.00    2.86  9923  7580 13245  1158   40.11   38.73
+c rst  luby  svd  vmt   125   34K   62888  204K   33K    3.00    2.86  9932  7630 13288  1158   40.00   38.62
+c rst  luby  svd  vmt   126   34K   62888  204K   33K    3.00    2.86  9941  7640 13385  1159   40.28   38.90
+c rst  luby  svd  vmt   127   34K   62888  204K   33K    3.00    2.86  9959  7679 13529  1159   40.27   38.90
+c rst  luby  svd  vmt   128   34K   62888  204K   33K    3.00    2.86 10037  7748 13768  1174   40.45   39.07
+c rst  luby  svd  vmt   129   34K   62888  204K   33K    3.00    2.86 10071  7793 13788  1177   40.35   38.98
+c rst  luby  svd  vmt   130   35K   62888  204K   33K    3.00    2.86 10097  7834 13821  1178   40.27   38.90
+c rst  luby  svd  vmt   131   35K   62888  204K   33K    3.00    2.86 10098  7843 14011  1179   40.54   39.17
+c [distill-long-red0] cls tried: 3928/3928 T: 6.99 T-out: N T-r: 69.34%
+c [distill-long-red1] cls tried: 13/7665 T: 0.08 T-out: Y T-r: -10.28%
+c rst  luby  svd  vmt   132   35K   62642  204K   33K    3.00    2.86  9790  7884 14070  1477   40.52   38.81
+c rst  luby  svd  vmt   133   35K   62642  204K   33K    3.00    2.86  9804  7907 14131  1480   40.46   38.75
+c rst  luby  svd  vmt   134   35K   62642  204K   33K    3.00    2.86  9847  7992 14206  1480   40.32   38.63
+c rst  luby  svd  vmt   135   36K   62642  204K   33K    3.00    2.86  9865  8056 14528  1482   40.50   38.82
+c rst  luby  svd  vmt   136   36K   62642  204K   33K    3.00    2.86  9989  8346 14910  1488   39.89   38.26
+c rst  luby  svd  vmt   137   36K   62642  204K   33K    3.00    2.86 10004  8370 14964  1496   39.87   38.25
+c rst  luby  svd  vmt   138   37K   62642  204K   33K    3.00    2.86 10010  8396 15033  1496   39.83   38.21
+c rst  luby  svd  vmt   139   37K   62642  204K   33K    3.00    2.86 10043  8491 15105  1497   39.68   38.07
+c rst  luby  svd  vmt   140   37K   62642  204K   33K    3.00    2.86 10048  8515 15183  1497   39.80   38.20
+c rst  luby  svd  vmt   141   37K   62642  204K   33K    3.00    2.86 10081  8546 15223  1497   39.73   38.13
+c rst  luby  svd  vmt   142   37K   62642  204K   33K    3.00    2.86 10100  8587 15359  1502   39.73   38.14
+c rst  geom best  vmt   143   37K   62642  204K   33K    3.00    2.86 10113  8640 15403  1503   39.63   38.05
+c rst  geom best  vmt   144   37K   62642  204K   33K    3.00    2.86 10134  8672 15472  1503   39.69   38.11
+c rst  geom best  vmt   145   38K   62642  204K   33K    3.00    2.86 10160  8709 15542  1504   39.58   38.00
+c rst  geom best  vmt   146   38K   62642  204K   33K    3.00    2.86 10185  8764 15611  1504   39.60   38.03
+c rst  geom best  vmt   147   38K   62642  204K   33K    3.00    2.86 10203  8849 15672  1504   39.50   37.94
+c rst  geom best  vmt   148   38K   62642  204K   33K    3.00    2.86 10223  8939 15739  1504   39.38   37.84
+c rst  geom best  vmt   149   38K   62642  204K   33K    3.00    2.86 10233  9055 15807  1504   39.32   37.79
+c rst  geom best  vmt   150   38K   62642  204K   33K    3.00    2.86 10253  9151 15906  1504   39.24   37.72
+c rst  geom best  vmt   151   39K   62642  204K   33K    3.00    2.86 10264  9263 16017  1504   39.26   37.75
+c rst  geom best  vmt   152   39K   62642  204K   33K    3.00    2.86 10286  9367 16148  1504   39.22   37.72
+c rst  geom best  vmt   153   39K   62642  204K   33K    3.00    2.86 10370  9497 16208  1512   39.10   37.60
+c rst  geom best  vmt   154   40K   62642  204K   33K    3.00    2.86 12404  7632 16346  1515   38.95   37.47
+c [full-probe]  bin_only: 0 set: 29 repl: 0 T: 0.70 T-out: N T-r: 56.75%
+c [impl-str] lit bin: 0 set-var: 0 T: 0.01 T-out: N T-r: 99.57% w-visit: 132908
+c [impl-sub] bin: 1012 T: 0.02 T-out: N w-visit: 132908
+c rst  geom best  vmt   155   40K   62613  204K   33K    3.00    2.86 12434  7786 16501   580   38.87   38.30
+c rst  geom best  vmt   156   40K   62613  204K   33K    3.00    2.86 12475  7965 16653   581   38.85   38.28
+c rst  geom best  vmt   157   41K   62613  204K   33K    3.00    2.86 12537  8109 16854   584   39.08   38.51
+c rst  geom best  vmt   158   41K   62613  204K   33K    3.00    2.86 12606  8314 17028   586   39.27   38.70
+c rst  geom best  vmt   159   42K   62613  204K   33K    3.00    2.86 12641  8557 17246   587   39.14   38.58
+c rst  geom best  vmt   160   42K   62613  204K   33K    3.00    2.86 12714  8754 17520   592   39.13   38.57
+c [branch] adjusting to: vsid (from: vmtf) var_decay:0.95 descr: VSIDS
+c rst  geom best   vs   161   42K   62613  204K   33K    3.00    2.86 12718  8768 17613   592   39.15   38.60
+c rst  geom best   vs   162   42K   62613  204K   33K    3.00    2.86 12719  8824 17678   592   39.10   38.55
+c rst  geom best   vs   163   43K   62613  204K   33K    3.00    2.86 12733  8896 17726   592   39.08   38.54
+c rst  geom best   vs   164   43K   62613  204K   33K    3.00    2.86 12749  8970 17785   593   39.03   38.48
+c rst  geom  stb   vs   165   43K   62613  204K   33K    3.00    2.86 12754  8991 17921   593   39.14   38.60
+c rst  geom  stb   vs   166   43K   62613  204K   33K    3.00    2.86 12757  9031 18055   593   39.09   38.55
+c rst  geom  stb   vs   167   43K   62613  204K   33K    3.00    2.86 12773  9074 18192   593   39.03   38.49
+c rst  geom  stb   vs   168   43K   62613  204K   33K    3.00    2.86 12776  9094 18384   593   39.07   38.53
+c rst  geom  stb   vs   169   44K   62613  204K   33K    3.00    2.86 12787  9145 18556   594   38.96   38.43
+c [ccnr] saving best assignment phase to stable_polar
+c [ccnr] bumping based on clause weights
+c [ccnr] Bumped vars: 102 bump type: 6
+c [ccnr] time: 1.07
+c rst  geom  stb   vs   170   44K   62613  204K   33K    3.00    2.86 12793  9186 18768   594   38.85   38.32
+c rst  geom  stb   vs   171   44K   62613  204K   33K    3.00    2.86 12824  9285 18921   594   38.83   38.31
+c rst  geom  stb   vs   172   45K   62613  204K   33K    3.00    2.86 13293 10368 12509   595   30.08   29.63
+c rst  geom  stb   vs   173   45K   62613  204K   33K    3.00    2.86 13372 10574 12563   599   29.90   29.45
+c rst  geom  stb   vs   174   45K   62613  204K   33K    3.00    2.86 13410 10742 12729   600   29.93   29.48
+c rst  geom  stb   vs   175   46K   62613  204K   33K    3.00    2.86 13439 10841 13010   602   29.92   29.47
+c rst  geom  stb   vs   176   46K   62613  204K   33K    3.00    2.86 13476 10978 13293   602   29.87   29.43
+c rst  geom  stb   vs   177   47K   62613  204K   33K    3.00    2.86 13562 11140 13531   616   29.76   29.32
+c rst  geom  stb   vs   178   47K   62613  204K   33K    3.00    2.86 13583 11233 13960   616   30.18   29.74
+c rst  geom  stb   vs   179   48K   62613  204K   33K    3.00    2.86 13594 11320 14463   619   30.63   30.19
+c rst  geom  stb   vs   180   48K   62613  204K   33K    3.00    2.86 13633 11419 14980   622   30.95   30.50
+c rst  geom ibes   vs   181   49K   62613  204K   33K    3.00    2.86 13840 11743 15169   625   30.88   30.45
+c rst  geom ibes   vs   182   50K   62613  204K   33K    3.00    2.86 16164 10033 15348   626   30.65   30.22
+c [distill-long-red0] cls tried: 6372/6372 T: 9.95 T-out: N T-r: 46.93%
+c [distill-long-red1] cls tried: 12/9851 T: 0.07 T-out: Y T-r: -16.27%
+c [distill] watch-based irred--  cl tried   407186 cl-sh     0 cl-rem    0 lit-rem      0 T: 0.27 T-out: N
+c [distill] watch-based   red--  cl tried    31415 cl-sh   209 cl-rem  374 lit-rem    209 T: 0.03 T-out: N
+c [gauss] XOR-encoding clauses are not detached, so no need to reattach them.
+c [scc] new: 104 BP 0M T: 0.02
+c [vrep] vars 104 lits 15150 rem-bin-cls 426 rem-long-cls 1732 BP 0M T: 0.06
+c [scc] new: 0 BP 0M T: 0.02
+c [vrep] vars 0 lits 0 rem-bin-cls 0 rem-long-cls 0 BP 0M T: 0.04
+c [intree] Set 18 vars hyper-added: 131751 trans-irred: 0 trans-red: 33934 T: 6.41 T-out: N T-r: 30.16%
+c [find&init matx] performing matrix init
+c [gauss] XOR-encoding clauses are not detached, so no need to reattach them.
+c [matrix] unused xors from cleaning: 0
+c rst  geom ibes   vs   183   51K   62491  203K   33K    3.00    2.86 15669  9543 14577   98K   31.57   10.51
+c rst  geom ibes   vs   184   52K   62491  203K   33K    3.00    2.86 15781  9991 14980   98K   32.67   10.98
+c [branch] adjusting to: vmtf (from: vsid) var_decay:0.95 descr: VMTF
+c rst  luby ibes  vmt   185   52K   62491  203K   33K    3.00    2.86 15792 10018 15046   98K   32.64   10.98
+c rst  luby ibes  vmt   186   52K   62491  203K   33K    3.00    2.86 15832 10056 15069   98K   32.68   11.01
+c rst  luby ibes  vmt   187   52K   62491  203K   33K    3.00    2.86 15842 10130 15186   98K   32.69   11.05
+c rst  luby ibes  vmt   188   52K   62491  203K   33K    3.00    2.86 15854 10192 15213   98K   32.64   11.05
+c rst  luby ibes  vmt   189   52K   62491  203K   33K    3.00    2.86 15897 10224 15239   98K   32.60   11.05
+c rst  luby ibes  vmt   190   53K   62491  203K   33K    3.00    2.86 15926 10347 15288   98K   32.54   11.06
+c [distill-bin] useful: 0/519/33350 lits-rem: 0 cl-rem: 0 0-depth-assigns: 0 T: 0.44 T-out: Y
+c rst  luby ibes  vmt   191   53K   62491  203K   33K    3.00    2.86 16049 10547 15366   98K   32.37   11.07
+c rst  luby ibes  vmt   192   53K   62491  203K   33K    3.00    2.86 16059 10562 15442   98K   32.42   11.10
+c rst  luby ibes  vmt   193   53K   62491  203K   33K    3.00    2.86 16073 10613 15478   98K   32.37   11.10
+c rst  luby ibes  vmt   194   53K   62491  203K   33K    3.00    2.86 16124 10703 15538   98K   32.34   11.13
+c rst  luby ibes  vmt   195   53K   62491  203K   33K    3.00    2.86 16145 10774 15547   98K   32.29   11.13
+c rst  luby ibes  vmt   196   54K   62491  203K   33K    3.00    2.86 16149 10799 15623   98K   32.25   11.13
+c rst  luby ibes  vmt   197   54K   62491  203K   33K    3.00    2.86 16186 10890 15696   98K   32.19   11.14
+c rst  luby ibes  vmt   198   54K   62491  203K   33K    3.00    2.86 16239 11016 15930   98K   32.25   11.22
+c rst  luby  svd  vmt   199   55K   62491  203K   33K    3.00    2.86 16342 11097 16538   98K   34.33   11.98
+c rst  luby  svd  vmt   200   55K   62491  203K   33K    3.00    2.86 16394 11118 16582   98K   34.36   12.00
+c rst  luby  svd  vmt   201   55K   62491  203K   33K    3.00    2.86 16414 11144 16638   98K   34.49   12.06
+c rst  luby  svd  vmt   202   55K   62491  203K   33K    3.00    2.86 16450 11195 16765   98K   34.50   12.10
+c rst  luby  svd  vmt   203   56K   62491  203K   33K    3.00    2.86 16463 11201 16825   98K   34.51   12.11
+c recursive minimization cost OK: 3708Kcost/(% lits removed)
+c more minimization effectiveness low: 0.00 % lits removed --> disabling
+c [gauss] XOR-encoding clauses are not detached, so no need to reattach them.
+c --> Executing strategy token: scc-vrepl
+c [scc] new: 3 BP 0M T: 0.02
+c --> Executing strategy token: sub-impl
+c [impl-sub] bin: 125 T: 0.03 T-out: N w-visit: 132908
+c --> Executing strategy token: breakid
+c --> Executing OCC strategy token(s): 'occ-backw-sub-str,occ-clean-implicit,occ-bve,occ-bva,occ-ternary-res,occ-xor,'
+c [occ] mem usage for occur     14 MB
+c [occ] Linked in IRRED BIN by default: 33326
+c [occ] Linked in RED   BIN by default: 98374
+c [occ] mem usage for occur      6 MB
+c Mem for watch alloc      : 12          MB (17.83     %)
+c Mem for watch array      : 4           MB (5.72      %)
+c --> Executing OCC strategy token: occ-backw-sub-str
+c [occ-backw-sub-str-long-w-bins] subs: 23749 str: 269 tried: 131700 0-depth ass: 0 T: 0.05 T-out: N T-r: 79.65%
+c [occ-backw-sub-long-w-long] rem cl: 2046 tried: 248038/248038 (100.0%) T: 0.14 T-out: N T-r: 94.07%
+c [occ-backw-sub-str-long-w-long] sub: 60 str: 354 tried: 744114/248038 (300.0)  T: 0.61 T-out: N T-r: 71.24%
+c --> Executing OCC strategy token: occ-clean-implicit
+c --> Executing OCC strategy token: occ-bve
+c [occ-empty-res] Empty resolvent elimed: 0 T: 0.04 T-out: N
+c [occ-bve] turning off picosat-based irreg gate detection
+c [occ-bve] iter v-elim 19449
+c cl_inc_rate=1.0, var_dec_rate=1.5 (grow=0)
+c Reduced to 43042 vars, 233352 cls (grow=0)
+c [occ-bve] iter v-elim 12026
+c cl_inc_rate=1.1, var_dec_rate=1.4 (grow=8)
+c Reduced to 31016 vars, 252315 cls (grow=8)
+c x n vars       : 31016
+c #try to eliminate:  148K
+c #var-elim        :   31K
+c #T-o: N
+c #T-r: 99.74%
+c #T  : 2.27
+c [occur] 0.16 is overhead
+c [occur] link-in T: 0.16 cleanup T: 0.00
+c --> Executing OCC strategy token: occ-bva
+c --> Executing OCC strategy token: occ-ternary-res
+c [occ-ternary-res] Ternary res-tri: 0 res-bin: 0 sub: 0 str: 0 T: 0.06 T-out: N T-r: 89.07%
+c --> Executing OCC strategy token: occ-xor
+c [occ-xor] sort occur list T: 0.04
+c [xor-clean-equiv] removed equivalent xors: 0 left with: 16036
+c [occ-xor] found  16036 avg sz 4.0 min sz  3 max sz  5 T: 0.14 T-out: N T-r: 99.70%
+c --> Executing strategy token: card-find
+c --> Executing strategy token: cl-consolidate
+c [mem] consolidate  old-sz:   26M new-sz: 9462K new bits offs: 21 T: 0.02
+c --> Executing strategy token: scc-vrepl
+c [scc] new: 1 BP 0M T: 0.02
+c --> Executing strategy token: renumber
+c [gauss] XOR-encoding clauses are not detached, so no need to reattach them.
+c [renumber] T: 0.04
+c --> Executing strategy token: bosphorus
+c --> Executing strategy token: louvain-comms
+c [consolidate] mini T: 0.00
+c global_timeout_multiplier: 3.3000
+c [branch] rebuilding order heap for all branchings. Current branching: vmtf
+c [find&init matx] performing matrix init
+c [gauss] XOR-encoding clauses are not detached, so no need to reattach them.
+c [xor-rem-unconnected] left with 16036 xors from 16036 non-empty xors T: 0.01
+c [xor-together] xored together: 15935 orig xors: 16036 new xors: 101 T: 0.18
+c [xor-rem-unconnected] left with 101 xors from 101 non-empty xors T: 0.00
+c [xor-clean-equiv] removed equivalent xors: 12 left with: 89
+c [matrix] unused xors from cleaning: 0
+c [matrix] Too many columns in matrix: 3404 -> set usage to NO
+c [matrix] UNused matrix        89 x 3404  density:0.1078  xorlen avg: 366.90
+c [matrix] unused matrices: 1 of which too few rows: 0
+c [matrix] Using 0 matrices recovered from 0 xors T: 0.19 T-out: N
+c rst  luby  svd  vmt   204   56K   31016  216K   36K    3.83    3.57  1126   164   395 10102    7.36    2.77
+c rst  luby  svd  vmt   205   56K   31016  216K   36K    3.83    3.57  1195   189   424 10104    8.09    2.92
+c rst  luby  svd  vmt   206   56K   31016  216K   36K    3.83    3.57  1260   215   529 10111   17.24    4.52
+c rst  luby  svd  vmt   207   56K   31016  216K   36K    3.83    3.57  1262   242   901 10111   19.49    5.36
+c rst  luby  svd  vmt   208   56K   31016  216K   36K    3.83    3.57  1282   287   933 10115   19.31    5.43
+c rst  luby  svd  vmt   209   56K   31016  216K   36K    3.83    3.57  1317   325   960 10117   18.96    5.47
+c rst  luby  svd  vmt   210   57K   31016  216K   36K    3.83    3.57  1374   424  1006 10118   18.75    5.64
+c rst  luby  svd  vmt   211   57K   31016  216K   36K    3.83    3.57  1403   478  1026 10118   18.42    5.66
+c rst  luby  svd  vmt   212   57K   31016  216K   36K    3.83    3.57  1407   491  1111 10118   18.28    5.73
+c rst  luby  svd  vmt   213   57K   31016  216K   36K    3.83    3.57  1444   543  1219 10122   19.05    6.10
+c rst  luby  svd  vmt   214   57K   31016  216K   36K    3.83    3.57  1533   654  1419 10124   18.92    6.44
+c rst  luby  svd  vmt   215   58K   31016  216K   36K    3.83    3.57  1607   890  1905 10129   20.47    7.59
+c rst  luby  svd  vmt   216   60K   31016  216K   36K    3.83    3.57  2385  1064  2560 10134   25.67   10.81
+c [full-probe]  bin_only: 1 set: 0 repl: 0 T: 0.25 T-out: N T-r: 83.00%
+c rst  geom best  vmt   217   60K   31016  216K   36K    3.83    3.57  2395  1085  2638 10138   26.20   11.11
+c rst  geom best  vmt   218   60K   31016  216K   36K    3.83    3.57  2396  1094  2757 10138   26.08   11.18
+c rst  geom best  vmt   219   60K   31016  216K   36K    3.83    3.57  2447  1146  2787 10139   25.81   11.20
+c rst  geom best  vmt   220   60K   31016  216K   36K    3.83    3.57  2454  1199  2873 10140   25.51   11.21
+c rst  geom best  vmt   221   61K   31016  216K   36K    3.83    3.57  2506  1245  2942 10140   25.36   11.29
+c rst  geom best  vmt   222   61K   31016  216K   36K    3.83    3.57  2507  1285  3078 10140   25.16   11.35
+c rst  geom best  vmt   223   61K   31016  216K   36K    3.83    3.57  2565  1418  3083 10140   24.61   11.29
+c rst  geom best  vmt   224   61K   31016  216K   36K    3.83    3.57  2576  1498  3205 10140   25.00   11.61
+c rst  geom best  vmt   225   61K   31016  216K   36K    3.83    3.57  2623  1560  3333 10141   25.89   12.17
+c rst  geom best  vmt   226   62K   31016  216K   36K    3.83    3.57  2650  1651  3471 10142   25.63   12.25
+c rst  geom best  vmt   227   62K   31016  216K   36K    3.83    3.57  2683  1747  3624 10144   25.26   12.29
+c rst  geom best  vmt   228   62K   31016  216K   36K    3.83    3.57  2744  1917  3698 10149   25.05   12.41
+c rst  geom best  vmt   229   63K   31016  216K   36K    3.83    3.57  2771  2062  3865 10150   25.30   12.75
+c [branch] adjusting to: vsid (from: vmtf) var_decay:0.95 descr: VSIDS
+c rst  geom best   vs   230   63K   31016  216K   36K    3.83    3.57  2790  2132  3896 10150   25.11   12.74
+c rst  geom best   vs   231   63K   31016  216K   36K    3.83    3.57  2805  2200  3935 10150   25.05   12.79
+c rst  geom best   vs   232   63K   31016  216K   36K    3.83    3.57  2837  2237  4000 10150   25.21   12.96
+c rst  geom best   vs   233   63K   31016  216K   36K    3.83    3.57  2858  2273  4088 10152   25.52   13.19
+c rst  geom best   vs   234   63K   31016  216K   36K    3.83    3.57  2875  2316  4188 10154   25.35   13.21
+c rst  geom best   vs   235   63K   31016  216K   36K    3.83    3.57  2904  2357  4294 10155   25.84   13.56
+c rst  geom best   vs   236   64K   31016  216K   36K    3.83    3.57  2950  2437  4360 10157   25.71   13.61
+c rst  geom best   vs   237   64K   31016  216K   36K    3.83    3.57  3003  2513  4444 10157   25.70   13.73
+c rst  geom best   vs   238   64K   31016  216K   36K    3.83    3.57  3042  2605  4548 10157   25.74   13.89
+c rst  geom best   vs   239   64K   31016  216K   36K    3.83    3.57  3067  2683  4702 10157   25.76   14.05
+c rst  geom best   vs   240   65K   31016  216K   36K    3.83    3.57  3139  2805  4789 10158   25.51   14.08
+c rst  geom best   vs   241   65K   31016  216K   36K    3.83    3.57  3148  2868  5026 10159   26.21   14.61
+c [distill-long-red0] cls tried: 2196/2196 T: 2.02 T-out: N T-r: 91.29%
+c [distill-long-red1] cls tried: 44/2868 T: 0.08 T-out: Y T-r: -6.38%
+c rst  geom best   vs   242   65K   31016  216K   36K    3.83    3.57  3166  2944  5240 10191   27.26   15.31
+c rst  geom best   vs   243   66K   31016  216K   36K    3.83    3.57  3190  3065  5466 10193   27.73   15.76
+c rst  geom  stb   vs   244   66K   31016  216K   36K    3.83    3.57  3193  3089  5856 10193   30.83   17.67
+c rst  geom  stb   vs   245   67K   31016  216K   36K    3.83    3.57  3211  3180  6182 10208   32.58   18.88
+c rst  geom  stb   vs   246   67K   31016  216K   36K    3.83    3.57  3219  3222  6625 10209   39.70   23.16
+c rst  geom  stb   vs   247   68K   31016  216K   36K    3.83    3.57  3244  3317  7047 10210   40.43   23.96
+c rst  geom  stb   vs   248   68K   31016  216K   36K    3.83    3.57  3344  3503  7344 10225   39.27   23.66
+c rst  geom  stb   vs   249   69K   31016  216K   36K    3.83    3.57  3402  3726  7730 10225   38.84   23.82
+c rst  geom  stb   vs   250   70K   31016  216K   36K    3.83    3.57  5088  2456  8034 10227   37.46   23.40
+c rst  geom  stb   vs   251   70K   31016  216K   36K    3.83    3.57  5228  2837  8325 10227   36.38   23.17
+c rst  geom  stb   vs   252   71K   31016  216K   36K    3.83    3.57  5235  2889  9138 10228   37.88   24.53
+c rst  geom  stb   vs   253   72K   31016  216K   36K    3.83    3.57  5282  3041  9889 10237   39.16   25.79
+c rst  geom ibes   vs   254   73K   31016  216K   36K    3.83    3.57  5521  3416 10332 10240   38.80   26.03
+c [distill-bin] useful: 90/379/36051 lits-rem: 0 cl-rem: 90 0-depth-assigns: 0 T: 0.47 T-out: Y
+c rst  geom ibes   vs   255   74K   31016  216K   35K    3.83    3.57  5683  3798 10948 10241   38.29   26.18
+c [branch] adjusting to: vmtf (from: vsid) var_decay:0.95 descr: VMTF
+c rst  luby ibes  vmt   256   75K   31016  216K   35K    3.83    3.57  6010  4761  8972 10242   37.87   25.61
+c rst  luby ibes  vmt   257   75K   31016  216K   35K    3.83    3.57  6023  4803  9018 10243   38.28   25.93
+c rst  luby ibes  vmt   258   75K   31016  216K   35K    3.83    3.57  6077  4907  9060 10244   38.01   25.83
+c rst  luby ibes  vmt   259   75K   31016  216K   35K    3.83    3.57  6083  4967  9094 10245   37.89   25.79
+c rst  luby ibes  vmt   260   75K   31016  216K   35K    3.83    3.57  6118  5013  9109 10250   37.90   25.83
+c [distill] watch-based irred--  cl tried   167904 cl-sh     0 cl-rem    0 lit-rem      0 T: 0.17 T-out: N
+c [distill] watch-based   red--  cl tried    12162 cl-sh   177 cl-rem   74 lit-rem    188 T: 0.02 T-out: N
+c rst  luby ibes  vmt   261   75K   31016  216K   35K    3.83    3.57  6069  5141  9158 10256   37.77   25.79
+c rst  luby ibes  vmt   262   76K   31016  216K   35K    3.83    3.57  6247  5272  9247 10259   37.77   25.94
+c rst  luby ibes  vmt   263   76K   31016  216K   35K    3.83    3.57  6281  5307  9279 10259   37.68   25.92
+c rst  luby ibes  vmt   264   76K   31016  216K   35K    3.83    3.57  6292  5319  9360 10259   37.71   25.98
+c rst  luby ibes  vmt   265   76K   31016  216K   35K    3.83    3.57  6311  5403  9458 10259   37.50   25.92
+c rst  luby ibes  vmt   266   76K   31016  216K   35K    3.83    3.57  6359  5447  9466 10260   37.48   25.93
+c rst  luby ibes  vmt   267   76K   31016  216K   35K    3.83    3.57  6369  5520  9485 10260   37.48   25.97
+c rst  luby ibes  vmt   268   76K   31016  216K   35K    3.83    3.57  6390  5629  9558 10260   37.40   25.99
+c rst  luby ibes  vmt   269   77K   31016  216K   35K    3.83    3.57  6434  5875  9669 10260   37.41   26.14
+c rst  luby ibes  vmt   270   78K   31016  216K   35K    3.83    3.57  6578  6303  9898 10260   36.77   25.97
+c rst  luby ibes  vmt   271   78K   31016  216K   35K    3.83    3.57  6579  6362  9967 10261   36.83   26.06
+c rst  luby ibes  vmt   272   78K   31016  216K   35K    3.83    3.57  6608  6386 10018 10261   37.08   26.26
+c rst  luby ibes  vmt   273   78K   31016  216K   35K    3.83    3.57  6638  6479 10097 10261   36.95   26.24
+c rst  luby  svd  vmt   274   78K   31016  216K   35K    3.83    3.57  6662  6507 10147 10261   36.90   26.24
+c rst  luby  svd  vmt   275   78K   31016  216K   35K    3.83    3.57  6662  6513 10243 10261   36.83   26.22
+c rst  luby  svd  vmt   276   78K   31016  216K   35K    3.83    3.57  6671  6650 10299 10261   36.60   26.12
+c rst  luby  svd  vmt   277   79K   31016  216K   35K    3.83    3.57  6708  6683 10623 10268   37.69   27.00
+c rst  luby  svd  vmt   278   79K   31016  216K   35K    3.83    3.57  6727  6752 10636 10268   37.56   26.94
+c rst  luby  svd  vmt   279   79K   31016  216K   35K    3.83    3.57  6746  6800 10680 10269   37.53   26.95
+c rst  luby  svd  vmt   280   79K   31016  216K   35K    3.83    3.57  6830  6888 10707 10272   37.30   26.85
+c rst  luby  svd  vmt   281   79K   31016  216K   35K    3.83    3.57  6850  6934 10739 10277   37.22   26.82
+c rst  luby  svd  vmt   282   79K   31016  216K   35K    3.83    3.57  6854  6958 10813 10277   37.14   26.79
+c rst  luby  svd  vmt   283   80K   31016  216K   35K    3.83    3.57  8950  4929 10947 10279   37.15   26.85
+c rst  luby  svd  vmt   284   80K   31016  216K   35K    3.83    3.57  8979  5024 11220 10283   37.34   27.10
+c [distill-long-red0] cls tried: 5870/5870 T: 5.18 T-out: N T-r: 78.33%
+c [distill-long-red1] cls tried: 37/4989 T: 0.08 T-out: Y T-r: -4.30%
+c [full-probe]  bin_only: 0 set: 5 repl: 0 T: 0.26 T-out: N T-r: 80.78%
+c rst  luby  svd  vmt   285   81K   31011  216K   35K    3.83    3.57  8934  5089 11919 10389   41.92   30.50
+c rst  luby  svd  vmt   286   83K   31011  216K   35K    3.83    3.57  9044  5506 12983 10400   45.10   33.28
+c rst  luby  svd  vmt   287   83K   31011  216K   35K    3.83    3.57  9049  5527 13056 10402   45.35   33.50
+c rst  luby  svd  vmt   288   83K   31011  216K   35K    3.83    3.57  9070  5583 13075 10408   45.24   33.44
+c rst  luby  svd  vmt   289   83K   31011  216K   35K    3.83    3.57  9089  5658 13185 10408   45.50   33.69
+c rst  luby  svd  vmt   290   83K   31011  216K   35K    3.83    3.57  9116  5688 13230 10408   45.71   33.87
+c rst  luby  svd  vmt   291   83K   31011  216K   35K    3.83    3.57  9117  5702 13320 10408   46.30   34.34
+c rst  luby  svd  vmt   292   83K   31011  216K   35K    3.83    3.57  9133  5770 13440 10409   46.14   34.28
+c rst  luby  svd  vmt   293   84K   31011  216K   35K    3.83    3.57  9184  5904 13649 10418   45.97   34.27
+c rst  luby  svd  vmt   294   84K   31011  216K   35K    3.83    3.57  9190  5937 13714 10418   45.94   34.28
+c rst  luby  svd  vmt   295   84K   31011  216K   35K    3.83    3.57  9190  5945 13809 10418   45.97   34.33
+c rst  geom best  vmt   296   84K   31011  216K   35K    3.83    3.57  9210  5971 13874 10418   45.92   34.33
+c rst  geom best  vmt   297   84K   31011  216K   35K    3.83    3.57  9238  6018 13930 10420   45.86   34.32
+c rst  geom best  vmt   298   84K   31011  216K   35K    3.83    3.57  9246  6050 14023 10421   45.75   34.28
+c rst  geom best  vmt   299   84K   31011  216K   35K    3.83    3.57  9253  6093 14122 10421   45.70   34.29
+c rst  geom best  vmt   300   85K   31011  216K   35K    3.83    3.57  9287  6148 14193 10422   45.60   34.25
+c rst  geom best  vmt   301   85K   31011  216K   35K    3.83    3.57  9307  6192 14306 10422   45.51   34.23
+c rst  geom best  vmt   302   85K   31011  216K   35K    3.83    3.57  9311  6284 14405 10422   45.31   34.14
+c rst  geom best  vmt   303   85K   31011  216K   35K    3.83    3.57  9333  6369 14511 10422   45.21   34.13
+c rst  geom best  vmt   304   85K   31011  216K   35K    3.83    3.57  9338  6410 14701 10422   45.28   34.25
+c rst  geom best  vmt   305   86K   31011  216K   35K    3.83    3.57  9368  6530 14807 10424   45.21   34.26
+c rst  geom best  vmt   306   86K   31011  216K   35K    3.83    3.57  9391  6591 15005 10424   45.14   34.28
+c rst  geom best  vmt   307   86K   31011  216K   35K    3.83    3.57  9454  6696 15146 10425   45.23   34.43
+c rst  geom best  vmt   308   87K   31011  216K   35K    3.83    3.57  9521  6837 15279 10426   45.19   34.48
+c rst  geom best  vmt   309   87K   31011  216K   35K    3.83    3.57  9597  6992 15419 10428   45.17   34.56
+c rst  geom best  vmt   310   87K   31011  216K   35K    3.83    3.57  9609  7154 15657 10428   44.77   34.36
+c [branch] adjusting to: vsid (from: vmtf) var_decay:0.95 descr: VSIDS
+c rst  geom best   vs   311   88K   31011  216K   35K    3.83    3.57  9614  7170 15747 10428   44.77   34.39
+c rst  geom best   vs   312   88K   31011  216K   35K    3.83    3.57  9615  7184 15855 10428   44.85   34.48
+c rst  geom best   vs   313   88K   31011  216K   35K    3.83    3.57  9665  7261 15862 10428   44.71   34.41
+c [ccnr] saving best assignment phase to stable_polar
+c [ccnr] bumping based on var unsat frequency: conflict_ct
+c [ccnr] Bumped vars: 31016 bump type: 6
+c [ccnr] time: 1.03
+c rst  geom best   vs   314   88K   31011  216K   35K    3.83    3.57  9668  7282 15985 10428   44.95   34.62
+c rst  geom best   vs   315   88K   31011  216K   35K    3.83    3.57  9668  7308 16120 10428   44.92   34.64
+c rst  geom best   vs   316   88K   31011  216K   35K    3.83    3.57  9692  7337 16246 10428   44.99   34.73
+c rst  geom best   vs   317   88K   31011  216K   35K    3.83    3.57  9701  7363 16405 10428   45.03   34.81
+c rst  geom best   vs   318   89K   31011  216K   35K    3.83    3.57  9703  7383 16598 10428   45.03   34.85
+c rst  geom best   vs   319   89K   31011  216K   35K    3.83    3.57  9725  7445 16748 10428   44.99   34.88
+c rst  geom best   vs   320   89K   31011  216K   35K    3.83    3.57  9741  7482 16955 10428   45.23   35.12
+c rst  geom best   vs   321   89K   31011  216K   35K    3.83    3.57  9759  7551 17150 10428   45.16   35.13
+c rst  geom best   vs   322   90K   31011  216K   35K    3.83    3.57 12014  6905 11345 10428   42.34   32.00
+c rst  geom best   vs   323   90K   31011  216K   35K    3.83    3.57 12068  6992 11543 10429   42.56   32.25
+c rst  geom  stb   vs   324   90K   31011  216K   35K    3.83    3.57 12086  7010 11882 10429   43.93   33.37
+c rst  geom  stb   vs   325   91K   31011  216K   35K    3.83    3.57 12140  7055 12183 10439   45.08   34.32
+c rst  geom  stb   vs   326   91K   31011  216K   35K    3.83    3.57 12152  7062 12606 10448   47.07   35.93
+c rst  geom  stb   vs   327   92K   31011  216K   35K    3.83    3.57 12195  7154 12960 10454   47.56   36.43
+c rst  geom  stb   vs   328   92K   31011  216K   35K    3.83    3.57 12248  7344 13266 10455   47.44   36.47
+c rst  geom  stb   vs   329   93K   31011  216K   35K    3.83    3.57 12262  7444 13752 10455   47.94   37.00
+c rst  geom  stb   vs   330   94K   31011  216K   35K    3.83    3.57 12324  7590 14200 10458   47.52   36.84
+c [distill-bin] useful: 98/353/35961 lits-rem: 0 cl-rem: 98 0-depth-assigns: 0 T: 0.37 T-out: Y
+c rst  geom  stb   vs   331   94K   31011  216K   35K    3.83    3.57 12349  7672 14815 10460   48.46   37.73
+c rst  geom  stb   vs   332   95K   31011  216K   35K    3.83    3.57 12380  7746 15507 10466   49.44   38.67
+c [distill-long-red0] cls tried: 3492/3492 T: 2.67 T-out: N T-r: 86.49%
+c [distill-long-red1] cls tried: 29/7676 T: 0.06 T-out: Y T-r: -4.65%
+c rst  geom  stb   vs   333   96K   31011  216K   35K    3.83    3.57 12374  7899 16184 10515   49.17   38.61
+c rst  geom  stb   vs   334   97K   31011  216K   35K    3.83    3.57 12458  8232 16726 10515   48.22   38.08
+c rst  geom ibes   vs   335   98K   31011  216K   35K    3.83    3.57 12547  8682 17241 10515   48.01   38.13
+c rst  geom ibes   vs   336   99K   31011  216K   35K    3.83    3.57 12814  9199 17619 10517   47.28   37.78
+c rst  geom ibes   vs   337  100K   31011  216K   35K    3.83    3.57 14648  8112 18148 10517   47.33   38.06
+c [full-probe]  bin_only: 1 set: 0 repl: 0 T: 0.25 T-out: N T-r: 84.76%
+c [distill] watch-based irred--  cl tried   167766 cl-sh     0 cl-rem   34 lit-rem      0 T: 0.12 T-out: N
+c [distill] watch-based   red--  cl tried    29278 cl-sh   149 cl-rem   18 lit-rem    186 T: 0.03 T-out: N
+c [impl-str] lit bin: 0 set-var: 0 T: 0.00 T-out: N T-r: 99.52% w-visit: 62032
+c [impl-sub] bin: 1988 T: 0.02 T-out: N w-visit: 62032
+c rst  geom ibes   vs   338  102K   31011  216K   35K    3.83    3.57 15019  8740 18523  8511   47.11   39.55
+c [branch] adjusting to: vmtf (from: vsid) var_decay:0.95 descr: VMTF
+c rst  luby ibes  vmt   339  102K   31011  216K   35K    3.83    3.57 15043  8793 18581  8513   47.02   39.50
+c rst  luby ibes  vmt   340  102K   31011  216K   35K    3.83    3.57 15048  8828 18686  8526   46.92   39.42
+c rst  luby ibes  vmt   341  102K   31011  216K   35K    3.83    3.57 15086  8879 18811  8527   47.03   39.54
+c rst  luby ibes  vmt   342  102K   31011  216K   35K    3.83    3.57 15097  8950 18830  8527   46.97   39.51
+c rst  luby ibes  vmt   343  103K   31011  216K   35K    3.83    3.57 15101  8990 18884  8530   46.91   39.47
+c rst  luby ibes  vmt   344  103K   31011  216K   35K    3.83    3.57 15155  9041 18983  8532   46.81   39.42
+c rst  luby ibes  vmt   345  103K   31011  216K   35K    3.83    3.57 15229  9135 19216  8532   46.66   39.35
+c rst  luby  svd  vmt   346  103K   31011  216K   35K    3.83    3.57 15230  9156 19301  8532   46.67   39.37
+c rst  luby  svd  vmt   347  103K   31011  216K   35K    3.83    3.57 15255  9181 19351  8533   46.60   39.33
+c rst  luby  svd  vmt   348  104K   31011  216K   35K    3.83    3.57 15255  9194 19540  8533   46.47   39.25
+c rst  luby  svd  vmt   349  104K   31011  216K   35K    3.83    3.57 15278  9214 19598  8533   46.42   39.21
+c rst  luby  svd  vmt   350  104K   31011  216K   35K    3.83    3.57 15278  9232 19685  8533   46.35   39.18
+c rst  luby  svd  vmt   351  104K   31011  216K   35K    3.83    3.57 15288  9267 19846  8534   46.33   39.19
+c rst  luby  svd  vmt   352  104K   31011  216K   35K    3.83    3.57 15326  9357   20K  8539   46.11   39.05
+c rst  luby  svd  vmt   353  105K   31011  216K   35K    3.83    3.57 15771 10369 13648  8547   40.54   33.73
+c rst  luby  svd  vmt   354  105K   31011  216K   35K    3.83    3.57 15781 10396 13714  8547   40.51   33.71
+c rst  luby  svd  vmt   355  105K   31011  216K   35K    3.83    3.57 15801 10469 13724  8547   40.43   33.66
+c rst  luby  svd  vmt   356  106K   31011  216K   35K    3.83    3.57 15840 10574 13780  8549   40.27   33.56
+c rst  luby  svd  vmt   357  106K   31011  216K   35K    3.83    3.57 15854 10623 13819  8549   40.20   33.51
+c rst  luby  svd  vmt   358  106K   31011  216K   35K    3.83    3.57 15876 10643 13874  8554   40.15   33.48
+c rst  luby  svd  vmt   359  106K   31011  216K   35K    3.83    3.57 15906 10718 13968  8558   40.04   33.42
+c rst  luby  svd  vmt   360  106K   31011  216K   35K    3.83    3.57 15915 10752 14323  8561   40.14   33.55
+c rst  luby  svd  vmt   361  107K   31011  216K   35K    3.83    3.57 15932 10809 14350  8561   40.07   33.51
+c rst  luby  svd  vmt   362  107K   31011  216K   35K    3.83    3.57 15934 10826 14435  8561   40.05   33.50
+c rst  luby  svd  vmt   363  107K   31011  216K   35K    3.83    3.57 15939 10879 14578  8561   40.05   33.53
+c rst  luby  svd  vmt   364  107K   31011  216K   35K    3.83    3.57 15947 10905 14646  8561   39.98   33.49
+c rst  luby  svd  vmt   365  107K   31011  216K   35K    3.83    3.57 16045 10956 14779  8563   40.46   33.92
+c rst  luby  svd  vmt   366  107K   31011  216K   35K    3.83    3.57 16074 11013 14894  8563   40.41   33.90
+c rst  luby  svd  vmt   367  108K   31011  216K   35K    3.83    3.57 16124 11167 15089  8566   40.26   33.83
+c rst  luby  svd  vmt   368  109K   31011  216K   35K    3.83    3.57 16196 11555 15430  8566   39.72   33.48
+c rst  luby  svd  vmt   369  110K   31011  216K   35K    3.83    3.57 18261 10011 16503  8574   40.02   33.91
+c [distill-long-red0] cls tried: 5982/5982 T: 6.62 T-out: N T-r: 72.09%
+c [distill-long-red1] cls tried: 18/9915 T: 0.15 T-out: Y T-r: -10.22%
+c rst  geom best  vmt   370  110K   31009  216K   35K    3.83    3.57 18216 10042 16567  8634   39.71   33.62
+c rst  geom best  vmt   371  110K   31009  216K   35K    3.83    3.57 18225 10065 16659  8634   39.73   33.65
+c rst  geom best  vmt   372  111K   31009  216K   35K    3.83    3.57 18230 10114 16745  8634   39.69   33.64
+c rst  geom best  vmt   373  111K   31009  216K   35K    3.83    3.57 18239 10161 16835  8635   39.75   33.70
+c rst  geom best  vmt   374  111K   31009  216K   35K    3.83    3.57 18250 10239 16907  8635   39.77   33.73
+c rst  geom best  vmt   375  111K   31009  216K   35K    3.83    3.57 18258 10287 17032  8635   39.68   33.68
+c rst  geom best  vmt   376  111K   31009  216K   35K    3.83    3.57 18277 10397 17098  8635   39.55   33.59
+c rst  geom best  vmt   377  112K   31009  216K   35K    3.83    3.57 18313 10490 17180  8638   39.48   33.56
+c rst  geom best  vmt   378  112K   31009  216K   35K    3.83    3.57 18345 10536 17339  8638   39.50   33.60
+c rst  geom best  vmt   379  112K   31009  216K   35K    3.83    3.57 18380 10634 17462  8639   39.36   33.51
+c rst  geom best  vmt   380  112K   31009  216K   35K    3.83    3.57 18392 10683 17683  8639   39.48   33.63
+c rst  geom best  vmt   381  113K   31009  216K   35K    3.83    3.57 18428 10790 17848  8641   39.78   33.92
+c rst  geom best  vmt   382  113K   31009  216K   35K    3.83    3.57 18447 10874 18085  8642   39.96   34.11
+c rst  geom best  vmt   383  113K   31009  216K   35K    3.83    3.57 18502 11019 18268  8642   39.86   34.06
+c rst  geom best  vmt   384  114K   31009  216K   35K    3.83    3.57 18567 11173 18459  8642   39.66   33.94
+c [distill-bin] useful: 54/268/35849 lits-rem: 0 cl-rem: 54 0-depth-assigns: 0 T: 0.51 T-out: Y
+c rst  geom best  vmt   385  114K   31009  216K   35K    3.83    3.57 18604 11301 18744  8642   39.99   34.26
+c rst  geom best  vmt   386  115K   31009  216K   35K    3.83    3.57 18683 11461 18997  8645   39.96   34.28
+c rst  geom best  vmt   387  115K   31009  216K   35K    3.83    3.57 18758 11664 19265  8645   39.74   34.15
+c [gauss] XOR-encoding clauses are not detached, so no need to reattach them.
+c [scc] new: 5 BP 0M T: 0.02
+c [vrep] vars 5 lits 895 rem-bin-cls 20 rem-long-cls 137 BP 0M T: 0.06
+c [scc] new: 0 BP 0M T: 0.02
+c [vrep] vars 0 lits 0 rem-bin-cls 0 rem-long-cls 0 BP 0M T: 0.06
+c [intree] Set 7 vars hyper-added: 21566 trans-irred: 20 trans-red: 2125 T: 19.75 T-out: N T-r: -24.98%
+c [find&init matx] performing matrix init
+c [gauss] XOR-encoding clauses are not detached, so no need to reattach them.
+c [xor-rem-unconnected] left with 16036 xors from 16036 non-empty xors T: 0.01
+c [xor-together] xored together: 15925 orig xors: 16036 new xors: 111 T: 0.18
+c [xor-rem-unconnected] left with 111 xors from 111 non-empty xors T: 0.00
+c [xor-clean-equiv] removed equivalent xors: 17 left with: 94
+c [matrix] unused xors from cleaning: 0
+c [matrix] Too many columns in matrix: 3409 -> set usage to NO
+c [matrix] UNused matrix        94 x 3409  density:0.1019  xorlen avg: 347.28
+c [matrix] unused matrices: 1 of which too few rows: 0
+c [matrix] Using 0 matrices recovered from 0 xors T: 0.20 T-out: N
+c rst  geom best  vmt   388  116K   30997  216K   35K    3.83    3.57 18791 11756 19602   27K   39.72   26.26
+c rst  geom best  vmt   389  116K   30997  216K   35K    3.83    3.57 18811 11879   20K   27K   39.96   26.53
+c rst  geom  stb  vmt   390  117K   30997  216K   35K    3.83    3.57 18856 12041   20K   27K   40.45   26.97
+c [branch] adjusting to: vsid (from: vmtf) var_decay:0.95 descr: VSIDS
+c rst  geom  stb   vs   391  117K   30997  216K   35K    3.83    3.57 18861 12064   20K   27K   40.66   27.12
+c rst  geom  stb   vs   392  117K   30997  216K   35K    3.83    3.57 18867 12080   20K   27K   40.78   27.22
+c rst  geom  stb   vs   393  118K   30997  216K   35K    3.83    3.57 18867 12080   20K   27K   40.98   27.37
+c rst  geom  stb   vs   394  118K   30997  216K   35K    3.83    3.57 18871 12108   21K   27K   40.93   27.37
+c rst  geom  stb   vs   395  118K   30997  216K   35K    3.83    3.57 18872 12120   21K   27K   41.29   27.63
+c rst  geom  stb   vs   396  118K   30997  216K   35K    3.83    3.57 18899 12153   21K   27K   41.25   27.63
+c rst  geom  stb   vs   397  118K   30997  216K   35K    3.83    3.57 18908 12191   21K   27K   41.20   27.63
+c rst  geom  stb   vs   398  118K   30997  216K   35K    3.83    3.57 18921 12248   21K   27K   41.12   27.61
+c rst  geom  stb   vs   399  119K   30997  216K   35K    3.83    3.57 18950 12274   21K   27K   41.31   27.77
+c rst  geom  stb   vs   400  119K   30997  216K   35K    3.83    3.57 18964 12344   21K   27K   41.26   27.79
+c rst  geom  stb   vs   401  119K   30997  216K   35K    3.83    3.57 18968 12415   22K   27K   41.19   27.79
+c rst  geom  stb   vs   402  120K   30997  216K   35K    3.83    3.57   21K 11860 14489   27K   29.74   19.48
+c rst  geom  stb   vs   403  120K   30997  216K   35K    3.83    3.57   21K 11926 14753   27K   30.01   19.69
+c rst  geom  stb   vs   404  120K   30997  216K   35K    3.83    3.57   21K 12038 14996   27K   29.95   19.71
+c rst  geom  stb   vs   405  121K   30997  216K   35K    3.83    3.57   21K 12141 15296   27K   30.64   20.20
+c [full-probe]  bin_only: 0 set: 0 repl: 0 T: 0.48 T-out: N T-r: 65.25%
+c rst  geom  stb   vs   406  121K   30997  216K   35K    3.83    3.57   21K 12170 15717   27K   32.16   21.23
+c rst  geom  stb   vs   407  122K   30997  216K   35K    3.83    3.57   21K 12221 16150   27K   32.65   21.61
+c rst  geom  stb   vs   408  122K   30997  216K   35K    3.83    3.57   21K 12300 16550   27K   33.10   21.98
+c rst  geom  stb   vs   409  123K   30997  216K   35K    3.83    3.57   21K 12382 17043   27K   33.14   22.08
+c rst  geom ibes   vs   410  123K   30997  216K   35K    3.83    3.57   21K 12516 17415   27K   33.43   22.36
+c rst  geom ibes   vs   411  124K   30997  216K   35K    3.83    3.57   21K 12773 17818   27K   33.49   22.50
+c rst  geom ibes   vs   412  125K   30997  216K   35K    3.83    3.57   21K 12994 18347   27K   33.66   22.72
+c rst  geom ibes   vs   413  126K   30997  216K   35K    3.83    3.57   21K 13193 18887   27K   33.76   22.91
+c [distill-long-red0] cls tried: 3435/3435 T: 3.24 T-out: N T-r: 87.52%
+c [distill-long-red1] cls tried: 21/13081 T: 0.08 T-out: Y T-r: -2.84%
+c [distill] watch-based irred--  cl tried   167488 cl-sh     0 cl-rem   58 lit-rem      0 T: 0.16 T-out: N
+c [distill] watch-based   red--  cl tried    42923 cl-sh   244 cl-rem  177 lit-rem    248 T: 0.07 T-out: N
+c rst  geom ibes   vs   414  127K   30997  216K   35K    3.83    3.57   21K 13536 19359   27K   33.69   22.96
+c rst  geom ibes   vs   415  128K   30997  216K   35K    3.83    3.57   21K 13955 19859   27K   33.73   23.12
+c rst  geom ibes   vs   416  129K   30997  216K   35K    3.83    3.57   21K 14350   20K   27K   33.67   23.23
+c rst  geom ibes   vs   417  130K   30997  216K   35K    3.83    3.57   23K 12381   21K   27K   33.62   23.35
+c rst  geom  svd   vs   418  132K   30997  216K   35K    3.83    3.57   24K 12590   22K   27K   34.23   23.93
+c rst  geom  svd   vs   419  133K   30997  216K   35K    3.83    3.57   24K 12736   24K   27K   36.14   25.41
+c [ccnr] saving best assignment phase to stable_polar
+c [ccnr] bumping based on var unsat frequency: conflict_ct
+c [ccnr] Bumped vars: 31016 bump type: 6
+c [ccnr] time: 1.08
+c rst  geom  svd   vs   420  134K   30997  216K   35K    3.83    3.57   24K 12846   24K   27K   37.25   26.26
+c recursive minimization cost OK: 3886Kcost/(% lits removed)
+c [gauss] XOR-encoding clauses are not detached, so no need to reattach them.
+c --> Executing strategy token: scc-vrepl
+c [scc] new: 2 BP 0M T: 0.01
+c --> Executing strategy token: sub-impl
+c [impl-sub] bin: 142 T: 0.02 T-out: N w-visit: 62032
+c --> Executing strategy token: breakid
+c --> Executing OCC strategy token(s): 'occ-backw-sub-str,occ-clean-implicit,occ-bve,occ-bva,occ-ternary-res,occ-xor,'
+c [occ] mem usage for occur     14 MB
+c [occ] Linked in IRRED BIN by default: 35749
+c [occ] Linked in RED   BIN by default: 27734
+c [occ] mem usage for occur      5 MB
+c Mem for watch alloc      : 58          MB (36.45     %)
+c Mem for watch array      : 1           MB (0.89      %)
+c --> Executing OCC strategy token: occ-backw-sub-str
+c [occ-backw-sub-str-long-w-bins] subs: 0 str: 199 tried: 349029 0-depth ass: 0 T: 0.04 T-out: N T-r: 87.93%
+c [occ-backw-sub-long-w-long] rem cl: 2307 tried: 277571/277571 (100.0%) T: 0.25 T-out: N T-r: 87.84%
+c [occ-backw-sub-str-long-w-long] sub: 103 str: 943 tried: 832713/277571 (300.0)  T: 0.99 T-out: N T-r: 51.82%
+c --> Executing OCC strategy token: occ-clean-implicit
+c --> Executing OCC strategy token: occ-bve
+c [occ-empty-res] Empty resolvent elimed: 0 T: 0.03 T-out: N
+c [occ-bve] turning off picosat-based irreg gate detection
+c [occ-bve] iter v-elim 0
+c cl_inc_rate=1.0, var_dec_rate=1.0 (grow=0)
+c Reduced to 30997 vars, 251732 cls (grow=0)
+c [occ-bve] iter v-elim 17
+c cl_inc_rate=1.0, var_dec_rate=1.0 (grow=8)
+c Reduced to 30980 vars, 251784 cls (grow=8)
+c x n vars       : 30980
+c #try to eliminate:   62K
+c #var-elim        :    17
+c #T-o: N
+c #T-r: 99.95%
+c #T  : 1.73
+c [occur] 0.21 is overhead
+c [occur] link-in T: 0.21 cleanup T: 0.00
+c --> Executing OCC strategy token: occ-bva
+c --> Executing OCC strategy token: occ-ternary-res
+c [occ-ternary-res] Ternary res-tri: 0 res-bin: 0 sub: 0 str: 0 T: 0.01 T-out: N T-r: 99.06%
+c --> Executing OCC strategy token: occ-xor
+c [occ-xor] sort occur list T: 0.10
+c [xor-clean-equiv] removed equivalent xors: 0 left with: 16017
+c [occ-xor] found  16017 avg sz 4.0 min sz  3 max sz  5 T: 0.34 T-out: N T-r: 99.74%
+c --> Executing strategy token: card-find
+c --> Executing strategy token: cl-consolidate
+c Not consolidating memory.
+c --> Executing strategy token: scc-vrepl
+c [scc] new: 2 BP 0M T: 0.01
+c --> Executing strategy token: renumber
+c --> Executing strategy token: bosphorus
+c --> Executing strategy token: louvain-comms
+c [consolidate] mini T: 0.00
+c global_timeout_multiplier: 3.6300
+c [branch] rebuilding order heap for all branchings. Current branching: vsid
+c [find&init matx] performing matrix init
+c [gauss] XOR-encoding clauses are not detached, so no need to reattach them.
+c [xor-rem-unconnected] left with 16017 xors from 16017 non-empty xors T: 0.01
+c [xor-together] xored together: 15892 orig xors: 16017 new xors: 125 T: 0.22
+c [xor-rem-unconnected] left with 125 xors from 125 non-empty xors T: 0.00
+c [xor-clean-equiv] removed equivalent xors: 13 left with: 112
+c [matrix] unused xors from cleaning: 0
+c [matrix] Too many columns in matrix: 3442 -> set usage to NO
+c [matrix] UNused matrix       112 x 3442  density:0.0847  xorlen avg: 291.50
+c [matrix] unused matrices: 1 of which too few rows: 0
+c [matrix] Using 0 matrices recovered from 0 xors T: 0.25 T-out: N
+c [distill-bin] useful: 66/267/35709 lits-rem: 0 cl-rem: 66 0-depth-assigns: 0 T: 0.34 T-out: Y
+c rst  geom  svd   vs   421  135K   30980  216K   35K    3.83    3.57   22K 13298 16411   27K   33.54   22.60
+c [branch] adjusting to: vmtf (from: vsid) var_decay:0.95 descr: VMTF
+c rst  luby  svd  vmt   422  135K   30980  216K   35K    3.83    3.57   22K 13351 16458   27K   33.52   22.61
+c rst  luby  svd  vmt   423  135K   30980  216K   35K    3.83    3.57   22K 13374 16527   27K   33.59   22.67
+c rst  luby  svd  vmt   424  135K   30980  216K   35K    3.83    3.57   22K 13418 16673   27K   33.62   22.71
+c rst  luby  svd  vmt   425  135K   30980  216K   35K    3.83    3.57   22K 13443 16740   27K   33.60   22.71
+c rst  luby  svd  vmt   426  136K   30980  216K   35K    3.83    3.57   22K 13482 16794   27K   33.57   22.71
+c rst  luby  svd  vmt   427  136K   30980  216K   35K    3.83    3.57   22K 13557 16902   27K   33.62   22.77
+c rst  luby  svd  vmt   428  136K   30980  216K   35K    3.83    3.57   22K 13658 17176   27K   33.73   22.89
+c rst  luby  svd  vmt   429  136K   30980  216K   35K    3.83    3.57   22K 13677 17238   27K   33.72   22.90
+c rst  luby  svd  vmt   430  136K   30980  216K   35K    3.83    3.57   22K 13688 17318   27K   33.89   23.02
+c rst  luby  svd  vmt   431  137K   30980  216K   35K    3.83    3.57   22K 13732 17452   27K   33.90   23.05
+c rst  luby  svd  vmt   432  137K   30980  216K   35K    3.83    3.57   22K 13768 17498   27K   33.87   23.05
+c rst  geom best  vmt   433  137K   30980  216K   35K    3.83    3.57   22K 13792 17574   27K   33.93   23.10
+c rst  geom best  vmt   434  137K   30980  216K   35K    3.83    3.57   22K 13835 17643   27K   33.92   23.11
+c rst  geom best  vmt   435  137K   30980  216K   35K    3.83    3.57   22K 13875 17733   27K   33.95   23.15
+c rst  geom best  vmt   436  137K   30980  216K   35K    3.83    3.57   22K 13928 17818   27K   33.91   23.14
+c rst  geom best  vmt   437  137K   30980  216K   35K    3.83    3.57   22K 13965 17933   27K   33.90   23.15
+c rst  geom best  vmt   438  138K   30980  216K   35K    3.83    3.57   22K 14034 18011   27K   33.88   23.17
+c rst  geom best  vmt   439  138K   30980  216K   35K    3.83    3.57   22K 14113 18112   27K   33.87   23.19
+c rst  geom best  vmt   440  138K   30980  216K   35K    3.83    3.57   22K 14207 18212   27K   33.85   23.19
+c rst  geom best  vmt   441  138K   30980  216K   35K    3.83    3.57   22K 14280 18343   27K   33.83   23.21
+c rst  geom best  vmt   442  138K   30980  216K   35K    3.83    3.57   22K 14357 18509   27K   33.88   23.28
+c rst  geom best  vmt   443  139K   30980  216K   35K    3.83    3.57   22K 14432 18700   27K   33.90   23.33
+c rst  geom best  vmt   444  139K   30980  216K   35K    3.83    3.57   22K 14509 18914   27K   33.96   23.41
+c rst  geom best  vmt   445  139K   30980  216K   35K    3.83    3.57   22K 14612 19108   27K   34.05   23.51
+c rst  geom best  vmt   446  140K   30980  216K   35K    3.83    3.57   23K 12402   20K   27K   34.16   23.63
+c rst  geom best  vmt   447  140K   30980  216K   35K    3.83    3.57   24K 12562   20K   27K   34.14   23.67
+c rst  geom best  vmt   448  141K   30980  216K   35K    3.83    3.57   24K 12735   21K   27K   33.99   23.62
+c rst  geom best  vmt   449  141K   30980  216K   35K    3.83    3.57   24K 12874   21K   27K   33.99   23.68
+c [distill-long-red0] cls tried: 5216/5216 T: 5.28 T-out: N T-r: 80.32%
+c [distill-long-red1] cls tried: 22/12782 T: 0.10 T-out: Y T-r: -6.59%
+c [full-probe]  bin_only: 1 set: 0 repl: 0 T: 0.51 T-out: N T-r: 72.36%
+c rst  geom best  vmt   450  142K   30977  216K   35K    3.83    3.57   24K 12984   21K   27K   34.71   24.24
+c rst  geom best  vmt   451  142K   30977  216K   35K    3.83    3.57   24K 13149   22K   27K   34.79   24.36
+c rst  geom best  vmt   452  143K   30977  216K   35K    3.83    3.57   24K 13431   22K   27K   34.69   24.37
+c rst  geom best  vmt   453  144K   30977  216K   35K    3.83    3.57   24K 13650   22K   27K   34.90   24.60
+c rst  geom  stb  vmt   454  144K   30977  216K   35K    3.83    3.57   24K 13803   23K   27K   35.26   24.93
+c rst  geom  stb  vmt   455  145K   30977  216K   35K    3.83    3.57   24K 13896   24K   27K   36.48   25.88
+c rst  geom  stb  vmt   456  146K   30977  216K   35K    3.83    3.57   24K 14245   24K   27K   36.57   26.05
+c rst  geom  stb  vmt   457  147K   30977  216K   35K    3.83    3.57   24K 14440   25K   27K   36.54   26.15
+c rst  geom  stb  vmt   458  148K   30977  216K   35K    3.83    3.57   24K 14749   26K   27K   36.84   26.49
+c rst  geom  stb  vmt   459  150K   30977  216K   35K    3.83    3.57   26K 12694   20K   27K   32.06   22.49
+c rst  geom  stb  vmt   460  151K   30977  216K   35K    3.83    3.57   26K 13417   20K   27K   31.84   22.49
+c [distill] watch-based irred--  cl tried   167880 cl-sh     0 cl-rem   18 lit-rem      0 T: 0.15 T-out: N
+c [distill] watch-based   red--  cl tried    53693 cl-sh   224 cl-rem   63 lit-rem    250 T: 0.06 T-out: N
+c rst  geom ibes  vmt   461  152K   30977  216K   35K    3.83    3.57   26K 13657   20K   27K   32.09   22.72
+c recursive minimization cost OK: 1642Kcost/(% lits removed)
+c Not finished running -- signal caught or some maximum reached
+c ------- FINAL TOTAL SEARCH STATS ---------
+c UIP search time          : 171.95      (95.45     % time)
+c All times are for this thread only except if explicitly specified
+c restarts                 : 461         (329.90    confls per restart)
+c blocked restarts         : 0           (0.00      per normal restart)
+c time                     : 171.95      
+c decisions                : 325755      (0.00      % random)
+c propagations             : 110M        (642K      props/s)
+c decisions/conflicts      : 2.14        
+c conflicts                : 152086      
+c LEARNT stats
+c units learnt             : 0           (0.00      % of conflicts)
+c bins learnt              : 1045        (0.69      % of conflicts)
+c long learnt              : 151195      (99.41     % of conflicts)
+c red which0               : 18605       (12.23     % of confl)
+c SEAMLESS HYPERBIN&TRANS-RED stats
+c advProp called           : 0           
+c hyper-bin add bin        : 0           (0.00      bin/call)
+c trans-red rem irred bin  : 0           (0.00      bin/call)
+c trans-red rem red bin    : 0           (0.00      bin/call)
+c CONFL LITS stats
+c orig                     : 13947423    (91.71     lit/confl)
+c recurs-min effective     : 123970      (81.51     % attempt successful)
+c recurs-min lits          : 6786396     (48.66     % less overall)
+c permDiff call%           : 17.36       (0.00      % attempt successful)
+c permDiff lits-rem        : 0           (0.00      less lits/cl on attempts)
+c further-min call%        : 1.00        (1.38      % attempt successful)
+c bintri-min lits          : 36          (0.00      % less overall)
+c final avg                : 47.09       
+c all-threads sum CPU time : 171.95       s
+c PROP stats
+c Mbogo-props              : 1742.62     (10.13     / sec)
+c MHyper-props             : 2756.63     (16.03     / sec)
+c Mprops                   : 110.45      (0.64      / sec)
+c -------- OccSimplifier STATS ----------
+c time                     : 3.84        (0.00      % var-elim)
+c called                   : 2           (1.92      s per call)
+c 0-depth assigns          : 0           (0.00      % vars)
+c -------- OccSimplifier STATS END ----------
+c -------- SubsumeStrengthen STATS ----------
+c cl-subs                  : 55328        Clauses
+c cl-str rem lit           : 2403         Lits
+c cl-sub T                 : 0.53         s
+c cl-str T                 : 2.22         s
+c -------- SubsumeStrengthen STATS END ----------
+c ----- SCC STATS --------
+c time                     : 0.13        (0.02      per call)
+c called                   : 8           (14.62     new found per call)
+c found                    : 117         (50.00     % of all found)
+c bogoprops                : 1704815     % of all found
+c ----- SCC STATS END --------
+c --------- VAR REPLACE STATS ----------
+c time                     : 0.23        (0.06      per call)
+c trees' crown             : 109         (0.16      % of vars)
+c 0-depth assigns          : 0           (0.00      % vars)
+c lits replaced            : 16045       
+c bin cls removed          : 446         
+c long cls removed         : 1869        
+c long lits removed        : 4625        
+c bogoprops                : 3167433     
+c --------- VAR REPLACE STATS END ----------
+c vrep replace time        : 0.23        (0.13      % time)
+c vrep tree roots          : 45          
+c vrep trees' crown        : 109         (2.42      leafs/tree)
+c -------- DISTILL-BIN STATS --------
+c time                     : 3.32        (0.47      per call)
+c timed out                : 7           (100.00    % of calls)
+c distill/checked/potential: 0          /2901/247761
+c lits-rem                 : 0           
+c 0-depth-assigns          : 0           (0.00      % of vars)
+c -------- DISTILL STATS END --------
+c -------- STRENGTHEN STATS --------
+c --> watch-based on irred cls
+c time                     : 1.15        (0.10      s/call)
+c shrinked/tried/total     : 0          /1487050/2545114
+c subsumed/tried/total     : 112        /1487050/2545114
+c lits-rem                 : 0           (0.00      % of lits tried)
+c called                   : 12          (0.00      % ran out of time)
+c --> watch-based on red cls
+c time                     : 0.22        (0.02      s/call)
+c shrinked/tried/total     : 1107       /183272/183272
+c subsumed/tried/total     : 1043       /183272/183272
+c lits-rem                 : 1185        (0.09      % of lits tried)
+c called                   : 12          (0.00      % ran out of time)
+c -------- STRENGTHEN STATS END --------
+c -------- IMPLICIT SUB  STATS --------
+c time                     : 0.08        (0.02      per call)
+c timed out                : 0           (0.00      % of calls)
+c rem bins                 : 3267        
+c -------- IMPLICIT SUB STATS END --------
+c Mem used                 : 178         MB
+c Mem for longclauses      : 26          MB (15.01     %)
+c Mem for watch alloc      : 59          MB (33.34     %)
+c Mem for watch array      : 1           MB (0.80      %)
+c Mem for assings&vardata  : 1           MB (0.89      %)
+c Mem for search&solve     : 3           MB (1.96      %)
+c Mem for renumberer       : 0           MB (0.43      %)
+c Mem for occsimplifier    : 13          MB (7.60      %)
+c Mem for varReplacer&SCC  : 1           MB (0.78      %)
+c Mem for impl subsume     : 0           MB (0.00      %)
+c Mem for 3 distills       : 0           MB (0.00      %)
+c Accounted for mem (rss)  : 60.81       %
+c Accounted for mem (vm)   : 57.09       %
+c restarts                 : 461         (329.90    confls per restart)
+c blocked restarts         : 0           (0.00      per normal restart)
+c time                     : 171.95      
+c decisions                : 325755      (0.00      % random)
+c propagations             : 110M        (642K      props/s)
+c decisions/conflicts      : 2.14        
+c conflicts                : 152086      
+c conf lits non-minim      : 13947423    (91.71     lit/confl)
+c conf lits final          : 47.09       
+c red which0               : 18605       (12.23     % of confl)
+c props/decision           : 0.00        
+c props/conflict           : 0.00        
+c 0-depth assigns          : 3876        (12.50     % vars)
+c 0-depth assigns by CNF   : 101         (0.33      % vars)
+c reduceDB time            : 0.05        (0.03      % time)
+c OccSimplifier time       : 3.84        (2.13      % time)
+c [occur] 0.55 is overhead
+c [occur] link-in T: 0.37 cleanup T: 0.18
+c [occ-substr] long subBySub: 6399 subByStr: 48929 lits-rem-str: 2403 T: 2.75
+c SCC time                 : 0.13        (0.07      % time)
+c [scc] new: 117 BP 1M  T: 0.13
+c vrep replace time        : 0.23        (0.13      % time)
+c vrep tree roots          : 45          
+c vrep trees' crown        : 109         (2.42      leafs/tree)
+c distill long time        : 54.40       (30.20     % time)
+c distill bin time         : 3.32        (1.84      % time)
+c strength cache-irred time: 1.15        (0.64      % time)
+c strength cache-red time  : 0.22        (0.12      % time)
+c avg cls in red 0         : 12161.60    
+c avg cls in red 1         : 7810.56     
+c avg cls in red 2         : 13489.47    
+c Conflicts in UIP         : 152086      (844.28    confl/time_this_thread)
+c Max Memory (rss) used    : 182604 kB   
+c Total time (this thread) : 180.14      
+s INDETERMINATE
+EXIT:15

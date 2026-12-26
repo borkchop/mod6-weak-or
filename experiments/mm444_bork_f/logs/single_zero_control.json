@@ -1,0 +1,19 @@
+{
+  "sat": true,
+  "seconds": 0.28818321228027344,
+  "vars": 4800,
+  "equations": 768,
+  "restrict": [
+    9,
+    3,
+    14
+  ],
+  "control": "gm61_missing_orbit_single_zero",
+  "recovered_rep": [
+    62294,
+    47516,
+    29710
+  ],
+  "restricted_matches": true,
+  "full_brent_bad": 1569
+}

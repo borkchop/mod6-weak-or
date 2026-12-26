@@ -1,0 +1,59 @@
+{
+  "cyclic_vector": 1,
+  "reconstruct_failures": 0,
+  "conjugation_preserves_weights": true,
+  "weight_scalars": [
+    33825,
+    29471,
+    46502,
+    57082
+  ],
+  "weight_support": [
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "fixed_term_weight_support": [
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0
+    ]
+  ],
+  "L_identity_is_identity": true,
+  "phi_order_divides_4": true
+}

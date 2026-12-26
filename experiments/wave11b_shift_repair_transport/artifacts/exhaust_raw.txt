@@ -1,0 +1,15 @@
+EXH	rand_cubic_N8	N=8	shifts=115	min_D1=4	max_D1=4	min_drepL=3	max_drepL=3	min_sumL=7	max_sumL=7	min_sum_x0=1	n_sum_lt_N=115	min_prod=7	min_prod_x0=1	n_prod_lt_N=115	best_savings=1
+EXH	tr7_N8	N=8	shifts=127	min_D1=4	max_D1=4	min_drepL=2	max_drepL=3	min_sumL=6	max_sumL=7	min_sum_x0=12	n_sum_lt_N=127	min_prod=6	min_prod_x0=12	n_prod_lt_N=127	best_savings=2
+EXH	tr37_N8	N=8	shifts=143	min_D1=4	max_D1=4	min_drepL=2	max_drepL=3	min_sumL=6	max_sumL=7	min_sum_x0=80	n_sum_lt_N=143	min_prod=6	min_prod_x0=80	n_prod_lt_N=143	best_savings=2
+EXH	dickson_N8	N=8	shifts=135	min_D1=4	max_D1=4	min_drepL=1	max_drepL=3	min_sumL=5	max_sumL=7	min_sum_x0=1	n_sum_lt_N=135	min_prod=5	min_prod_x0=1	n_prod_lt_N=135	best_savings=3
+EXH	bent_plus_cubic_N8	N=8	shifts=135	min_D1=4	max_D1=4	min_drepL=1	max_drepL=3	min_sumL=5	max_sumL=7	min_sum_x0=8	n_sum_lt_N=135	min_prod=5	min_prod_x0=8	n_prod_lt_N=135	best_savings=3
+EXH	e123_N8	N=8	shifts=71	min_D1=4	max_D1=6	min_drepL=0	max_drepL=2	min_sumL=6	max_sumL=6	min_sum_x0=15	n_sum_lt_N=71	min_prod=6	min_prod_x0=15	n_prod_lt_N=71	best_savings=2
+EXH	rand_cubic_N10	N=10	shifts=503	min_D1=5	max_D1=5	min_drepL=4	max_drepL=4	min_sumL=9	max_sumL=9	min_sum_x0=1	n_sum_lt_N=503	min_prod=9	min_prod_x0=1	n_prod_lt_N=503	best_savings=1
+EXH	tr7_N10	N=10	shifts=511	min_D1=5	max_D1=5	min_drepL=3	max_drepL=4	min_sumL=8	max_sumL=9	min_sum_x0=352	n_sum_lt_N=511	min_prod=8	min_prod_x0=352	n_prod_lt_N=511	best_savings=2
+EXH	tr37_N10	N=10	shifts=551	min_D1=5	max_D1=5	min_drepL=4	max_drepL=4	min_sumL=9	max_sumL=9	min_sum_x0=1	n_sum_lt_N=551	min_prod=9	min_prod_x0=1	n_prod_lt_N=551	best_savings=1
+EXH	dickson_N10	N=10	shifts=527	min_D1=5	max_D1=5	min_drepL=1	max_drepL=3	min_sumL=6	max_sumL=8	min_sum_x0=1	n_sum_lt_N=527	min_prod=6	min_prod_x0=1	n_prod_lt_N=527	best_savings=4
+EXH	bent_plus_cubic_N10	N=10	shifts=527	min_D1=5	max_D1=5	min_drepL=1	max_drepL=4	min_sumL=6	max_sumL=9	min_sum_x0=8	n_sum_lt_N=527	min_prod=6	min_prod_x0=8	n_prod_lt_N=527	best_savings=4
+EXH	e123_N10	N=10	shifts=255	min_D1=6	max_D1=7	min_drepL=1	max_drepL=2	min_sumL=8	max_sumL=8	min_sum_x0=15	n_sum_lt_N=255	min_prod=8	min_prod_x0=15	n_prod_lt_N=255	best_savings=2
+EXH	rand_cubic_N12	N=12	shifts=2063	min_D1=6	max_D1=6	min_drepL=5	max_drepL=5	min_sumL=11	max_sumL=11	min_sum_x0=1	n_sum_lt_N=2063	min_prod=11	min_prod_x0=1	n_prod_lt_N=2063	best_savings=1
+EXH	tr7_N12	N=12	shifts=2023	min_D1=6	max_D1=6	min_drepL=4	max_drepL=5	min_sumL=10	max_sumL=11	min_sum_x0=3905	n_sum_lt_N=2023	min_prod=10	min_prod_x0=3905	n_prod_lt_N=2023	best_savings=2
+EXH	e123_N12	N=12	shifts=991	min_D1=7	max_D1=9	min_drepL=0	max_drepL=2	min_sumL=9	max_sumL=9	min_sum_x0=15	n_sum_lt_N=991	min_prod=9	min_prod_x0=15	n_prod_lt_N=991	best_savings=3

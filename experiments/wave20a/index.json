@@ -1,0 +1,62 @@
+[
+  {
+    "file": "m10_nonsymmetric.json",
+    "m": 10,
+    "M": 379,
+    "kind": "nonsymmetric"
+  },
+  {
+    "file": "m12_nonsymmetric.json",
+    "m": 12,
+    "M": 825,
+    "kind": "nonsymmetric"
+  },
+  {
+    "file": "m16_nonsymmetric.json",
+    "m": 16,
+    "M": 3213,
+    "kind": "nonsymmetric"
+  },
+  {
+    "file": "m56_nonsymmetric.json",
+    "m": 56,
+    "M": 4096,
+    "kind": "nonsymmetric"
+  },
+  {
+    "file": "m6_symmetric.json",
+    "m": 6,
+    "M": 80,
+    "kind": "symmetric"
+  },
+  {
+    "file": "m7_nonsymmetric.json",
+    "m": 7,
+    "M": 187,
+    "kind": "nonsymmetric"
+  },
+  {
+    "file": "m7_symmetric.json",
+    "m": 7,
+    "M": 187,
+    "kind": "symmetric"
+  },
+  {
+    "file": "m8_nonsymmetric.json",
+    "m": 8,
+    "M": 187,
+    "kind": "nonsymmetric"
+  },
+  {
+    "file": "m8_symmetric.json",
+    "m": 8,
+    "M": 187,
+    "kind": "symmetric"
+  },
+  {
+    "file": "m9_nonsymmetric.json",
+    "m": 9,
+    "M": 242,
+    "kind": "nonsymmetric"
+  }
+]

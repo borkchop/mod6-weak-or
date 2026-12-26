@@ -10,7 +10,7 @@ theorem y0_induced_odd (m z : Nat) (hm11 : 11 ≤ m) (hodd : m % 2 = 1) (hz : z 
   by_cases hz0 : z = 0
   · subst hz0
     refine ⟨1, by omega, ?_⟩
-    simp [oddSucc, y0_step_zero]
+    simp [oddSucc, odd_y0_step_zero]
   · by_cases hz1 : z = 1
     · subst hz1
       refine ⟨4, by omega, ?_⟩
@@ -50,7 +50,7 @@ theorem y0_induced_odd (m z : Nat) (hm11 : 11 ≤ m) (hodd : m % 2 = 1) (hz : z 
               simpa [hs] using h
             · have hzk : m / 2 + 1 ≤ z := by omega
               refine ⟨2, by omega, ?_⟩
-              have h := y0_step_high m z hm11 hzk hz
+              have h := odd_y0_step_high m z hm11 hzk hz
               by_cases hlast : z + 1 < m
               · have hs : oddSucc m z = z + 1 := by
                   have hlast : ¬ z + 1 = m := by omega

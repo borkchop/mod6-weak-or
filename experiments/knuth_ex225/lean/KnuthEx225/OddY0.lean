@@ -15,7 +15,7 @@ def oddSucc (m z : Nat) : Nat :=
   else if z < m / 2 then z - 1
   else z + 1
 
-theorem y0_step_zero (m : Nat) : oddIter m 1 (0, 0) = (0, 1) := by
+theorem odd_y0_step_zero (m : Nat) : oddIter m 1 (0, 0) = (0, 1) := by
   simp [oddIter, oddNext_origin]
 
 theorem y0_step_one (m : Nat) (hm11 : 11 ≤ m) : oddIter m 4 (0, 1) = (0, 2) := by
@@ -25,7 +25,7 @@ theorem y0_step_one (m : Nat) (hm11 : 11 ≤ m) : oddIter m 4 (0, 1) = (0, 2) :=
   have h4 : oddNext m (m - 1) (m - 1) = (0, 2) := oddNext_last_last m hm11
   simp [oddIter, h1, h2, h3, h4]
 
-theorem y0_step_high (m z : Nat) (hm11 : 11 ≤ m)
+theorem odd_y0_step_high (m z : Nat) (hm11 : 11 ≤ m)
     (hzk : m / 2 + 1 ≤ z) (hz : z < m) :
     oddIter m 2 (0, z) = if z + 1 < m then (0, z + 1) else (0, 0) := by
   have h1 : oddNext m 0 z = (z, 0) := oddNext_row0 m z (by omega)

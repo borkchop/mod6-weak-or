@@ -17,7 +17,7 @@ The first three counts come from `verify_sb_mn.py --counts`. The `m = 5` count c
 
 The rule in `PROOF.md` Section 6 was walked from `000` for every `m` from 2 through 100 by `verify_sb_mn.py --rule n3 --m-max 100`. Every walk visited `m^3` distinct vertices and returned to `000` after `m^3` steps.
 
-That is a verified construction on this range. `PROOF.md` does not yet contain a finished proof of the rule for arbitrary `m`.
+That is a verified construction on this range. The Lean theorem `sb3_hamiltonian` proves the same single-cycle claim for every `m > 1`.
 
 ## Binary rule
 

@@ -1,6 +1,6 @@
 # Hamiltonian cycles in `SB(m, 3)`
 
-This note records the length-3 construction for Knuth's Exercise 7.2.2.4-225 and the parts of the argument that are proved. It does **not** claim a finished proof for every `m > 1`. The missing pieces are listed at the end.
+This note records the length-3 construction for Knuth's Exercise 7.2.2.4-225. The Lean theorem `sb3_hamiltonian` proves that the walk from `000` is a single cycle of length `m^3` for every `m > 1`.
 
 ## The rule
 
@@ -101,11 +101,13 @@ For even `m ≥ 12`, these formulas assemble into a complete return map on the s
 
 The cycle argument is formalized far enough to use a section cover. If the first-return orbit on `x = 0` visits every section point, then the walk from `(0, 0, 0)` visits every vertex and has period `m^3`. Kernel evaluation checks that section cover for every `m` from `2` through `10`. The theorem `sb3_hamiltonian_small` records the resulting single cycle for those moduli.
 
-For odd `m ≥ 11`, the last-row returns are formalized: column `z = 1` returns to `(2, 1)`, columns `2 ≤ z < k` return to `(0, z+1)`, columns `k+1 ≤ z ≤ m-2` return to `(z+1, 1)`, and the last column returns to `(0, 2)`. The remaining odd return regions, the proof that every odd section point reaches `y = 0`, and the one-dimensional cycle on that slice are not yet formalized. The theorems `sb3_hamiltonian_odd` and `sb3_hamiltonian` are not in the current files. The exact open Lean goal is `sb3_hamiltonian`: for every `m > 1`, iterating `next` from `(0, 0, 0)` visits every vertex and returns after `m^3` steps.
+For odd `m ≥ 11`, every first-return formula on the section `x = 0` is formalized, and `odd_firstReturn` identifies those returns with the explicit map `oddNext`. Every section point reaches the slice `y = 0`. On that slice the induced return is the map `oddSucc`, a single cycle of length `m`. An explicit inverse `oddPre` shows that `oddNext` is a permutation, and the orbit of `(0, 0)` therefore visits every section point. The induced-return argument then gives a single cycle of length `m^3`. The theorem `sb3_hamiltonian_odd` records this cycle for every odd `m ≥ 11`.
 
-## What remains for Exercise 225
+The theorem `sb3_hamiltonian` combines `sb3_hamiltonian_small` for `2 ≤ m ≤ 10`, `sb3_hamiltonian_even` for every even `m ≥ 2`, and `sb3_hamiltonian_odd` for every odd `m ≥ 11`. It states that for every `m > 1`, iterating `next` from `(0, 0, 0)` visits every vertex and returns after `m^3` steps.
 
-Exercise 225 asks for a Hamiltonian cycle in `SB(m, 3)` for every `m > 1`. The rule above is a candidate, and the walk from `000` is a single cycle for every `m` from `2` through `100`. A complete proof for arbitrary `m` is not finished: the even case is formalized, and the odd return traces and section itinerary for `m ≥ 11` still have to be written.
+## Exercise 225
+
+Exercise 225 asks for a Hamiltonian cycle in `SB(m, 3)` for every `m > 1`. The rule above gives that cycle: the Lean theorem `sb3_hamiltonian` proves that the walk from `000` is a single cycle of length `m^3` for every `m > 1`.
 
 The same mechanism does not automatically give `SB(m, n)` for odd `n > 3`. The length-3 argument uses a two-coordinate suffix and a section of size `m^2`. For larger odd `n`, the suffix has `n-1` coordinates, and no uniform return map has been proved here. The binary case `m = 2` is already covered for every `n ≥ 2` by the PCR3 rule in `PROOF.md`.
 
@@ -116,4 +118,4 @@ cd experiments/knuth_ex225/lean
 lake build
 ```
 
-The build prints the axioms of `next_is_edge`, `next_bijective`, `sb3_hamiltonian_small`, `sb3_hamiltonian_even`, and the return-map theorems named above. A finished formalization would also prove `sb3_hamiltonian` for every `m > 1`. That theorem is not in the current file. The checked statement `sb3_hamiltonian_even` covers every even `m ≥ 2`.
+The build prints the axioms of `next_is_edge`, `next_bijective`, `sb3_hamiltonian_small`, `sb3_hamiltonian_even`, `sb3_hamiltonian_odd`, `sb3_hamiltonian`, and the return-map theorems named above. `#print axioms KnuthEx225.sb3_hamiltonian` reports only `propext`, `Classical.choice`, and `Quot.sound`.

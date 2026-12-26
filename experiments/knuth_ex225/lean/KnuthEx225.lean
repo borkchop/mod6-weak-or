@@ -16,6 +16,7 @@ import KnuthEx225.EvenRank
 import KnuthEx225.EvenPre
 import KnuthEx225.EvenCycle
 import KnuthEx225.OddReturn
+import KnuthEx225.Final
 
 #print axioms KnuthEx225.next_is_edge
 #print axioms KnuthEx225.next_bijective
@@ -40,3 +41,5 @@ import KnuthEx225.OddReturn
 #print axioms KnuthEx225.return_odd_last_row_low
 #print axioms KnuthEx225.return_odd_last_row_high
 #print axioms KnuthEx225.return_odd_last_row_last
+#print axioms KnuthEx225.sb3_hamiltonian_odd
+#print axioms KnuthEx225.sb3_hamiltonian

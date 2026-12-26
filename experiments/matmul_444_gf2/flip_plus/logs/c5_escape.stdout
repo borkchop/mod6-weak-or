@@ -1,0 +1,5 @@
+C5-only follow-up, 180 s, 4 threads. Seeds: C5 plus generated Strassen^2 and naive 64.
+CHECKPOINT t=60.1s best_rank=47 density=0 unique_r47_sig=3 unique_r47_hash=568 flips=26247028 flips_per_sec=436472 plus=2426835 splits=606960 reductions=2030007 isotropy=728 verify_fail=0
+CHECKPOINT t=120.2s best_rank=47 density=0 unique_r47_sig=3 unique_r47_hash=966 flips=53972689 flips_per_sec=449118 plus=4123281 splits=1030889 reductions=3449096 isotropy=1251 verify_fail=0
+FINAL t=180.0s best_rank=47 verified=1 unique_r47_sig=3 unique_r47_hash=1391 flips=80702715 plus=5958865 reductions=4985068 verify_fail=0 hit46=0
+All 64 dumped rank-47 schemes have the C5 canonical factor-rank histogram.

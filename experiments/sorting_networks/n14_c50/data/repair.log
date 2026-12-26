@@ -1,0 +1,36 @@
+seed fail=6 distinct=17 bad=2 g26=187
+1gate no improvement (best fail=6)
+starting 2gate exhaustive from fail=6
+2gate progress 50/1225 best_fail=6
+2gate progress 100/1225 best_fail=6
+2gate progress 150/1225 best_fail=6
+2gate progress 200/1225 best_fail=6
+2gate progress 250/1225 best_fail=6
+2gate progress 300/1225 best_fail=6
+2gate progress 350/1225 best_fail=6
+2gate progress 400/1225 best_fail=6
+2gate progress 450/1225 best_fail=6
+2gate progress 500/1225 best_fail=6
+2gate progress 550/1225 best_fail=6
+2gate progress 600/1225 best_fail=6
+2gate progress 650/1225 best_fail=6
+2gate progress 700/1225 best_fail=6
+2gate progress 750/1225 best_fail=6
+2gate progress 800/1225 best_fail=6
+2gate progress 850/1225 best_fail=6
+2gate progress 900/1225 best_fail=6
+2gate progress 950/1225 best_fail=6
+2gate progress 1000/1225 best_fail=6
+2gate progress 1050/1225 best_fail=6
+2gate progress 1100/1225 best_fail=6
+2gate progress 1150/1225 best_fail=6
+2gate progress 1200/1225 best_fail=6
+2gate done best fail=6 distinct=17 bad=2
+starting 3gate samples=2000000 from fail=6
+3gate done best fail=6 distinct=17 bad=2
+repair_seconds 10.332
+best_failing 6
+best_distinct 17
+best_bad_classes 2
+best_gate26 187
+best_gates [[0,1],[2,3],[4,5],[6,7],[8,9],[10,11],[12,13],[0,2],[1,3],[4,8],[5,9],[10,12],[11,13],[0,4],[1,2],[3,7],[5,8],[6,10],[9,13],[11,12],[0,6],[1,5],[3,9],[4,10],[7,13],[8,12],[2,10],[3,11],[4,6],[7,9],[1,3],[2,8],[5,11],[10,12],[1,4],[2,6],[3,5],[7,11],[8,10],[9,12],[2,4],[3,6],[5,8],[7,10],[9,11],[3,4],[5,6],[7,8],[9,10],[6,7]]

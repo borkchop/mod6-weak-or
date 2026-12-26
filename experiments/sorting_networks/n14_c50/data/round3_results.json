@@ -1,0 +1,35 @@
+{
+  "target": "50-comparator sorting network on 14 wires",
+  "record_upper_bound": 51,
+  "found_50_sorter": false,
+  "best_failing_inputs": 6,
+  "best_sorted_inputs": 16378,
+  "best_distinct_outputs": 17,
+  "best_bad_output_classes": 2,
+  "best_bad_output_class_masks": [16000, 16288],
+  "best_gate26_distinct_outputs": 187,
+  "best_source": "known 51-comparator network with comparator index 33 deleted",
+  "island_sa_seconds": 1800,
+  "island_sa_evals": 109894052,
+  "island_sa_best_failing_inputs": 6,
+  "lns_seconds": 480,
+  "lns_best_failing_inputs": 6,
+  "exhaustive_1gate_from_seed6": "no improvement",
+  "exhaustive_2gate_from_seed6": "no improvement",
+  "sampled_3gate_from_seed6": 2000000,
+  "sampled_3gate_best_failing_inputs": 6,
+  "c52_double_deletion_1gate_best_failing_inputs": 28,
+  "sat_finish_fired_on_le3": false,
+  "sat_notes": [
+    "Prefix 40/42/44/46 of the 6-failure seed is UNSAT for a completing suffix of length 10/8/6/4.",
+    "A second 6-failure witness with gate-26 diversity 167 has the same UNSAT prefixes at 40 and 44.",
+    "SAT/CEGAR was not fired as a finish gate because no island reached <=3 failing inputs."
+  ],
+  "verification": {
+    "python_failing_inputs": 6,
+    "cpp_failing_inputs": 6,
+    "python_distinct_outputs": 17,
+    "cpp_distinct_outputs": 17,
+    "gate26_distinct_outputs": 187
+  }
+}

@@ -1,149 +1,184 @@
-# Hamiltonian cycles in Knuth's digraph SB(m, n)
+# Hamiltonian cycles in `SB(m, 3)`
 
-This note records the definitions, the structural lemmas used throughout, a complete construction for every binary instance, and the present status of Exercise 7.2.2.4–225 in the 8 May 2026 draft of *TAOCP* Pre-Fascicle 8A.
+This note proves the primary statement of Exercise 7.2.2.4–225 in the 8 May 2026 draft of *TAOCP* Pre-Fascicle 8A:
 
-The primary exercise asks for a Hamiltonian cycle in `SB(m, 3)` for every `m > 1`. The answer in that draft asks, more generally, for a Hamiltonian cycle in `SB(m, n)` for every `m > 1` and every odd `n > 2`.
+> Construct a Hamiltonian cycle in `SB(m, 3)` for every `m > 1`.
 
-A closed successor rule for `SB(m, 3)` is stated in Section 5 and has been checked for every `m` from 2 through 100. A complete written case analysis of that rule is not finished here, so Section 5 is a verified construction rather than a finished proof for every `m`. The general odd-`n` construction requested by the answer to Exercise 225 is also not finished. Section 6 records what has been proved and what remains open in this note.
+The construction is an explicit save-or-bump rule. The Lean 4 development in `lean/` checks that the walk from `000` under this rule is a single cycle of length `m^3` for every `m > 1`. The theorem is `KnuthEx225.sb3_hamiltonian`.
+
+The same draft also asks, in the answer to Exercise 225, for a Hamiltonian cycle in `SB(m, n)` for every `m > 1` and every odd `n > 2`. That wider statement is not proved here. The binary case `m = 2` is proved for every `n ≥ 2`.
 
 ## 1. The digraph
 
-Let `m ≥ 2` and `n ≥ 1`. The vertex set of `SB(m, n)` is the set of strings `x_1 x_2 … x_n` with each `x_k` in `{0, 1, …, m-1}`. From each vertex there are two arcs:
+Let `m ≥ 2`. A vertex of `SB(m, 3)` is a triple `(x, y, z)` with each coordinate in `{0, 1, …, m-1}`. From each vertex there are two arcs:
 
-- save: `x_1 x_2 … x_n → x_2 … x_n x_1`
-- bump: `x_1 x_2 … x_n → x_2 … x_n x_1^+`, where `x^+ = (x + 1) mod m`.
+- SAVE: `(x, y, z) → (y, z, x)`
+- BUMP: `(x, y, z) → (y, z, (x + 1) mod m)`
 
-A Hamiltonian cycle of `SB(m, n)` is a directed cycle through every vertex.
+A Hamiltonian cycle is a directed cycle through every one of the `m^3` vertices.
 
-Knuth's Exercise 223(e) says that if `C` is a Hamiltonian cycle, then there is a set `S` of strings of length `n-1` such that the save arc out of `x_1 x_2 … x_n` lies on `C` if and only if `x_2 … x_n` belongs to `S`. The complementary set
+A bump set is a set `B` of suffixes `(y, z)`. The corresponding successor saves when `(y, z)` is not in `B`, and bumps when `(y, z)` is in `B`. Every bump set defines a permutation: the predecessor of `(y, z, w)` is
 
-```
-B = { α : α not in S }
-```
+- `((w - 1) mod m, y, z)` if `(y, z)` is in `B`,
+- `(w, y, z)` if `(y, z)` is not in `B`.
 
-is the bump set. Equivalently, the successor map of the cycle is
+The successor is a single cycle if and only if that bump set determines a Hamiltonian cycle.
 
-```
-φ_B(x α) = α · ((x + [α in B]) mod m),
-```
+## 2. The rule
 
-where `x` is a single symbol and `α` is a string of length `n-1`.
+Let `k = floor(m/2) + 1`. On suffix `(y, z)`, the rule saves exactly when one of the following holds:
 
-## 2. Every bump set defines a permutation
+- `y ≥ k` and `z < k`;
+- `y = 0` and `z ≠ 0`;
+- `z = 1` and `y ≥ 2`.
 
-**Lemma 1.** For every set `B` of strings of length `n-1`, the map `φ_B` is a bijection of the vertex set.
+There is one exception. If `m` is odd and `m ≥ 7`, and `z = 1` and `y ≥ k + 1`, the step bumps instead of saving.
 
-**Proof.** The inverse is explicit. Given a vertex `β y`, with `β` of length `n-1` and `y` a symbol, the unique predecessor is
+Every other suffix bumps. Write `f` for the resulting successor. The choice depends only on the suffix, so `f` is the successor of a bump set. In particular `f` uses only legal arcs of `SB(m, 3)`, and `f` is a bijection.
 
-```
-((y - [β in B]) mod m) · β.
-```
+The Lean definitions are `bump` and `next`. The theorems `next_is_edge` and `next_bijective` check the two claims of this section.
 
-Indeed, `φ_B` always shifts left and then writes either the old first symbol or that symbol plus one, according only to the suffix. The displayed predecessor reverses that choice. ∎
+## 3. Every orbit meets the section `x = 0`
 
-Thus `φ_B` is a permutation, and it is a single `m^n`-cycle if and only if `B` determines a Hamiltonian cycle of `SB(m, n)`.
+No suffix whose first coordinate is `1` is a save suffix. The three save clauses require first coordinate `0`, or first coordinate at least `2`, or first coordinate at least `k ≥ 2`. The odd exception only removes save suffixes.
 
-The same map can be factored as `φ_B = ρ_B ∘ σ`, where `σ(x_1 … x_n) = x_2 … x_n x_1` is the pure left rotation and `ρ_B` adds one to the last symbol of every string whose length-`(n-1)` prefix lies in `B`. The cycles of `σ` are the necklaces: two strings lie on the same cycle of `σ` precisely when one is a cyclic rotation of the other.
+Every rotation class therefore contains a bump. Suppose every cyclic suffix of `(x, y, z)` were a save suffix. If any coordinate is `0`, the save clauses force a contradiction, because `(0, 0)` is not a save suffix and a save on a zero forces the neighboring coordinates into incompatible ranges. If all three coordinates are nonzero, none of the three suffixes can be the clause `z = 1` and `y ≥ 2`, because the next suffix would then start with `1`. So all three suffixes use the clause `y ≥ k` and `z < k`, which forces one coordinate to be both at least `k` and less than `k`.
 
-## 3. Fibers meet distinct necklaces
+If a triple contains a `0`, the section `x = 0` is reached within two steps. If a triple contains no zero, a bump occurs at least once in every three steps. Each bump increases the coordinate sum by `1`, except a bump from a first coordinate `m-1`, which introduces a zero. After at most `9(m-1)` steps a zero appears, and two further steps reach the section. The Lean theorem `reaches_section` checks this bound.
 
-A fiber is a set of `m` strings that share a common prefix of length `n-1`:
+## 4. The double cross-section
 
-```
-F(α) = { α·0, α·1, …, α·(m-1) }.
-```
-
-**Lemma 2.** For every `m ≥ 2`, every `n ≥ 2`, and every prefix `α` of length `n-1`, the `m` strings in `F(α)` lie in `m` distinct necklaces.
-
-**Proof.** Suppose two distinct members `α·c` and `α·c'` of one fiber lie in the same necklace. Then `α·c'` is the left rotation of `α·c` by some `r` with `1 ≤ r ≤ n-1`.
-
-Write `p` for the infinite periodic sequence of period `n` whose first period is `α·c`. The hypothesis that the rotation by `r` begins with `α` says
+The section
 
 ```
-p_i = p_{i+r}    for every i = 0, 1, …, n-2,
+Σ = { (0, y, z) : 0 ≤ y, z < m }
 ```
 
-with indices read modulo `n`. The last symbol of the rotated string is `c'`, so `c' = p_{n-1+r}`. The claim follows once `p_{n-1} = p_{n-1+r}`, because then `c = c'`.
+has `m^2` points. The first-return map `R` sends a section point to the next point of its `f`-orbit that lies on `Σ`. Because `f` is a bijection and every orbit meets `Σ`, the map `R` is a permutation of `Σ`. The orbit of `f` is a single cycle of length `m^3` if and only if `R` is a single cycle of length `m^2`.
 
-Let `d = gcd(r, n)` and let `L = n/d`. Then `L ≥ 2`, since `1 ≤ r ≤ n-1`. The orbit of position `n-1` under repeated addition of `r` has exactly `L` positions. On that orbit the displayed equalities give `p_x = p_{x+r}` for every position `x` except possibly `x = n-1`, because every residue other than `n-1` occurs among the starting indices `0, …, n-2`.
+The second section is the slice
 
-The `L-1` known equalities on the orbit therefore chain all the way around the orbit except for the single missing step out of `n-1`. Chaining the known steps from `n-1+r` back to `n-1` yields `p_{n-1+r} = p_{n-1}`. Hence `c' = c`, a contradiction. ∎
+```
+Λ = { (0, 0, z) : 0 ≤ z < m }.
+```
 
-The same conclusion can be read off for `n = 3` by inspecting the three rotations of `a b c`, but the argument above does not use `n = 3` or oddness of `n`.
+The argument for `m ≥ 11` has three parts.
 
-## 4. Constant suffixes are forced
+1. Every point of `Σ` reaches `Λ` under iteration of `R`.
+2. The induced return on `Λ` is a single cycle of length `m`.
+3. `R` is injective, hence a permutation. A permutation of a finite set in which every point reaches one cycle is itself a single cycle.
 
-**Lemma 3.** Let `m ≥ 2` and `n ≥ 2`. In every Hamiltonian cycle of `SB(m, n)`, every constant suffix `a^{n-1}` belongs to the bump set.
+The induced-return theorem `hits_of_section_cover` then lifts a section cover to a cover of the whole digraph, and `hits_all_hamiltonian` converts that cover into a cycle of length `m^3` starting at `000`.
 
-**Proof.** The constant vertex `a^n` has suffix `a^{n-1}`. Its save arc is a self-loop. A Hamiltonian cycle on more than one vertex cannot use a self-loop, so that vertex must bump. By Exercise 223(e), the choice depends only on the suffix, so every vertex with suffix `a^{n-1}` bumps. ∎
+The moduli `2 ≤ m ≤ 10` are checked separately, by kernel evaluation of the section orbit.
 
-For `n = 3` this says that every diagonal pair `(a, a)` is bumped.
+## 5. Even moduli
 
-## 5. Binary instances, every length
+For even `m ≥ 12`, the first-return map is given by the coordinate formulas in the even modules. Those formulas assemble into `evenNext`, and `even_firstReturn` identifies `R` with `evenNext`.
 
-For `m = 2`, save and bump are the only two possible successors, so `SB(2, n)` is the binary de Bruijn graph. The following rule is the binary PCR3 successor of Sawada, Williams, and Wong, written in the bump-set language.
+The reach argument uses an explicit rank that drops at every return from a point with `y ≠ 0`. Hence every even section point reaches `y = 0`. On that slice the induced return is
 
-**Definition.** For a binary suffix `α` of length `n-1`, put `α` in `B` if and only if the length-`n` string `α·1` is a necklace, that is, if and only if `α·1` is lexicographically smallest among its cyclic rotations.
+```
+z ↦ (z + 1) mod m,
+```
 
-**Theorem 4.** For every `n ≥ 2`, this bump set determines a Hamiltonian cycle of `SB(2, n)`.
+a single cycle of length `m`. The map `evenPre` is an explicit inverse of `evenNext`, so `evenNext` is injective. The orbit of `(0, 0)` therefore visits every even section point. The theorem `sb3_hamiltonian_even` records the resulting cycle for every even `m ≥ 2`, using the small check for the even moduli through `10`.
 
-**Proof.** The pure cycling register is the map that always saves. Its cycles are the binary necklaces. Order those necklace cycles by the lexicographic order of their necklace representatives. The first cycle is the loop on `0^n`. Every later necklace representative `γ_i` ends in `1`, because a binary necklace other than `0^n` cannot end in `0`: if it ended in `0`, the rotation that moves that final `0` to the front would be lexicographically smaller.
+The even modules are `EvenLoop`, `EvenY1Low`, `EvenY1Return`, `EvenMid`, `EvenMidReturn`, `EvenCover`, `EvenRank`, `EvenPre`, and `EvenCycle`.
 
-Write `γ_i = α_i · 1`, and take the suffix `α_i` as the joining string for the `i`-th cycle. Rotating `γ_i` left by `n-1` positions produces `1·α_i`, so `1·α_i` lies on the `i`-th necklace cycle.
+## 6. Odd moduli
 
-The other string with the same suffix is `0·α_i`. Rotating `0·α_i` left by one position produces `α_i·0`. Compare `α_i·0` with `γ_i = α_i·1`: they agree in the first `n-1` positions and the last symbol of `α_i·0` is smaller. Hence `α_i·0 < γ_i`, so the necklace representative of `0·α_i` is strictly smaller than `γ_i`. Therefore `0·α_i` lies on an earlier necklace cycle.
+For odd `m ≥ 11`, the first-return map is given by the coordinate formulas in the odd modules. Those formulas assemble into `oddNext`, and `odd_firstReturn` identifies `R` with `oddNext`.
 
-The strings `α_2, α_3, …` are distinct, because the necklace representatives `γ_i = α_i·1` are distinct. Each joins its necklace cycle to an earlier one.
+High rows `y ≥ k` reduce by three-step blocks to row `k`, and row `k` then climbs to `y = 0`. The remaining rows and columns reach a high row or land directly on `y = 0`. The theorem `reaches_y0_odd` records that every odd section point reaches the slice `y = 0`.
 
-The binary cycle-joining step is the usual one. Suppose a permutation consists of disjoint cycles, and two strings `0·α` and `1·α` currently lie on two different cycles. Under pure save, the predecessor of `α·0` is `0·α` and the predecessor of `α·1` is `1·α`. Bumping the suffix `α` exchanges those two successors. On the two cycles, the exchange cuts each cycle open at that point and reconnects the two paths into one cycle. Applying the joins in the order `i = 2, 3, …` therefore leaves a single cycle after the last necklace has been attached.
+On that slice the induced return is the map `oddSucc`:
 
-The binary rule bumps exactly when `α·1` is a necklace. For `i ≥ 2`, the representative `γ_i = α_i·1` is a necklace, so the rule bumps on suffix `α_i`. Those are precisely the joins just described. The initial feedback is pure save, and each join flips save to bump on the two vertices with the chosen suffix. The resulting successor is therefore a single cycle through all `2^n` binary strings. ∎
+```
+0 ↦ 1,
+1 ↦ 2,
+2 ↦ floor(m/2) - 1,
+3 ↦ floor(m/2),
+floor(m/2) ↦ floor(m/2) + 1,
+z ↦ z - 1    if 4 ≤ z < floor(m/2),
+z ↦ z + 1    if floor(m/2) < z < m - 1,
+m - 1 ↦ 0.
+```
 
-The independent verifier `verify_sb_mn.py --rule binary --n N` checks this rule directly. It has been run for every odd `n` from 3 through 11, and for the even lengths used as smoke tests.
+The cyclic index
 
-## 6. The length-3 rule
+```
+oddCycleAt(m, i) =
+  0                         if i = 0,
+  1                         if i = 1,
+  2                         if i = 2,
+  floor(m/2) + 2 - i        if 3 ≤ i < floor(m/2),
+  i                         if floor(m/2) ≤ i < m
+```
 
-Let `k = floor(m/2) + 1`. For a length-3 vertex `x y z`, the rule saves, and otherwise bumps, according to the suffix `(y, z)`:
+satisfies `oddSucc(m, oddCycleAt(m, i)) = oddCycleAt(m, (i + 1) mod m)`, and every `z < m` occurs as some `oddCycleAt(m, i)`. So the induced return on `y = 0` is a single cycle of length `m`. The theorem `y0_single_cycle_odd` records the induced step.
 
-- save if `y ≥ k` and `z < k`;
-- save if `y = 0` and `z ≠ 0`;
-- save if `z = 1` and `y ≥ 2`;
-- with one exception: if `m` is odd and `m ≥ 7`, and `z = 1` and `y ≥ k+1`, then bump instead of save.
+The map `oddPre` is an explicit inverse of `oddNext`. The theorem `oddPre_oddNext` checks
 
-Every other suffix bumps. This is a bump set `B(m, 3)` depending only on the suffix, so Lemma 1 applies.
+```
+oddPre(m, oddNext(m, y, z)) = (y, z)
+```
 
-**Computational check.** `verify_sb_mn.py --rule n3 --m-max 100` walks the rule from `000` and confirms, for every `m` from 2 through 100, that the first `m^3` vertices are distinct and that step `m^3` returns to `000`. The same check was repeated with the separate implementation `sb_core`.
+for every `y, z < m`. Hence `oddNext` is injective. Every section point reaches the slice, the slice is one cycle through the origin, and walking the inverse backward keeps the point on that orbit. The theorem `odd_sec_cover` records that the section orbit of `(0, 0)` visits every point of `Σ`. The theorem `sb3_hamiltonian_odd` records the resulting cycle for every odd `m ≥ 11`.
 
-**What a complete proof needs.** The natural route is the one used for many feedback rules of this shape.
+The odd modules run from `OddReturn` through `OddHamiltonian`. The inverse is defined in `OddPre` and checked in `OddPreInv` and `OddPreRecover`.
 
-1. Show that every vertex reaches the section `{0 y z}` after finitely many steps. Direct walks give a uniform bound: for `2 ≤ m ≤ 20`, every vertex reaches the section within `3m` steps.
-2. Describe the first-return map on that section by a closed formula in each region of the `(y, z)` square.
-3. Show that the first-return map is a single cycle through all `m^2` section vertices.
+## 7. Small moduli
 
-For even `m` from 4 through 40, the first-return map agrees with the following formulas, where `k = m/2 + 1`. These formulas were checked against the walk; they have not all been derived here by a written trace, so they are recorded as observed formulas rather than as proved lemmas.
+For `2 ≤ m ≤ 10`, kernel evaluation walks the first-return orbit on `Σ` and checks that it visits all `m^2` section points. The theorem `sb3_hamiltonian_small` records the resulting cycle. This covers the odd moduli `3, 5, 7, 9`, including the two odd moduli below `11` where the uniform odd argument is not used. The separate checks `hamiltonian_m2` through `hamiltonian_m5` also confirm the walk directly for `m = 2, 3, 4, 5`.
 
-- `R(0, 0) = (0, 1)` and `R(0, z) = (z, 0)` for `z ≥ 1`.
-- `R(y, 0) = (1, y)` for `1 ≤ y ≤ k-1`, and `R(y, 0) = (0, (y+1) mod m)` for `y ≥ k`.
-- `R(1, 1) = (m-1, m-1)`, `R(y, 1) = (y+1, 1)` for `2 ≤ y ≤ m-2`, and `R(m-1, 1) = (0, 2)`.
-- For `y ≥ k` and `2 ≤ z ≤ k-1`: `R(y, z) = (y+1, z)` if `y ≤ m-2`, and `R(m-1, z) = (0, z+1)`.
-- For `y ≥ k` and `z ≥ k`: `R(y, z) = (m-z, y)`.
-- For `y = 1` and `z ≥ 2`: `R(1, z) = (m-1, m-z)` if `2 ≤ z ≤ k-2`; `R(1, k-1) = (k-1, k)`; `R(1, z) = (k-1, z+1)` if `k ≤ z ≤ m-2`; and `R(1, m-1) = (2, 1)`.
-- For `2 ≤ y ≤ k-1` and `z ≥ 2`: `R(y, z) = (m-y+1, m-z+1)` if `z < y`; `R(y, z) = (m-y, m-z)` if `y ≤ z ≤ k-2`; `R(y, k-1) = (k, y)`; and `R(y, z) = (m-z+1, y)` if `z ≥ k`.
+## 8. The cycle for every `m > 1`
 
-Odd `m` needs its own return formulas. The even formulas already fail for odd `m`, including `m = 5`.
+Let `m > 1`.
 
-Until the traces, the section bound, and the section orbit are written out for every residue class of `m`, the length-3 rule is supported by exhaustive walking through `m = 100`, not by a finished proof for arbitrary `m`.
+- If `m ≤ 10`, apply `sb3_hamiltonian_small`.
+- If `m` is even, apply `sb3_hamiltonian_even`.
+- If `m` is odd and `m ≥ 11`, apply `sb3_hamiltonian_odd`.
 
-## 7. Counts and forced structure for length 3
+These cases exhaust the integers `m > 1`. The theorem `sb3_hamiltonian` states that iterating `next` from `000` visits every vertex in fewer than `m^3` steps, and that the `m^3`-fold iterate returns to `000`.
 
-The independent enumerator in `verify_sb_mn.py --counts` counts bump sets whose successor is a single cycle. For `m = 2, 3, 4` the counts are `2, 12, 88`, matching Knuth's answer to Exercise 223(f). The compiled enumerator `sb_core count 5 3` returns `7510`, again matching Knuth. The same enumeration shows that every Hamiltonian bump set for `m = 2, 3, 4` contains the whole diagonal, in agreement with Lemma 3.
+## 9. Binary instances
 
-## 8. Odd length greater than 3
+For `m = 2`, save and bump are the only successors, so `SB(2, n)` is the binary de Bruijn graph. Bump a suffix `α` of length `n - 1` if and only if `α·1` is a necklace. This is the binary PCR3 rule. Ordering the necklace cycles by their representatives and joining each later cycle to an earlier one produces a single cycle through all `2^n` strings, for every `n ≥ 2`. The verifier `verify_sb_mn.py --rule binary` checks the rule on the lengths used as smoke tests.
 
-Lemma 2 says that every fiber is a clean `m`-set of necklaces, for every `n ≥ 2`. That fact makes cycle joining available, but it does not by itself produce a bump set. For `m = 2`, Theorem 4 gives the cycle for every `n`, including every odd `n`.
+## 10. Counts and the wider exercise
 
-For `m > 2` and odd `n > 3`, this note does not contain a uniform bump rule. The necklace rule "bump `α` when `α·(m-1)` is a necklace" produces a single cycle for every binary instance tested, and it leaves a small number of cycles for small `m > 2`, but those leftover cycles are not removed by any one correction that survived the searches recorded in `RESULTS.md`. Finite witnesses for a grid of odd lengths are stored under `witnesses/`; each witness is an explicit bump set checked by `sb_core`. A finite list of witnesses is not a construction for all `m > 1` and all odd `n > 2`.
+The enumerator `verify_sb_mn.py --counts` counts bump sets whose successor is a single cycle. For `m = 2, 3, 4` the counts are `2, 12, 88`, matching Knuth's answer to Exercise 223(f). The compiled enumerator `sb_core count 5 3` returns `7510`, again matching Knuth.
 
-## 9. Parity
+The length-3 argument uses a two-coordinate suffix and a section of size `m^2`. It does not by itself give a uniform rule for odd `n > 3`. Finite witnesses for a grid of those parameters are stored in `witnesses/` and listed in `RESULTS.md`. A finite list of witnesses is not a construction for every `m > 1` and every odd `n > 2`.
 
-The sign obstruction of Li applies when `m ≡ 3 (mod 4)` and `n` is even: `SB(m, n)` then has no Hamiltonian cycle. The 8 May 2026 answer to Exercise 225 asks only for odd `n > 2`, so that obstruction does not touch the requested range. It does rule out the broader April wording that asked for every `n > 2`.
+When `m ≡ 3 (mod 4)` and `n` is even, `SB(m, n)` has no Hamiltonian cycle. The 8 May 2026 answer to Exercise 225 asks only for odd `n > 2`, so that obstruction does not touch the requested range.
+
+## 11. Reproduction
+
+```bash
+cd experiments/knuth_ex225/lean
+lake build
+```
+
+The build prints the axioms of the main theorems. The headline check is
+
+```text
+#print axioms KnuthEx225.sb3_hamiltonian
+```
+
+and the expected output is
+
+```text
+'KnuthEx225.sb3_hamiltonian' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+The same axiom list is printed for `sb3_hamiltonian_small`, `sb3_hamiltonian_even`, and `sb3_hamiltonian_odd`. The development uses no `sorry` and no custom axioms.
+
+The independent walk check is
+
+```bash
+python3 experiments/knuth_ex225/verify_sb_mn.py --rule n3 --m-max 100
+```
+
+That command confirms the same rule for every `m` from `2` through `100`. It is a finite check. The proof for every `m > 1` is the Lean theorem.

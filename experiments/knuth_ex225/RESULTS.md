@@ -15,7 +15,7 @@ The first three counts come from `verify_sb_mn.py --counts`. The `m = 5` count c
 
 ## Length 3 rule
 
-The rule in `PROOF.md` Section 6 was walked from `000` for every `m` from 2 through 100 by `verify_sb_mn.py --rule n3 --m-max 100`. Every walk visited `m^3` distinct vertices and returned to `000` after `m^3` steps.
+The rule in `PROOF.md` was walked from `000` for every `m` from 2 through 100 by `verify_sb_mn.py --rule n3 --m-max 100`. Every walk visited `m^3` distinct vertices and returned to `000` after `m^3` steps.
 
 That is a verified construction on this range. The Lean theorem `sb3_hamiltonian` proves the same single-cycle claim for every `m > 1`.
 
@@ -34,11 +34,10 @@ Each file `witnesses/sb_m_n.bits` is a bump bitstring in mixed-radix order, last
 | 7 | 2, 3, 4 |
 | 9 | 2, 3 |
 
-The requested grid also included larger instances with `m^n ≤ 10^7`. Searches for several of those instances did not finish with a single cycle inside the time used here. In particular, necklace repair stalled at 3 cycles for `SB(11, 5)`, and the annealer did not produce a witness for `SB(5, 7)` or `SB(11, 5)`.
+The requested grid also included larger instances with `m^n ≤ 10^7`. Several of those searches did not finish with a single cycle. In particular, no witness was stored for `SB(5, 7)` or `SB(11, 5)`.
 
 These witnesses show that Hamiltonian cycles exist for the listed parameters. They are not a uniform construction for every `m > 1` and every odd `n > 2`.
 
 ## What remains open in this directory
 
-- A finished written proof that the length-3 rule works for every `m > 1`.
-- A uniform construction of a Hamiltonian cycle in `SB(m, n)` for every `m > 1` and every odd `n > 2`.
+- A uniform construction of a Hamiltonian cycle in `SB(m, n)` for every `m > 1` and every odd `n > 2`. The length-3 case is proved in `PROOF.md` and checked by `KnuthEx225.sb3_hamiltonian`.

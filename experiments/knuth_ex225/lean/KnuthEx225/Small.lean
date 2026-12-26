@@ -15,10 +15,6 @@ def sectionCoverCheck (m : Nat) (hm : m > 1) : Bool :=
   let seen := seenSection m hm (m * m) (origin m hm) []
   (List.range m).all fun y => (List.range m).all fun z => decide ((y, z) ∈ seen)
 
-theorem mem_seenSection_start (m : Nat) (hm : m > 1) (fuel : Nat) (v : Vertex m)
-    (seen : List (Nat × Nat)) (h : (v.y, v.z) ∈ seenSection m hm (fuel + 1) v seen) :
-    True := trivial
-
 theorem seenSection_mono (m : Nat) (hm : m > 1) (fuel : Nat) (v : Vertex m)
     (seen : List (Nat × Nat)) (p : Nat × Nat) (hp : p ∈ seen) :
     p ∈ seenSection m hm fuel v seen := by

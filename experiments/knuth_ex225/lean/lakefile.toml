@@ -1,0 +1,6 @@
+name = "knuth_ex225"
+version = "0.1.0"
+defaultTargets = ["KnuthEx225"]
+
+[[lean_lib]]
+name = "KnuthEx225"

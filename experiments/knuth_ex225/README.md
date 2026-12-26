@@ -11,7 +11,7 @@ Hamiltonian cycles in the shift-and-save-or-bump digraph `SB(m, n)`.
 
 ## What is checked, and not yet proved for every parameter
 
-- A length-3 bump rule is implemented in `verify_sb_mn.py` and `sb_core`. The walk from `000` is a single cycle for every `m` from 2 through 100. A complete written proof for every `m` is not finished; see `PROOF.md` Section 6.
+- A length-3 bump rule is implemented in `verify_sb_mn.py` and `sb_core`. The walk from `000` is a single cycle for every `m` from 2 through 100. `PROOF_SB_m_3.md` proves that the rule always takes legal arcs, that the successor is bijective, and that every orbit meets the section `x = 0`. It does not yet contain the return traces and section itinerary needed for a proof at arbitrary `m`. The Lean development in `lean/` checks the edge and bijection statements, and checks the single-cycle claim for `m = 2, 3, 4, 5`.
 - Knuth's counts `(2, 12, 88, 7510)` for `SB(m, 3)`, `m = 2..5`, are reproduced.
 - Finite bump-set witnesses for a grid of odd lengths are stored in `witnesses/`. The covered pairs are listed in `RESULTS.md`. Those witnesses are not a uniform construction for all `m > 1` and all odd `n > 2`.
 

@@ -1,0 +1,146 @@
+templates {'n7_864_movers': [0, 0, 1, 2, 3, 4, 3, 4, 5, 4, 5, 4, 3, 4, 5, 5, 4, 5, 6, 5, 4, 3, 4, 5, 6, 0, 6, 5, 5, 4, 5, 4, 3, 4, 5, 5, 4, 5, 6, 5, 6, 0, 1, 2, 3, 4, 5, 4, 5, 6, 0, 6], 'n6_288_movers_plus_site6': [0, 1, 2, 3, 2, 3, 2, 3, 4, 3, 3, 4, 5, 0, 1, 2, 3, 2, 3, 2, 3, 4, 3, 4, 5, 4, 3, 2, 3, 2, 3, 4, 3, 4, 5, 6], 'token_pass_7': [0, 1, 2, 3, 4, 5, 6], 'token_pass_14': [0, 1, 2, 3, 4, 5, 6, 0, 1, 2, 3, 4, 5, 6]}
+=== (2, 2, 2, 3, 2, 2, 6) template n7_864_movers ===
+{"ms": [2, 2, 2, 3, 2, 2, 6], "template": "n7_864_movers", "movers": [0, 0, 1, 2, 3, 4, 3, 4, 5, 4, 5, 4, 3, 4, 5, 5, 4, 5, 6, 5, 4, 3, 4, 5, 6, 0, 6, 5, 5, 4, 5, 4, 3, 4, 5, 5, 4, 5, 6, 5, 6, 0, 1, 2, 3, 4, 5, 4, 5, 6, 0, 6], "solutions": 0, "nodes": 3}
+=== (2, 2, 2, 3, 2, 2, 6) template n6_288_movers_plus_site6 ===
+{"ms": [2, 2, 2, 3, 2, 2, 6], "template": "n6_288_movers_plus_site6", "movers": [0, 1, 2, 3, 2, 3, 2, 3, 4, 3, 3, 4, 5, 0, 1, 2, 3, 2, 3, 2, 3, 4, 3, 4, 5, 4, 3, 2, 3, 2, 3, 4, 3, 4, 5, 6], "solutions": 0, "nodes": 22}
+=== (2, 2, 2, 3, 2, 2, 6) template token_pass_7 ===
+{"ms": [2, 2, 2, 3, 2, 2, 6], "template": "token_pass_7", "movers": [0, 1, 2, 3, 4, 5, 6], "solutions": 0, "nodes": 20}
+=== (2, 2, 2, 3, 2, 2, 6) template token_pass_14 ===
+{"ms": [2, 2, 2, 3, 2, 2, 6], "template": "token_pass_14", "movers": [0, 1, 2, 3, 4, 5, 6, 0, 1, 2, 3, 4, 5, 6], "solutions": 4, "nodes": 82}
+{"ms": [2, 2, 2, 3, 2, 2, 6], "template": "token_pass_14", "solutions": 4, "nodes": 82, "solution": 0, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 2, 2, 3, 2, 2, 6], "template": "token_pass_14", "solutions": 4, "nodes": 82, "solution": 1, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 2, 2, 3, 2, 2, 6], "template": "token_pass_14", "solutions": 4, "nodes": 82, "solution": 2, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 2, 2, 3, 2, 2, 6], "template": "token_pass_14", "solutions": 4, "nodes": 82, "solution": 3, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+=== (2, 2, 2, 3, 2, 3, 4) template n7_864_movers ===
+{"ms": [2, 2, 2, 3, 2, 3, 4], "template": "n7_864_movers", "movers": [0, 0, 1, 2, 3, 4, 3, 4, 5, 4, 5, 4, 3, 4, 5, 5, 4, 5, 6, 5, 4, 3, 4, 5, 6, 0, 6, 5, 5, 4, 5, 4, 3, 4, 5, 5, 4, 5, 6, 5, 6, 0, 1, 2, 3, 4, 5, 4, 5, 6, 0, 6], "solutions": 0, "nodes": 3}
+=== (2, 2, 2, 3, 2, 3, 4) template n6_288_movers_plus_site6 ===
+{"ms": [2, 2, 2, 3, 2, 3, 4], "template": "n6_288_movers_plus_site6", "movers": [0, 1, 2, 3, 2, 3, 2, 3, 4, 3, 3, 4, 5, 0, 1, 2, 3, 2, 3, 2, 3, 4, 3, 4, 5, 4, 3, 2, 3, 2, 3, 4, 3, 4, 5, 6], "solutions": 0, "nodes": 22}
+=== (2, 2, 2, 3, 2, 3, 4) template token_pass_7 ===
+{"ms": [2, 2, 2, 3, 2, 3, 4], "template": "token_pass_7", "movers": [0, 1, 2, 3, 4, 5, 6], "solutions": 0, "nodes": 24}
+=== (2, 2, 2, 3, 2, 3, 4) template token_pass_14 ===
+{"ms": [2, 2, 2, 3, 2, 3, 4], "template": "token_pass_14", "movers": [0, 1, 2, 3, 4, 5, 6, 0, 1, 2, 3, 4, 5, 6], "solutions": 4, "nodes": 95}
+{"ms": [2, 2, 2, 3, 2, 3, 4], "template": "token_pass_14", "solutions": 4, "nodes": 95, "solution": 0, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 2, 2, 3, 2, 3, 4], "template": "token_pass_14", "solutions": 4, "nodes": 95, "solution": 1, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 2, 2, 3, 2, 3, 4], "template": "token_pass_14", "solutions": 4, "nodes": 95, "solution": 2, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 2, 2, 3, 2, 3, 4], "template": "token_pass_14", "solutions": 4, "nodes": 95, "solution": 3, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+=== (2, 2, 2, 3, 2, 4, 3) template n7_864_movers ===
+{"ms": [2, 2, 2, 3, 2, 4, 3], "template": "n7_864_movers", "movers": [0, 0, 1, 2, 3, 4, 3, 4, 5, 4, 5, 4, 3, 4, 5, 5, 4, 5, 6, 5, 4, 3, 4, 5, 6, 0, 6, 5, 5, 4, 5, 4, 3, 4, 5, 5, 4, 5, 6, 5, 6, 0, 1, 2, 3, 4, 5, 4, 5, 6, 0, 6], "solutions": 0, "nodes": 3}
+=== (2, 2, 2, 3, 2, 4, 3) template n6_288_movers_plus_site6 ===
+{"ms": [2, 2, 2, 3, 2, 4, 3], "template": "n6_288_movers_plus_site6", "movers": [0, 1, 2, 3, 2, 3, 2, 3, 4, 3, 3, 4, 5, 0, 1, 2, 3, 2, 3, 2, 3, 4, 3, 4, 5, 4, 3, 2, 3, 2, 3, 4, 3, 4, 5, 6], "solutions": 0, "nodes": 22}
+=== (2, 2, 2, 3, 2, 4, 3) template token_pass_7 ===
+{"ms": [2, 2, 2, 3, 2, 4, 3], "template": "token_pass_7", "movers": [0, 1, 2, 3, 4, 5, 6], "solutions": 0, "nodes": 26}
+=== (2, 2, 2, 3, 2, 4, 3) template token_pass_14 ===
+{"ms": [2, 2, 2, 3, 2, 4, 3], "template": "token_pass_14", "movers": [0, 1, 2, 3, 4, 5, 6, 0, 1, 2, 3, 4, 5, 6], "solutions": 4, "nodes": 100}
+{"ms": [2, 2, 2, 3, 2, 4, 3], "template": "token_pass_14", "solutions": 4, "nodes": 100, "solution": 0, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 2, 2, 3, 2, 4, 3], "template": "token_pass_14", "solutions": 4, "nodes": 100, "solution": 1, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 2, 2, 3, 2, 4, 3], "template": "token_pass_14", "solutions": 4, "nodes": 100, "solution": 2, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 2, 2, 3, 2, 4, 3], "template": "token_pass_14", "solutions": 4, "nodes": 100, "solution": 3, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+=== (2, 2, 2, 3, 3, 2, 4) template n7_864_movers ===
+{"ms": [2, 2, 2, 3, 3, 2, 4], "template": "n7_864_movers", "movers": [0, 0, 1, 2, 3, 4, 3, 4, 5, 4, 5, 4, 3, 4, 5, 5, 4, 5, 6, 5, 4, 3, 4, 5, 6, 0, 6, 5, 5, 4, 5, 4, 3, 4, 5, 5, 4, 5, 6, 5, 6, 0, 1, 2, 3, 4, 5, 4, 5, 6, 0, 6], "solutions": 0, "nodes": 3}
+=== (2, 2, 2, 3, 3, 2, 4) template n6_288_movers_plus_site6 ===
+{"ms": [2, 2, 2, 3, 3, 2, 4], "template": "n6_288_movers_plus_site6", "movers": [0, 1, 2, 3, 2, 3, 2, 3, 4, 3, 3, 4, 5, 0, 1, 2, 3, 2, 3, 2, 3, 4, 3, 4, 5, 4, 3, 2, 3, 2, 3, 4, 3, 4, 5, 6], "solutions": 0, "nodes": 22}
+=== (2, 2, 2, 3, 3, 2, 4) template token_pass_7 ===
+{"ms": [2, 2, 2, 3, 3, 2, 4], "template": "token_pass_7", "movers": [0, 1, 2, 3, 4, 5, 6], "solutions": 0, "nodes": 26}
+=== (2, 2, 2, 3, 3, 2, 4) template token_pass_14 ===
+{"ms": [2, 2, 2, 3, 3, 2, 4], "template": "token_pass_14", "movers": [0, 1, 2, 3, 4, 5, 6, 0, 1, 2, 3, 4, 5, 6], "solutions": 4, "nodes": 102}
+{"ms": [2, 2, 2, 3, 3, 2, 4], "template": "token_pass_14", "solutions": 4, "nodes": 102, "solution": 0, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 2, 2, 3, 3, 2, 4], "template": "token_pass_14", "solutions": 4, "nodes": 102, "solution": 1, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 2, 2, 3, 3, 2, 4], "template": "token_pass_14", "solutions": 4, "nodes": 102, "solution": 2, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 2, 2, 3, 3, 2, 4], "template": "token_pass_14", "solutions": 4, "nodes": 102, "solution": 3, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+=== (2, 2, 3, 2, 2, 3, 4) template n7_864_movers ===
+{"ms": [2, 2, 3, 2, 2, 3, 4], "template": "n7_864_movers", "movers": [0, 0, 1, 2, 3, 4, 3, 4, 5, 4, 5, 4, 3, 4, 5, 5, 4, 5, 6, 5, 4, 3, 4, 5, 6, 0, 6, 5, 5, 4, 5, 4, 3, 4, 5, 5, 4, 5, 6, 5, 6, 0, 1, 2, 3, 4, 5, 4, 5, 6, 0, 6], "solutions": 0, "nodes": 3}
+=== (2, 2, 3, 2, 2, 3, 4) template n6_288_movers_plus_site6 ===
+{"ms": [2, 2, 3, 2, 2, 3, 4], "template": "n6_288_movers_plus_site6", "movers": [0, 1, 2, 3, 2, 3, 2, 3, 4, 3, 3, 4, 5, 0, 1, 2, 3, 2, 3, 2, 3, 4, 3, 4, 5, 4, 3, 2, 3, 2, 3, 4, 3, 4, 5, 6], "solutions": 0, "nodes": 25}
+=== (2, 2, 3, 2, 2, 3, 4) template token_pass_7 ===
+{"ms": [2, 2, 3, 2, 2, 3, 4], "template": "token_pass_7", "movers": [0, 1, 2, 3, 4, 5, 6], "solutions": 0, "nodes": 25}
+=== (2, 2, 3, 2, 2, 3, 4) template token_pass_14 ===
+{"ms": [2, 2, 3, 2, 2, 3, 4], "template": "token_pass_14", "movers": [0, 1, 2, 3, 4, 5, 6, 0, 1, 2, 3, 4, 5, 6], "solutions": 4, "nodes": 98}
+{"ms": [2, 2, 3, 2, 2, 3, 4], "template": "token_pass_14", "solutions": 4, "nodes": 98, "solution": 0, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 2, 3, 2, 2, 3, 4], "template": "token_pass_14", "solutions": 4, "nodes": 98, "solution": 1, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 2, 3, 2, 2, 3, 4], "template": "token_pass_14", "solutions": 4, "nodes": 98, "solution": 2, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 2, 3, 2, 2, 3, 4], "template": "token_pass_14", "solutions": 4, "nodes": 98, "solution": 3, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+=== (2, 2, 3, 2, 3, 2, 4) template n7_864_movers ===
+{"ms": [2, 2, 3, 2, 3, 2, 4], "template": "n7_864_movers", "movers": [0, 0, 1, 2, 3, 4, 3, 4, 5, 4, 5, 4, 3, 4, 5, 5, 4, 5, 6, 5, 4, 3, 4, 5, 6, 0, 6, 5, 5, 4, 5, 4, 3, 4, 5, 5, 4, 5, 6, 5, 6, 0, 1, 2, 3, 4, 5, 4, 5, 6, 0, 6], "solutions": 0, "nodes": 3}
+=== (2, 2, 3, 2, 3, 2, 4) template n6_288_movers_plus_site6 ===
+{"ms": [2, 2, 3, 2, 3, 2, 4], "template": "n6_288_movers_plus_site6", "movers": [0, 1, 2, 3, 2, 3, 2, 3, 4, 3, 3, 4, 5, 0, 1, 2, 3, 2, 3, 2, 3, 4, 3, 4, 5, 4, 3, 2, 3, 2, 3, 4, 3, 4, 5, 6], "solutions": 0, "nodes": 25}
+=== (2, 2, 3, 2, 3, 2, 4) template token_pass_7 ===
+{"ms": [2, 2, 3, 2, 3, 2, 4], "template": "token_pass_7", "movers": [0, 1, 2, 3, 4, 5, 6], "solutions": 0, "nodes": 27}
+=== (2, 2, 3, 2, 3, 2, 4) template token_pass_14 ===
+{"ms": [2, 2, 3, 2, 3, 2, 4], "template": "token_pass_14", "movers": [0, 1, 2, 3, 4, 5, 6, 0, 1, 2, 3, 4, 5, 6], "solutions": 4, "nodes": 105}
+{"ms": [2, 2, 3, 2, 3, 2, 4], "template": "token_pass_14", "solutions": 4, "nodes": 105, "solution": 0, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 2, 3, 2, 3, 2, 4], "template": "token_pass_14", "solutions": 4, "nodes": 105, "solution": 1, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 2, 3, 2, 3, 2, 4], "template": "token_pass_14", "solutions": 4, "nodes": 105, "solution": 2, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 2, 3, 2, 3, 2, 4], "template": "token_pass_14", "solutions": 4, "nodes": 105, "solution": 3, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+=== (2, 2, 3, 2, 4, 2, 3) template n7_864_movers ===
+{"ms": [2, 2, 3, 2, 4, 2, 3], "template": "n7_864_movers", "movers": [0, 0, 1, 2, 3, 4, 3, 4, 5, 4, 5, 4, 3, 4, 5, 5, 4, 5, 6, 5, 4, 3, 4, 5, 6, 0, 6, 5, 5, 4, 5, 4, 3, 4, 5, 5, 4, 5, 6, 5, 6, 0, 1, 2, 3, 4, 5, 4, 5, 6, 0, 6], "solutions": 0, "nodes": 3}
+=== (2, 2, 3, 2, 4, 2, 3) template n6_288_movers_plus_site6 ===
+{"ms": [2, 2, 3, 2, 4, 2, 3], "template": "n6_288_movers_plus_site6", "movers": [0, 1, 2, 3, 2, 3, 2, 3, 4, 3, 3, 4, 5, 0, 1, 2, 3, 2, 3, 2, 3, 4, 3, 4, 5, 4, 3, 2, 3, 2, 3, 4, 3, 4, 5, 6], "solutions": 0, "nodes": 25}
+=== (2, 2, 3, 2, 4, 2, 3) template token_pass_7 ===
+{"ms": [2, 2, 3, 2, 4, 2, 3], "template": "token_pass_7", "movers": [0, 1, 2, 3, 4, 5, 6], "solutions": 0, "nodes": 31}
+=== (2, 2, 3, 2, 4, 2, 3) template token_pass_14 ===
+{"ms": [2, 2, 3, 2, 4, 2, 3], "template": "token_pass_14", "movers": [0, 1, 2, 3, 4, 5, 6, 0, 1, 2, 3, 4, 5, 6], "solutions": 4, "nodes": 116}
+{"ms": [2, 2, 3, 2, 4, 2, 3], "template": "token_pass_14", "solutions": 4, "nodes": 116, "solution": 0, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 2, 3, 2, 4, 2, 3], "template": "token_pass_14", "solutions": 4, "nodes": 116, "solution": 1, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 2, 3, 2, 4, 2, 3], "template": "token_pass_14", "solutions": 4, "nodes": 116, "solution": 2, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 2, 3, 2, 4, 2, 3], "template": "token_pass_14", "solutions": 4, "nodes": 116, "solution": 3, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+=== (2, 2, 3, 3, 2, 2, 4) template n7_864_movers ===
+{"ms": [2, 2, 3, 3, 2, 2, 4], "template": "n7_864_movers", "movers": [0, 0, 1, 2, 3, 4, 3, 4, 5, 4, 5, 4, 3, 4, 5, 5, 4, 5, 6, 5, 4, 3, 4, 5, 6, 0, 6, 5, 5, 4, 5, 4, 3, 4, 5, 5, 4, 5, 6, 5, 6, 0, 1, 2, 3, 4, 5, 4, 5, 6, 0, 6], "solutions": 0, "nodes": 3}
+=== (2, 2, 3, 3, 2, 2, 4) template n6_288_movers_plus_site6 ===
+{"ms": [2, 2, 3, 3, 2, 2, 4], "template": "n6_288_movers_plus_site6", "movers": [0, 1, 2, 3, 2, 3, 2, 3, 4, 3, 3, 4, 5, 0, 1, 2, 3, 2, 3, 2, 3, 4, 3, 4, 5, 4, 3, 2, 3, 2, 3, 4, 3, 4, 5, 6], "solutions": 0, "nodes": 437}
+=== (2, 2, 3, 3, 2, 2, 4) template token_pass_7 ===
+{"ms": [2, 2, 3, 3, 2, 2, 4], "template": "token_pass_7", "movers": [0, 1, 2, 3, 4, 5, 6], "solutions": 0, "nodes": 29}
+=== (2, 2, 3, 3, 2, 2, 4) template token_pass_14 ===
+{"ms": [2, 2, 3, 3, 2, 2, 4], "template": "token_pass_14", "movers": [0, 1, 2, 3, 4, 5, 6, 0, 1, 2, 3, 4, 5, 6], "solutions": 4, "nodes": 112}
+{"ms": [2, 2, 3, 3, 2, 2, 4], "template": "token_pass_14", "solutions": 4, "nodes": 112, "solution": 0, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 2, 3, 3, 2, 2, 4], "template": "token_pass_14", "solutions": 4, "nodes": 112, "solution": 1, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 2, 3, 3, 2, 2, 4], "template": "token_pass_14", "solutions": 4, "nodes": 112, "solution": 2, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 2, 3, 3, 2, 2, 4], "template": "token_pass_14", "solutions": 4, "nodes": 112, "solution": 3, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+=== (2, 2, 2, 3, 3, 3, 3) template n7_864_movers ===
+{"ms": [2, 2, 2, 3, 3, 3, 3], "template": "n7_864_movers", "movers": [0, 0, 1, 2, 3, 4, 3, 4, 5, 4, 5, 4, 3, 4, 5, 5, 4, 5, 6, 5, 4, 3, 4, 5, 6, 0, 6, 5, 5, 4, 5, 4, 3, 4, 5, 5, 4, 5, 6, 5, 6, 0, 1, 2, 3, 4, 5, 4, 5, 6, 0, 6], "solutions": 0, "nodes": 3}
+=== (2, 2, 2, 3, 3, 3, 3) template n6_288_movers_plus_site6 ===
+{"ms": [2, 2, 2, 3, 3, 3, 3], "template": "n6_288_movers_plus_site6", "movers": [0, 1, 2, 3, 2, 3, 2, 3, 4, 3, 3, 4, 5, 0, 1, 2, 3, 2, 3, 2, 3, 4, 3, 4, 5, 4, 3, 2, 3, 2, 3, 4, 3, 4, 5, 6], "solutions": 0, "nodes": 22}
+=== (2, 2, 2, 3, 3, 3, 3) template token_pass_7 ===
+{"ms": [2, 2, 2, 3, 3, 3, 3], "template": "token_pass_7", "movers": [0, 1, 2, 3, 4, 5, 6], "solutions": 0, "nodes": 34}
+=== (2, 2, 2, 3, 3, 3, 3) template token_pass_14 ===
+{"ms": [2, 2, 2, 3, 3, 3, 3], "template": "token_pass_14", "movers": [0, 1, 2, 3, 4, 5, 6, 0, 1, 2, 3, 4, 5, 6], "solutions": 4, "nodes": 124}
+{"ms": [2, 2, 2, 3, 3, 3, 3], "template": "token_pass_14", "solutions": 4, "nodes": 124, "solution": 0, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 2, 2, 3, 3, 3, 3], "template": "token_pass_14", "solutions": 4, "nodes": 124, "solution": 1, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 2, 2, 3, 3, 3, 3], "template": "token_pass_14", "solutions": 4, "nodes": 124, "solution": 2, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 2, 2, 3, 3, 3, 3], "template": "token_pass_14", "solutions": 4, "nodes": 124, "solution": 3, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+=== (2, 2, 3, 2, 3, 3, 3) template n7_864_movers ===
+{"ms": [2, 2, 3, 2, 3, 3, 3], "template": "n7_864_movers", "movers": [0, 0, 1, 2, 3, 4, 3, 4, 5, 4, 5, 4, 3, 4, 5, 5, 4, 5, 6, 5, 4, 3, 4, 5, 6, 0, 6, 5, 5, 4, 5, 4, 3, 4, 5, 5, 4, 5, 6, 5, 6, 0, 1, 2, 3, 4, 5, 4, 5, 6, 0, 6], "solutions": 0, "nodes": 3}
+=== (2, 2, 3, 2, 3, 3, 3) template n6_288_movers_plus_site6 ===
+{"ms": [2, 2, 3, 2, 3, 3, 3], "template": "n6_288_movers_plus_site6", "movers": [0, 1, 2, 3, 2, 3, 2, 3, 4, 3, 3, 4, 5, 0, 1, 2, 3, 2, 3, 2, 3, 4, 3, 4, 5, 4, 3, 2, 3, 2, 3, 4, 3, 4, 5, 6], "solutions": 0, "nodes": 25}
+=== (2, 2, 3, 2, 3, 3, 3) template token_pass_7 ===
+{"ms": [2, 2, 3, 2, 3, 3, 3], "template": "token_pass_7", "movers": [0, 1, 2, 3, 4, 5, 6], "solutions": 0, "nodes": 35}
+=== (2, 2, 3, 2, 3, 3, 3) template token_pass_14 ===
+{"ms": [2, 2, 3, 2, 3, 3, 3], "template": "token_pass_14", "movers": [0, 1, 2, 3, 4, 5, 6, 0, 1, 2, 3, 4, 5, 6], "solutions": 4, "nodes": 127}
+{"ms": [2, 2, 3, 2, 3, 3, 3], "template": "token_pass_14", "solutions": 4, "nodes": 127, "solution": 0, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 2, 3, 2, 3, 3, 3], "template": "token_pass_14", "solutions": 4, "nodes": 127, "solution": 1, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 2, 3, 2, 3, 3, 3], "template": "token_pass_14", "solutions": 4, "nodes": 127, "solution": 2, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 2, 3, 2, 3, 3, 3], "template": "token_pass_14", "solutions": 4, "nodes": 127, "solution": 3, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+=== (2, 2, 3, 3, 2, 3, 3) template n7_864_movers ===
+{"ms": [2, 2, 3, 3, 2, 3, 3], "template": "n7_864_movers", "movers": [0, 0, 1, 2, 3, 4, 3, 4, 5, 4, 5, 4, 3, 4, 5, 5, 4, 5, 6, 5, 4, 3, 4, 5, 6, 0, 6, 5, 5, 4, 5, 4, 3, 4, 5, 5, 4, 5, 6, 5, 6, 0, 1, 2, 3, 4, 5, 4, 5, 6, 0, 6], "solutions": 0, "nodes": 3}
+=== (2, 2, 3, 3, 2, 3, 3) template n6_288_movers_plus_site6 ===
+{"ms": [2, 2, 3, 3, 2, 3, 3], "template": "n6_288_movers_plus_site6", "movers": [0, 1, 2, 3, 2, 3, 2, 3, 4, 3, 3, 4, 5, 0, 1, 2, 3, 2, 3, 2, 3, 4, 3, 4, 5, 4, 3, 2, 3, 2, 3, 4, 3, 4, 5, 6], "solutions": 0, "nodes": 437}
+=== (2, 2, 3, 3, 2, 3, 3) template token_pass_7 ===
+{"ms": [2, 2, 3, 3, 2, 3, 3], "template": "token_pass_7", "movers": [0, 1, 2, 3, 4, 5, 6], "solutions": 0, "nodes": 37}
+=== (2, 2, 3, 3, 2, 3, 3) template token_pass_14 ===
+{"ms": [2, 2, 3, 3, 2, 3, 3], "template": "token_pass_14", "movers": [0, 1, 2, 3, 4, 5, 6, 0, 1, 2, 3, 4, 5, 6], "solutions": 4, "nodes": 133}
+{"ms": [2, 2, 3, 3, 2, 3, 3], "template": "token_pass_14", "solutions": 4, "nodes": 133, "solution": 0, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 2, 3, 3, 2, 3, 3], "template": "token_pass_14", "solutions": 4, "nodes": 133, "solution": 1, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 2, 3, 3, 2, 3, 3], "template": "token_pass_14", "solutions": 4, "nodes": 133, "solution": 2, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 2, 3, 3, 2, 3, 3], "template": "token_pass_14", "solutions": 4, "nodes": 133, "solution": 3, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+=== (2, 3, 2, 3, 2, 3, 3) template n7_864_movers ===
+{"ms": [2, 3, 2, 3, 2, 3, 3], "template": "n7_864_movers", "movers": [0, 0, 1, 2, 3, 4, 3, 4, 5, 4, 5, 4, 3, 4, 5, 5, 4, 5, 6, 5, 4, 3, 4, 5, 6, 0, 6, 5, 5, 4, 5, 4, 3, 4, 5, 5, 4, 5, 6, 5, 6, 0, 1, 2, 3, 4, 5, 4, 5, 6, 0, 6], "solutions": 0, "nodes": 3}
+=== (2, 3, 2, 3, 2, 3, 3) template n6_288_movers_plus_site6 ===
+{"ms": [2, 3, 2, 3, 2, 3, 3], "template": "n6_288_movers_plus_site6", "movers": [0, 1, 2, 3, 2, 3, 2, 3, 4, 3, 3, 4, 5, 0, 1, 2, 3, 2, 3, 2, 3, 4, 3, 4, 5, 4, 3, 2, 3, 2, 3, 4, 3, 4, 5, 6], "solutions": 0, "nodes": 42}
+=== (2, 3, 2, 3, 2, 3, 3) template token_pass_7 ===
+{"ms": [2, 3, 2, 3, 2, 3, 3], "template": "token_pass_7", "movers": [0, 1, 2, 3, 4, 5, 6], "solutions": 0, "nodes": 38}
+=== (2, 3, 2, 3, 2, 3, 3) template token_pass_14 ===
+{"ms": [2, 3, 2, 3, 2, 3, 3], "template": "token_pass_14", "movers": [0, 1, 2, 3, 4, 5, 6, 0, 1, 2, 3, 4, 5, 6], "solutions": 4, "nodes": 136}
+{"ms": [2, 3, 2, 3, 2, 3, 3], "template": "token_pass_14", "solutions": 4, "nodes": 136, "solution": 0, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 3, 2, 3, 2, 3, 3], "template": "token_pass_14", "solutions": 4, "nodes": 136, "solution": 1, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 3, 2, 3, 2, 3, 3], "template": "token_pass_14", "solutions": 4, "nodes": 136, "solution": 2, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+{"ms": [2, 3, 2, 3, 2, 3, 3], "template": "token_pass_14", "solutions": 4, "nodes": 136, "solution": 3, "sat_status": "UNSATISFIABLE", "verified": false, "complete": false}
+no template witness

@@ -1,0 +1,6 @@
+# 90-second CEGAR SAT hunt on the four product-576 classes that had
+# not yet received a long complete-SAT run.  All four timed out.
+{"ms":[2,2,2,3,3,2,4],"mode":"cycle","root":5,"status":"UNKNOWN","iters":7721,"blocks":123536,"time_s":90.000}
+{"ms":[2,2,3,2,3,2,4],"mode":"cycle","root":2,"status":"UNKNOWN","iters":3655,"blocks":58480,"time_s":90.000}
+{"ms":[2,2,3,2,4,2,3],"mode":"cycle","root":4,"status":"UNKNOWN","iters":2639,"blocks":42224,"time_s":90.000}
+{"ms":[2,2,3,3,2,2,4],"mode":"cycle","root":2,"status":"UNKNOWN","iters":2241,"blocks":35856,"time_s":90.000}

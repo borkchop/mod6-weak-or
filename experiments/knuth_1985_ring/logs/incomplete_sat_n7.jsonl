@@ -1,0 +1,1 @@
+{"ms": [2, 2, 2, 4, 2, 3, 4], "product": 768, "bits": 7, "complete": false, "root": 3, "vars": 70944, "clauses": 239115, "build_s": 0.059, "solve_s": 900.01, "status": "UNKNOWN", "solver": "kissat", "timeout": 900, "fixed": false}

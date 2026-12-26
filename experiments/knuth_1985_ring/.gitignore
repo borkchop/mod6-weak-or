@@ -1,0 +1,13 @@
+bin/
+__pycache__/
+*.pyc
+py/__pycache__/
+logs/proofs/*.cnf
+logs/proofs/*.drat
+logs/proofs/*.drat.gz
+logs/proofs/*.lrat.gz
+!logs/proofs/n7_288.drat.gz
+!logs/proofs/n7_288.lrat.gz
+!logs/proofs/n7_432c.drat.gz
+!logs/proofs/n7_432c.lrat.gz
+/tmp/

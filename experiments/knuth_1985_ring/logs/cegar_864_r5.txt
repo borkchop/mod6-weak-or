@@ -1,0 +1,9 @@
+  iter 200 blocks 3200 last=core is not a single cycle (core=443, walk=23) t=55.4s
+  iter 400 blocks 6400 last=core is not a single cycle (core=376, walk=24) t=91.0s
+  iter 600 blocks 9600 last=core is not a single cycle (core=440, walk=24) t=132.6s
+  iter 800 blocks 12800 last=core is not a single cycle (core=779, walk=22) t=212.8s
+  iter 1000 blocks 16000 last=core is not a single cycle (core=754, walk=27) t=278.1s
+  iter 1200 blocks 19200 last=core is not a single cycle (core=597, walk=31) t=339.3s
+  iter 1400 blocks 22400 last=core is not a single cycle (core=644, walk=8) t=387.8s
+  iter 1600 blocks 25600 last=core is not a single cycle (core=326, walk=18) t=492.9s
+{"ms":[3,2,2,2,3,4,3],"mode":"cycle","root":5,"status":"UNKNOWN","iters":1697,"blocks":27152,"time_s":600.000}

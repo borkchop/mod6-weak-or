@@ -1,0 +1,9 @@
+c parsed a formula with 52512 variables and 169570 clauses
+c topTable reallocation from 1024 to 1536
+c increasing the number of buckets from 1024 to 1536
+c topTable reallocation from 1536 to 2304
+c topTable reallocation from 2304 to 3456
+c VERIFIED
+c allocated 1536 2575342 525120
+c Added clauses = 8866714.  Deleted clauses = 8864170.  Max live clauses = 169570
+c verification time = 240.58 secs

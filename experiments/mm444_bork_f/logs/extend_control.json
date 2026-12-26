@@ -1,0 +1,25 @@
+{
+  "sat": true,
+  "seconds": 1.6949448585510254,
+  "vars": 22000,
+  "restrict": [
+    9,
+    3,
+    14
+  ],
+  "recovered_rep": [
+    13059,
+    20485,
+    2992
+  ],
+  "orbit_size": 5,
+  "verify": {
+    "rank": 61,
+    "brent_bad": 0,
+    "brent_total": 4096,
+    "random_ok": 10000,
+    "random_trials": 10000,
+    "valid": true
+  },
+  "restricted_matches": true
+}

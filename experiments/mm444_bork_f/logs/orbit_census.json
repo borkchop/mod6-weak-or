@@ -1,0 +1,26 @@
+{
+  "z2_matrix": 4958,
+  "z2_order2": true,
+  "z2_commutes": true,
+  "z2_inverts": false,
+  "d5_J": 29802,
+  "d5_J_order2": true,
+  "d5_inverts_T": true,
+  "c5_fixed_terms": 3375,
+  "c5_and_z2_fixed_terms": 45,
+  "c5_and_d5_fixed_terms": 27,
+  "d5_orbits_of_c5_fixed_by_size": {
+    "1": 27,
+    "2": 1674
+  },
+  "sample_orbit_sizes_c5": {
+    "5": 4000
+  },
+  "sample_orbit_sizes_c5z2": {
+    "10": 4000
+  },
+  "sample_orbit_sizes_d5": {
+    "10": 4000
+  },
+  "z2_preserves_c5_fixed_set": true
+}

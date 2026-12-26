@@ -1,0 +1,16 @@
+{
+  "fixed_terms": 3375,
+  "normalizer_order": 60,
+  "normalizer_preserves_fixed": true,
+  "cyclic_preserves_fixed": true,
+  "classes_normalizer": 851,
+  "classes_normalizer_cyclic": 287,
+  "classes_normalizer_cyclic_scaling": 5,
+  "class_sizes": [
+    225,
+    900,
+    900,
+    900,
+    450
+  ]
+}

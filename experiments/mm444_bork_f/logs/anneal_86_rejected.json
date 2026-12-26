@@ -1,0 +1,8 @@
+{
+  "certificate": "certs/anneal_86_best.txt",
+  "reported_residual": 1847,
+  "flattening": [16, 16, 16],
+  "c5_invariant": false,
+  "accepted": false,
+  "reason": "The finished 8*5+6 run wrote a 46-term file whose first block is not closed under the C5 action: three stored fixed-slot terms have orbit size 5 and their images are absent. The residual is therefore not accepted as a C5-equivariant result."
+}

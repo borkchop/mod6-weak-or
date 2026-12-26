@@ -1,0 +1,23 @@
+{
+  "instance": "class-0 skeleton single-zero necessary system",
+  "skeleton": "/tmp/skel0.txt",
+  "positive_control": {
+    "instance": "GM61 missing one free orbit, single-zero equations",
+    "cryptominisat5": "SAT",
+    "cadical": "SAT",
+    "kissat": "SAT",
+    "decoded_restriction_matches": true,
+    "decoded_single_zero_bad": 0,
+    "decoded_full_brent_bad": 1569
+  },
+  "class0": {
+    "pycryptosat_seconds": 180,
+    "pycryptosat": "UNKNOWN",
+    "cryptominisat5_maxtime": 180,
+    "cryptominisat5": "INDETERMINATE",
+    "cadical_time_limit": 180,
+    "cadical": "UNKNOWN",
+    "kissat_timeout": 180,
+    "kissat": "UNKNOWN"
+  }
+}

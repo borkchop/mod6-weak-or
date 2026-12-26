@@ -1,0 +1,17 @@
+{
+  "class": 0,
+  "fixed_term": [33825, 33825, 33825],
+  "skeleton": "data/skel_class0.txt",
+  "positive_control": {
+    "cryptominisat5": "SAT",
+    "cadical": "SAT",
+    "kissat": "SAT",
+    "decoded_rank": 61,
+    "brent_bad": 0,
+    "random_ok": 10000
+  },
+  "cryptominisat5": "INDETERMINATE",
+  "cadical": "UNKNOWN",
+  "kissat": "UNKNOWN",
+  "status": "UNKNOWN"
+}

@@ -1,0 +1,12 @@
+{
+  "need": 10,
+  "feasible_u_multisets": 30276,
+  "shards": 3,
+  "shard_unique": [2092275, 2128155, 2080155],
+  "unique_decompositions": 6300585,
+  "verify_bad": 0,
+  "sha256": "d00ce781e1b7391cd6b7e34bd573b2be5132420a42da854ad16d768847498793",
+  "rank9_unique_previously_verified": 2025,
+  "claimed_29021_reproduced": false,
+  "note": "The merged list is not committed because it is 433 MB uncompressed. Every line was checked by verify_f16."
+}

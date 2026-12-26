@@ -1,0 +1,11 @@
+{
+  "solver": "cryptominisat5",
+  "maxtime_seconds": 90,
+  "classes": {
+    "1": {"fixed_term": [33825, 33825, 40034], "status": "INDETERMINATE"},
+    "2": {"fixed_term": [33825, 33825, 6211], "status": "INDETERMINATE"},
+    "5": {"fixed_term": [33825, 33825, 10692], "status": "INDETERMINATE"},
+    "11": {"fixed_term": [33825, 33825, 27484], "status": "INDETERMINATE"}
+  },
+  "note": "Each instance is the full 4096-equation extension of one surviving skeleton for that fixed-term class, with orbit-shift and lex symmetry breaking. No class was decided."
+}

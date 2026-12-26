@@ -1,0 +1,15 @@
+{
+  "fixed_space_size": 16,
+  "fixed_space_dim": 4,
+  "rank_C_minus_I": 12,
+  "rank_cyclotomic": 4,
+  "nontrivial_components": 3,
+  "component_dim": 4,
+  "component_seeds": [
+    24,
+    41,
+    66
+  ],
+  "gm61_restricted_mismatches": 0,
+  "gm61_restricted_products": 256
+}

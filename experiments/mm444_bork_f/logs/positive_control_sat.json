@@ -1,0 +1,19 @@
+{
+  "sat": true,
+  "vars": 22000,
+  "recovered_rep": [
+    45243,
+    57344,
+    2313
+  ],
+  "orbit_size": 5,
+  "verify": {
+    "rank": 61,
+    "brent_bad": 0,
+    "brent_total": 4096,
+    "random_ok": 10000,
+    "random_trials": 10000,
+    "valid": true
+  },
+  "matches_removed_orbit": true
+}

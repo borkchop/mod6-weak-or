@@ -1,0 +1,11 @@
+{
+  "phase": "done",
+  "elapsed_sec": 960,
+  "best_total_rank": 47,
+  "best_residual_rank": 51,
+  "best_peel_p": 4,
+  "best_344": 38,
+  "trials": 60376587,
+  "killed": 5977,
+  "note": "peel_kind_4_flatU_15"
+}

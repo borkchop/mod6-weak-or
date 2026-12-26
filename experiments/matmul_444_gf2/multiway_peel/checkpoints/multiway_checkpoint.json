@@ -1,0 +1,13 @@
+{
+  "phase": "done",
+  "elapsed_sec": 960.288,
+  "best_rank": 47,
+  "best_source": "seeds/alphatensor_r47.sch",
+  "steps": 11289,
+  "collapses": 13,
+  "rewrites": 12,
+  "expansions": 1271,
+  "flips": 5,
+  "isotropy": 1125,
+  "seeds_done": 676
+}

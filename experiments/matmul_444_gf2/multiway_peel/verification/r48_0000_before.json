@@ -1,0 +1,17 @@
+{
+  "path": "/agent/repos/mod6-weak-or/experiments/matmul_444_gf2/multiway_peel/seeds/r48/r48_0000.sch",
+  "valid": true,
+  "rank": 48,
+  "n_terms_listed": 48,
+  "brent_equations": 4096,
+  "brent_ok": true,
+  "brent_failures": 0,
+  "brent_first_failure": null,
+  "random_products": 1000,
+  "random_products_ok": true,
+  "random_product_failures": 0,
+  "meta": {
+    "format": "sch",
+    "rank_header": 48
+  }
+}

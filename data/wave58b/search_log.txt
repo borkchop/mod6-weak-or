@@ -1,0 +1,21 @@
+Wave 58B search log (25 December 2026)
+
+Exact insertion
+  n=6 M=126  MAXIMAL  goodU=0 goodV=0
+  n=7 M=196  MAXIMAL  goodU=0 goodV=0
+  n=8 M=266  MAXIMAL  goodU=32 goodV=32
+  n=9 M=387  HIT -> 388 -> 389 -> 390 MAXIMAL
+  n=10 M=605 MAXIMAL  goodU=0 goodV=0
+  n=11 M=957 HIT -> 958 -> 959 -> 960 MAXIMAL
+  n=12 M=1211 HIT -> 1212 -> 1213 MAXIMAL
+
+n=8 one-deletion refill: 266/266 deletions returned to M=266
+n=8 random two-deletion refill: 30/30 samples returned to M=266
+n=8 cool SA at M=267:
+  T0=0.18 best_bad=8
+  T0=0.25 best_bad=26
+  T0=0.32 best_bad=8
+  T0=0.40 best_bad=2   (pairs unchanged except the new conflicting pair)
+n=8 exact completion of the two-bad near miss: frozen 265, goodU=34, goodV=34, cands=4, added=1, M=266
+
+n=13 sampled insertion: 15000 samples, min_conflicts=379, zero_inserts=0

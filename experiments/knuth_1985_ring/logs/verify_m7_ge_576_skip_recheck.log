@@ -1,0 +1,184 @@
+raw tuples product<576: 204
+excluded by four consecutive 2s: 134
+remaining tuples: 70
+remaining dihedral classes: 7
+  (2, 2, 2, 3, 2, 2, 3) product 288
+  (2, 2, 2, 3, 2, 2, 4) product 384
+  (2, 2, 2, 3, 2, 2, 5) product 480
+  (2, 2, 2, 3, 2, 3, 3) product 432
+  (2, 2, 2, 4, 2, 2, 4) product 512
+  (2, 2, 3, 2, 2, 3, 3) product 432
+  (2, 2, 3, 2, 3, 2, 3) product 432
+==== n7_288 (2, 2, 2, 3, 2, 2, 3) product 288 ====
+  cnf.gz sha256 fd80cdd63c2f466f4c965f165f75674454c401438f12e32ae9f080773698b969
+  drat.gz sha256 a722c27aba4dc30554004692cb38f89e62cb8299542ca65975732b57ef167b52
+c turning on binary mode checking
+
+c parsing input formula with 26320 variables and 84364 clauses
+
+c finished parsing, read 33073753 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 41674 of 84364 clauses in core                            
+
+c 135419 of 346140 lemmas in core using 9594666 resolution steps
+
+c 7366 RAT lemmas in core; 107204 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 24.839 seconds
+  stored drat-trim exit 0
+  drat-trim VERIFIED exit 0
+  lrat.gz sha256 5dd8cdc74ebb843d741a915ed6cbba75be16a2d9d40b44b246cfc585b89e4ec2
+==== n7_384 (2, 2, 2, 3, 2, 2, 4) product 384 ====
+  cnf.gz sha256 a0938d7af30e6acb31179750d0d0cae5dfdee52621660509807dfc33f56cff88
+  drat.gz sha256 c6742f05ced56e53362e4fa43f70990a3cc00a50fcadaf5cf99ecbe74fe67ef6
+c turning on binary mode checking
+
+c parsing input formula with 38548 variables and 124065 clauses
+
+c finished parsing, read 358342777 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 104552 of 124065 clauses in core                            
+
+c 926583 of 2222539 lemmas in core using 119729759 resolution steps
+
+c 13381 RAT lemmas in core; 0 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 342.052 seconds
+  stored drat-trim exit 0
+  drat-trim VERIFIED exit 0
+  lrat.gz sha256 ebc93865400167ad3aa8076b41d470785b297250414e8fa77cb1d1429f05367c
+==== n7_432a (2, 2, 2, 3, 2, 3, 3) product 432 ====
+  cnf.gz sha256 94be27fc632c3fbcd5dce201fc0d23edac6d99578b919593d2d1a24c5b70ed8b
+  drat.gz sha256 84d36d8f0ebfe497663d40820adf6cef8efb238ca2f90d78ace13e3677fdf265
+c turning on binary mode checking
+
+c parsing input formula with 43364 variables and 139573 clauses
+
+c finished parsing, read 285851359 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 115643 of 139573 clauses in core                            
+
+c 824331 of 1901812 lemmas in core using 100576347 resolution steps
+
+c 14577 RAT lemmas in core; 2 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 277.032 seconds
+# exit 0 time_s 277.110
+  stored drat-trim exit 0
+  drat-trim VERIFIED exit 0
+  lrat.gz sha256 d6c5922a23a2d394f2d6f4370925d61e548423caa701a242e70bea1a281cce5c
+==== n7_432b (2, 2, 3, 2, 2, 3, 3) product 432 ====
+  cnf.gz sha256 6a68c19466acdb6e9b576d30147b029ad845e98adf460ed383576a02e5959aaa
+  drat.gz sha256 c95a862c755f5caff20e3b1c971a40460b94bef845137e0e3cb752f142e4c897
+c turning on binary mode checking
+
+c parsing input formula with 43360 variables and 139569 clauses
+
+c finished parsing, read 222988724 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 112974 of 139569 clauses in core                            
+
+c 772765 of 1639110 lemmas in core using 93665496 resolution steps
+
+c 14272 RAT lemmas in core; 0 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 243.535 seconds
+# exit 0 time_s 243.567
+  stored drat-trim exit 0
+  drat-trim VERIFIED exit 0
+  lrat.gz sha256 258696195358155fcd582f057c1ea6e8ff45251f9b59e5e37041b94256cc0f53
+==== n7_432c (2, 2, 3, 2, 3, 2, 3) product 432 ====
+  cnf.gz sha256 f316a891092cd0e55af89af03118839fe34d293485396580cdb85718364378a6
+  drat.gz sha256 e4340929ce54941ceb72622b756cf70208c42e3df4e0af0b11a7e3390a73ec3a
+c turning on binary mode checking
+
+c parsing input formula with 43348 variables and 139545 clauses
+
+c finished parsing, read 91193873 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 103755 of 139545 clauses in core                            
+
+c 370432 of 851272 lemmas in core using 28630953 resolution steps
+
+c 12497 RAT lemmas in core; 0 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 99.080 seconds
+  stored drat-trim exit 0
+  drat-trim VERIFIED exit 0
+  lrat.gz sha256 53b4d611d8a4b5ff97c0ce5265187308718c67ef187944174e4e7619b985d39d
+==== n7_480 (2, 2, 2, 3, 2, 2, 5) product 480 ====
+  cnf.gz sha256 3f137ff95b912316027a0a9a4c94c3df6c567add2d4d9cd00bd9abfa98bf43a5
+  drat.gz sha256 594138eb81ea0f2aa59b21a046107075732d4728d6b4ae09808648d79ff3bc43
+c turning on binary mode checking
+
+c parsing input formula with 52512 variables and 169570 clauses
+
+c finished parsing, read 3116286551 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 146926 of 169570 clauses in core                            
+
+c 8697144 of 20169857 lemmas in core using 1273829155 resolution steps
+
+c 17318 RAT lemmas in core; 0 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 3777.943 seconds
+  stored drat-trim exit 0
+  drat-trim VERIFIED exit 0
+  lrat.gz sha256 804c7054171d09c51867389d5c2a6b6b060ba66b57419311154bd6b3425cad5d
+==== n7_512 (2, 2, 2, 4, 2, 2, 4) product 512 ====
+  cnf.gz sha256 8a51ba5f6f5fe90db55a1d9a2231f7fe57585998935cd514dc42f7fc28f7a2e3
+  drat.gz sha256 9bc12eb5d988ddcb87c27aa2fb34103ea731c48e58ad661c2778cfac34e5fcfd
+c turning on binary mode checking
+
+c parsing input formula with 55992 variables and 180822 clauses
+
+c finished parsing, read 2326526038 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 162380 of 180822 clauses in core                            
+
+c 5816525 of 15043907 lemmas in core using 854310583 resolution steps
+
+c 18396 RAT lemmas in core; 0 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 3545.798 seconds
+# exit 0 time_s 3546.378
+  stored drat-trim exit 0
+  drat-trim VERIFIED exit 0
+  lrat.gz sha256 ff7ca135b9a71123e514a819140cf72df59a0f72bc2d348e9ac3290ff03e7703
+==== receipts ====
+n7_288: drat-trim exit 0 verified=True
+n7_384: drat-trim exit 0 verified=True
+n7_432a: drat-trim exit 0 verified=True
+n7_432b: drat-trim exit 0 verified=True
+n7_432c: drat-trim exit 0 verified=True
+n7_480: drat-trim exit 0 verified=True
+n7_512: drat-trim exit 0 verified=True
+AUDIT PASS: all 7 classes below 576 are DRAT-certified

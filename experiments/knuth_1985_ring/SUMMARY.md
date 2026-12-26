@@ -14,13 +14,14 @@ computational evidence that
 576 ≤ M_7 ≤ 864.
 ```
 
-This is the same kind of evidence as the published proof of
-`M_6 = 288`: a complete encoding, two solvers, no Lean kernel check
-of the UNSAT answers. DRAT proofs checked by `drat-trim` cover
-product 288, product 384, and the product-432 class `(2,2,3,2,3,2,3)`.
-The 384 DRAT file is 166 MB compressed and is recorded by SHA-256
-rather than committed. The other 432 classes and the 480 and 512
-classes rest on the two solver runs.
+All seven remaining classes below 576 now have DRAT proofs accepted
+by `drat-trim` with exit code 0, and LRAT files accepted by
+`lrat-check` with exit code 0. `py/verify_m7_ge_576.py` rechecked
+every proof. This is still a computational certificate, not a Lean
+kernel proof. Proof files larger than GitHub's file limit are kept
+locally and recorded by SHA-256 in `logs/proofs/MANIFEST.json`.
+`cake_lpr` was not available on this machine; LRAT was produced by
+`drat-trim -L` and checked by `lrat-check`.
 
 No claim is made that `M_7 = 864`. Four product-576 classes timed
 out at 7200 s. The other four product-576 classes were only given a
@@ -53,12 +54,13 @@ excluded by the four-binaries theorem. The remaining 434 tuples form
 
 | Product | Classes | Status |
 |---|---|---|
-| 288 | 1 | UNSAT, Kissat and CaDiCaL; DRAT verified |
-| 384 | 1 | UNSAT, Kissat and CaDiCaL; DRAT verified |
-| 432 | 3 | UNSAT, Kissat and CaDiCaL |
-| 480 | 1 | UNSAT, Kissat and CaDiCaL |
-| 512 | 1 | UNSAT, Kissat and CaDiCaL |
-| 576 | 8 | four classes timeout 3600–7200 s; four classes 90 s CEGAR timeout |
+| 288 | 1 | DRAT and LRAT verified |
+| 384 | 1 | DRAT and LRAT verified |
+| 432 | 3 | DRAT and LRAT verified |
+| 480 | 1 | DRAT and LRAT verified |
+| 512 | 1 | DRAT and LRAT verified |
+| 576 | 8 | open; template hunt found no witness |
+| 648 | 4 | open; template hunt found no witness |
 | 640–800 | 23 | open; 648, 720, 768 timeouts recorded |
 
 ## Search methods

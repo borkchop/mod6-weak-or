@@ -46,7 +46,16 @@ python3 py/verify.py /tmp/minimum-state-product/witnesses/witness_n7_p864.json
 ./bin/verify /tmp/minimum-state-product/witnesses/witness_n7_p864.json
 python3 py/complete_sat.py 2,2,2,3 --solver kissat
 python3 py/complete_sat.py 2,2,2,3,2,2,3 --solver kissat --timeout 60
+python3 py/verify_m7_ge_576.py
 ```
+
+The audit enumerates every 7-tuple with product `< 576`, removes the
+four-consecutive-2s tuples, and rechecks the seven remaining DRAT
+proofs. A fresh clone does not contain the proof binaries above
+GitHub's file limit. Regenerate a missing proof with
+`python3 py/generate_unsat_proof.py MS --root R --tag TAG --lrat`,
+using the root recorded in `logs/proofs/MANIFEST.json`. The stored
+`drat-trim` and `lrat-check` logs are the verification receipts.
 
 A complete UNSAT answer with full rank width means that the state
 vector admits no valid system. A timeout decides nothing. A SAT model

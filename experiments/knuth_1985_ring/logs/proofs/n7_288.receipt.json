@@ -1,0 +1,28 @@
+{
+  "tag": "n7_288",
+  "ms": [
+    2,
+    2,
+    2,
+    3,
+    2,
+    2,
+    3
+  ],
+  "product": 288,
+  "root": 3,
+  "status": "VERIFIED",
+  "drat_trim_verified": true,
+  "drat_trim_exit": 0,
+  "cnf_gz": "logs/proofs/n7_288.cnf.gz",
+  "cnf_gz_sha256": "fd80cdd63c2f466f4c965f165f75674454c401438f12e32ae9f080773698b969",
+  "cnf_gz_bytes": 419096,
+  "drat_gz": "logs/proofs/n7_288.drat.gz",
+  "drat_gz_sha256": "a722c27aba4dc30554004692cb38f89e62cb8299542ca65975732b57ef167b52",
+  "drat_gz_bytes": 14755619,
+  "lrat_gz": "logs/proofs/n7_288.lrat.gz",
+  "lrat_gz_sha256": "5dd8cdc74ebb843d741a915ed6cbba75be16a2d9d40b44b246cfc585b89e4ec2",
+  "lrat_gz_bytes": 18176044,
+  "lrat_verified": true,
+  "lrat_check_exit": 0
+}

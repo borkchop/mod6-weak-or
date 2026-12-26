@@ -1,0 +1,28 @@
+{
+  "tag": "n7_432c",
+  "ms": [
+    2,
+    2,
+    3,
+    2,
+    3,
+    2,
+    3
+  ],
+  "product": 432,
+  "root": 2,
+  "status": "VERIFIED",
+  "drat_trim_verified": true,
+  "drat_trim_exit": 0,
+  "cnf_gz": "logs/proofs/n7_432c.cnf.gz",
+  "cnf_gz_sha256": "f316a891092cd0e55af89af03118839fe34d293485396580cdb85718364378a6",
+  "cnf_gz_bytes": 696927,
+  "drat_gz": "logs/proofs/n7_432c.drat.gz",
+  "drat_gz_sha256": "e4340929ce54941ceb72622b756cf70208c42e3df4e0af0b11a7e3390a73ec3a",
+  "drat_gz_bytes": 45991984,
+  "lrat_gz": "logs/proofs/n7_432c.lrat.gz",
+  "lrat_gz_sha256": "53b4d611d8a4b5ff97c0ce5265187308718c67ef187944174e4e7619b985d39d",
+  "lrat_gz_bytes": 62134418,
+  "lrat_verified": true,
+  "lrat_check_exit": 0
+}

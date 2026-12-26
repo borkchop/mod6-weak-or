@@ -1,0 +1,25 @@
+{
+  "source": "wave13d best_m6, re-verified",
+  "L": 68,
+  "m": 6,
+  "verified": true,
+  "offdiag": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "degree2_same_lift_dim": 27,
+  "degree2_same_lift_is_mv": false,
+  "degree2_same_lift_detail": "diag 0=3",
+  "gadget_a_plus_b_plus_5ab_zero_pairs": [
+    [
+      2,
+      2,
+      0
+    ]
+  ],
+  "bilinear_gadgets_on_full_residue_set": 0,
+  "note": "68^2 was not produced: off-diagonal residues are all of {1,2,3,4,5}, and no bilinear gadget a*alpha+b*beta+gamma*a*b is nonzero on that set."
+}

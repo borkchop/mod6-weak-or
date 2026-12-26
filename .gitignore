@@ -17,6 +17,7 @@ experiments/wave54b/localsearch
 experiments/wave54b/residue_search
 experiments/wave54b/wd
 experiments/wave54b/cadical_bin
+experiments/matmul_444_gf2/symmetry_orbit/orbit_search
 experiments/unrestricted_derivative_n28/cube_dual
 experiments/unrestricted_derivative_n28/even_product_sep
 experiments/unrestricted_derivative_n28/unrestricted_degree

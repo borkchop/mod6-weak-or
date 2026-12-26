@@ -1,0 +1,1415 @@
+{
+  "wave": "55",
+  "normalization": "c_poly = log_6(M)/n; wall c_poly > 1/2 iff M > 6^{n/2}",
+  "dgy_constant_unchanged": 0.475,
+  "headline_file": "n4_M50.txt",
+  "headline": {
+    "file": "n4_M50.txt",
+    "n": 4,
+    "M": 50,
+    "S": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "allowed_S": null,
+    "c": 0.5458354026605989,
+    "wall": 36.0,
+    "crosses_half": true
+  },
+  "best_by_dimension": {
+    "1": {
+      "file": "exact_n1.txt",
+      "n": 1,
+      "M": 2,
+      "S": [
+        3,
+        4
+      ],
+      "allowed_S": null,
+      "c": 0.3868528072345416,
+      "wall": 2.449489742783178,
+      "crosses_half": false
+    },
+    "2": {
+      "file": "exact_n2.txt",
+      "n": 2,
+      "M": 12,
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.6934264036172708,
+      "wall": 6.0,
+      "crosses_half": true
+    },
+    "3": {
+      "file": "exact_n3.txt",
+      "n": 3,
+      "M": 21,
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.5663934417557167,
+      "wall": 14.696938456699069,
+      "crosses_half": true
+    },
+    "4": {
+      "file": "n4_M50.txt",
+      "n": 4,
+      "M": 50,
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.5458354026605989,
+      "wall": 36.0,
+      "crosses_half": true
+    },
+    "5": {
+      "file": "n5_best.txt",
+      "n": 5,
+      "M": 63,
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.4624655036065217,
+      "wall": 88.18163074019441,
+      "crosses_half": false
+    },
+    "6": {
+      "file": "n6_best.txt",
+      "n": 6,
+      "M": 126,
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.44986338754452504,
+      "wall": 216.0,
+      "crosses_half": false
+    }
+  },
+  "families": [
+    {
+      "file": "asym_n4_evenU.txt",
+      "n": 4,
+      "M": 10,
+      "S": [
+        2,
+        4
+      ],
+      "allowed_S": null,
+      "c": 0.3212743022346172,
+      "wall": 36.0,
+      "crosses_half": false
+    },
+    {
+      "file": "asym_n4_evenU_oddV.txt",
+      "n": 4,
+      "M": 8,
+      "S": [
+        2,
+        4
+      ],
+      "allowed_S": null,
+      "c": 0.29013960542590617,
+      "wall": 36.0,
+      "crosses_half": false
+    },
+    {
+      "file": "asym_n4_evenV.txt",
+      "n": 4,
+      "M": 10,
+      "S": [
+        2,
+        4
+      ],
+      "allowed_S": null,
+      "c": 0.3212743022346172,
+      "wall": 36.0,
+      "crosses_half": false
+    },
+    {
+      "file": "asym_n4_oddU_evenV.txt",
+      "n": 4,
+      "M": 8,
+      "S": [
+        2,
+        4
+      ],
+      "allowed_S": null,
+      "c": 0.29013960542590617,
+      "wall": 36.0,
+      "crosses_half": false
+    },
+    {
+      "file": "asym_n4_sigU.txt",
+      "n": 4,
+      "M": 18,
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.4032867981913646,
+      "wall": 36.0,
+      "crosses_half": false
+    },
+    {
+      "file": "asym_n4_ternU.txt",
+      "n": 4,
+      "M": 23,
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.43748816035000737,
+      "wall": 36.0,
+      "crosses_half": false
+    },
+    {
+      "file": "asym_n4_ternV.txt",
+      "n": 4,
+      "M": 24,
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.4434264036172708,
+      "wall": 36.0,
+      "crosses_half": false
+    },
+    {
+      "file": "asym_n4_z3U.txt",
+      "n": 4,
+      "M": 5,
+      "S": [
+        3
+      ],
+      "allowed_S": null,
+      "c": 0.2245611004259818,
+      "wall": 36.0,
+      "crosses_half": false
+    },
+    {
+      "file": "asym_n5_evenU.txt",
+      "n": 5,
+      "M": 12,
+      "S": [
+        2,
+        4
+      ],
+      "allowed_S": null,
+      "c": 0.2773705614469083,
+      "wall": 88.18163074019441,
+      "crosses_half": false
+    },
+    {
+      "file": "asym_n5_evenU_oddV.txt",
+      "n": 5,
+      "M": 12,
+      "S": [
+        2,
+        4
+      ],
+      "allowed_S": null,
+      "c": 0.2773705614469083,
+      "wall": 88.18163074019441,
+      "crosses_half": false
+    },
+    {
+      "file": "asym_n5_evenV.txt",
+      "n": 5,
+      "M": 11,
+      "S": [
+        2,
+        4
+      ],
+      "allowed_S": null,
+      "c": 0.2676581666211545,
+      "wall": 88.18163074019441,
+      "crosses_half": false
+    },
+    {
+      "file": "asym_n5_oddU_evenV.txt",
+      "n": 5,
+      "M": 12,
+      "S": [
+        2,
+        4
+      ],
+      "allowed_S": null,
+      "c": 0.2773705614469083,
+      "wall": 88.18163074019441,
+      "crosses_half": false
+    },
+    {
+      "file": "asym_n5_sigU.txt",
+      "n": 5,
+      "M": 27,
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.36788831565927504,
+      "wall": 88.18163074019441,
+      "crosses_half": false
+    },
+    {
+      "file": "asym_n5_ternU.txt",
+      "n": 5,
+      "M": 30,
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.3796488803407855,
+      "wall": 88.18163074019441,
+      "crosses_half": false
+    },
+    {
+      "file": "asym_n5_ternV.txt",
+      "n": 5,
+      "M": 33,
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.3902876051742462,
+      "wall": 88.18163074019441,
+      "crosses_half": false
+    },
+    {
+      "file": "asym_n5_z3U.txt",
+      "n": 5,
+      "M": 5,
+      "S": [
+        3
+      ],
+      "allowed_S": null,
+      "c": 0.17964888034078544,
+      "wall": 88.18163074019441,
+      "crosses_half": false
+    },
+    {
+      "file": "exact_n1.txt",
+      "n": 1,
+      "M": 2,
+      "S": [
+        3,
+        4
+      ],
+      "allowed_S": null,
+      "c": 0.3868528072345416,
+      "wall": 2.449489742783178,
+      "crosses_half": false
+    },
+    {
+      "file": "exact_n2.txt",
+      "n": 2,
+      "M": 12,
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.6934264036172708,
+      "wall": 6.0,
+      "crosses_half": true
+    },
+    {
+      "file": "exact_n3.txt",
+      "n": 3,
+      "M": 21,
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.5663934417557167,
+      "wall": 14.696938456699069,
+      "crosses_half": true
+    },
+    {
+      "file": "exact_n3_s1.txt",
+      "n": 3,
+      "M": 3,
+      "S": [
+        1
+      ],
+      "allowed_S": null,
+      "c": 0.20438239758848617,
+      "wall": 14.696938456699069,
+      "crosses_half": false
+    },
+    {
+      "file": "exact_n3_s12.txt",
+      "n": 3,
+      "M": 5,
+      "S": [
+        1,
+        2
+      ],
+      "allowed_S": null,
+      "c": 0.2994148005679757,
+      "wall": 14.696938456699069,
+      "crosses_half": false
+    },
+    {
+      "file": "exact_n3_s1245.txt",
+      "n": 3,
+      "M": 6,
+      "S": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.3333333333333333,
+      "wall": 14.696938456699069,
+      "crosses_half": false
+    },
+    {
+      "file": "exact_n3_s134.txt",
+      "n": 3,
+      "M": 12,
+      "S": [
+        1,
+        3,
+        4
+      ],
+      "allowed_S": null,
+      "c": 0.46228426907818054,
+      "wall": 14.696938456699069,
+      "crosses_half": false
+    },
+    {
+      "file": "exact_n3_s135.txt",
+      "n": 3,
+      "M": 3,
+      "S": [
+        1,
+        3
+      ],
+      "allowed_S": null,
+      "c": 0.20438239758848617,
+      "wall": 14.696938456699069,
+      "crosses_half": false
+    },
+    {
+      "file": "exact_n3_s14.txt",
+      "n": 3,
+      "M": 4,
+      "S": [
+        1,
+        4
+      ],
+      "allowed_S": null,
+      "c": 0.2579018714896944,
+      "wall": 14.696938456699069,
+      "crosses_half": false
+    },
+    {
+      "file": "exact_n3_s15.txt",
+      "n": 3,
+      "M": 3,
+      "S": [
+        1,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.20438239758848617,
+      "wall": 14.696938456699069,
+      "crosses_half": false
+    },
+    {
+      "file": "exact_n3_s2.txt",
+      "n": 3,
+      "M": 4,
+      "S": [
+        2
+      ],
+      "allowed_S": null,
+      "c": 0.2579018714896944,
+      "wall": 14.696938456699069,
+      "crosses_half": false
+    },
+    {
+      "file": "exact_n3_s24.txt",
+      "n": 3,
+      "M": 6,
+      "S": [
+        2,
+        4
+      ],
+      "allowed_S": null,
+      "c": 0.3333333333333333,
+      "wall": 14.696938456699069,
+      "crosses_half": false
+    },
+    {
+      "file": "exact_n3_s25.txt",
+      "n": 3,
+      "M": 4,
+      "S": [
+        2,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.2579018714896944,
+      "wall": 14.696938456699069,
+      "crosses_half": false
+    },
+    {
+      "file": "exact_n3_s3.txt",
+      "n": 3,
+      "M": 3,
+      "S": [
+        3
+      ],
+      "allowed_S": null,
+      "c": 0.20438239758848617,
+      "wall": 14.696938456699069,
+      "crosses_half": false
+    },
+    {
+      "file": "exact_n3_s4.txt",
+      "n": 3,
+      "M": 4,
+      "S": [
+        4
+      ],
+      "allowed_S": null,
+      "c": 0.2579018714896944,
+      "wall": 14.696938456699069,
+      "crosses_half": false
+    },
+    {
+      "file": "exact_n3_s45.txt",
+      "n": 3,
+      "M": 5,
+      "S": [
+        4,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.2994148005679757,
+      "wall": 14.696938456699069,
+      "crosses_half": false
+    },
+    {
+      "file": "exact_n3_s5.txt",
+      "n": 3,
+      "M": 3,
+      "S": [
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.20438239758848617,
+      "wall": 14.696938456699069,
+      "crosses_half": false
+    },
+    {
+      "file": "exact_n3_sfull.txt",
+      "n": 3,
+      "M": 21,
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.5663934417557167,
+      "wall": 14.696938456699069,
+      "crosses_half": true
+    },
+    {
+      "file": "n4_M36.txt",
+      "n": 4,
+      "M": 36,
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.5,
+      "wall": 36.0,
+      "crosses_half": false
+    },
+    {
+      "file": "n4_M41.txt",
+      "n": 4,
+      "M": 41,
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.5181460082228879,
+      "wall": 36.0,
+      "crosses_half": true
+    },
+    {
+      "file": "n4_M50.txt",
+      "n": 4,
+      "M": 50,
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.5458354026605989,
+      "wall": 36.0,
+      "crosses_half": true
+    },
+    {
+      "file": "n4_best.txt",
+      "n": 4,
+      "M": 50,
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.5458354026605989,
+      "wall": 36.0,
+      "crosses_half": true
+    },
+    {
+      "file": "n4_s12.txt",
+      "n": 4,
+      "M": 8,
+      "S": [
+        1,
+        2
+      ],
+      "allowed_S": null,
+      "c": 0.29013960542590617,
+      "wall": 36.0,
+      "crosses_half": false
+    },
+    {
+      "file": "n4_s1245.txt",
+      "n": 4,
+      "M": 10,
+      "S": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.3212743022346172,
+      "wall": 36.0,
+      "crosses_half": false
+    },
+    {
+      "file": "n4_s134.txt",
+      "n": 4,
+      "M": 22,
+      "S": [
+        1,
+        3,
+        4
+      ],
+      "allowed_S": null,
+      "c": 0.43128591008507855,
+      "wall": 36.0,
+      "crosses_half": false
+    },
+    {
+      "file": "n4_s14.txt",
+      "n": 4,
+      "M": 4,
+      "S": [
+        1,
+        4
+      ],
+      "allowed_S": null,
+      "c": 0.1934264036172708,
+      "wall": 36.0,
+      "crosses_half": false
+    },
+    {
+      "file": "n4_s24.txt",
+      "n": 4,
+      "M": 8,
+      "S": [
+        2,
+        4
+      ],
+      "allowed_S": null,
+      "c": 0.29013960542590617,
+      "wall": 36.0,
+      "crosses_half": false
+    },
+    {
+      "file": "n4_s25.txt",
+      "n": 4,
+      "M": 4,
+      "S": [
+        2,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.1934264036172708,
+      "wall": 36.0,
+      "crosses_half": false
+    },
+    {
+      "file": "n4_s45.txt",
+      "n": 4,
+      "M": 10,
+      "S": [
+        4,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.3212743022346172,
+      "wall": 36.0,
+      "crosses_half": false
+    },
+    {
+      "file": "n4_scratch.txt",
+      "n": 4,
+      "M": 34,
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.49202482045977775,
+      "wall": 36.0,
+      "crosses_half": false
+    },
+    {
+      "file": "n4_walk.txt",
+      "n": 4,
+      "M": 50,
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.5458354026605989,
+      "wall": 36.0,
+      "crosses_half": true
+    },
+    {
+      "file": "n4_walk_scratch.txt",
+      "n": 4,
+      "M": 44,
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.527999111893714,
+      "wall": 36.0,
+      "crosses_half": true
+    },
+    {
+      "file": "n5_best.txt",
+      "n": 5,
+      "M": 63,
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.4624655036065217,
+      "wall": 88.18163074019441,
+      "crosses_half": false
+    },
+    {
+      "file": "n5_s45.txt",
+      "n": 5,
+      "M": 10,
+      "S": [
+        4,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.25701944178769376,
+      "wall": 88.18163074019441,
+      "crosses_half": false
+    },
+    {
+      "file": "n5_scratch.txt",
+      "n": 5,
+      "M": 50,
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.43666832212847917,
+      "wall": 88.18163074019441,
+      "crosses_half": false
+    },
+    {
+      "file": "n5_walk.txt",
+      "n": 5,
+      "M": 63,
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.4624655036065217,
+      "wall": 88.18163074019441,
+      "crosses_half": false
+    },
+    {
+      "file": "n6_best.txt",
+      "n": 6,
+      "M": 126,
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.44986338754452504,
+      "wall": 216.0,
+      "crosses_half": false
+    },
+    {
+      "file": "n6_s12.txt",
+      "n": 6,
+      "M": 11,
+      "S": [
+        1,
+        2
+      ],
+      "allowed_S": null,
+      "c": 0.22304847218429544,
+      "wall": 216.0,
+      "crosses_half": false
+    },
+    {
+      "file": "n6_s45.txt",
+      "n": 6,
+      "M": 12,
+      "S": [
+        4,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.23114213453909027,
+      "wall": 216.0,
+      "crosses_half": false
+    },
+    {
+      "file": "n6_scratch.txt",
+      "n": 6,
+      "M": 63,
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.38538791967210145,
+      "wall": 216.0,
+      "crosses_half": false
+    },
+    {
+      "file": "n6_walk.txt",
+      "n": 6,
+      "M": 126,
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "allowed_S": null,
+      "c": 0.44986338754452504,
+      "wall": 216.0,
+      "crosses_half": false
+    }
+  ],
+  "exact_n2_ssets": [
+    {
+      "S": [
+        1
+      ],
+      "smask": 2,
+      "M": 2,
+      "exact": 1,
+      "timeout": 0,
+      "c": 0.1934264036172708
+    },
+    {
+      "S": [
+        2
+      ],
+      "smask": 4,
+      "M": 2,
+      "exact": 1,
+      "timeout": 0,
+      "c": 0.1934264036172708
+    },
+    {
+      "S": [
+        1,
+        2
+      ],
+      "smask": 6,
+      "M": 3,
+      "exact": 1,
+      "timeout": 0,
+      "c": 0.30657359638272924
+    },
+    {
+      "S": [
+        3
+      ],
+      "smask": 8,
+      "M": 3,
+      "exact": 1,
+      "timeout": 0,
+      "c": 0.30657359638272924
+    },
+    {
+      "S": [
+        1,
+        3
+      ],
+      "smask": 10,
+      "M": 3,
+      "exact": 1,
+      "timeout": 0,
+      "c": 0.30657359638272924
+    },
+    {
+      "S": [
+        2,
+        3
+      ],
+      "smask": 12,
+      "M": 4,
+      "exact": 1,
+      "timeout": 0,
+      "c": 0.3868528072345416
+    },
+    {
+      "S": [
+        1,
+        2,
+        3
+      ],
+      "smask": 14,
+      "M": 5,
+      "exact": 1,
+      "timeout": 0,
+      "c": 0.4491222008519636
+    },
+    {
+      "S": [
+        4
+      ],
+      "smask": 16,
+      "M": 2,
+      "exact": 1,
+      "timeout": 0,
+      "c": 0.1934264036172708
+    },
+    {
+      "S": [
+        1,
+        4
+      ],
+      "smask": 18,
+      "M": 2,
+      "exact": 1,
+      "timeout": 0,
+      "c": 0.1934264036172708
+    },
+    {
+      "S": [
+        2,
+        4
+      ],
+      "smask": 20,
+      "M": 4,
+      "exact": 1,
+      "timeout": 0,
+      "c": 0.3868528072345416
+    },
+    {
+      "S": [
+        1,
+        2,
+        4
+      ],
+      "smask": 22,
+      "M": 4,
+      "exact": 1,
+      "timeout": 0,
+      "c": 0.3868528072345416
+    },
+    {
+      "S": [
+        3,
+        4
+      ],
+      "smask": 24,
+      "M": 4,
+      "exact": 1,
+      "timeout": 0,
+      "c": 0.3868528072345416
+    },
+    {
+      "S": [
+        1,
+        3,
+        4
+      ],
+      "smask": 26,
+      "M": 6,
+      "exact": 1,
+      "timeout": 0,
+      "c": 0.5
+    },
+    {
+      "S": [
+        2,
+        3,
+        4
+      ],
+      "smask": 28,
+      "M": 6,
+      "exact": 1,
+      "timeout": 0,
+      "c": 0.5
+    },
+    {
+      "S": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "smask": 30,
+      "M": 8,
+      "exact": 1,
+      "timeout": 0,
+      "c": 0.5802792108518123
+    },
+    {
+      "S": [
+        5
+      ],
+      "smask": 32,
+      "M": 2,
+      "exact": 1,
+      "timeout": 0,
+      "c": 0.1934264036172708
+    },
+    {
+      "S": [
+        1,
+        5
+      ],
+      "smask": 34,
+      "M": 3,
+      "exact": 1,
+      "timeout": 0,
+      "c": 0.30657359638272924
+    },
+    {
+      "S": [
+        2,
+        5
+      ],
+      "smask": 36,
+      "M": 2,
+      "exact": 1,
+      "timeout": 0,
+      "c": 0.1934264036172708
+    },
+    {
+      "S": [
+        1,
+        2,
+        5
+      ],
+      "smask": 38,
+      "M": 4,
+      "exact": 1,
+      "timeout": 0,
+      "c": 0.3868528072345416
+    },
+    {
+      "S": [
+        3,
+        5
+      ],
+      "smask": 40,
+      "M": 3,
+      "exact": 1,
+      "timeout": 0,
+      "c": 0.30657359638272924
+    },
+    {
+      "S": [
+        1,
+        3,
+        5
+      ],
+      "smask": 42,
+      "M": 3,
+      "exact": 1,
+      "timeout": 0,
+      "c": 0.30657359638272924
+    },
+    {
+      "S": [
+        2,
+        3,
+        5
+      ],
+      "smask": 44,
+      "M": 6,
+      "exact": 1,
+      "timeout": 0,
+      "c": 0.5
+    },
+    {
+      "S": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "smask": 46,
+      "M": 6,
+      "exact": 1,
+      "timeout": 0,
+      "c": 0.5
+    },
+    {
+      "S": [
+        4,
+        5
+      ],
+      "smask": 48,
+      "M": 3,
+      "exact": 1,
+      "timeout": 0,
+      "c": 0.30657359638272924
+    },
+    {
+      "S": [
+        1,
+        4,
+        5
+      ],
+      "smask": 50,
+      "M": 4,
+      "exact": 1,
+      "timeout": 0,
+      "c": 0.3868528072345416
+    },
+    {
+      "S": [
+        2,
+        4,
+        5
+      ],
+      "smask": 52,
+      "M": 4,
+      "exact": 1,
+      "timeout": 0,
+      "c": 0.3868528072345416
+    },
+    {
+      "S": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "smask": 54,
+      "M": 4,
+      "exact": 1,
+      "timeout": 0,
+      "c": 0.3868528072345416
+    },
+    {
+      "S": [
+        3,
+        4,
+        5
+      ],
+      "smask": 56,
+      "M": 5,
+      "exact": 1,
+      "timeout": 0,
+      "c": 0.4491222008519636
+    },
+    {
+      "S": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "smask": 58,
+      "M": 6,
+      "exact": 1,
+      "timeout": 0,
+      "c": 0.5
+    },
+    {
+      "S": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "smask": 60,
+      "M": 8,
+      "exact": 1,
+      "timeout": 0,
+      "c": 0.5802792108518123
+    },
+    {
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "smask": 62,
+      "M": 12,
+      "exact": 1,
+      "timeout": 0,
+      "c": 0.6934264036172708
+    }
+  ],
+  "lifts": {
+    "n4_M50_self_concat": {
+      "n": 8,
+      "raw_M": 2500,
+      "ok": false,
+      "reason": "off-diagonal residue 0; S is the full set {1,2,3,4,5}",
+      "greedy_extract_M": 27,
+      "insert_M": 87,
+      "wall": 1296
+    },
+    "n4_M50_kronecker": {
+      "n": 16,
+      "raw_M": 2500,
+      "ok": false,
+      "reason": "off-diagonal residue 0; products of residues hit 0"
+    },
+    "n4_M50_plus_n2": {
+      "n": 6,
+      "raw_M": 600,
+      "ok": false,
+      "greedy_extract_M": 48,
+      "insert_M": 69,
+      "wall": 216
+    },
+    "n2_plus_n2_extract_insert": {
+      "n": 4,
+      "insert_M": 31,
+      "wall": 36
+    },
+    "shared_support_self": [
+      {
+        "share": 1,
+        "n": 7,
+        "M": 17,
+        "ok": true
+      },
+      {
+        "share": 2,
+        "n": 6,
+        "M": 15,
+        "ok": true
+      },
+      {
+        "share": 3,
+        "n": 5,
+        "M": 14,
+        "ok": true
+      },
+      {
+        "share": 4,
+        "n": 4,
+        "M": 9,
+        "ok": true
+      }
+    ],
+    "n4_M41_self_concat_ok": false,
+    "sum_free_obstruction": "Maximal sum-free subsets of {1,2,3,4,5} are the pairs {1,2}, {1,4}, {2,5}, {4,5} and the singletons {1},{2},{4},{5}. Exact n=2 maxima for these sets are at most 3, and exact n=3 maxima are at most 5. Both sit below 6^{n/2}."
+  },
+  "n3_exact_notes": {
+    "unrestricted": {
+      "M": 21,
+      "exact": false,
+      "timeout": true,
+      "note": "matches Wave 54A lower bound; 60s clique timeout"
+    },
+    "S": {
+      "1": {
+        "M": 3,
+        "exact": true
+      },
+      "2": {
+        "M": 4,
+        "exact": true
+      },
+      "3": {
+        "M": 3,
+        "exact": true
+      },
+      "4": {
+        "M": 4,
+        "exact": true
+      },
+      "5": {
+        "M": 3,
+        "exact": true
+      },
+      "12": {
+        "M": 5,
+        "exact": true
+      },
+      "14": {
+        "M": 4,
+        "exact": true
+      },
+      "15": {
+        "M": 3,
+        "exact": true
+      },
+      "24": {
+        "M": 6,
+        "exact": false,
+        "timeout": true
+      },
+      "25": {
+        "M": 4,
+        "exact": true
+      },
+      "45": {
+        "M": 5,
+        "exact": true
+      },
+      "134": {
+        "M": 12,
+        "exact": false,
+        "timeout": true
+      },
+      "135": {
+        "M": 3,
+        "exact": true
+      },
+      "1245": {
+        "M": 6,
+        "exact": false,
+        "timeout": true
+      }
+    },
+    "sum_free_wall": 14.696938456699069,
+    "sum_free_best_exact": 5
+  }
+}

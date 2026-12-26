@@ -1,0 +1,21 @@
+{
+  "unrestricted": {"M": 21, "exact": false, "timeout": true, "note": "matches Wave 54A lower bound; 60s clique timeout"},
+  "S": {
+    "1": {"M": 3, "exact": true},
+    "2": {"M": 4, "exact": true},
+    "3": {"M": 3, "exact": true},
+    "4": {"M": 4, "exact": true},
+    "5": {"M": 3, "exact": true},
+    "12": {"M": 5, "exact": true},
+    "14": {"M": 4, "exact": true},
+    "15": {"M": 3, "exact": true},
+    "24": {"M": 6, "exact": false, "timeout": true},
+    "25": {"M": 4, "exact": true},
+    "45": {"M": 5, "exact": true},
+    "134": {"M": 12, "exact": false, "timeout": true},
+    "135": {"M": 3, "exact": true},
+    "1245": {"M": 6, "exact": false, "timeout": true}
+  },
+  "sum_free_wall": 14.696938456699069,
+  "sum_free_best_exact": 5
+}

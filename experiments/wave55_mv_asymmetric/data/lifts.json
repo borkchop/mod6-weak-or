@@ -1,0 +1,38 @@
+{
+  "n4_M50_self_concat": {
+    "n": 8,
+    "raw_M": 2500,
+    "ok": false,
+    "reason": "off-diagonal residue 0; S is the full set {1,2,3,4,5}",
+    "greedy_extract_M": 27,
+    "insert_M": 87,
+    "wall": 1296
+  },
+  "n4_M50_kronecker": {
+    "n": 16,
+    "raw_M": 2500,
+    "ok": false,
+    "reason": "off-diagonal residue 0; products of residues hit 0"
+  },
+  "n4_M50_plus_n2": {
+    "n": 6,
+    "raw_M": 600,
+    "ok": false,
+    "greedy_extract_M": 48,
+    "insert_M": 69,
+    "wall": 216
+  },
+  "n2_plus_n2_extract_insert": {
+    "n": 4,
+    "insert_M": 31,
+    "wall": 36
+  },
+  "shared_support_self": [
+    {"share": 1, "n": 7, "M": 17, "ok": true},
+    {"share": 2, "n": 6, "M": 15, "ok": true},
+    {"share": 3, "n": 5, "M": 14, "ok": true},
+    {"share": 4, "n": 4, "M": 9, "ok": true}
+  ],
+  "n4_M41_self_concat_ok": false,
+  "sum_free_obstruction": "Maximal sum-free subsets of {1,2,3,4,5} are the pairs {1,2}, {1,4}, {2,5}, {4,5} and the singletons {1},{2},{4},{5}. Exact n=2 maxima for these sets are at most 3, and exact n=3 maxima are at most 5. Both sit below 6^{n/2}."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "baseline_M6_N7_cut_2block",
+  "M": 6,
+  "N": 7,
+  "family": "cut",
+  "symmetry": "2-block",
+  "sizes": [2, 5],
+  "params": {"a": [0, 1], "win": [4, 2], "cr": [2]},
+  "bad_lattice_states": 0,
+  "bad_inputs": 0,
+  "source": "prior_verified"
+}

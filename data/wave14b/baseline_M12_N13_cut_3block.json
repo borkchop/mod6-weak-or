@@ -1,0 +1,12 @@
+{
+  "id": "baseline_M12_N13_cut_3block",
+  "M": 12,
+  "N": 13,
+  "family": "cut",
+  "symmetry": "3-block",
+  "sizes": [4, 4, 5],
+  "params": {"a": [2, 2, 9], "win": [10, 5, 8], "cr": [5, 11, 6]},
+  "bad_lattice_states": 0,
+  "bad_inputs": 0,
+  "source": "prior_verified"
+}

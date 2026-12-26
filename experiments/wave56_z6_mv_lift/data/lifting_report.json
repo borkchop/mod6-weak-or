@@ -1,0 +1,1129 @@
+{
+  "all_ok": true,
+  "n_tests": 29,
+  "tests": [
+    {
+      "name": "n1_family",
+      "ok": true,
+      "msg": "ok",
+      "S": [
+        3,
+        4
+      ],
+      "M": 2
+    },
+    {
+      "name": "n2_family",
+      "ok": true,
+      "msg": "ok",
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "M": 12
+    },
+    {
+      "name": "cartesian_order_collision_n1",
+      "ok": true,
+      "residue": 4,
+      "order": 3,
+      "msg": "offdiag 0,7",
+      "M": 8,
+      "n": 3
+    },
+    {
+      "name": "cartesian_order_collision_n2",
+      "ok": true,
+      "residue": 1,
+      "order": 6,
+      "msg": "offdiag 0,15",
+      "raw_M": 2985984
+    },
+    {
+      "name": "found_S12_family",
+      "ok": true,
+      "M": 3
+    },
+    {
+      "name": "S12_family_ok",
+      "ok": true,
+      "S": [
+        1,
+        2
+      ],
+      "M": 3
+    },
+    {
+      "name": "S12_twofold_concat",
+      "ok": true,
+      "msg": "ok",
+      "M": 9,
+      "n": 4,
+      "S": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "S12_order_power_concat_fails",
+      "ok": true,
+      "residue": 1,
+      "order": 6,
+      "msg": "offdiag 0,26",
+      "raw_M": 729
+    },
+    {
+      "name": "found_S1245_family",
+      "ok": true,
+      "M": 3
+    },
+    {
+      "name": "S1245_family_ok",
+      "ok": true,
+      "S": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "name": "S1245_naive_kronecker_fails",
+      "ok": true,
+      "msg": "offdiag 0,1",
+      "M": 9,
+      "n": 4
+    },
+    {
+      "name": "S1245_same_index_kronecker_preserves_M",
+      "ok": true,
+      "msg": "ok",
+      "M": 3,
+      "n": 4,
+      "c_poly_base": 0.30657359638272924,
+      "c_poly_square": 0.15328679819136462
+    },
+    {
+      "name": "S1245_reduces_mod3",
+      "ok": true,
+      "msg": "ok"
+    },
+    {
+      "name": "found_S134_family",
+      "ok": true,
+      "M": 6
+    },
+    {
+      "name": "S134_family_ok",
+      "ok": true,
+      "S": [
+        1,
+        3,
+        4
+      ],
+      "M": 6
+    },
+    {
+      "name": "S134_concat_fails_if_3_realized",
+      "ok": true,
+      "realized": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "S134_naive_kronecker_fails",
+      "ok": true,
+      "realized": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "n2_unrestricted_concat_fails",
+      "ok": true,
+      "raw_M": 144
+    },
+    {
+      "name": "n2_unrestricted_kronecker_fails",
+      "ok": true,
+      "raw_M": 144
+    },
+    {
+      "name": "found_f2_family",
+      "ok": true,
+      "M": 3
+    },
+    {
+      "name": "found_f3_family",
+      "ok": true,
+      "M": 4
+    },
+    {
+      "name": "crt_product_lift",
+      "ok": true,
+      "msg": "ok",
+      "M": 12,
+      "n": 3,
+      "M2": 3,
+      "M3": 4,
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "name": "residue_product_safe_implies_prime_reducible",
+      "ok": true,
+      "tensor_safe": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "naive_kronecker_never_lifts",
+      "ok": true
+    },
+    {
+      "name": "concat_safe_implies_mod3_reducible",
+      "ok": true,
+      "concat_safe": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "no_set_avoids_semigroup_zero",
+      "ok": true
+    },
+    {
+      "name": "canonical_134_neither_concat_nor_tensor",
+      "ok": true,
+      "row": {
+        "S": [
+          1,
+          3,
+          4
+        ],
+        "pairwise_sum_free": false,
+        "concat_self_ok": false,
+        "residue_products_nonzero": false,
+        "naive_kronecker_ok": false,
+        "semigroup_zero_length": 2,
+        "unbounded_cartesian_ok": false,
+        "reduces_mod2": false,
+        "reduces_mod3": false,
+        "prime_reducible": false,
+        "contains_3": true,
+        "contains_even": true,
+        "escapes_prime_reduction": true
+      }
+    },
+    {
+      "name": "realized_S1245_reduces_mod3",
+      "ok": true,
+      "msg": "ok",
+      "M": 3
+    },
+    {
+      "name": "realized_S135_reduces_mod2",
+      "ok": true,
+      "msg": "ok",
+      "M": 3
+    }
+  ],
+  "classification_summary": {
+    "tensor_safe_sets": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        2,
+        5
+      ],
+      [
+        1,
+        3,
+        5
+      ],
+      [
+        1,
+        4,
+        5
+      ],
+      [
+        2,
+        4,
+        5
+      ],
+      [
+        1,
+        2,
+        4,
+        5
+      ]
+    ],
+    "pairwise_concat_safe_sets": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "prime_escaping_sets": [
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        3,
+        4
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        2,
+        3,
+        5
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        1,
+        2,
+        3,
+        5
+      ],
+      [
+        1,
+        3,
+        4,
+        5
+      ],
+      [
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    ],
+    "n_concat_pairs": 180,
+    "n_residue_product_pairs": 337,
+    "theorems": {
+      "residue_product_safe_implies_prime_reducible": true,
+      "naive_kronecker_never_lifts": true,
+      "concat_safe_implies_mod3_reducible": true,
+      "no_unbounded_cartesian_set": true
+    },
+    "canonical_134": {
+      "S": [
+        1,
+        3,
+        4
+      ],
+      "pairwise_sum_free": false,
+      "concat_self_ok": false,
+      "residue_products_nonzero": false,
+      "naive_kronecker_ok": false,
+      "semigroup_zero_length": 2,
+      "unbounded_cartesian_ok": false,
+      "reduces_mod2": false,
+      "reduces_mod3": false,
+      "prime_reducible": false,
+      "contains_3": true,
+      "contains_even": true,
+      "escapes_prime_reduction": true
+    }
+  },
+  "classification_sets": [
+    {
+      "S": [
+        1
+      ],
+      "pairwise_sum_free": true,
+      "concat_self_ok": true,
+      "residue_products_nonzero": true,
+      "naive_kronecker_ok": false,
+      "semigroup_zero_length": 6,
+      "unbounded_cartesian_ok": false,
+      "reduces_mod2": true,
+      "reduces_mod3": true,
+      "prime_reducible": true,
+      "contains_3": false,
+      "contains_even": false,
+      "escapes_prime_reduction": false
+    },
+    {
+      "S": [
+        2
+      ],
+      "pairwise_sum_free": true,
+      "concat_self_ok": true,
+      "residue_products_nonzero": true,
+      "naive_kronecker_ok": false,
+      "semigroup_zero_length": 3,
+      "unbounded_cartesian_ok": false,
+      "reduces_mod2": false,
+      "reduces_mod3": true,
+      "prime_reducible": true,
+      "contains_3": false,
+      "contains_even": true,
+      "escapes_prime_reduction": false
+    },
+    {
+      "S": [
+        3
+      ],
+      "pairwise_sum_free": false,
+      "concat_self_ok": false,
+      "residue_products_nonzero": true,
+      "naive_kronecker_ok": false,
+      "semigroup_zero_length": 2,
+      "unbounded_cartesian_ok": false,
+      "reduces_mod2": true,
+      "reduces_mod3": false,
+      "prime_reducible": true,
+      "contains_3": true,
+      "contains_even": false,
+      "escapes_prime_reduction": false
+    },
+    {
+      "S": [
+        4
+      ],
+      "pairwise_sum_free": true,
+      "concat_self_ok": true,
+      "residue_products_nonzero": true,
+      "naive_kronecker_ok": false,
+      "semigroup_zero_length": 3,
+      "unbounded_cartesian_ok": false,
+      "reduces_mod2": false,
+      "reduces_mod3": true,
+      "prime_reducible": true,
+      "contains_3": false,
+      "contains_even": true,
+      "escapes_prime_reduction": false
+    },
+    {
+      "S": [
+        5
+      ],
+      "pairwise_sum_free": true,
+      "concat_self_ok": true,
+      "residue_products_nonzero": true,
+      "naive_kronecker_ok": false,
+      "semigroup_zero_length": 6,
+      "unbounded_cartesian_ok": false,
+      "reduces_mod2": true,
+      "reduces_mod3": true,
+      "prime_reducible": true,
+      "contains_3": false,
+      "contains_even": false,
+      "escapes_prime_reduction": false
+    },
+    {
+      "S": [
+        1,
+        2
+      ],
+      "pairwise_sum_free": true,
+      "concat_self_ok": true,
+      "residue_products_nonzero": true,
+      "naive_kronecker_ok": false,
+      "semigroup_zero_length": 3,
+      "unbounded_cartesian_ok": false,
+      "reduces_mod2": false,
+      "reduces_mod3": true,
+      "prime_reducible": true,
+      "contains_3": false,
+      "contains_even": true,
+      "escapes_prime_reduction": false
+    },
+    {
+      "S": [
+        1,
+        3
+      ],
+      "pairwise_sum_free": false,
+      "concat_self_ok": false,
+      "residue_products_nonzero": true,
+      "naive_kronecker_ok": false,
+      "semigroup_zero_length": 2,
+      "unbounded_cartesian_ok": false,
+      "reduces_mod2": true,
+      "reduces_mod3": false,
+      "prime_reducible": true,
+      "contains_3": true,
+      "contains_even": false,
+      "escapes_prime_reduction": false
+    },
+    {
+      "S": [
+        1,
+        4
+      ],
+      "pairwise_sum_free": true,
+      "concat_self_ok": true,
+      "residue_products_nonzero": true,
+      "naive_kronecker_ok": false,
+      "semigroup_zero_length": 3,
+      "unbounded_cartesian_ok": false,
+      "reduces_mod2": false,
+      "reduces_mod3": true,
+      "prime_reducible": true,
+      "contains_3": false,
+      "contains_even": true,
+      "escapes_prime_reduction": false
+    },
+    {
+      "S": [
+        1,
+        5
+      ],
+      "pairwise_sum_free": false,
+      "concat_self_ok": false,
+      "residue_products_nonzero": true,
+      "naive_kronecker_ok": false,
+      "semigroup_zero_length": 2,
+      "unbounded_cartesian_ok": false,
+      "reduces_mod2": true,
+      "reduces_mod3": true,
+      "prime_reducible": true,
+      "contains_3": false,
+      "contains_even": false,
+      "escapes_prime_reduction": false
+    },
+    {
+      "S": [
+        2,
+        3
+      ],
+      "pairwise_sum_free": false,
+      "concat_self_ok": false,
+      "residue_products_nonzero": false,
+      "naive_kronecker_ok": false,
+      "semigroup_zero_length": 2,
+      "unbounded_cartesian_ok": false,
+      "reduces_mod2": false,
+      "reduces_mod3": false,
+      "prime_reducible": false,
+      "contains_3": true,
+      "contains_even": true,
+      "escapes_prime_reduction": true
+    },
+    {
+      "S": [
+        2,
+        4
+      ],
+      "pairwise_sum_free": false,
+      "concat_self_ok": false,
+      "residue_products_nonzero": true,
+      "naive_kronecker_ok": false,
+      "semigroup_zero_length": 2,
+      "unbounded_cartesian_ok": false,
+      "reduces_mod2": false,
+      "reduces_mod3": true,
+      "prime_reducible": true,
+      "contains_3": false,
+      "contains_even": true,
+      "escapes_prime_reduction": false
+    },
+    {
+      "S": [
+        2,
+        5
+      ],
+      "pairwise_sum_free": true,
+      "concat_self_ok": true,
+      "residue_products_nonzero": true,
+      "naive_kronecker_ok": false,
+      "semigroup_zero_length": 3,
+      "unbounded_cartesian_ok": false,
+      "reduces_mod2": false,
+      "reduces_mod3": true,
+      "prime_reducible": true,
+      "contains_3": false,
+      "contains_even": true,
+      "escapes_prime_reduction": false
+    },
+    {
+      "S": [
+        3,
+        4
+      ],
+      "pairwise_sum_free": false,
+      "concat_self_ok": false,
+      "residue_products_nonzero": false,
+      "naive_kronecker_ok": false,
+      "semigroup_zero_length": 2,
+      "unbounded_cartesian_ok": false,
+      "reduces_mod2": false,
+      "reduces_mod3": false,
+      "prime_reducible": false,
+      "contains_3": true,
+      "contains_even": true,
+      "escapes_prime_reduction": true
+    },
+    {
+      "S": [
+        3,
+        5
+      ],
+      "pairwise_sum_free": false,
+      "concat_self_ok": false,
+      "residue_products_nonzero": true,
+      "naive_kronecker_ok": false,
+      "semigroup_zero_length": 2,
+      "unbounded_cartesian_ok": false,
+      "reduces_mod2": true,
+      "reduces_mod3": false,
+      "prime_reducible": true,
+      "contains_3": true,
+      "contains_even": false,
+      "escapes_prime_reduction": false
+    },
+    {
+      "S": [
+        4,
+        5
+      ],
+      "pairwise_sum_free": true,
+      "concat_self_ok": true,
+      "residue_products_nonzero": true,
+      "naive_kronecker_ok": false,
+      "semigroup_zero_length": 3,
+      "unbounded_cartesian_ok": false,
+      "reduces_mod2": false,
+      "reduces_mod3": true,
+      "prime_reducible": true,
+      "contains_3": false,
+      "contains_even": true,
+      "escapes_prime_reduction": false
+    },
+    {
+      "S": [
+        1,
+        2,
+        3
+      ],
+      "pairwise_sum_free": false,
+      "concat_self_ok": false,
+      "residue_products_nonzero": false,
+      "naive_kronecker_ok": false,
+      "semigroup_zero_length": 2,
+      "unbounded_cartesian_ok": false,
+      "reduces_mod2": false,
+      "reduces_mod3": false,
+      "prime_reducible": false,
+      "contains_3": true,
+      "contains_even": true,
+      "escapes_prime_reduction": true
+    },
+    {
+      "S": [
+        1,
+        2,
+        4
+      ],
+      "pairwise_sum_free": false,
+      "concat_self_ok": false,
+      "residue_products_nonzero": true,
+      "naive_kronecker_ok": false,
+      "semigroup_zero_length": 2,
+      "unbounded_cartesian_ok": false,
+      "reduces_mod2": false,
+      "reduces_mod3": true,
+      "prime_reducible": true,
+      "contains_3": false,
+      "contains_even": true,
+      "escapes_prime_reduction": false
+    },
+    {
+      "S": [
+        1,
+        2,
+        5
+      ],
+      "pairwise_sum_free": false,
+      "concat_self_ok": false,
+      "residue_products_nonzero": true,
+      "naive_kronecker_ok": false,
+      "semigroup_zero_length": 2,
+      "unbounded_cartesian_ok": false,
+      "reduces_mod2": false,
+      "reduces_mod3": true,
+      "prime_reducible": true,
+      "contains_3": false,
+      "contains_even": true,
+      "escapes_prime_reduction": false
+    },
+    {
+      "S": [
+        1,
+        3,
+        4
+      ],
+      "pairwise_sum_free": false,
+      "concat_self_ok": false,
+      "residue_products_nonzero": false,
+      "naive_kronecker_ok": false,
+      "semigroup_zero_length": 2,
+      "unbounded_cartesian_ok": false,
+      "reduces_mod2": false,
+      "reduces_mod3": false,
+      "prime_reducible": false,
+      "contains_3": true,
+      "contains_even": true,
+      "escapes_prime_reduction": true
+    },
+    {
+      "S": [
+        1,
+        3,
+        5
+      ],
+      "pairwise_sum_free": false,
+      "concat_self_ok": false,
+      "residue_products_nonzero": true,
+      "naive_kronecker_ok": false,
+      "semigroup_zero_length": 2,
+      "unbounded_cartesian_ok": false,
+      "reduces_mod2": true,
+      "reduces_mod3": false,
+      "prime_reducible": true,
+      "contains_3": true,
+      "contains_even": false,
+      "escapes_prime_reduction": false
+    },
+    {
+      "S": [
+        1,
+        4,
+        5
+      ],
+      "pairwise_sum_free": false,
+      "concat_self_ok": false,
+      "residue_products_nonzero": true,
+      "naive_kronecker_ok": false,
+      "semigroup_zero_length": 2,
+      "unbounded_cartesian_ok": false,
+      "reduces_mod2": false,
+      "reduces_mod3": true,
+      "prime_reducible": true,
+      "contains_3": false,
+      "contains_even": true,
+      "escapes_prime_reduction": false
+    },
+    {
+      "S": [
+        2,
+        3,
+        4
+      ],
+      "pairwise_sum_free": false,
+      "concat_self_ok": false,
+      "residue_products_nonzero": false,
+      "naive_kronecker_ok": false,
+      "semigroup_zero_length": 2,
+      "unbounded_cartesian_ok": false,
+      "reduces_mod2": false,
+      "reduces_mod3": false,
+      "prime_reducible": false,
+      "contains_3": true,
+      "contains_even": true,
+      "escapes_prime_reduction": true
+    },
+    {
+      "S": [
+        2,
+        3,
+        5
+      ],
+      "pairwise_sum_free": false,
+      "concat_self_ok": false,
+      "residue_products_nonzero": false,
+      "naive_kronecker_ok": false,
+      "semigroup_zero_length": 2,
+      "unbounded_cartesian_ok": false,
+      "reduces_mod2": false,
+      "reduces_mod3": false,
+      "prime_reducible": false,
+      "contains_3": true,
+      "contains_even": true,
+      "escapes_prime_reduction": true
+    },
+    {
+      "S": [
+        2,
+        4,
+        5
+      ],
+      "pairwise_sum_free": false,
+      "concat_self_ok": false,
+      "residue_products_nonzero": true,
+      "naive_kronecker_ok": false,
+      "semigroup_zero_length": 2,
+      "unbounded_cartesian_ok": false,
+      "reduces_mod2": false,
+      "reduces_mod3": true,
+      "prime_reducible": true,
+      "contains_3": false,
+      "contains_even": true,
+      "escapes_prime_reduction": false
+    },
+    {
+      "S": [
+        3,
+        4,
+        5
+      ],
+      "pairwise_sum_free": false,
+      "concat_self_ok": false,
+      "residue_products_nonzero": false,
+      "naive_kronecker_ok": false,
+      "semigroup_zero_length": 2,
+      "unbounded_cartesian_ok": false,
+      "reduces_mod2": false,
+      "reduces_mod3": false,
+      "prime_reducible": false,
+      "contains_3": true,
+      "contains_even": true,
+      "escapes_prime_reduction": true
+    },
+    {
+      "S": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "pairwise_sum_free": false,
+      "concat_self_ok": false,
+      "residue_products_nonzero": false,
+      "naive_kronecker_ok": false,
+      "semigroup_zero_length": 2,
+      "unbounded_cartesian_ok": false,
+      "reduces_mod2": false,
+      "reduces_mod3": false,
+      "prime_reducible": false,
+      "contains_3": true,
+      "contains_even": true,
+      "escapes_prime_reduction": true
+    },
+    {
+      "S": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "pairwise_sum_free": false,
+      "concat_self_ok": false,
+      "residue_products_nonzero": false,
+      "naive_kronecker_ok": false,
+      "semigroup_zero_length": 2,
+      "unbounded_cartesian_ok": false,
+      "reduces_mod2": false,
+      "reduces_mod3": false,
+      "prime_reducible": false,
+      "contains_3": true,
+      "contains_even": true,
+      "escapes_prime_reduction": true
+    },
+    {
+      "S": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "pairwise_sum_free": false,
+      "concat_self_ok": false,
+      "residue_products_nonzero": true,
+      "naive_kronecker_ok": false,
+      "semigroup_zero_length": 2,
+      "unbounded_cartesian_ok": false,
+      "reduces_mod2": false,
+      "reduces_mod3": true,
+      "prime_reducible": true,
+      "contains_3": false,
+      "contains_even": true,
+      "escapes_prime_reduction": false
+    },
+    {
+      "S": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "pairwise_sum_free": false,
+      "concat_self_ok": false,
+      "residue_products_nonzero": false,
+      "naive_kronecker_ok": false,
+      "semigroup_zero_length": 2,
+      "unbounded_cartesian_ok": false,
+      "reduces_mod2": false,
+      "reduces_mod3": false,
+      "prime_reducible": false,
+      "contains_3": true,
+      "contains_even": true,
+      "escapes_prime_reduction": true
+    },
+    {
+      "S": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "pairwise_sum_free": false,
+      "concat_self_ok": false,
+      "residue_products_nonzero": false,
+      "naive_kronecker_ok": false,
+      "semigroup_zero_length": 2,
+      "unbounded_cartesian_ok": false,
+      "reduces_mod2": false,
+      "reduces_mod3": false,
+      "prime_reducible": false,
+      "contains_3": true,
+      "contains_even": true,
+      "escapes_prime_reduction": true
+    },
+    {
+      "S": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pairwise_sum_free": false,
+      "concat_self_ok": false,
+      "residue_products_nonzero": false,
+      "naive_kronecker_ok": false,
+      "semigroup_zero_length": 2,
+      "unbounded_cartesian_ok": false,
+      "reduces_mod2": false,
+      "reduces_mod3": false,
+      "prime_reducible": false,
+      "contains_3": true,
+      "contains_even": true,
+      "escapes_prime_reduction": true
+    }
+  ]
+}

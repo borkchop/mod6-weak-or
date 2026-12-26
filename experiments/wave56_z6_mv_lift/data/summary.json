@@ -1,0 +1,72 @@
+{
+  "best_by_n": {
+    "10": {
+      "file": "n10_M605.txt",
+      "n": 10,
+      "M": 605,
+      "c_poly": 0.35748260679154725,
+      "wall": 7776.0,
+      "crosses_wall": false
+    },
+    "4": {
+      "file": "n4_M50.txt",
+      "n": 4,
+      "M": 50,
+      "c_poly": 0.5458354026605989,
+      "wall": 36.0,
+      "crosses_wall": true
+    },
+    "5": {
+      "file": "n5_M63.txt",
+      "n": 5,
+      "M": 63,
+      "c_poly": 0.4624655036065218,
+      "wall": 88.18163074019441,
+      "crosses_wall": false
+    },
+    "6": {
+      "file": "n6_M126.txt",
+      "n": 6,
+      "M": 126,
+      "c_poly": 0.44986338754452504,
+      "wall": 216.0,
+      "crosses_wall": false
+    },
+    "7": {
+      "file": "n7_M196.txt",
+      "n": 7,
+      "M": 196,
+      "c_poly": 0.42082455421035236,
+      "wall": 529.0897844411664,
+      "crosses_wall": false
+    },
+    "8": {
+      "file": "n8_M266.txt",
+      "n": 8,
+      "M": 266,
+      "c_poly": 0.3895260779050913,
+      "wall": 1296.0,
+      "crosses_wall": false
+    },
+    "9": {
+      "file": "n9_M390.txt",
+      "n": 9,
+      "M": 390,
+      "c_poly": 0.3699744327410005,
+      "wall": 3174.538706646999,
+      "crosses_wall": false
+    },
+    "3": {
+      "file": "grolmusz_best_small.txt",
+      "n": 3,
+      "M": 4,
+      "c_poly": 0.25790187148969435,
+      "wall": 14.696938456699069,
+      "crosses_wall": false
+    }
+  },
+  "cross_n_ge_7": false,
+  "n9_improved": true,
+  "lifting_report": "data/lifting_report.json",
+  "grolmusz_report": "data/grolmusz_report.json"
+}

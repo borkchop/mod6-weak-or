@@ -1,0 +1,8 @@
+bin/
+__pycache__/
+*.pyc
+py/__pycache__/
+logs/proofs/*.cnf
+logs/proofs/*.drat
+logs/proofs/n7_384.drat.gz
+/tmp/

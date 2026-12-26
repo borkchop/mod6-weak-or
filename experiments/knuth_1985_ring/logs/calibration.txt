@@ -1,0 +1,34 @@
+Calibration of the independent verifiers and the complete SAT encoder
+against the published TokenRing witnesses and the published small-n
+UNSAT cases.  Date: 2026-12-26.
+
+C++ verifier and Python verifier, published witnesses:
+  n=3 product 8    PASS cycle 6
+  n=4 product 24   PASS cycle 16
+  n=5 product 96   PASS cycle 18
+  n=6 product 288  PASS cycle 35
+  n=7 product 864  PASS cycle 52
+  n=8 product 2592 PASS cycle 55
+
+Complete SAT (Kissat), matching the published decisions:
+  (2,2,2)         SAT   verified
+  (2,2,2,2)       UNSAT
+  (2,2,2,3)       SAT   verified
+  (2,2,2,3,4)     SAT   verified
+  (2,2,2,3,3)     UNSAT
+  (2,2,3,2,3)     UNSAT
+
+CEGAR, matching the same decisions:
+  (2,2,2)         SAT
+  (2,2,2,2)       UNSAT
+  (2,2,2,3,4)     SAT
+  (2,2,2,3,3)     UNSAT
+  (2,2,2,4,3,3)   SAT
+  (2,2,2,3,2,3)   UNSAT
+  (2,2,3,2,2,3)   UNSAT
+  (2,2,2,3,2,2,3) UNSAT   # n=7 product 288
+
+DRAT, Kissat proof checked by drat-trim:
+  n=7 (2,2,2,3,2,2,3) product 288  VERIFIED
+  n=7 (2,2,2,3,2,2,4) product 384  VERIFIED
+  n=7 (2,2,3,2,3,2,3) product 432  VERIFIED

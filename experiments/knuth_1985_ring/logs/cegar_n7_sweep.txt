@@ -1,0 +1,686 @@
+=== CEGAR 2,2,2,3,2,2,3 product 288 root 0 timeout 90.0 ===
+  iter 50 blocks 600 last=mutual exclusion / unique cycle fail at (1, 1, 0, 2, 1, 1, 0): priv=[2, 3, 6] co t=0.9s
+  iter 100 blocks 1200 last=mutual exclusion / unique cycle fail at (1, 1, 0, 2, 1, 1, 0): priv=[2, 3, 6] co t=1.1s
+  iter 150 blocks 1800 last=mutual exclusion / unique cycle fail at (1, 1, 0, 2, 1, 1, 0): priv=[0, 4] core_ t=1.3s
+  iter 200 blocks 2400 last=mutual exclusion / unique cycle fail at (0, 0, 1, 2, 0, 1, 1): priv=[0, 6] core_ t=1.6s
+{"ms": [2, 2, 2, 3, 2, 2, 3], "mode": "cycle", "root": 0, "status": "UNSATISFIABLE", "iters": 231, "blocks": 2760, "time_s": 2.222, "complete_unsat": false, "product": 288, "tag": "n7_below_864"}
+=== CEGAR 2,2,2,3,2,2,4 product 384 root 0 timeout 90.0 ===
+  iter 50 blocks 600 last=core is not a single cycle (core=297 walk=21) t=1.2s
+  iter 100 blocks 1200 last=core is not a single cycle (core=278 walk=20) t=2.1s
+  iter 150 blocks 1800 last=core is not a single cycle (core=312 walk=19) t=2.6s
+  iter 200 blocks 2400 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 1): priv=[0, 6] core_ t=3.0s
+  iter 250 blocks 3000 last=core is not a single cycle (core=340 walk=24) t=3.7s
+  iter 300 blocks 3600 last=core is not a single cycle (core=302 walk=2) t=3.9s
+  iter 350 blocks 4200 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[5, 6] core_ t=4.4s
+  iter 400 blocks 4800 last=mutual exclusion / unique cycle fail at (0, 0, 1, 1, 1, 0, 3): priv=[2, 5, 6] co t=4.7s
+  iter 450 blocks 5400 last=core is not a single cycle (core=251 walk=22) t=4.9s
+  iter 500 blocks 6000 last=core is not a single cycle (core=365 walk=20) t=5.3s
+  iter 550 blocks 6600 last=core is not a single cycle (core=287 walk=19) t=5.7s
+  iter 600 blocks 7200 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[0, 5] core_ t=5.9s
+  iter 650 blocks 7800 last=core is not a single cycle (core=377 walk=21) t=6.2s
+  iter 700 blocks 8400 last=core is not a single cycle (core=314 walk=15) t=6.4s
+  iter 750 blocks 9000 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[5, 6] core_ t=6.6s
+  iter 800 blocks 9600 last=core is not a single cycle (core=320 walk=21) t=6.8s
+  iter 850 blocks 10200 last=core is not a single cycle (core=366 walk=22) t=7.0s
+  iter 900 blocks 10800 last=core is not a single cycle (core=314 walk=30) t=7.5s
+  iter 950 blocks 11400 last=core is not a single cycle (core=351 walk=24) t=7.7s
+  iter 1000 blocks 12000 last=core is not a single cycle (core=179 walk=22) t=7.8s
+  iter 1050 blocks 12600 last=core is not a single cycle (core=358 walk=25) t=7.9s
+  iter 1100 blocks 13200 last=core is not a single cycle (core=378 walk=17) t=8.1s
+  iter 1150 blocks 13800 last=core is not a single cycle (core=336 walk=25) t=8.3s
+  iter 1200 blocks 14400 last=core is not a single cycle (core=249 walk=24) t=8.8s
+  iter 1250 blocks 15000 last=core is not a single cycle (core=320 walk=17) t=9.0s
+  iter 1300 blocks 15600 last=core is not a single cycle (core=349 walk=23) t=9.2s
+  iter 1350 blocks 16200 last=core is not a single cycle (core=344 walk=21) t=9.9s
+  iter 1400 blocks 16800 last=core is not a single cycle (core=205 walk=23) t=10.1s
+  iter 1450 blocks 17400 last=core is not a single cycle (core=281 walk=21) t=10.4s
+  iter 1500 blocks 18000 last=core is not a single cycle (core=295 walk=20) t=10.5s
+  iter 1550 blocks 18600 last=core is not a single cycle (core=354 walk=22) t=10.6s
+  iter 1600 blocks 19200 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[1, 3, 4] co t=10.8s
+  iter 1650 blocks 19800 last=core is not a single cycle (core=298 walk=20) t=11.0s
+  iter 1700 blocks 20400 last=core is not a single cycle (core=334 walk=25) t=11.2s
+  iter 1750 blocks 21000 last=core is not a single cycle (core=302 walk=19) t=11.6s
+  iter 1800 blocks 21600 last=core is not a single cycle (core=290 walk=20) t=11.7s
+  iter 1850 blocks 22200 last=core is not a single cycle (core=245 walk=21) t=11.9s
+  iter 1900 blocks 22800 last=core is not a single cycle (core=288 walk=20) t=12.0s
+  iter 1950 blocks 23400 last=core is not a single cycle (core=229 walk=17) t=12.5s
+  iter 2000 blocks 24000 last=core is not a single cycle (core=195 walk=17) t=12.7s
+  iter 2050 blocks 24600 last=core is not a single cycle (core=279 walk=19) t=12.8s
+  iter 2100 blocks 25200 last=core is not a single cycle (core=296 walk=21) t=13.0s
+  iter 2150 blocks 25800 last=core is not a single cycle (core=192 walk=23) t=13.5s
+  iter 2200 blocks 26400 last=core is not a single cycle (core=351 walk=25) t=13.7s
+  iter 2250 blocks 27000 last=core is not a single cycle (core=249 walk=20) t=13.9s
+  iter 2300 blocks 27600 last=core is not a single cycle (core=252 walk=21) t=14.0s
+  iter 2350 blocks 28200 last=core is not a single cycle (core=271 walk=21) t=14.2s
+  iter 2400 blocks 28800 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[4, 5, 6] co t=14.7s
+  iter 2450 blocks 29400 last=core is not a single cycle (core=346 walk=24) t=15.2s
+  iter 2500 blocks 30000 last=core is not a single cycle (core=200 walk=24) t=15.4s
+  iter 2550 blocks 30600 last=mutual exclusion / unique cycle fail at (1, 0, 1, 0, 0, 0, 3): priv=[2, 3, 5] co t=15.6s
+  iter 2600 blocks 31200 last=core is not a single cycle (core=356 walk=23) t=15.9s
+  iter 2650 blocks 31800 last=core is not a single cycle (core=367 walk=20) t=16.2s
+  iter 2700 blocks 32400 last=core is not a single cycle (core=332 walk=22) t=16.4s
+  iter 2750 blocks 33000 last=core is not a single cycle (core=322 walk=23) t=16.6s
+  iter 2800 blocks 33600 last=core is not a single cycle (core=295 walk=21) t=16.7s
+  iter 2850 blocks 34200 last=core is not a single cycle (core=349 walk=22) t=17.2s
+  iter 2900 blocks 34800 last=core is not a single cycle (core=269 walk=21) t=17.4s
+  iter 2950 blocks 35400 last=core is not a single cycle (core=287 walk=21) t=17.5s
+  iter 3000 blocks 36000 last=core is not a single cycle (core=177 walk=16) t=17.7s
+  iter 3050 blocks 36600 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 1, 2): priv=[4, 6] core_ t=17.9s
+  iter 3100 blocks 37200 last=core is not a single cycle (core=321 walk=20) t=18.1s
+  iter 3150 blocks 37800 last=mutual exclusion / unique cycle fail at (1, 0, 1, 0, 0, 0, 3): priv=[0, 1, 2, 3, t=18.3s
+  iter 3200 blocks 38400 last=core is not a single cycle (core=284 walk=30) t=18.5s
+  iter 3250 blocks 39000 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[0, 5, 6] co t=19.2s
+  iter 3300 blocks 39600 last=core is not a single cycle (core=252 walk=20) t=19.5s
+  iter 3350 blocks 40200 last=core is not a single cycle (core=233 walk=20) t=19.7s
+  iter 3400 blocks 40800 last=core is not a single cycle (core=284 walk=19) t=19.9s
+  iter 3450 blocks 41400 last=core is not a single cycle (core=213 walk=18) t=20.7s
+  iter 3500 blocks 42000 last=core is not a single cycle (core=357 walk=18) t=21.1s
+  iter 3550 blocks 42600 last=core is not a single cycle (core=308 walk=17) t=21.9s
+  iter 3600 blocks 43200 last=core is not a single cycle (core=281 walk=23) t=22.1s
+  iter 3650 blocks 43800 last=core is not a single cycle (core=309 walk=21) t=22.3s
+  iter 3700 blocks 44400 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[0, 5] core_ t=22.5s
+  iter 3750 blocks 45000 last=core is not a single cycle (core=313 walk=21) t=22.9s
+  iter 3800 blocks 45600 last=core is not a single cycle (core=259 walk=19) t=23.1s
+  iter 3850 blocks 46200 last=core is not a single cycle (core=232 walk=20) t=23.3s
+  iter 3900 blocks 46800 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 3): priv=[0, 5] core_ t=23.5s
+  iter 3950 blocks 47400 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[0, 5, 6] co t=23.6s
+  iter 4000 blocks 48000 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[0, 5] core_ t=23.7s
+  iter 4050 blocks 48600 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[0, 5] core_ t=23.9s
+  iter 4100 blocks 49200 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[0, 5] core_ t=24.1s
+  iter 4150 blocks 49800 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[0, 5] core_ t=24.2s
+  iter 4200 blocks 50400 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[0, 5] core_ t=24.3s
+  iter 4250 blocks 51000 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[0, 5] core_ t=24.5s
+  iter 4300 blocks 51600 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[0, 5] core_ t=24.7s
+  iter 4350 blocks 52200 last=core is not a single cycle (core=309 walk=20) t=25.0s
+  iter 4400 blocks 52800 last=core is not a single cycle (core=375 walk=23) t=25.2s
+  iter 4450 blocks 53400 last=core is not a single cycle (core=257 walk=21) t=25.4s
+  iter 4500 blocks 54000 last=core is not a single cycle (core=232 walk=20) t=25.6s
+  iter 4550 blocks 54600 last=core is not a single cycle (core=277 walk=21) t=25.8s
+  iter 4600 blocks 55200 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[1, 3, 5] co t=26.0s
+  iter 4650 blocks 55800 last=core is not a single cycle (core=265 walk=18) t=26.2s
+  iter 4700 blocks 56400 last=core is not a single cycle (core=358 walk=25) t=26.4s
+  iter 4750 blocks 57000 last=core is not a single cycle (core=237 walk=19) t=26.6s
+  iter 4800 blocks 57600 last=core is not a single cycle (core=305 walk=24) t=26.8s
+  iter 4850 blocks 58200 last=core is not a single cycle (core=252 walk=20) t=27.0s
+  iter 4900 blocks 58800 last=core is not a single cycle (core=222 walk=20) t=27.2s
+  iter 4950 blocks 59400 last=core is not a single cycle (core=353 walk=22) t=27.3s
+  iter 5000 blocks 60000 last=core is not a single cycle (core=252 walk=20) t=27.8s
+  iter 5050 blocks 60600 last=core is not a single cycle (core=245 walk=24) t=28.2s
+  iter 5100 blocks 61200 last=core is not a single cycle (core=237 walk=19) t=28.3s
+  iter 5150 blocks 61800 last=core is not a single cycle (core=337 walk=23) t=28.5s
+  iter 5200 blocks 62400 last=core is not a single cycle (core=286 walk=21) t=29.0s
+  iter 5250 blocks 63000 last=core is not a single cycle (core=308 walk=21) t=29.1s
+  iter 5300 blocks 63600 last=core is not a single cycle (core=280 walk=19) t=29.3s
+  iter 5350 blocks 64200 last=core is not a single cycle (core=284 walk=21) t=29.5s
+  iter 5400 blocks 64800 last=core is not a single cycle (core=349 walk=24) t=30.4s
+  iter 5450 blocks 65400 last=core is not a single cycle (core=261 walk=21) t=31.5s
+  iter 5500 blocks 66000 last=core is not a single cycle (core=316 walk=22) t=31.7s
+  iter 5550 blocks 66600 last=core is not a single cycle (core=274 walk=19) t=31.9s
+  iter 5600 blocks 67200 last=core is not a single cycle (core=322 walk=18) t=32.7s
+  iter 5650 blocks 67800 last=core is not a single cycle (core=245 walk=20) t=33.4s
+  iter 5700 blocks 68400 last=core is not a single cycle (core=220 walk=27) t=34.3s
+  iter 5750 blocks 69000 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 1): priv=[5, 6] core_ t=34.5s
+  iter 5800 blocks 69600 last=core is not a single cycle (core=377 walk=24) t=35.9s
+  iter 5850 blocks 70200 last=core is not a single cycle (core=315 walk=22) t=36.1s
+  iter 5900 blocks 70800 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 1, 2): priv=[4, 6] core_ t=36.2s
+  iter 5950 blocks 71400 last=core is not a single cycle (core=358 walk=23) t=36.4s
+  iter 6000 blocks 72000 last=core is not a single cycle (core=329 walk=21) t=36.6s
+  iter 6050 blocks 72600 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[2, 4] core_ t=36.7s
+  iter 6100 blocks 73200 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[5, 6] core_ t=36.8s
+  iter 6150 blocks 73800 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[0, 5] core_ t=37.0s
+  iter 6200 blocks 74400 last=core is not a single cycle (core=363 walk=20) t=37.1s
+  iter 6250 blocks 75000 last=core is not a single cycle (core=347 walk=23) t=37.9s
+  iter 6300 blocks 75600 last=core is not a single cycle (core=284 walk=22) t=38.0s
+  iter 6350 blocks 76200 last=core is not a single cycle (core=264 walk=19) t=38.2s
+  iter 6400 blocks 76800 last=core is not a single cycle (core=237 walk=20) t=38.4s
+  iter 6450 blocks 77400 last=core is not a single cycle (core=229 walk=19) t=38.7s
+  iter 6500 blocks 78000 last=core is not a single cycle (core=320 walk=21) t=38.9s
+  iter 6550 blocks 78600 last=mutual exclusion / unique cycle fail at (1, 0, 1, 0, 0, 0, 3): priv=[1, 2, 5] co t=39.0s
+  iter 6600 blocks 79200 last=core is not a single cycle (core=200 walk=20) t=39.2s
+  iter 6650 blocks 79800 last=core is not a single cycle (core=267 walk=23) t=39.8s
+  iter 6700 blocks 80400 last=core is not a single cycle (core=357 walk=24) t=39.9s
+  iter 6750 blocks 81000 last=core is not a single cycle (core=187 walk=24) t=40.1s
+  iter 6800 blocks 81600 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[5, 6] core_ t=40.6s
+  iter 6850 blocks 82200 last=core is not a single cycle (core=232 walk=20) t=40.8s
+  iter 6900 blocks 82800 last=core is not a single cycle (core=340 walk=22) t=41.1s
+  iter 6950 blocks 83400 last=core is not a single cycle (core=287 walk=21) t=41.8s
+  iter 7000 blocks 84000 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 1, 2): priv=[4, 6] core_ t=41.9s
+  iter 7050 blocks 84600 last=core is not a single cycle (core=284 walk=20) t=42.1s
+  iter 7100 blocks 85200 last=core is not a single cycle (core=237 walk=20) t=42.4s
+  iter 7150 blocks 85800 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[0, 2] core_ t=42.5s
+  iter 7200 blocks 86400 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 1, 2): priv=[4, 6] core_ t=42.7s
+  iter 7250 blocks 87000 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[5, 6] core_ t=42.9s
+  iter 7300 blocks 87600 last=core is not a single cycle (core=266 walk=20) t=43.1s
+  iter 7350 blocks 88200 last=core is not a single cycle (core=346 walk=22) t=43.2s
+  iter 7400 blocks 88800 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[0, 5, 6] co t=43.4s
+  iter 7450 blocks 89400 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[0, 6] core_ t=44.4s
+  iter 7500 blocks 90000 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[0, 5] core_ t=45.5s
+  iter 7550 blocks 90600 last=core is not a single cycle (core=249 walk=20) t=45.7s
+  iter 7600 blocks 91200 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[5, 6] core_ t=45.9s
+  iter 7650 blocks 91800 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[0, 2, 3, 4, t=46.3s
+  iter 7700 blocks 92400 last=core is not a single cycle (core=316 walk=19) t=46.5s
+  iter 7750 blocks 93000 last=core is not a single cycle (core=224 walk=21) t=46.7s
+  iter 7800 blocks 93600 last=core is not a single cycle (core=206 walk=19) t=46.9s
+  iter 7850 blocks 94200 last=core is not a single cycle (core=298 walk=23) t=47.2s
+  iter 7900 blocks 94800 last=mutual exclusion / unique cycle fail at (1, 0, 1, 0, 0, 0, 3): priv=[0, 1] core_ t=47.5s
+  iter 7950 blocks 95400 last=core is not a single cycle (core=284 walk=21) t=47.7s
+  iter 8000 blocks 96000 last=core is not a single cycle (core=197 walk=20) t=48.0s
+  iter 8050 blocks 96600 last=core is not a single cycle (core=297 walk=22) t=48.2s
+  iter 8100 blocks 97200 last=core is not a single cycle (core=375 walk=23) t=48.4s
+  iter 8150 blocks 97800 last=core is not a single cycle (core=347 walk=23) t=48.6s
+  iter 8200 blocks 98400 last=core is not a single cycle (core=232 walk=20) t=48.8s
+  iter 8250 blocks 99000 last=core is not a single cycle (core=331 walk=22) t=49.3s
+  iter 8300 blocks 99600 last=core is not a single cycle (core=222 walk=20) t=49.5s
+  iter 8350 blocks 100200 last=core is not a single cycle (core=304 walk=21) t=49.7s
+  iter 8400 blocks 100800 last=core is not a single cycle (core=358 walk=25) t=49.8s
+  iter 8450 blocks 101400 last=core is not a single cycle (core=351 walk=20) t=50.0s
+  iter 8500 blocks 102000 last=core is not a single cycle (core=283 walk=20) t=50.2s
+  iter 8550 blocks 102600 last=core is not a single cycle (core=285 walk=22) t=50.3s
+  iter 8600 blocks 103200 last=core is not a single cycle (core=345 walk=20) t=51.8s
+  iter 8650 blocks 103800 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 1, 2): priv=[4, 6] core_ t=53.0s
+  iter 8700 blocks 104400 last=mutual exclusion / unique cycle fail at (1, 0, 1, 2, 0, 1, 1): priv=[1, 3] core_ t=53.6s
+  iter 8750 blocks 105000 last=mutual exclusion / unique cycle fail at (1, 0, 1, 2, 0, 1, 1): priv=[1, 3] core_ t=53.8s
+  iter 8800 blocks 105600 last=core is not a single cycle (core=237 walk=20) t=53.9s
+  iter 8850 blocks 106200 last=core is not a single cycle (core=344 walk=21) t=57.1s
+  iter 8900 blocks 106800 last=core is not a single cycle (core=277 walk=22) t=58.5s
+  iter 8950 blocks 107400 last=core is not a single cycle (core=257 walk=20) t=58.6s
+  iter 9000 blocks 108000 last=core is not a single cycle (core=171 walk=20) t=58.8s
+  iter 9050 blocks 108600 last=core is not a single cycle (core=291 walk=21) t=59.2s
+  iter 9100 blocks 109200 last=core is not a single cycle (core=282 walk=21) t=59.5s
+  iter 9150 blocks 109800 last=core is not a single cycle (core=274 walk=20) t=59.8s
+  iter 9200 blocks 110400 last=core is not a single cycle (core=339 walk=23) t=59.9s
+{"ms": [2, 2, 2, 3, 2, 2, 4], "mode": "cycle", "root": 0, "status": "UNSATISFIABLE", "iters": 9241, "blocks": 110880, "time_s": 60.933, "complete_unsat": false, "product": 384, "tag": "n7_below_864"}
+=== CEGAR 2,2,2,3,2,2,5 product 480 root 0 timeout 90.0 ===
+  iter 50 blocks 600 last=mutual exclusion / unique cycle fail at (1, 0, 1, 1, 1, 0, 4): priv=[1, 2, 4] co t=3.0s
+  iter 100 blocks 1200 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[5, 6] core_ t=3.9s
+  iter 150 blocks 1800 last=core is not a single cycle (core=318 walk=26) t=5.1s
+  iter 200 blocks 2400 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[0, 5] core_ t=5.6s
+  iter 250 blocks 3000 last=core is not a single cycle (core=391 walk=25) t=6.5s
+  iter 300 blocks 3600 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[0, 5] core_ t=7.9s
+  iter 350 blocks 4200 last=core is not a single cycle (core=340 walk=18) t=8.5s
+  iter 400 blocks 4800 last=core is not a single cycle (core=344 walk=15) t=9.0s
+  iter 450 blocks 5400 last=core is not a single cycle (core=284 walk=17) t=9.2s
+  iter 500 blocks 6000 last=core is not a single cycle (core=348 walk=21) t=9.4s
+  iter 550 blocks 6600 last=core is not a single cycle (core=268 walk=21) t=9.9s
+  iter 600 blocks 7200 last=core is not a single cycle (core=317 walk=23) t=10.3s
+  iter 650 blocks 7800 last=core is not a single cycle (core=360 walk=38) t=10.6s
+  iter 700 blocks 8400 last=core is not a single cycle (core=298 walk=14) t=11.2s
+  iter 750 blocks 9000 last=core is not a single cycle (core=379 walk=19) t=11.9s
+  iter 800 blocks 9600 last=mutual exclusion / unique cycle fail at (1, 0, 1, 1, 1, 0, 4): priv=[0, 1, 3] co t=12.4s
+  iter 850 blocks 10200 last=core is not a single cycle (core=367 walk=26) t=12.8s
+  iter 900 blocks 10800 last=core is not a single cycle (core=382 walk=26) t=13.0s
+  iter 950 blocks 11400 last=core is not a single cycle (core=452 walk=27) t=13.2s
+  iter 1000 blocks 12000 last=core is not a single cycle (core=360 walk=38) t=13.4s
+  iter 1050 blocks 12600 last=core is not a single cycle (core=327 walk=21) t=13.8s
+  iter 1100 blocks 13200 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 1, 2): priv=[4, 6] core_ t=14.1s
+  iter 1150 blocks 13800 last=core is not a single cycle (core=314 walk=24) t=14.3s
+  iter 1200 blocks 14400 last=core is not a single cycle (core=399 walk=22) t=14.5s
+  iter 1250 blocks 15000 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 3): priv=[0, 5] core_ t=15.5s
+  iter 1300 blocks 15600 last=core is not a single cycle (core=325 walk=23) t=16.0s
+  iter 1350 blocks 16200 last=core is not a single cycle (core=402 walk=26) t=16.5s
+  iter 1400 blocks 16800 last=core is not a single cycle (core=392 walk=24) t=16.7s
+  iter 1450 blocks 17400 last=core is not a single cycle (core=364 walk=23) t=17.3s
+  iter 1500 blocks 18000 last=core is not a single cycle (core=432 walk=23) t=17.5s
+  iter 1550 blocks 18600 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[0, 2] core_ t=17.8s
+  iter 1600 blocks 19200 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 4): priv=[5, 6] core_ t=18.0s
+  iter 1650 blocks 19800 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[2, 6] core_ t=18.3s
+  iter 1700 blocks 20400 last=core is not a single cycle (core=248 walk=21) t=18.6s
+  iter 1750 blocks 21000 last=core is not a single cycle (core=323 walk=23) t=18.9s
+  iter 1800 blocks 21600 last=core is not a single cycle (core=262 walk=21) t=19.5s
+  iter 1850 blocks 22200 last=core is not a single cycle (core=226 walk=28) t=19.7s
+  iter 1900 blocks 22800 last=core is not a single cycle (core=293 walk=29) t=19.9s
+  iter 1950 blocks 23400 last=mutual exclusion / unique cycle fail at (1, 0, 1, 1, 1, 0, 4): priv=[4, 6] core_ t=20.1s
+  iter 2000 blocks 24000 last=mutual exclusion / unique cycle fail at (1, 0, 1, 0, 0, 0, 3): priv=[1, 5] core_ t=20.9s
+  iter 2050 blocks 24600 last=core is not a single cycle (core=298 walk=27) t=21.1s
+  iter 2100 blocks 25200 last=mutual exclusion / unique cycle fail at (1, 0, 1, 1, 1, 0, 4): priv=[0, 1, 4] co t=21.8s
+  iter 2150 blocks 25800 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[1, 4] core_ t=22.2s
+  iter 2200 blocks 26400 last=mutual exclusion / unique cycle fail at (1, 0, 1, 1, 1, 0, 4): priv=[2, 6] core_ t=22.4s
+  iter 2250 blocks 27000 last=core is not a single cycle (core=444 walk=32) t=22.6s
+  iter 2300 blocks 27600 last=core is not a single cycle (core=273 walk=19) t=23.2s
+  iter 2350 blocks 28200 last=core is not a single cycle (core=329 walk=17) t=23.9s
+  iter 2400 blocks 28800 last=mutual exclusion / unique cycle fail at (1, 0, 1, 1, 1, 0, 4): priv=[1, 3, 6] co t=24.3s
+  iter 2450 blocks 29400 last=core is not a single cycle (core=269 walk=20) t=24.5s
+  iter 2500 blocks 30000 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 1, 1, 2): priv=[3, 5] core_ t=24.8s
+  iter 2550 blocks 30600 last=core is not a single cycle (core=388 walk=18) t=25.7s
+  iter 2600 blocks 31200 last=core is not a single cycle (core=291 walk=28) t=26.0s
+  iter 2650 blocks 31800 last=core is not a single cycle (core=370 walk=26) t=26.1s
+  iter 2700 blocks 32400 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[0, 5] core_ t=26.6s
+  iter 2750 blocks 33000 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[0, 2, 6] co t=26.8s
+  iter 2800 blocks 33600 last=core is not a single cycle (core=334 walk=24) t=27.0s
+  iter 2850 blocks 34200 last=core is not a single cycle (core=453 walk=28) t=27.1s
+  iter 2900 blocks 34800 last=core is not a single cycle (core=382 walk=26) t=27.3s
+  iter 2950 blocks 35400 last=core is not a single cycle (core=310 walk=23) t=27.5s
+  iter 3000 blocks 36000 last=core is not a single cycle (core=477 walk=29) t=27.6s
+  iter 3050 blocks 36600 last=core is not a single cycle (core=394 walk=27) t=27.8s
+  iter 3100 blocks 37200 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[2, 6] core_ t=28.0s
+  iter 3150 blocks 37800 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[5, 6] core_ t=28.2s
+  iter 3200 blocks 38400 last=core is not a single cycle (core=391 walk=25) t=28.6s
+  iter 3250 blocks 39000 last=core is not a single cycle (core=336 walk=20) t=28.8s
+  iter 3300 blocks 39600 last=core is not a single cycle (core=404 walk=29) t=29.1s
+  iter 3350 blocks 40200 last=core is not a single cycle (core=378 walk=22) t=29.9s
+  iter 3400 blocks 40800 last=core is not a single cycle (core=365 walk=28) t=30.1s
+  iter 3450 blocks 41400 last=core is not a single cycle (core=206 walk=18) t=30.6s
+  iter 3500 blocks 42000 last=core is not a single cycle (core=221 walk=24) t=30.8s
+  iter 3550 blocks 42600 last=core is not a single cycle (core=375 walk=37) t=31.0s
+  iter 3600 blocks 43200 last=core is not a single cycle (core=247 walk=26) t=31.2s
+  iter 3650 blocks 43800 last=mutual exclusion / unique cycle fail at (1, 0, 1, 1, 1, 0, 4): priv=[1, 4, 6] co t=31.4s
+  iter 3700 blocks 44400 last=core is not a single cycle (core=414 walk=19) t=32.2s
+  iter 3750 blocks 45000 last=core is not a single cycle (core=430 walk=28) t=32.4s
+  iter 3800 blocks 45600 last=core is not a single cycle (core=402 walk=29) t=32.6s
+  iter 3850 blocks 46200 last=core is not a single cycle (core=393 walk=25) t=32.7s
+  iter 3900 blocks 46800 last=mutual exclusion / unique cycle fail at (1, 0, 1, 1, 1, 0, 4): priv=[0, 2] core_ t=32.9s
+  iter 3950 blocks 47400 last=core is not a single cycle (core=314 walk=24) t=33.1s
+  iter 4000 blocks 48000 last=core is not a single cycle (core=351 walk=19) t=33.2s
+  iter 4050 blocks 48600 last=core is not a single cycle (core=239 walk=26) t=33.5s
+  iter 4100 blocks 49200 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[1, 3, 4] co t=33.7s
+  iter 4150 blocks 49800 last=core is not a single cycle (core=252 walk=28) t=34.1s
+  iter 4200 blocks 50400 last=core is not a single cycle (core=243 walk=27) t=34.3s
+  iter 4250 blocks 51000 last=core is not a single cycle (core=202 walk=24) t=34.5s
+  iter 4300 blocks 51600 last=core is not a single cycle (core=281 walk=28) t=34.7s
+  iter 4350 blocks 52200 last=core is not a single cycle (core=297 walk=22) t=34.8s
+  iter 4400 blocks 52800 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 1, 2): priv=[4, 6] core_ t=35.1s
+  iter 4450 blocks 53400 last=core is not a single cycle (core=239 walk=25) t=35.5s
+  iter 4500 blocks 54000 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[5, 6] core_ t=36.0s
+  iter 4550 blocks 54600 last=core is not a single cycle (core=431 walk=29) t=36.1s
+  iter 4600 blocks 55200 last=core is not a single cycle (core=391 walk=38) t=36.3s
+  iter 4650 blocks 55800 last=core is not a single cycle (core=376 walk=19) t=37.0s
+  iter 4700 blocks 56400 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[3, 6] core_ t=37.2s
+  iter 4750 blocks 57000 last=core is not a single cycle (core=204 walk=17) t=38.5s
+  iter 4800 blocks 57600 last=core is not a single cycle (core=276 walk=22) t=38.8s
+  iter 4850 blocks 58200 last=core is not a single cycle (core=430 walk=26) t=39.2s
+  iter 4900 blocks 58800 last=core is not a single cycle (core=453 walk=28) t=39.4s
+  iter 4950 blocks 59400 last=core is not a single cycle (core=430 walk=28) t=39.5s
+  iter 5000 blocks 60000 last=core is not a single cycle (core=405 walk=26) t=39.7s
+  iter 5050 blocks 60600 last=core is not a single cycle (core=308 walk=26) t=39.8s
+  iter 5100 blocks 61200 last=core is not a single cycle (core=261 walk=26) t=40.0s
+  iter 5150 blocks 61800 last=core is not a single cycle (core=394 walk=27) t=40.2s
+  iter 5200 blocks 62400 last=core is not a single cycle (core=284 walk=28) t=40.3s
+  iter 5250 blocks 63000 last=core is not a single cycle (core=326 walk=26) t=40.5s
+  iter 5300 blocks 63600 last=core is not a single cycle (core=252 walk=28) t=40.7s
+  iter 5350 blocks 64200 last=core is not a single cycle (core=382 walk=26) t=40.9s
+  iter 5400 blocks 64800 last=core is not a single cycle (core=260 walk=27) t=41.0s
+  iter 5450 blocks 65400 last=core is not a single cycle (core=393 walk=27) t=41.2s
+  iter 5500 blocks 66000 last=core is not a single cycle (core=401 walk=28) t=41.4s
+  iter 5550 blocks 66600 last=core is not a single cycle (core=329 walk=25) t=41.5s
+  iter 5600 blocks 67200 last=core is not a single cycle (core=277 walk=28) t=41.7s
+  iter 5650 blocks 67800 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[0, 3, 5] co t=41.9s
+  iter 5700 blocks 68400 last=core is not a single cycle (core=301 walk=29) t=42.1s
+  iter 5750 blocks 69000 last=core is not a single cycle (core=271 walk=27) t=42.3s
+  iter 5800 blocks 69600 last=core is not a single cycle (core=253 walk=25) t=42.5s
+  iter 5850 blocks 70200 last=core is not a single cycle (core=387 walk=27) t=42.7s
+  iter 5900 blocks 70800 last=core is not a single cycle (core=440 walk=28) t=42.8s
+  iter 5950 blocks 71400 last=core is not a single cycle (core=260 walk=28) t=43.1s
+  iter 6000 blocks 72000 last=core is not a single cycle (core=373 walk=25) t=43.3s
+  iter 6050 blocks 72600 last=core is not a single cycle (core=368 walk=28) t=43.5s
+  iter 6100 blocks 73200 last=core is not a single cycle (core=317 walk=25) t=43.7s
+  iter 6150 blocks 73800 last=core is not a single cycle (core=293 walk=28) t=43.9s
+  iter 6200 blocks 74400 last=core is not a single cycle (core=425 walk=29) t=44.1s
+  iter 6250 blocks 75000 last=core is not a single cycle (core=383 walk=27) t=44.5s
+  iter 6300 blocks 75600 last=core is not a single cycle (core=308 walk=20) t=45.0s
+  iter 6350 blocks 76200 last=core is not a single cycle (core=357 walk=25) t=45.2s
+  iter 6400 blocks 76800 last=core is not a single cycle (core=346 walk=30) t=45.4s
+  iter 6450 blocks 77400 last=core is not a single cycle (core=432 walk=32) t=45.9s
+  iter 6500 blocks 78000 last=mutual exclusion / unique cycle fail at (1, 0, 1, 1, 1, 0, 4): priv=[1, 2] core_ t=46.4s
+  iter 6550 blocks 78600 last=core is not a single cycle (core=474 walk=22) t=46.6s
+  iter 6600 blocks 79200 last=mutual exclusion / unique cycle fail at (1, 0, 1, 2, 0, 1, 1): priv=[1, 3] core_ t=47.1s
+  iter 6650 blocks 79800 last=mutual exclusion / unique cycle fail at (1, 0, 1, 2, 0, 1, 1): priv=[1, 3] core_ t=47.3s
+  iter 6700 blocks 80400 last=core is not a single cycle (core=441 walk=40) t=47.5s
+  iter 6750 blocks 81000 last=core is not a single cycle (core=242 walk=23) t=47.6s
+  iter 6800 blocks 81600 last=core is not a single cycle (core=335 walk=26) t=47.8s
+  iter 6850 blocks 82200 last=core is not a single cycle (core=254 walk=19) t=48.5s
+  iter 6900 blocks 82800 last=core is not a single cycle (core=257 walk=21) t=49.4s
+  iter 6950 blocks 83400 last=core is not a single cycle (core=422 walk=21) t=50.1s
+  iter 7000 blocks 84000 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[0, 3, 5] co t=50.6s
+  iter 7050 blocks 84600 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[0, 3, 5] co t=50.8s
+  iter 7100 blocks 85200 last=core is not a single cycle (core=313 walk=19) t=51.3s
+  iter 7150 blocks 85800 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[0, 5, 6] co t=51.5s
+  iter 7200 blocks 86400 last=core is not a single cycle (core=310 walk=23) t=51.7s
+  iter 7250 blocks 87000 last=core is not a single cycle (core=318 walk=25) t=52.1s
+  iter 7300 blocks 87600 last=core is not a single cycle (core=402 walk=16) t=52.4s
+  iter 7350 blocks 88200 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[5, 6] core_ t=54.0s
+  iter 7400 blocks 88800 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[5, 6] core_ t=54.2s
+  iter 7450 blocks 89400 last=core is not a single cycle (core=281 walk=23) t=54.4s
+  iter 7500 blocks 90000 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 1, 1): priv=[4, 6] core_ t=55.2s
+  iter 7550 blocks 90600 last=core is not a single cycle (core=392 walk=25) t=55.4s
+  iter 7600 blocks 91200 last=core is not a single cycle (core=405 walk=26) t=55.6s
+  iter 7650 blocks 91800 last=core is not a single cycle (core=400 walk=26) t=55.7s
+  iter 7700 blocks 92400 last=mutual exclusion / unique cycle fail at (1, 0, 1, 1, 1, 0, 4): priv=[1, 4] core_ t=55.9s
+  iter 7750 blocks 93000 last=core is not a single cycle (core=421 walk=8) t=56.0s
+  iter 7800 blocks 93600 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 1, 2): priv=[4, 6] core_ t=56.2s
+  iter 7850 blocks 94200 last=core is not a single cycle (core=347 walk=29) t=56.4s
+  iter 7900 blocks 94800 last=core is not a single cycle (core=217 walk=24) t=56.6s
+  iter 7950 blocks 95400 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[5, 6] core_ t=56.7s
+  iter 8000 blocks 96000 last=core is not a single cycle (core=259 walk=28) t=56.9s
+  iter 8050 blocks 96600 last=core is not a single cycle (core=287 walk=23) t=57.1s
+  iter 8100 blocks 97200 last=core is not a single cycle (core=430 walk=28) t=57.8s
+  iter 8150 blocks 97800 last=core is not a single cycle (core=198 walk=23) t=58.1s
+  iter 8200 blocks 98400 last=core is not a single cycle (core=344 walk=27) t=58.4s
+  iter 8250 blocks 99000 last=core is not a single cycle (core=419 walk=29) t=58.5s
+  iter 8300 blocks 99600 last=core is not a single cycle (core=260 walk=28) t=58.7s
+  iter 8350 blocks 100200 last=core is not a single cycle (core=450 walk=29) t=58.9s
+  iter 8400 blocks 100800 last=core is not a single cycle (core=401 walk=29) t=59.0s
+  iter 8450 blocks 101400 last=core is not a single cycle (core=314 walk=25) t=59.2s
+  iter 8500 blocks 102000 last=core is not a single cycle (core=388 walk=27) t=59.4s
+  iter 8550 blocks 102600 last=core is not a single cycle (core=406 walk=27) t=59.6s
+  iter 8600 blocks 103200 last=core is not a single cycle (core=247 walk=27) t=59.8s
+  iter 8650 blocks 103800 last=core is not a single cycle (core=296 walk=26) t=59.9s
+  iter 8700 blocks 104400 last=core is not a single cycle (core=395 walk=29) t=60.1s
+  iter 8750 blocks 105000 last=core is not a single cycle (core=239 walk=25) t=60.3s
+  iter 8800 blocks 105600 last=core is not a single cycle (core=383 walk=27) t=60.4s
+  iter 8850 blocks 106200 last=core is not a single cycle (core=222 walk=27) t=60.6s
+  iter 8900 blocks 106800 last=core is not a single cycle (core=254 walk=26) t=60.8s
+  iter 8950 blocks 107400 last=core is not a single cycle (core=383 walk=28) t=60.9s
+  iter 9000 blocks 108000 last=core is not a single cycle (core=392 walk=28) t=61.1s
+  iter 9050 blocks 108600 last=core is not a single cycle (core=391 walk=27) t=61.3s
+  iter 9100 blocks 109200 last=core is not a single cycle (core=294 walk=29) t=61.5s
+  iter 9150 blocks 109800 last=core is not a single cycle (core=401 walk=29) t=61.6s
+  iter 9200 blocks 110400 last=core is not a single cycle (core=269 walk=29) t=61.8s
+  iter 9250 blocks 111000 last=core is not a single cycle (core=296 walk=29) t=62.0s
+  iter 9300 blocks 111600 last=core is not a single cycle (core=351 walk=24) t=62.2s
+  iter 9350 blocks 112200 last=core is not a single cycle (core=329 walk=25) t=62.4s
+  iter 9400 blocks 112800 last=core is not a single cycle (core=394 walk=38) t=62.6s
+  iter 9450 blocks 113400 last=core is not a single cycle (core=365 walk=28) t=62.8s
+  iter 9500 blocks 114000 last=core is not a single cycle (core=395 walk=29) t=63.0s
+  iter 9550 blocks 114600 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 1, 2): priv=[4, 6] core_ t=63.2s
+  iter 9600 blocks 115200 last=core is not a single cycle (core=241 walk=25) t=63.4s
+  iter 9650 blocks 115800 last=core is not a single cycle (core=291 walk=29) t=63.6s
+  iter 9700 blocks 116400 last=core is not a single cycle (core=350 walk=5) t=63.8s
+  iter 9750 blocks 117000 last=core is not a single cycle (core=238 walk=27) t=64.2s
+  iter 9800 blocks 117600 last=core is not a single cycle (core=253 walk=27) t=64.5s
+  iter 9850 blocks 118200 last=core is not a single cycle (core=264 walk=28) t=64.7s
+  iter 9900 blocks 118800 last=core is not a single cycle (core=207 walk=26) t=65.0s
+  iter 9950 blocks 119400 last=core is not a single cycle (core=302 walk=27) t=65.2s
+  iter 10000 blocks 120000 last=core is not a single cycle (core=320 walk=26) t=65.5s
+  iter 10050 blocks 120600 last=core is not a single cycle (core=278 walk=27) t=65.7s
+  iter 10100 blocks 121200 last=core is not a single cycle (core=398 walk=29) t=65.9s
+  iter 10150 blocks 121800 last=core is not a single cycle (core=220 walk=27) t=66.1s
+  iter 10200 blocks 122400 last=core is not a single cycle (core=258 walk=28) t=66.3s
+  iter 10250 blocks 123000 last=core is not a single cycle (core=224 walk=27) t=66.4s
+  iter 10300 blocks 123600 last=core is not a single cycle (core=302 walk=27) t=66.6s
+  iter 10350 blocks 124200 last=core is not a single cycle (core=230 walk=26) t=66.8s
+  iter 10400 blocks 124800 last=core is not a single cycle (core=376 walk=26) t=67.0s
+  iter 10450 blocks 125400 last=core is not a single cycle (core=288 walk=28) t=67.2s
+  iter 10500 blocks 126000 last=core is not a single cycle (core=368 walk=28) t=67.4s
+  iter 10550 blocks 126600 last=core is not a single cycle (core=187 walk=23) t=67.5s
+  iter 10600 blocks 127200 last=mutual exclusion / unique cycle fail at (1, 0, 1, 1, 1, 0, 4): priv=[0, 4] core_ t=67.7s
+  iter 10650 blocks 127800 last=core is not a single cycle (core=309 walk=24) t=67.9s
+  iter 10700 blocks 128400 last=core is not a single cycle (core=311 walk=27) t=68.1s
+  iter 10750 blocks 129000 last=core is not a single cycle (core=249 walk=28) t=68.3s
+  iter 10800 blocks 129600 last=core is not a single cycle (core=276 walk=25) t=68.4s
+  iter 10850 blocks 130200 last=core is not a single cycle (core=377 walk=28) t=68.6s
+  iter 10900 blocks 130800 last=core is not a single cycle (core=359 walk=27) t=68.8s
+  iter 10950 blocks 131400 last=core is not a single cycle (core=406 walk=27) t=69.0s
+  iter 11000 blocks 132000 last=mutual exclusion / unique cycle fail at (1, 0, 1, 1, 1, 0, 4): priv=[1, 4] core_ t=69.3s
+  iter 11050 blocks 132600 last=mutual exclusion / unique cycle fail at (1, 0, 1, 1, 1, 0, 4): priv=[1, 4] core_ t=69.6s
+  iter 11100 blocks 133200 last=core is not a single cycle (core=347 walk=25) t=69.8s
+  iter 11150 blocks 133800 last=mutual exclusion / unique cycle fail at (1, 0, 1, 1, 1, 0, 4): priv=[1, 4] core_ t=70.0s
+  iter 11200 blocks 134400 last=core is not a single cycle (core=271 walk=27) t=70.2s
+  iter 11250 blocks 135000 last=core is not a single cycle (core=279 walk=28) t=70.3s
+  iter 11300 blocks 135600 last=core is not a single cycle (core=224 walk=27) t=70.5s
+  iter 11350 blocks 136200 last=core is not a single cycle (core=324 walk=28) t=70.7s
+  iter 11400 blocks 136800 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[5, 6] core_ t=70.9s
+  iter 11450 blocks 137400 last=core is not a single cycle (core=299 walk=26) t=71.0s
+  iter 11500 blocks 138000 last=core is not a single cycle (core=279 walk=28) t=71.2s
+  iter 11550 blocks 138600 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[0, 2] core_ t=71.4s
+  iter 11600 blocks 139200 last=core is not a single cycle (core=376 walk=27) t=71.6s
+  iter 11650 blocks 139800 last=core is not a single cycle (core=282 walk=26) t=71.8s
+  iter 11700 blocks 140400 last=core is not a single cycle (core=471 walk=29) t=72.0s
+  iter 11750 blocks 141000 last=core is not a single cycle (core=298 walk=30) t=72.2s
+  iter 11800 blocks 141600 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[1, 2, 4, 5] t=72.4s
+  iter 11850 blocks 142200 last=core is not a single cycle (core=247 walk=26) t=72.6s
+  iter 11900 blocks 142800 last=core is not a single cycle (core=296 walk=29) t=72.7s
+  iter 11950 blocks 143400 last=core is not a single cycle (core=379 walk=23) t=73.3s
+  iter 12000 blocks 144000 last=mutual exclusion / unique cycle fail at (1, 0, 1, 1, 1, 0, 4): priv=[0, 3] core_ t=73.5s
+  iter 12050 blocks 144600 last=core is not a single cycle (core=336 walk=7) t=73.7s
+  iter 12100 blocks 145200 last=core is not a single cycle (core=238 walk=24) t=74.0s
+  iter 12150 blocks 145800 last=core is not a single cycle (core=362 walk=28) t=74.2s
+  iter 12200 blocks 146400 last=core is not a single cycle (core=352 walk=25) t=74.4s
+  iter 12250 blocks 147000 last=core is not a single cycle (core=288 walk=28) t=74.6s
+  iter 12300 blocks 147600 last=core is not a single cycle (core=281 walk=28) t=74.8s
+  iter 12350 blocks 148200 last=core is not a single cycle (core=347 walk=26) t=75.0s
+  iter 12400 blocks 148800 last=core is not a single cycle (core=377 walk=27) t=75.1s
+  iter 12450 blocks 149400 last=core is not a single cycle (core=243 walk=26) t=75.3s
+  iter 12500 blocks 150000 last=core is not a single cycle (core=288 walk=28) t=75.5s
+  iter 12550 blocks 150600 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[0, 2, 6] co t=75.7s
+  iter 12600 blocks 151200 last=mutual exclusion / unique cycle fail at (1, 0, 1, 1, 1, 0, 4): priv=[0, 1, 4] co t=75.9s
+  iter 12650 blocks 151800 last=core is not a single cycle (core=452 walk=28) t=76.1s
+  iter 12700 blocks 152400 last=core is not a single cycle (core=404 walk=26) t=76.3s
+  iter 12750 blocks 153000 last=core is not a single cycle (core=429 walk=27) t=76.4s
+  iter 12800 blocks 153600 last=core is not a single cycle (core=347 walk=27) t=76.6s
+  iter 12850 blocks 154200 last=core is not a single cycle (core=407 walk=28) t=76.9s
+  iter 12900 blocks 154800 last=core is not a single cycle (core=454 walk=29) t=77.1s
+  iter 12950 blocks 155400 last=core is not a single cycle (core=333 walk=24) t=77.3s
+  iter 13000 blocks 156000 last=core is not a single cycle (core=347 walk=25) t=77.5s
+  iter 13050 blocks 156600 last=core is not a single cycle (core=300 walk=27) t=77.7s
+  iter 13100 blocks 157200 last=core is not a single cycle (core=381 walk=25) t=77.8s
+  iter 13150 blocks 157800 last=core is not a single cycle (core=428 walk=26) t=78.0s
+  iter 13200 blocks 158400 last=core is not a single cycle (core=400 walk=27) t=78.2s
+  iter 13250 blocks 159000 last=core is not a single cycle (core=239 walk=27) t=78.4s
+  iter 13300 blocks 159600 last=core is not a single cycle (core=237 walk=26) t=78.6s
+  iter 13350 blocks 160200 last=core is not a single cycle (core=263 walk=26) t=78.8s
+  iter 13400 blocks 160800 last=core is not a single cycle (core=332 walk=28) t=79.0s
+  iter 13450 blocks 161400 last=core is not a single cycle (core=264 walk=27) t=79.1s
+  iter 13500 blocks 162000 last=core is not a single cycle (core=288 walk=29) t=79.3s
+  iter 13550 blocks 162600 last=core is not a single cycle (core=371 walk=28) t=79.5s
+  iter 13600 blocks 163200 last=core is not a single cycle (core=317 walk=27) t=79.7s
+  iter 13650 blocks 163800 last=core is not a single cycle (core=271 walk=28) t=79.9s
+  iter 13700 blocks 164400 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[0, 2, 6] co t=80.1s
+  iter 13750 blocks 165000 last=core is not a single cycle (core=344 walk=29) t=80.2s
+  iter 13800 blocks 165600 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[0, 2, 6] co t=80.4s
+  iter 13850 blocks 166200 last=core is not a single cycle (core=238 walk=26) t=80.6s
+  iter 13900 blocks 166800 last=core is not a single cycle (core=266 walk=25) t=80.8s
+  iter 13950 blocks 167400 last=core is not a single cycle (core=359 walk=27) t=80.9s
+  iter 14000 blocks 168000 last=core is not a single cycle (core=391 walk=28) t=81.1s
+  iter 14050 blocks 168600 last=core is not a single cycle (core=254 walk=26) t=81.3s
+  iter 14100 blocks 169200 last=core is not a single cycle (core=413 walk=30) t=81.7s
+  iter 14150 blocks 169800 last=core is not a single cycle (core=377 walk=28) t=81.9s
+  iter 14200 blocks 170400 last=core is not a single cycle (core=291 walk=28) t=82.1s
+  iter 14250 blocks 171000 last=core is not a single cycle (core=247 walk=27) t=82.3s
+  iter 14300 blocks 171600 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[0, 2, 6] co t=82.5s
+  iter 14350 blocks 172200 last=core is not a single cycle (core=314 walk=27) t=82.6s
+  iter 14400 blocks 172800 last=core is not a single cycle (core=371 walk=27) t=82.8s
+  iter 14450 blocks 173400 last=core is not a single cycle (core=323 walk=26) t=83.0s
+  iter 14500 blocks 174000 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[0, 2, 6] co t=83.2s
+  iter 14550 blocks 174600 last=core is not a single cycle (core=230 walk=26) t=83.4s
+  iter 14600 blocks 175200 last=core is not a single cycle (core=408 walk=28) t=83.6s
+  iter 14650 blocks 175800 last=core is not a single cycle (core=406 walk=26) t=83.8s
+  iter 14700 blocks 176400 last=core is not a single cycle (core=406 walk=27) t=83.9s
+  iter 14750 blocks 177000 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[2, 6] core_ t=84.1s
+  iter 14800 blocks 177600 last=core is not a single cycle (core=359 walk=27) t=84.3s
+  iter 14850 blocks 178200 last=core is not a single cycle (core=406 walk=27) t=84.5s
+  iter 14900 blocks 178800 last=core is not a single cycle (core=430 walk=28) t=84.7s
+  iter 14950 blocks 179400 last=core is not a single cycle (core=406 walk=27) t=84.8s
+  iter 15000 blocks 180000 last=core is not a single cycle (core=274 walk=28) t=85.1s
+  iter 15050 blocks 180600 last=mutual exclusion / unique cycle fail at (1, 0, 1, 0, 0, 0, 3): priv=[0, 2] core_ t=85.3s
+  iter 15100 blocks 181200 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[2, 6] core_ t=85.5s
+  iter 15150 blocks 181800 last=core is not a single cycle (core=419 walk=29) t=85.6s
+  iter 15200 blocks 182400 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[0, 2, 6] co t=85.8s
+  iter 15250 blocks 183000 last=core is not a single cycle (core=239 walk=25) t=86.0s
+  iter 15300 blocks 183600 last=core is not a single cycle (core=232 walk=25) t=86.2s
+  iter 15350 blocks 184200 last=core is not a single cycle (core=344 walk=29) t=86.4s
+  iter 15400 blocks 184800 last=core is not a single cycle (core=269 walk=27) t=86.6s
+  iter 15450 blocks 185400 last=core is not a single cycle (core=218 walk=26) t=86.7s
+  iter 15500 blocks 186000 last=core is not a single cycle (core=338 walk=26) t=86.9s
+  iter 15550 blocks 186600 last=core is not a single cycle (core=275 walk=26) t=87.9s
+  iter 15600 blocks 187200 last=core is not a single cycle (core=261 walk=30) t=88.1s
+  iter 15650 blocks 187800 last=core is not a single cycle (core=203 walk=26) t=88.2s
+  iter 15700 blocks 188400 last=core is not a single cycle (core=282 walk=26) t=88.4s
+  iter 15750 blocks 189000 last=core is not a single cycle (core=395 walk=28) t=88.6s
+  iter 15800 blocks 189600 last=core is not a single cycle (core=338 walk=28) t=88.8s
+  iter 15850 blocks 190200 last=mutual exclusion / unique cycle fail at (1, 0, 1, 1, 1, 0, 4): priv=[0, 4] core_ t=88.9s
+  iter 15900 blocks 190800 last=core is not a single cycle (core=228 walk=25) t=89.1s
+  iter 15950 blocks 191400 last=core is not a single cycle (core=347 walk=27) t=89.3s
+  iter 16000 blocks 192000 last=core is not a single cycle (core=271 walk=27) t=89.5s
+  iter 16050 blocks 192600 last=core is not a single cycle (core=290 walk=26) t=89.6s
+  iter 16100 blocks 193200 last=core is not a single cycle (core=365 walk=28) t=89.8s
+  iter 16150 blocks 193800 last=core is not a single cycle (core=308 walk=27) t=90.0s
+{"ms": [2, 2, 2, 3, 2, 2, 5], "mode": "cycle", "root": 0, "status": "UNKNOWN", "iters": 16160, "blocks": 193920, "time_s": 90.001, "product": 480, "tag": "n7_below_864"}
+=== CEGAR 2,2,2,3,2,2,6 product 576 root 0 timeout 90.0 ===
+  iter 50 blocks 600 last=mutual exclusion / unique cycle fail at (1, 0, 0, 0, 0, 0, 1): priv=[1, 6] core_ t=4.9s
+  iter 100 blocks 1200 last=core is not a single cycle (core=514 walk=25) t=6.7s
+  iter 150 blocks 1800 last=core is not a single cycle (core=374 walk=5) t=8.5s
+  iter 200 blocks 2400 last=core is not a single cycle (core=377 walk=26) t=9.6s
+  iter 250 blocks 3000 last=core is not a single cycle (core=478 walk=30) t=11.3s
+  iter 300 blocks 3600 last=core is not a single cycle (core=334 walk=19) t=14.1s
+  iter 350 blocks 4200 last=core is not a single cycle (core=364 walk=25) t=15.1s
+  iter 400 blocks 4800 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[0, 1, 5] co t=17.8s
+  iter 450 blocks 5400 last=core is not a single cycle (core=409 walk=21) t=18.9s
+  iter 500 blocks 6000 last=core is not a single cycle (core=321 walk=24) t=20.2s
+  iter 550 blocks 6600 last=core is not a single cycle (core=429 walk=27) t=21.3s
+  iter 600 blocks 7200 last=core is not a single cycle (core=523 walk=22) t=21.5s
+  iter 650 blocks 7800 last=mutual exclusion / unique cycle fail at (1, 0, 0, 0, 0, 0, 2): priv=[1, 6] core_ t=22.2s
+  iter 700 blocks 8400 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[2, 6] core_ t=23.2s
+  iter 750 blocks 9000 last=core is not a single cycle (core=371 walk=7) t=23.4s
+  iter 800 blocks 9600 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[1, 4, 5] co t=24.2s
+  iter 850 blocks 10200 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[5, 6] core_ t=25.1s
+  iter 900 blocks 10800 last=core is not a single cycle (core=513 walk=22) t=25.7s
+  iter 950 blocks 11400 last=core is not a single cycle (core=442 walk=20) t=26.7s
+  iter 1000 blocks 12000 last=core is not a single cycle (core=512 walk=42) t=27.7s
+  iter 1050 blocks 12600 last=core is not a single cycle (core=501 walk=43) t=27.9s
+  iter 1100 blocks 13200 last=core is not a single cycle (core=423 walk=43) t=28.1s
+  iter 1150 blocks 13800 last=core is not a single cycle (core=511 walk=23) t=28.3s
+  iter 1200 blocks 14400 last=core is not a single cycle (core=488 walk=41) t=28.5s
+  iter 1250 blocks 15000 last=core is not a single cycle (core=491 walk=38) t=28.8s
+  iter 1300 blocks 15600 last=core is not a single cycle (core=319 walk=6) t=29.4s
+  iter 1350 blocks 16200 last=core is not a single cycle (core=570 walk=36) t=30.9s
+  iter 1400 blocks 16800 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[1, 3, 4, 5, t=31.6s
+  iter 1450 blocks 17400 last=core is not a single cycle (core=449 walk=22) t=32.6s
+  iter 1500 blocks 18000 last=core is not a single cycle (core=453 walk=32) t=33.8s
+  iter 1550 blocks 18600 last=core is not a single cycle (core=459 walk=41) t=34.4s
+  iter 1600 blocks 19200 last=core is not a single cycle (core=467 walk=32) t=35.1s
+  iter 1650 blocks 19800 last=core is not a single cycle (core=507 walk=24) t=35.8s
+  iter 1700 blocks 20400 last=core is not a single cycle (core=449 walk=18) t=36.0s
+  iter 1750 blocks 21000 last=core is not a single cycle (core=396 walk=39) t=36.3s
+  iter 1800 blocks 21600 last=core is not a single cycle (core=360 walk=38) t=36.5s
+  iter 1850 blocks 22200 last=core is not a single cycle (core=439 walk=41) t=36.7s
+  iter 1900 blocks 22800 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[1, 2, 4, 5, t=36.9s
+  iter 1950 blocks 23400 last=core is not a single cycle (core=479 walk=42) t=37.1s
+  iter 2000 blocks 24000 last=core is not a single cycle (core=418 walk=40) t=37.3s
+  iter 2050 blocks 24600 last=core is not a single cycle (core=437 walk=43) t=37.5s
+  iter 2100 blocks 25200 last=mutual exclusion / unique cycle fail at (1, 0, 1, 1, 1, 0, 4): priv=[2, 6] core_ t=37.8s
+  iter 2150 blocks 25800 last=core is not a single cycle (core=376 walk=7) t=39.1s
+  iter 2200 blocks 26400 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[5, 6] core_ t=39.3s
+  iter 2250 blocks 27000 last=core is not a single cycle (core=458 walk=28) t=41.0s
+  iter 2300 blocks 27600 last=mutual exclusion / unique cycle fail at (1, 0, 1, 1, 1, 0, 4): priv=[0, 3, 6] co t=42.5s
+  iter 2350 blocks 28200 last=core is not a single cycle (core=277 walk=20) t=43.0s
+  iter 2400 blocks 28800 last=core is not a single cycle (core=472 walk=41) t=43.6s
+  iter 2450 blocks 29400 last=core is not a single cycle (core=502 walk=31) t=43.8s
+  iter 2500 blocks 30000 last=core is not a single cycle (core=360 walk=17) t=44.8s
+  iter 2550 blocks 30600 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[0, 5] core_ t=45.0s
+  iter 2600 blocks 31200 last=core is not a single cycle (core=356 walk=21) t=45.7s
+  iter 2650 blocks 31800 last=core is not a single cycle (core=512 walk=22) t=46.0s
+  iter 2700 blocks 32400 last=core is not a single cycle (core=502 walk=30) t=46.3s
+  iter 2750 blocks 33000 last=core is not a single cycle (core=419 walk=7) t=46.6s
+  iter 2800 blocks 33600 last=core is not a single cycle (core=502 walk=26) t=46.9s
+  iter 2850 blocks 34200 last=core is not a single cycle (core=547 walk=42) t=47.1s
+  iter 2900 blocks 34800 last=core is not a single cycle (core=424 walk=43) t=47.3s
+  iter 2950 blocks 35400 last=core is not a single cycle (core=366 walk=44) t=47.6s
+  iter 3000 blocks 36000 last=core is not a single cycle (core=467 walk=41) t=48.3s
+  iter 3050 blocks 36600 last=core is not a single cycle (core=433 walk=7) t=48.8s
+  iter 3100 blocks 37200 last=core is not a single cycle (core=453 walk=21) t=49.6s
+  iter 3150 blocks 37800 last=core is not a single cycle (core=478 walk=30) t=50.2s
+  iter 3200 blocks 38400 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[5, 6] core_ t=50.4s
+  iter 3250 blocks 39000 last=core is not a single cycle (core=472 walk=20) t=51.2s
+  iter 3300 blocks 39600 last=core is not a single cycle (core=419 walk=16) t=51.7s
+  iter 3350 blocks 40200 last=core is not a single cycle (core=419 walk=20) t=52.1s
+  iter 3400 blocks 40800 last=core is not a single cycle (core=320 walk=32) t=54.0s
+  iter 3450 blocks 41400 last=core is not a single cycle (core=252 walk=26) t=54.2s
+  iter 3500 blocks 42000 last=core is not a single cycle (core=548 walk=31) t=54.5s
+  iter 3550 blocks 42600 last=core is not a single cycle (core=369 walk=21) t=54.9s
+  iter 3600 blocks 43200 last=core is not a single cycle (core=376 walk=32) t=55.3s
+  iter 3650 blocks 43800 last=core is not a single cycle (core=524 walk=42) t=55.9s
+  iter 3700 blocks 44400 last=core is not a single cycle (core=500 walk=41) t=56.2s
+  iter 3750 blocks 45000 last=core is not a single cycle (core=476 walk=40) t=56.4s
+  iter 3800 blocks 45600 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[1, 2, 5, 6] t=57.1s
+  iter 3850 blocks 46200 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[1, 2, 4, 5, t=57.3s
+  iter 3900 blocks 46800 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[1, 3, 5] co t=58.9s
+  iter 3950 blocks 47400 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[0, 2] core_ t=59.6s
+  iter 4000 blocks 48000 last=core is not a single cycle (core=364 walk=20) t=59.9s
+  iter 4050 blocks 48600 last=core is not a single cycle (core=429 walk=23) t=60.1s
+  iter 4100 blocks 49200 last=core is not a single cycle (core=388 walk=26) t=60.4s
+  iter 4150 blocks 49800 last=core is not a single cycle (core=488 walk=7) t=61.0s
+  iter 4200 blocks 50400 last=core is not a single cycle (core=498 walk=26) t=62.8s
+  iter 4250 blocks 51000 last=mutual exclusion / unique cycle fail at (1, 0, 0, 0, 0, 0, 2): priv=[1, 6] core_ t=63.3s
+  iter 4300 blocks 51600 last=mutual exclusion / unique cycle fail at (1, 0, 0, 0, 0, 0, 2): priv=[1, 6] core_ t=63.6s
+  iter 4350 blocks 52200 last=core is not a single cycle (core=319 walk=22) t=63.9s
+  iter 4400 blocks 52800 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[5, 6] core_ t=64.4s
+  iter 4450 blocks 53400 last=mutual exclusion / unique cycle fail at (1, 0, 0, 0, 0, 0, 5): priv=[0, 6] core_ t=65.2s
+  iter 4500 blocks 54000 last=core is not a single cycle (core=388 walk=27) t=65.9s
+  iter 4550 blocks 54600 last=core is not a single cycle (core=454 walk=26) t=66.4s
+  iter 4600 blocks 55200 last=core is not a single cycle (core=502 walk=31) t=66.6s
+  iter 4650 blocks 55800 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[0, 2, 6] co t=66.9s
+  iter 4700 blocks 56400 last=core is not a single cycle (core=427 walk=8) t=67.7s
+  iter 4750 blocks 57000 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[1, 6] core_ t=68.1s
+  iter 4800 blocks 57600 last=core is not a single cycle (core=378 walk=22) t=68.4s
+  iter 4850 blocks 58200 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[2, 6] core_ t=69.3s
+  iter 4900 blocks 58800 last=core is not a single cycle (core=391 walk=26) t=69.6s
+  iter 4950 blocks 59400 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[2, 6] core_ t=69.8s
+  iter 5000 blocks 60000 last=mutual exclusion / unique cycle fail at (0, 0, 1, 1, 1, 0, 1): priv=[1, 6] core_ t=70.8s
+  iter 5050 blocks 60600 last=core is not a single cycle (core=450 walk=26) t=72.5s
+  iter 5100 blocks 61200 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[5, 6] core_ t=72.8s
+  iter 5150 blocks 61800 last=core is not a single cycle (core=267 walk=20) t=73.2s
+  iter 5200 blocks 62400 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[5, 6] core_ t=73.5s
+  iter 5250 blocks 63000 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 1, 2): priv=[4, 6] core_ t=74.3s
+  iter 5300 blocks 63600 last=core is not a single cycle (core=377 walk=8) t=75.0s
+  iter 5350 blocks 64200 last=core is not a single cycle (core=460 walk=24) t=75.7s
+  iter 5400 blocks 64800 last=core is not a single cycle (core=519 walk=29) t=76.1s
+  iter 5450 blocks 65400 last=core is not a single cycle (core=413 walk=8) t=76.6s
+  iter 5500 blocks 66000 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[0, 6] core_ t=77.2s
+  iter 5550 blocks 66600 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 5): priv=[5, 6] core_ t=78.7s
+  iter 5600 blocks 67200 last=core is not a single cycle (core=477 walk=24) t=81.3s
+  iter 5650 blocks 67800 last=core is not a single cycle (core=342 walk=7) t=81.6s
+  iter 5700 blocks 68400 last=core is not a single cycle (core=438 walk=25) t=81.8s
+  iter 5750 blocks 69000 last=core is not a single cycle (core=430 walk=25) t=82.1s
+  iter 5800 blocks 69600 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[5, 6] core_ t=82.3s
+  iter 5850 blocks 70200 last=mutual exclusion / unique cycle fail at (0, 0, 1, 0, 0, 0, 3): priv=[1, 6] core_ t=82.8s
+  iter 5900 blocks 70800 last=mutual exclusion / unique cycle fail at (1, 0, 1, 0, 0, 0, 3): priv=[2, 3, 6] co t=83.4s
+  iter 5950 blocks 71400 last=mutual exclusion / unique cycle fail at (1, 0, 1, 1, 1, 0, 4): priv=[4, 6] core_ t=85.4s
+  iter 6000 blocks 72000 last=core is not a single cycle (core=401 walk=29) t=85.7s
+  iter 6050 blocks 72600 last=core is not a single cycle (core=490 walk=20) t=86.5s
+  iter 6100 blocks 73200 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 1, 2): priv=[4, 6] core_ t=86.9s
+  iter 6150 blocks 73800 last=core is not a single cycle (core=447 walk=27) t=87.1s
+  iter 6200 blocks 74400 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 1, 2): priv=[4, 6] core_ t=87.4s
+  iter 6250 blocks 75000 last=core is not a single cycle (core=367 walk=9) t=87.7s
+  iter 6300 blocks 75600 last=core is not a single cycle (core=494 walk=9) t=87.9s
+  iter 6350 blocks 76200 last=core is not a single cycle (core=407 walk=9) t=88.2s
+  iter 6400 blocks 76800 last=core is not a single cycle (core=334 walk=8) t=88.4s
+  iter 6450 blocks 77400 last=core is not a single cycle (core=404 walk=22) t=89.2s
+{"ms": [2, 2, 2, 3, 2, 2, 6], "mode": "cycle", "root": 0, "status": "UNKNOWN", "iters": 6493, "blocks": 77916, "time_s": 90.012, "product": 576, "tag": "n7_below_864"}
+=== CEGAR 2,2,2,3,2,2,7 product 672 root 0 timeout 90.0 ===
+  iter 50 blocks 600 last=core is not a single cycle (core=437 walk=22) t=7.4s
+  iter 100 blocks 1200 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 1, 2): priv=[4, 6] core_ t=11.4s
+  iter 150 blocks 1800 last=core is not a single cycle (core=561 walk=17) t=15.2s
+  iter 200 blocks 2400 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[5, 6] core_ t=23.4s
+  iter 250 blocks 3000 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[1, 3, 4, 5] t=24.4s
+  iter 300 blocks 3600 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[0, 5, 6] co t=28.8s
+  iter 350 blocks 4200 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[3, 5] core_ t=30.8s
+  iter 400 blocks 4800 last=core is not a single cycle (core=620 walk=22) t=35.5s
+  iter 450 blocks 5400 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 1, 2): priv=[4, 6] core_ t=37.1s
+  iter 500 blocks 6000 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 6): priv=[0, 5, 6] co t=38.6s
+  iter 550 blocks 6600 last=core is not a single cycle (core=582 walk=23) t=39.2s
+  iter 600 blocks 7200 last=core is not a single cycle (core=442 walk=25) t=40.3s
+  iter 650 blocks 7800 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[0, 6] core_ t=42.6s
+  iter 700 blocks 8400 last=mutual exclusion / unique cycle fail at (1, 0, 0, 2, 0, 1, 1): priv=[0, 1, 3, 4, t=43.1s
+  iter 750 blocks 9000 last=core is not a single cycle (core=466 walk=22) t=45.0s
+  iter 800 blocks 9600 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[5, 6] core_ t=45.5s
+  iter 850 blocks 10200 last=core is not a single cycle (core=415 walk=21) t=48.7s
+  iter 900 blocks 10800 last=mutual exclusion / unique cycle fail at (1, 0, 0, 0, 0, 0, 2): priv=[1, 6] core_ t=49.8s
+  iter 950 blocks 11400 last=core is not a single cycle (core=504 walk=42) t=51.1s
+  iter 1000 blocks 12000 last=core is not a single cycle (core=455 walk=24) t=51.8s
+  iter 1050 blocks 12600 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[0, 5] core_ t=53.3s
+  iter 1100 blocks 13200 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 2): priv=[0, 5] core_ t=54.0s
+  iter 1150 blocks 13800 last=mutual exclusion / unique cycle fail at (1, 0, 1, 1, 1, 0, 4): priv=[1, 2, 6] co t=54.8s
+  iter 1200 blocks 14400 last=core is not a single cycle (core=554 walk=26) t=58.1s
+  iter 1250 blocks 15000 last=core is not a single cycle (core=544 walk=27) t=58.5s
+  iter 1300 blocks 15600 last=core is not a single cycle (core=452 walk=26) t=59.0s
+  iter 1350 blocks 16200 last=core is not a single cycle (core=359 walk=6) t=60.1s
+  iter 1400 blocks 16800 last=core is not a single cycle (core=266 walk=21) t=62.9s
+  iter 1450 blocks 17400 last=core is not a single cycle (core=405 walk=28) t=65.9s
+  iter 1500 blocks 18000 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 0, 3): priv=[0, 5] core_ t=69.6s
+  iter 1550 blocks 18600 last=core is not a single cycle (core=436 walk=25) t=78.2s
+  iter 1600 blocks 19200 last=core is not a single cycle (core=371 walk=24) t=79.2s
+  iter 1650 blocks 19800 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 1, 2): priv=[4, 6] core_ t=84.4s
+  iter 1700 blocks 20400 last=mutual exclusion / unique cycle fail at (0, 0, 0, 0, 0, 1, 2): priv=[4, 6] core_ t=85.3s
+  iter 1750 blocks 21000 last=core is not a single cycle (core=450 walk=40) t=89.6s
+{"ms": [2, 2, 2, 3, 2, 2, 7], "mode": "cycle", "root": 0, "status": "UNKNOWN", "iters": 1783, "blocks": 21396, "time_s": 90.003, "product": 672, "tag": "n7_below_864"}
+=== CEGAR 2,2,2,3,2,2,8 product 768 root 0 timeout 90.0 ===

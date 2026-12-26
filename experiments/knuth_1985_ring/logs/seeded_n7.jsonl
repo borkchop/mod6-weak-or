@@ -1,0 +1,1 @@
+{"ms": [3, 2, 2, 2, 3, 3, 3], "product": 648, "bits": 10, "complete": false, "root": 0, "vars": 78643, "clauses": 250287, "build_s": 0.061, "solve_s": 6.732, "status": "UNSATISFIABLE", "solver": "cadical", "timeout": 600, "fixed": true}

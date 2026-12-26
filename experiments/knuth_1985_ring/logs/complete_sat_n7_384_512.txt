@@ -1,0 +1,5 @@
+=== SAT 2,2,2,3,2,2,4 product 384 solver kissat timeout 180 ===
+{"ms": [2, 2, 2, 3, 2, 2, 4], "product": 384, "bits": 9, "complete": true, "root": 6, "vars": 38548, "clauses": 124065, "build_s": 0.052, "solve_s": 167.776, "status": "UNSATISFIABLE", "solver": "kissat", "timeout": 180, "tag": "n7_below_864"}
+=== SAT 2,2,2,3,2,2,5 product 480 solver kissat timeout 180 ===
+{"ms": [2, 2, 2, 3, 2, 2, 5], "product": 480, "bits": 9, "complete": true, "root": 6, "vars": 52512, "clauses": 169570, "build_s": 0.057, "solve_s": 180.004, "status": "UNKNOWN", "solver": "kissat", "timeout": 180, "tag": "n7_below_864"}
+=== SAT 2,2,2,3,2,3,3 product 432 solver kissat timeout 180 ===

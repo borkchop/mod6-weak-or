@@ -1,0 +1,801 @@
+[
+  {
+    "ms": [
+      2,
+      2,
+      2,
+      3,
+      2,
+      2,
+      3
+    ],
+    "product": 288,
+    "verdict": "UNSAT_TWO_SOLVERS",
+    "runs": [
+      {
+        "solver": "cadical",
+        "root": 3,
+        "status": "UNSATISFIABLE",
+        "solve_s": 7.187,
+        "complete": true,
+        "timeout": 60,
+        "verified": null
+      },
+      {
+        "solver": "kissat",
+        "root": 3,
+        "status": "UNSATISFIABLE",
+        "solve_s": 11.88,
+        "complete": true,
+        "timeout": 60,
+        "verified": null
+      }
+    ]
+  },
+  {
+    "ms": [
+      2,
+      2,
+      2,
+      3,
+      2,
+      2,
+      4
+    ],
+    "product": 384,
+    "verdict": "UNSAT_TWO_SOLVERS",
+    "runs": [
+      {
+        "solver": "kissat",
+        "root": 6,
+        "status": "UNSATISFIABLE",
+        "solve_s": 167.776,
+        "complete": true,
+        "timeout": 180,
+        "verified": null
+      },
+      {
+        "solver": "cadical",
+        "root": 6,
+        "status": "UNSATISFIABLE",
+        "solve_s": 332.154,
+        "complete": true,
+        "timeout": 600,
+        "verified": null
+      }
+    ]
+  },
+  {
+    "ms": [
+      2,
+      2,
+      2,
+      3,
+      2,
+      3,
+      3
+    ],
+    "product": 432,
+    "verdict": "UNSAT_TWO_SOLVERS",
+    "runs": [
+      {
+        "solver": "kissat",
+        "root": 3,
+        "status": "UNSATISFIABLE",
+        "solve_s": 148.884,
+        "complete": true,
+        "timeout": 600,
+        "verified": null
+      },
+      {
+        "solver": "cadical",
+        "root": 3,
+        "status": "UNSATISFIABLE",
+        "solve_s": 318.259,
+        "complete": true,
+        "timeout": 600,
+        "verified": null
+      }
+    ]
+  },
+  {
+    "ms": [
+      2,
+      2,
+      3,
+      2,
+      2,
+      3,
+      3
+    ],
+    "product": 432,
+    "verdict": "UNSAT_TWO_SOLVERS",
+    "runs": [
+      {
+        "solver": "cadical",
+        "root": 2,
+        "status": "UNSATISFIABLE",
+        "solve_s": 355.437,
+        "complete": true,
+        "timeout": 600,
+        "verified": null
+      },
+      {
+        "solver": "kissat",
+        "root": 2,
+        "status": "UNSATISFIABLE",
+        "solve_s": 160.821,
+        "complete": true,
+        "timeout": 600,
+        "verified": null
+      }
+    ]
+  },
+  {
+    "ms": [
+      2,
+      2,
+      3,
+      2,
+      3,
+      2,
+      3
+    ],
+    "product": 432,
+    "verdict": "UNSAT_TWO_SOLVERS",
+    "runs": [
+      {
+        "solver": "kissat",
+        "root": 2,
+        "status": "UNSATISFIABLE",
+        "solve_s": 65.991,
+        "complete": true,
+        "timeout": 600,
+        "verified": null
+      },
+      {
+        "solver": "cadical",
+        "root": 2,
+        "status": "UNSATISFIABLE",
+        "solve_s": 86.455,
+        "complete": true,
+        "timeout": 600,
+        "verified": null
+      }
+    ]
+  },
+  {
+    "ms": [
+      2,
+      2,
+      2,
+      3,
+      2,
+      2,
+      5
+    ],
+    "product": 480,
+    "verdict": "UNSAT_TWO_SOLVERS",
+    "runs": [
+      {
+        "solver": "kissat",
+        "root": 6,
+        "status": "UNKNOWN",
+        "solve_s": 180.004,
+        "complete": true,
+        "timeout": 180,
+        "verified": null
+      },
+      {
+        "solver": "kissat",
+        "root": 6,
+        "status": "UNKNOWN",
+        "solve_s": 900.006,
+        "complete": true,
+        "timeout": 900,
+        "verified": null
+      },
+      {
+        "solver": "kissat",
+        "root": 3,
+        "status": "UNSATISFIABLE",
+        "solve_s": 1710.858,
+        "complete": true,
+        "timeout": 1800,
+        "verified": null
+      },
+      {
+        "solver": "cadical",
+        "root": 6,
+        "status": "UNKNOWN",
+        "solve_s": 1800.027,
+        "complete": true,
+        "timeout": 1800,
+        "verified": null
+      },
+      {
+        "solver": "cadical",
+        "root": 3,
+        "status": "UNKNOWN",
+        "solve_s": 2400.022,
+        "complete": true,
+        "timeout": 2400,
+        "verified": null
+      },
+      {
+        "solver": "cadical",
+        "root": 3,
+        "status": "UNSATISFIABLE",
+        "solve_s": 4705.309,
+        "complete": true,
+        "timeout": 7200,
+        "verified": null
+      }
+    ]
+  },
+  {
+    "ms": [
+      2,
+      2,
+      2,
+      4,
+      2,
+      2,
+      4
+    ],
+    "product": 512,
+    "verdict": "UNSAT_TWO_SOLVERS",
+    "runs": [
+      {
+        "solver": "kissat",
+        "root": 3,
+        "status": "UNKNOWN",
+        "solve_s": 900.036,
+        "complete": true,
+        "timeout": 900,
+        "verified": null
+      },
+      {
+        "solver": "kissat",
+        "root": 0,
+        "status": "UNSATISFIABLE",
+        "solve_s": 1650.238,
+        "complete": true,
+        "timeout": 3600,
+        "verified": null
+      },
+      {
+        "solver": "cadical",
+        "root": 0,
+        "status": "UNSATISFIABLE",
+        "solve_s": 3710.803,
+        "complete": true,
+        "timeout": 7200,
+        "verified": null
+      }
+    ]
+  },
+  {
+    "ms": [
+      2,
+      2,
+      2,
+      3,
+      2,
+      2,
+      6
+    ],
+    "product": 576,
+    "verdict": "UNKNOWN",
+    "runs": [
+      {
+        "solver": "kissat",
+        "root": 3,
+        "status": "UNKNOWN",
+        "solve_s": 7200.008,
+        "complete": true,
+        "timeout": 7200,
+        "verified": null
+      }
+    ]
+  },
+  {
+    "ms": [
+      2,
+      2,
+      2,
+      3,
+      2,
+      3,
+      4
+    ],
+    "product": 576,
+    "verdict": "UNKNOWN",
+    "runs": [
+      {
+        "solver": "kissat",
+        "root": 6,
+        "status": "UNKNOWN",
+        "solve_s": 3600.007,
+        "complete": true,
+        "timeout": 3600,
+        "verified": null
+      },
+      {
+        "solver": "cadical",
+        "root": 3,
+        "status": "UNKNOWN",
+        "solve_s": 7200.05,
+        "complete": true,
+        "timeout": 7200,
+        "verified": null
+      }
+    ]
+  },
+  {
+    "ms": [
+      2,
+      2,
+      2,
+      3,
+      2,
+      4,
+      3
+    ],
+    "product": 576,
+    "verdict": "UNKNOWN",
+    "runs": [
+      {
+        "solver": "kissat",
+        "root": 5,
+        "status": "UNKNOWN",
+        "solve_s": 7200.009,
+        "complete": true,
+        "timeout": 7200,
+        "verified": null
+      }
+    ]
+  },
+  {
+    "ms": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      2,
+      4
+    ],
+    "product": 576,
+    "verdict": "OPEN",
+    "runs": []
+  },
+  {
+    "ms": [
+      2,
+      2,
+      3,
+      2,
+      2,
+      3,
+      4
+    ],
+    "product": 576,
+    "verdict": "UNKNOWN",
+    "runs": [
+      {
+        "solver": "cadical",
+        "root": 2,
+        "status": "UNKNOWN",
+        "solve_s": 7200.028,
+        "complete": true,
+        "timeout": 7200,
+        "verified": null
+      }
+    ]
+  },
+  {
+    "ms": [
+      2,
+      2,
+      3,
+      2,
+      3,
+      2,
+      4
+    ],
+    "product": 576,
+    "verdict": "OPEN",
+    "runs": []
+  },
+  {
+    "ms": [
+      2,
+      2,
+      3,
+      2,
+      4,
+      2,
+      3
+    ],
+    "product": 576,
+    "verdict": "OPEN",
+    "runs": []
+  },
+  {
+    "ms": [
+      2,
+      2,
+      3,
+      3,
+      2,
+      2,
+      4
+    ],
+    "product": 576,
+    "verdict": "OPEN",
+    "runs": []
+  },
+  {
+    "ms": [
+      2,
+      2,
+      2,
+      4,
+      2,
+      2,
+      5
+    ],
+    "product": 640,
+    "verdict": "OPEN",
+    "runs": []
+  },
+  {
+    "ms": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3
+    ],
+    "product": 648,
+    "verdict": "UNKNOWN",
+    "runs": [
+      {
+        "solver": "kissat",
+        "root": 3,
+        "status": "UNKNOWN",
+        "solve_s": 1800.007,
+        "complete": true,
+        "timeout": 1800,
+        "verified": null
+      }
+    ]
+  },
+  {
+    "ms": [
+      2,
+      2,
+      3,
+      2,
+      3,
+      3,
+      3
+    ],
+    "product": 648,
+    "verdict": "UNKNOWN",
+    "runs": [
+      {
+        "solver": "cadical",
+        "root": 2,
+        "status": "UNKNOWN",
+        "solve_s": 2700.076,
+        "complete": true,
+        "timeout": 2700,
+        "verified": null
+      }
+    ]
+  },
+  {
+    "ms": [
+      2,
+      2,
+      3,
+      3,
+      2,
+      3,
+      3
+    ],
+    "product": 648,
+    "verdict": "OPEN",
+    "runs": []
+  },
+  {
+    "ms": [
+      2,
+      3,
+      2,
+      3,
+      2,
+      3,
+      3
+    ],
+    "product": 648,
+    "verdict": "OPEN",
+    "runs": []
+  },
+  {
+    "ms": [
+      2,
+      2,
+      2,
+      3,
+      2,
+      2,
+      7
+    ],
+    "product": 672,
+    "verdict": "OPEN",
+    "runs": []
+  },
+  {
+    "ms": [
+      2,
+      2,
+      2,
+      3,
+      2,
+      3,
+      5
+    ],
+    "product": 720,
+    "verdict": "UNKNOWN",
+    "runs": [
+      {
+        "solver": "kissat",
+        "root": 3,
+        "status": "UNKNOWN",
+        "solve_s": 2700.068,
+        "complete": true,
+        "timeout": 2700,
+        "verified": null
+      }
+    ]
+  },
+  {
+    "ms": [
+      2,
+      2,
+      2,
+      3,
+      2,
+      5,
+      3
+    ],
+    "product": 720,
+    "verdict": "OPEN",
+    "runs": []
+  },
+  {
+    "ms": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      2,
+      5
+    ],
+    "product": 720,
+    "verdict": "OPEN",
+    "runs": []
+  },
+  {
+    "ms": [
+      2,
+      2,
+      3,
+      2,
+      2,
+      3,
+      5
+    ],
+    "product": 720,
+    "verdict": "OPEN",
+    "runs": []
+  },
+  {
+    "ms": [
+      2,
+      2,
+      3,
+      2,
+      3,
+      2,
+      5
+    ],
+    "product": 720,
+    "verdict": "OPEN",
+    "runs": []
+  },
+  {
+    "ms": [
+      2,
+      2,
+      3,
+      2,
+      5,
+      2,
+      3
+    ],
+    "product": 720,
+    "verdict": "OPEN",
+    "runs": []
+  },
+  {
+    "ms": [
+      2,
+      2,
+      3,
+      3,
+      2,
+      2,
+      5
+    ],
+    "product": 720,
+    "verdict": "OPEN",
+    "runs": []
+  },
+  {
+    "ms": [
+      2,
+      2,
+      2,
+      3,
+      2,
+      2,
+      8
+    ],
+    "product": 768,
+    "verdict": "OPEN",
+    "runs": []
+  },
+  {
+    "ms": [
+      2,
+      2,
+      2,
+      3,
+      2,
+      4,
+      4
+    ],
+    "product": 768,
+    "verdict": "OPEN",
+    "runs": []
+  },
+  {
+    "ms": [
+      2,
+      2,
+      2,
+      3,
+      4,
+      2,
+      4
+    ],
+    "product": 768,
+    "verdict": "OPEN",
+    "runs": []
+  },
+  {
+    "ms": [
+      2,
+      2,
+      2,
+      4,
+      2,
+      2,
+      6
+    ],
+    "product": 768,
+    "verdict": "OPEN",
+    "runs": []
+  },
+  {
+    "ms": [
+      2,
+      2,
+      2,
+      4,
+      2,
+      3,
+      4
+    ],
+    "product": 768,
+    "verdict": "UNKNOWN",
+    "runs": [
+      {
+        "solver": "kissat",
+        "root": 3,
+        "status": "UNKNOWN",
+        "solve_s": 2700.016,
+        "complete": true,
+        "timeout": 2700,
+        "verified": null
+      }
+    ]
+  },
+  {
+    "ms": [
+      2,
+      2,
+      3,
+      2,
+      2,
+      4,
+      4
+    ],
+    "product": 768,
+    "verdict": "OPEN",
+    "runs": []
+  },
+  {
+    "ms": [
+      2,
+      2,
+      3,
+      2,
+      4,
+      2,
+      4
+    ],
+    "product": 768,
+    "verdict": "OPEN",
+    "runs": []
+  },
+  {
+    "ms": [
+      2,
+      2,
+      3,
+      4,
+      2,
+      2,
+      4
+    ],
+    "product": 768,
+    "verdict": "OPEN",
+    "runs": []
+  },
+  {
+    "ms": [
+      2,
+      2,
+      4,
+      2,
+      3,
+      2,
+      4
+    ],
+    "product": 768,
+    "verdict": "OPEN",
+    "runs": []
+  },
+  {
+    "ms": [
+      2,
+      2,
+      2,
+      5,
+      2,
+      2,
+      5
+    ],
+    "product": 800,
+    "verdict": "OPEN",
+    "runs": []
+  }
+]

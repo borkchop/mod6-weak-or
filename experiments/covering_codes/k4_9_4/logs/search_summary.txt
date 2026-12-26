@@ -1,0 +1,19 @@
+K_4(9,4) search summary
+space=262144 ball=12826
+
+published linear64: uncovered=0 radius=4 unique_per_word=672 delete_one_holes=672
+lowunique linear64: uncovered=0 radius=4 unique_per_word=166 delete_one_holes=166
+
+best M=63 nearcover: uncovered=166 radius=5
+no verified covering with M<=63
+
+methods:
+- 1-opt / LAHC / SA / 3-word LNS from 166-hole start: stuck at 166
+- exhaustive dist-1 1-mutation of all linear 63-subsets: stuck at 166
+- exhaustive dist-1 2-mutation of 8 linear 63-subsets: stuck at 166
+- 4-thread global search 480s: best 166
+- greedy M=63: 958 holes
+- octacode greedy 63: 3604 holes
+- CP-SAT dist-1 M=64: feasible
+- CP-SAT dist-1 M=63: UNKNOWN after 600s
+- CP-SAT dist-2 M=63: OOM

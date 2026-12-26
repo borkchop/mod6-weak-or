@@ -1,0 +1,39 @@
+start mode=local seconds=480.000000 threads=4
+BEST n=102 score=1425 K6=632 I6=793 edges=2577 tag=loaded
+tabu-th2-k0 iter=2000 score=1500 local_best=1436 t=17.9531
+sa-th3-k0 iter=2000 score=4305 local_best=1432 t=18.2036
+sa-th1-k0 iter=2000 score=2445 local_best=1425 t=18.3016
+tabu-th0-k0 iter=2000 score=1722 local_best=1425 t=18.4599
+BEST n=102 score=1423 K6=700 I6=723 edges=2575 tag=tabu-th2-k0
+BEST n=102 score=1420 K6=740 I6=680 edges=2575 tag=tabu-th2-k0
+sa-th3-k0 iter=4000 score=2712 local_best=1432 t=36.7078
+tabu-th2-k0 iter=4000 score=1700 local_best=1420 t=36.7111
+sa-th1-k0 iter=4000 score=1996 local_best=1425 t=37.2374
+tabu-th0-k0 iter=4000 score=2969 local_best=1425 t=37.5248
+tabu-th3-k1 iter=2000 score=17678 local_best=17660 t=57.3107
+tabu-th1-k1 iter=2000 score=3820 local_best=1425 t=62.8694
+sa-th2-k1 iter=2000 score=1475 local_best=1474 t=63.0088
+sa-th0-k1 iter=2000 score=2623 local_best=1434 t=63.2619
+tabu-th3-k1 iter=4000 score=16261 local_best=16255 t=78.0412
+tabu-th1-k1 iter=4000 score=1839 local_best=1425 t=80.8512
+sa-th2-k1 iter=4000 score=5701 local_best=1453 t=81.2121
+sa-th0-k1 iter=4000 score=4044 local_best=1434 t=81.4751
+BEST n=102 score=1419 K6=757 I6=662 edges=2575 tag=tabu-th0-k2
+BEST n=102 score=1412 K6=737 I6=675 edges=2577 tag=tabu-th0-k2
+BEST n=102 score=1408 K6=708 I6=700 edges=2576 tag=tabu-th0-k2
+tabu-th2-k2 iter=2000 score=17682 local_best=17682 t=102.519
+sa-th3-k2 iter=2000 score=17321 local_best=17311 t=103.412
+tabu-th0-k2 iter=2000 score=1586 local_best=1408 t=107.958
+sa-th1-k2 iter=2000 score=7384 local_best=1414 t=108.067
+tabu-th2-k2 iter=4000 score=16463 local_best=16370 t=123.096
+sa-th3-k2 iter=4000 score=16338 local_best=16338 t=123.523
+sa-th1-k2 iter=4000 score=1810 local_best=1414 t=126.334
+tabu-th0-k2 iter=4000 score=1753 local_best=1408 t=126.548
+tabu-th1-k3 iter=2000 score=17541 local_best=17540 t=147.65
+sa-th2-k3 iter=2000 score=17212 local_best=17206 t=148.468
+sa-th0-k3 iter=2000 score=1474 local_best=1463 t=152.874
+tabu-th3-k3 iter=2000 score=10163 local_best=1437 t=153.501
+tabu-th1-k3 iter=4000 score=16724 local_best=16589 t=168.308
+sa-th2-k3 iter=4000 score=16274 local_best=16270 t=169.135
+sa-th0-k3 iter=4000 score=1936 local_best=1463 t=171.119
+tabu-th3-k3 iter=4000 score=7190 local_best=1437 t=171.966

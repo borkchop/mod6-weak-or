@@ -8,34 +8,31 @@ It matches a previously posted certificate and is **not** the submission target.
 
 ## Best \(M = 51\) near-miss
 
-`near_miss_q4_n10_R5_M51_holes4.txt` is a 51-word code with covering radius 6
-and exactly 4 uncovered words:
+`near_miss_q4_n10_R5_M51_holes3.txt` is a 51-word code with covering radius 6
+and exactly 3 uncovered words:
 
 ```
-1213032230
-2311022301
-2311022311
-2311022321
+0133200103
+0133200113
+0133200133
 ```
 
 The search path was:
 
-1. Start from the earlier 7-hole code. Those 7 holes form a tight cluster.
-2. Patch the cluster, delete a low-unique word, and re-anneal.
-3. Cooler simulated annealing then reached 6, 5, and 4 holes.
+1. Start from the 4-hole code.
+2. Patch-and-delete produced an alternate 4-hole basin whose holes are the
+   line `01332001{0,1,2,3}3`.
+3. Low-temperature simulated annealing from the original 4-hole code reached
+   3 holes. Further SA, ejection chains, and patch-and-delete did not reach 0.
 
-No verified 51-word covering was found. CP-SAT LNS, WalkSAT-style weighted
-search, \(Z_3\) orbit seeds, and \(12 \times 4 + 3\) coset seeds did not beat
-4 holes.
+No verified 51-word covering was found.
 
 ## Search programs
 
-- `solver.cpp`: verifier, simulated annealing, drop-repair
-- `attack51.cpp`: weighted search with 2-word moves and ruin-and-recreate
-- `lns_export.cpp` + `cpsat_refill.py` + `run_cpsat_lns.py`: CP-SAT LNS
-- `walksat.cpp`: earlier weighted prototype
-- `struct_seed.cpp`: \(Z_3\) and coset-plus-patch seeds
-- `focus.cpp`, `repair.cpp`, `lns.cpp`: additional local search
+- `solver.cpp`: verifier and simulated annealing
+- `push51.cpp`: threshold acceptance, great deluge, ejection chains
+- `attack51.cpp`, `walksat.cpp`, `lns_export.cpp`, `cpsat_refill.py`
+- `struct_seed.cpp`, `focus.cpp`, `repair.cpp`, `lns.cpp`
 
 ## Reference 52-word audit
 

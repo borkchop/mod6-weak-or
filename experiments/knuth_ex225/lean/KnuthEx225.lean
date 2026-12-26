@@ -8,6 +8,7 @@ import KnuthEx225.Small
 import KnuthEx225.Hamiltonian
 import KnuthEx225.EvenLoop
 import KnuthEx225.EvenY1Low
+import KnuthEx225.EvenY1Return
 
 #print axioms KnuthEx225.next_is_edge
 #print axioms KnuthEx225.next_bijective
@@ -22,3 +23,4 @@ import KnuthEx225.EvenY1Low
 #print axioms KnuthEx225.return_even_mid_k
 #print axioms KnuthEx225.return_even_mid_hi
 #print axioms KnuthEx225.return_even_y1_hi
+#print axioms KnuthEx225.return_even_y1_low

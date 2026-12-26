@@ -1,0 +1,292 @@
+[
+  {
+    "family": "klein",
+    "source": "naive",
+    "control_rank": 64,
+    "control_brent_bad": 0,
+    "n_fixed": 0,
+    "n_orbits": 16,
+    "orbit_sizes": {
+      "4": 16
+    },
+    "encode_seconds": 0.35286641120910645,
+    "vars": 265216,
+    "clauses": 1049344,
+    "xors": 6400,
+    "dimacs_vars": 525568,
+    "dimacs_clauses": 2097152,
+    "solvers": {
+      "cryptominisat-xor": {
+        "status": "SAT",
+        "seconds": 0.002352476119995117,
+        "verification": {
+          "valid": true,
+          "rank": 64,
+          "brent_bad": 0,
+          "brent_total": 4096,
+          "first_brent_failure": null,
+          "random_products": 10000,
+          "random_fails": 0,
+          "n": 4,
+          "m": 4,
+          "p": 4
+        }
+      },
+      "kissat": {
+        "status": "SAT",
+        "seconds": 0.5708329677581787,
+        "verification": {
+          "valid": true,
+          "rank": 64,
+          "brent_bad": 0,
+          "brent_total": 4096,
+          "first_brent_failure": null,
+          "random_products": 10000,
+          "random_fails": 0,
+          "n": 4,
+          "m": 4,
+          "p": 4
+        }
+      },
+      "cadical": {
+        "status": "SAT",
+        "seconds": 1.0461828708648682,
+        "verification": {
+          "valid": true,
+          "rank": 64,
+          "brent_bad": 0,
+          "brent_total": 4096,
+          "first_brent_failure": null,
+          "random_products": 10000,
+          "random_fails": 0,
+          "n": 4,
+          "m": 4,
+          "p": 4
+        }
+      }
+    },
+    "negative_control": {
+      "mutation": "flip bit 0 of the first orbit representative U factor",
+      "status": "UNSAT",
+      "seconds": 3.790855407714844e-05
+    }
+  },
+  {
+    "family": "d4",
+    "source": "naive",
+    "control_rank": 64,
+    "control_brent_bad": 0,
+    "n_fixed": 0,
+    "n_orbits": 10,
+    "orbit_sizes": {
+      "4": 4,
+      "8": 6
+    },
+    "encode_seconds": 1.2688543796539307,
+    "vars": 265216,
+    "clauses": 1049056,
+    "xors": 6688,
+    "dimacs_vars": 525856,
+    "dimacs_clauses": 2098304,
+    "solvers": {
+      "cryptominisat-xor": {
+        "status": "SAT",
+        "seconds": 0.003957509994506836,
+        "verification": {
+          "valid": true,
+          "rank": 64,
+          "brent_bad": 0,
+          "brent_total": 4096,
+          "first_brent_failure": null,
+          "random_products": 10000,
+          "random_fails": 0,
+          "n": 4,
+          "m": 4,
+          "p": 4
+        }
+      },
+      "kissat": {
+        "status": "SAT",
+        "seconds": 0.4931511878967285,
+        "verification": {
+          "valid": true,
+          "rank": 64,
+          "brent_bad": 0,
+          "brent_total": 4096,
+          "first_brent_failure": null,
+          "random_products": 10000,
+          "random_fails": 0,
+          "n": 4,
+          "m": 4,
+          "p": 4
+        }
+      },
+      "cadical": {
+        "status": "SAT",
+        "seconds": 0.8672151565551758,
+        "verification": {
+          "valid": true,
+          "rank": 64,
+          "brent_bad": 0,
+          "brent_total": 4096,
+          "first_brent_failure": null,
+          "random_products": 10000,
+          "random_fails": 0,
+          "n": 4,
+          "m": 4,
+          "p": 4
+        }
+      }
+    },
+    "negative_control": {
+      "mutation": "flip bit 0 of the first orbit representative U factor",
+      "status": "UNSAT",
+      "seconds": 3.886222839355469e-05
+    }
+  },
+  {
+    "family": "c3a",
+    "source": "reynolds_naive",
+    "control_rank": 176,
+    "control_brent_bad": 0,
+    "n_fixed": 8,
+    "n_orbits": 56,
+    "orbit_sizes": {
+      "1": 8,
+      "3": 56
+    },
+    "encode_seconds": 3.1762502193450928,
+    "vars": 729488,
+    "clauses": 2886416,
+    "xors": 9856,
+    "dimacs_vars": 1454904,
+    "dimacs_clauses": 5797936,
+    "solvers": {
+      "cryptominisat-xor": {
+        "status": "SAT",
+        "seconds": 0.012135982513427734,
+        "verification": {
+          "valid": true,
+          "rank": 176,
+          "brent_bad": 0,
+          "brent_total": 4096,
+          "first_brent_failure": null,
+          "random_products": 10000,
+          "random_fails": 0,
+          "n": 4,
+          "m": 4,
+          "p": 4
+        }
+      },
+      "kissat": {
+        "status": "SAT",
+        "seconds": 0.9840388298034668,
+        "verification": {
+          "valid": true,
+          "rank": 176,
+          "brent_bad": 0,
+          "brent_total": 4096,
+          "first_brent_failure": null,
+          "random_products": 10000,
+          "random_fails": 0,
+          "n": 4,
+          "m": 4,
+          "p": 4
+        }
+      },
+      "cadical": {
+        "status": "SAT",
+        "seconds": 3.0504086017608643,
+        "verification": {
+          "valid": true,
+          "rank": 176,
+          "brent_bad": 0,
+          "brent_total": 4096,
+          "first_brent_failure": null,
+          "random_products": 10000,
+          "random_fails": 0,
+          "n": 4,
+          "m": 4,
+          "p": 4
+        }
+      }
+    },
+    "negative_control": {
+      "mutation": "flip bit 0 of the first orbit representative U factor",
+      "status": "UNSAT",
+      "seconds": 3.361701965332031e-05
+    }
+  },
+  {
+    "family": "c3b",
+    "source": "reynolds_naive",
+    "control_rank": 192,
+    "control_brent_bad": 0,
+    "n_fixed": 0,
+    "n_orbits": 64,
+    "orbit_sizes": {
+      "3": 64
+    },
+    "encode_seconds": 2.1234750747680664,
+    "vars": 795648,
+    "clauses": 3148800,
+    "xors": 10240,
+    "dimacs_vars": 1591808,
+    "dimacs_clauses": 6343680,
+    "solvers": {
+      "cryptominisat-xor": {
+        "status": "SAT",
+        "seconds": 0.011508941650390625,
+        "verification": {
+          "valid": true,
+          "rank": 192,
+          "brent_bad": 0,
+          "brent_total": 4096,
+          "first_brent_failure": null,
+          "random_products": 10000,
+          "random_fails": 0,
+          "n": 4,
+          "m": 4,
+          "p": 4
+        }
+      },
+      "kissat": {
+        "status": "SAT",
+        "seconds": 1.6966402530670166,
+        "verification": {
+          "valid": true,
+          "rank": 192,
+          "brent_bad": 0,
+          "brent_total": 4096,
+          "first_brent_failure": null,
+          "random_products": 10000,
+          "random_fails": 0,
+          "n": 4,
+          "m": 4,
+          "p": 4
+        }
+      },
+      "cadical": {
+        "status": "SAT",
+        "seconds": 1.8318889141082764,
+        "verification": {
+          "valid": true,
+          "rank": 192,
+          "brent_bad": 0,
+          "brent_total": 4096,
+          "first_brent_failure": null,
+          "random_products": 10000,
+          "random_fails": 0,
+          "n": 4,
+          "m": 4,
+          "p": 4
+        }
+      }
+    },
+    "negative_control": {
+      "mutation": "flip bit 0 of the first orbit representative U factor",
+      "status": "UNSAT",
+      "seconds": 4.172325134277344e-05
+    }
+  }
+]

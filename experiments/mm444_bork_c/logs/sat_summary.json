@@ -1,0 +1,122 @@
+[
+  {
+    "format": [
+      2,
+      2,
+      2
+    ],
+    "rank": 6,
+    "symmetry": "none",
+    "solver": "cryptominisat-xor",
+    "status": "TIMEOUT",
+    "seconds": 60.13466286659241,
+    "vars": 456,
+    "clauses": 1554,
+    "xors": 64,
+    "kissat_status": "TIMEOUT",
+    "kissat_seconds": 60.002846240997314,
+    "cadical_status": "TIMEOUT",
+    "cadical_seconds": 60.00558543205261,
+    "cryptominisat_status": "TIMEOUT",
+    "cryptominisat_seconds": 60.15539908409119
+  },
+  {
+    "format": [
+      2,
+      2,
+      2
+    ],
+    "rank": 7,
+    "symmetry": "none",
+    "solver": "cryptominisat-xor",
+    "status": "SAT",
+    "seconds": 0.17058992385864258,
+    "vars": 532,
+    "clauses": 1813,
+    "xors": 64,
+    "verified": true,
+    "brent_bad": 0,
+    "decoded_rank": 7,
+    "kissat_status": "SAT",
+    "kissat_seconds": 0.2269761562347412,
+    "cadical_status": "SAT",
+    "cadical_seconds": 0.17006802558898926,
+    "cryptominisat_status": "SAT",
+    "cryptominisat_seconds": 0.012346029281616211
+  },
+  {
+    "format": [
+      2,
+      4,
+      4
+    ],
+    "rank": 25,
+    "symmetry": "none",
+    "solver": "cryptominisat-xor",
+    "status": "TIMEOUT",
+    "seconds": 93.10596585273743,
+    "vars": 26400,
+    "clauses": 102475,
+    "xors": 1024
+  },
+  {
+    "format": [
+      4,
+      4,
+      4
+    ],
+    "rank": 46,
+    "symmetry": "none",
+    "solver": "cryptominisat-xor",
+    "status": "TIMEOUT",
+    "seconds": 40.62708854675293,
+    "vars": 190624,
+    "clauses": 753802,
+    "xors": 4096
+  },
+  {
+    "format": [
+      4,
+      4,
+      4
+    ],
+    "rank": 45,
+    "symmetry": "c3",
+    "solver": "cryptominisat-xor",
+    "status": "TIMEOUT",
+    "seconds": 40.26419138908386,
+    "vars": 186480,
+    "clauses": 740295,
+    "xors": 4096
+  },
+  {
+    "format": [
+      4,
+      4,
+      4
+    ],
+    "rank": 48,
+    "symmetry": "c3",
+    "solver": "cryptominisat-xor",
+    "status": "TIMEOUT",
+    "seconds": 31.584230661392212,
+    "vars": 198912,
+    "clauses": 789648,
+    "xors": 4096
+  },
+  {
+    "format": [
+      4,
+      4,
+      4
+    ],
+    "rank": 46,
+    "symmetry": "z2",
+    "solver": "cryptominisat-xor",
+    "status": "UNSAT",
+    "seconds": 0.8483681678771973,
+    "vars": 190624,
+    "clauses": 756010,
+    "xors": 4096
+  }
+]

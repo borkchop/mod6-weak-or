@@ -1,0 +1,66 @@
+{
+  "seed_244": {
+    "valid": true,
+    "rank": 26,
+    "brent_bad": 0,
+    "brent_total": 1024,
+    "first_brent_failure": null,
+    "random_products": 200,
+    "random_fails": 0,
+    "n": 2,
+    "m": 4,
+    "p": 4
+  },
+  "cycled_442": {
+    "valid": true,
+    "rank": 26,
+    "brent_bad": 0,
+    "brent_total": 1024
+  },
+  "column_split": {
+    "concat": {
+      "valid": true,
+      "rank": 52,
+      "brent_bad": 0
+    },
+    "obstruction": {
+      "identical_rank1_shared": 0,
+      "uv_pairs_shared": 0,
+      "left_terms": 26,
+      "right_terms": 26,
+      "concat_rank_after_cancel": 52
+    },
+    "uv_merges": 0,
+    "merged_rank": 52,
+    "needed_shared_for_rank_46": 6,
+    "shared_found": 0
+  },
+  "column_split_swapped_right": {
+    "concat_valid": true,
+    "concat_rank": 52,
+    "obstruction": {
+      "identical_rank1_shared": 0,
+      "uv_pairs_shared": 0,
+      "left_terms": 26,
+      "right_terms": 26,
+      "concat_rank_after_cancel": 52
+    }
+  },
+  "row_split": {
+    "concat": {
+      "valid": true,
+      "rank": 52,
+      "brent_bad": 0
+    },
+    "obstruction": {
+      "identical_rank1_shared": 0,
+      "uv_pairs_shared": 0,
+      "left_terms": 26,
+      "right_terms": 26,
+      "concat_rank_after_cancel": 52
+    },
+    "uv_merges": 0,
+    "merged_rank": 52
+  },
+  "conclusion": "Pure half schemes have support-disjoint V and W factors, so they share neither a rank-1 tensor nor a multiplication (U,V). The concatenation rank is 52, and the 6-term sharing target is unreachable inside the support-disjoint ansatz."
+}

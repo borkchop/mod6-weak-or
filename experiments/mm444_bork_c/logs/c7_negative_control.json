@@ -1,0 +1,6 @@
+{
+  "family": "c7",
+  "status": "UNSAT",
+  "seconds": 4.3392181396484375e-05,
+  "mutation": "flip bit 0 of first orbit representative U"
+}

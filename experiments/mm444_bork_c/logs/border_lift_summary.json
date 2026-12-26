@@ -1,0 +1,216 @@
+{
+  "rank47_drop_one": {
+    "best_exact_brent_bad": 3,
+    "best_drop_index": 0,
+    "drops_with_zero_residual": 0,
+    "all_drops": [
+      {
+        "drop": 0,
+        "exact_brent_bad": 3
+      },
+      {
+        "drop": 1,
+        "exact_brent_bad": 18
+      },
+      {
+        "drop": 2,
+        "exact_brent_bad": 18
+      },
+      {
+        "drop": 3,
+        "exact_brent_bad": 14
+      },
+      {
+        "drop": 4,
+        "exact_brent_bad": 3
+      },
+      {
+        "drop": 5,
+        "exact_brent_bad": 14
+      },
+      {
+        "drop": 6,
+        "exact_brent_bad": 18
+      },
+      {
+        "drop": 7,
+        "exact_brent_bad": 14
+      },
+      {
+        "drop": 8,
+        "exact_brent_bad": 18
+      },
+      {
+        "drop": 9,
+        "exact_brent_bad": 18
+      },
+      {
+        "drop": 10,
+        "exact_brent_bad": 14
+      },
+      {
+        "drop": 11,
+        "exact_brent_bad": 14
+      },
+      {
+        "drop": 12,
+        "exact_brent_bad": 14
+      },
+      {
+        "drop": 13,
+        "exact_brent_bad": 15
+      },
+      {
+        "drop": 14,
+        "exact_brent_bad": 54
+      },
+      {
+        "drop": 15,
+        "exact_brent_bad": 50
+      },
+      {
+        "drop": 16,
+        "exact_brent_bad": 18
+      },
+      {
+        "drop": 17,
+        "exact_brent_bad": 50
+      },
+      {
+        "drop": 18,
+        "exact_brent_bad": 54
+      },
+      {
+        "drop": 19,
+        "exact_brent_bad": 50
+      },
+      {
+        "drop": 20,
+        "exact_brent_bad": 15
+      },
+      {
+        "drop": 21,
+        "exact_brent_bad": 54
+      },
+      {
+        "drop": 22,
+        "exact_brent_bad": 54
+      },
+      {
+        "drop": 23,
+        "exact_brent_bad": 15
+      },
+      {
+        "drop": 24,
+        "exact_brent_bad": 32
+      },
+      {
+        "drop": 25,
+        "exact_brent_bad": 15
+      },
+      {
+        "drop": 26,
+        "exact_brent_bad": 50
+      },
+      {
+        "drop": 27,
+        "exact_brent_bad": 54
+      },
+      {
+        "drop": 28,
+        "exact_brent_bad": 15
+      },
+      {
+        "drop": 29,
+        "exact_brent_bad": 50
+      },
+      {
+        "drop": 30,
+        "exact_brent_bad": 13
+      },
+      {
+        "drop": 31,
+        "exact_brent_bad": 54
+      },
+      {
+        "drop": 32,
+        "exact_brent_bad": 9
+      },
+      {
+        "drop": 33,
+        "exact_brent_bad": 15
+      },
+      {
+        "drop": 34,
+        "exact_brent_bad": 27
+      },
+      {
+        "drop": 35,
+        "exact_brent_bad": 15
+      },
+      {
+        "drop": 36,
+        "exact_brent_bad": 9
+      },
+      {
+        "drop": 37,
+        "exact_brent_bad": 9
+      },
+      {
+        "drop": 38,
+        "exact_brent_bad": 3
+      },
+      {
+        "drop": 39,
+        "exact_brent_bad": 50
+      },
+      {
+        "drop": 40,
+        "exact_brent_bad": 15
+      },
+      {
+        "drop": 41,
+        "exact_brent_bad": 15
+      },
+      {
+        "drop": 42,
+        "exact_brent_bad": 15
+      },
+      {
+        "drop": 43,
+        "exact_brent_bad": 32
+      },
+      {
+        "drop": 44,
+        "exact_brent_bad": 15
+      },
+      {
+        "drop": 45,
+        "exact_brent_bad": 32
+      },
+      {
+        "drop": 46,
+        "exact_brent_bad": 15
+      }
+    ]
+  },
+  "hide_dropped_term_at_eps": {
+    "dual_terms": 47,
+    "eval_eps1_brent_bad": 0
+  },
+  "random_dual_rank46": {
+    "trials": 40,
+    "hits": 0,
+    "best": {
+      "bad0": 125,
+      "bad1": 110,
+      "sum": 235,
+      "sampled": true
+    }
+  },
+  "lift_cost": {
+    "dual_terms": 46,
+    "exact_products_if_both_orders_live": 92,
+    "note": "Evaluating a dual-number bilinear scheme at eps=0 and eps=1 and recovering the first-order tensor uses two exact products per dual term whenever both the constant and eps parts of a factor are live. A 46-term dual degeneration therefore lifts to at most 92 exact products by this interpolation, which does not beat rank 47."
+  }
+}

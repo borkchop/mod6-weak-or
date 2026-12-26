@@ -1,0 +1,33 @@
+{
+  "family": "c7",
+  "control_rank": 344,
+  "n_fixed": 1,
+  "n_orbits": 49,
+  "cms_status": "SAT",
+  "cms_seconds": 0.023621559143066406,
+  "vars": 1425548,
+  "clauses": 5638460,
+  "cms_verification": {
+    "valid": true,
+    "rank": 344,
+    "brent_bad": 0,
+    "brent_total": 4096,
+    "first_brent_failure": null,
+    "random_products": 10000,
+    "random_fails": 0,
+    "n": 4,
+    "m": 4,
+    "p": 4
+  },
+  "dimacs_vars": 2869030,
+  "dimacs_clauses": 11430644,
+  "dimacs_bytes": 259778083,
+  "kissat_status": "SAT",
+  "kissat_seconds": 3.5054941177368164,
+  "kissat_brent_bad": 0,
+  "kissat_rank": 344,
+  "cadical_status": "SAT",
+  "cadical_seconds": 3.8197054862976074,
+  "cadical_brent_bad": 0,
+  "cadical_rank": 344
+}

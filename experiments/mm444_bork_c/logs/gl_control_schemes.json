@@ -1,0 +1,115 @@
+{
+  "c7": {
+    "source": "reynolds_naive",
+    "rank": 344,
+    "n_fixed": 1,
+    "n_orbits": 49,
+    "orbit_sizes": {
+      "1": 1,
+      "7": 49
+    },
+    "verification": {
+      "valid": true,
+      "rank": 344,
+      "brent_bad": 0,
+      "brent_total": 4096,
+      "first_brent_failure": null,
+      "random_products": 10000,
+      "random_fails": 0,
+      "n": 4,
+      "m": 4,
+      "p": 4
+    },
+    "group_order": 7
+  },
+  "klein": {
+    "source": "naive",
+    "rank": 64,
+    "n_fixed": 0,
+    "n_orbits": 16,
+    "orbit_sizes": {
+      "4": 16
+    },
+    "verification": {
+      "valid": true,
+      "rank": 64,
+      "brent_bad": 0,
+      "brent_total": 4096,
+      "first_brent_failure": null,
+      "random_products": 10000,
+      "random_fails": 0,
+      "n": 4,
+      "m": 4,
+      "p": 4
+    },
+    "group_order": 4
+  },
+  "d4": {
+    "source": "naive",
+    "rank": 64,
+    "n_fixed": 0,
+    "n_orbits": 10,
+    "orbit_sizes": {
+      "4": 4,
+      "8": 6
+    },
+    "verification": {
+      "valid": true,
+      "rank": 64,
+      "brent_bad": 0,
+      "brent_total": 4096,
+      "first_brent_failure": null,
+      "random_products": 10000,
+      "random_fails": 0,
+      "n": 4,
+      "m": 4,
+      "p": 4
+    },
+    "group_order": 8
+  },
+  "c3a": {
+    "source": "reynolds_naive",
+    "rank": 176,
+    "n_fixed": 8,
+    "n_orbits": 56,
+    "orbit_sizes": {
+      "1": 8,
+      "3": 56
+    },
+    "verification": {
+      "valid": true,
+      "rank": 176,
+      "brent_bad": 0,
+      "brent_total": 4096,
+      "first_brent_failure": null,
+      "random_products": 10000,
+      "random_fails": 0,
+      "n": 4,
+      "m": 4,
+      "p": 4
+    },
+    "group_order": 3
+  },
+  "c3b": {
+    "source": "reynolds_naive",
+    "rank": 192,
+    "n_fixed": 0,
+    "n_orbits": 64,
+    "orbit_sizes": {
+      "3": 64
+    },
+    "verification": {
+      "valid": true,
+      "rank": 192,
+      "brent_bad": 0,
+      "brent_total": 4096,
+      "first_brent_failure": null,
+      "random_products": 10000,
+      "random_fails": 0,
+      "n": 4,
+      "m": 4,
+      "p": 4
+    },
+    "group_order": 3
+  }
+}

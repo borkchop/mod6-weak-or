@@ -1,0 +1,6 @@
+orbit_size 36
+uniform tried 1296 valid 1296 invalid 0 best 49
+two_family tried 5715360 valid 5715360 invalid 0 best 49
+three_family tried 464214240 valid 464214240 invalid 0 best 49
+random tried 500000 valid 500000 invalid 0 best 49
+best_after_shorten 49 brent_bad 0

@@ -1,0 +1,176 @@
+[
+  {
+    "family": "c3a",
+    "n_fixed": 1,
+    "n_orbits": 15,
+    "expanded_slots": 46,
+    "forced": false,
+    "encode_seconds": 0.7105352878570557,
+    "vars": 190642,
+    "clauses": 753664,
+    "xors": 5584,
+    "dimacs_vars": 377239,
+    "dimacs_clauses": 1505636,
+    "u_centralizer_dim": 6,
+    "w_centralizer_dim": 6,
+    "solvers": {
+      "cryptominisat-xor": {
+        "status": "TIMEOUT",
+        "seconds": 42.769715309143066
+      },
+      "kissat": {
+        "status": "TIMEOUT",
+        "seconds": 40.28583097457886
+      },
+      "cadical": {
+        "status": "TIMEOUT",
+        "seconds": 40.15012979507446
+      }
+    }
+  },
+  {
+    "family": "c3a",
+    "n_fixed": 4,
+    "n_orbits": 14,
+    "expanded_slots": 46,
+    "forced": false,
+    "encode_seconds": 1.0983569622039795,
+    "vars": 190696,
+    "clauses": 753664,
+    "xors": 5632,
+    "dimacs_vars": 377224,
+    "dimacs_clauses": 1505408,
+    "u_centralizer_dim": 6,
+    "w_centralizer_dim": 6,
+    "solvers": {
+      "cryptominisat-xor": {
+        "status": "TIMEOUT",
+        "seconds": 40.06680917739868
+      },
+      "kissat": {
+        "status": "TIMEOUT",
+        "seconds": 40.02158784866333
+      },
+      "cadical": {
+        "status": "TIMEOUT",
+        "seconds": 40.13899874687195
+      }
+    }
+  },
+  {
+    "family": "c3a",
+    "n_fixed": 7,
+    "n_orbits": 13,
+    "expanded_slots": 46,
+    "forced": false,
+    "encode_seconds": 1.051398515701294,
+    "vars": 190750,
+    "clauses": 753664,
+    "xors": 5680,
+    "dimacs_vars": 377209,
+    "dimacs_clauses": 1505180,
+    "u_centralizer_dim": 6,
+    "w_centralizer_dim": 6,
+    "solvers": {
+      "cryptominisat-xor": {
+        "status": "TIMEOUT",
+        "seconds": 40.388100147247314
+      },
+      "kissat": {
+        "status": "TIMEOUT",
+        "seconds": 40.23656892776489
+      },
+      "cadical": {
+        "status": "TIMEOUT",
+        "seconds": 40.11100935935974
+      }
+    }
+  },
+  {
+    "family": "c3b",
+    "n_fixed": 1,
+    "n_orbits": 15,
+    "expanded_slots": 46,
+    "forced": false,
+    "encode_seconds": 0.7197177410125732,
+    "vars": 190648,
+    "clauses": 753664,
+    "xors": 5584,
+    "dimacs_vars": 378268,
+    "dimacs_clauses": 1509728,
+    "u_centralizer_dim": 8,
+    "w_centralizer_dim": 8,
+    "solvers": {
+      "cryptominisat-xor": {
+        "status": "TIMEOUT",
+        "seconds": 40.99844574928284
+      },
+      "kissat": {
+        "status": "TIMEOUT",
+        "seconds": 40.20958590507507
+      },
+      "cadical": {
+        "status": "TIMEOUT",
+        "seconds": 41.80939054489136
+      }
+    }
+  },
+  {
+    "family": "c3b",
+    "n_fixed": 4,
+    "n_orbits": 14,
+    "expanded_slots": 46,
+    "forced": false,
+    "encode_seconds": 0.9219706058502197,
+    "vars": 190720,
+    "clauses": 753664,
+    "xors": 5632,
+    "dimacs_vars": 378304,
+    "dimacs_clauses": 1509632,
+    "u_centralizer_dim": 8,
+    "w_centralizer_dim": 8,
+    "solvers": {
+      "cryptominisat-xor": {
+        "status": "TIMEOUT",
+        "seconds": 41.627806663513184
+      },
+      "kissat": {
+        "status": "TIMEOUT",
+        "seconds": 40.01583218574524
+      },
+      "cadical": {
+        "status": "TIMEOUT",
+        "seconds": 40.21619486808777
+      }
+    }
+  },
+  {
+    "family": "c3b",
+    "n_fixed": 7,
+    "n_orbits": 13,
+    "expanded_slots": 46,
+    "forced": false,
+    "encode_seconds": 1.0738177299499512,
+    "vars": 190792,
+    "clauses": 753664,
+    "xors": 5680,
+    "dimacs_vars": 378340,
+    "dimacs_clauses": 1509536,
+    "u_centralizer_dim": 8,
+    "w_centralizer_dim": 8,
+    "solvers": {
+      "cryptominisat-xor": {
+        "status": "TIMEOUT",
+        "seconds": 40.345499992370605
+      },
+      "kissat": {
+        "status": "TIMEOUT",
+        "seconds": 40.16081213951111
+      },
+      "cadical": {
+        "status": "TIMEOUT",
+        "seconds": 41.13209867477417
+      }
+    }
+  }
+]

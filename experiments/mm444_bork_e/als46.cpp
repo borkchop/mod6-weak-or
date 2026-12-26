@@ -656,7 +656,7 @@ static void als_restart(Rng& rng, int mode) {
             update_W(F, rng, 8);
             res = residual_of(F);
         }
-        if (res <= 16) {
+        if (res <= 24) {
             repair_low(F, rng);
             res = residual_of(F);
             if (res == 0) break;
@@ -686,6 +686,11 @@ static void als_restart(Rng& rng, int mode) {
     }
     update_W(F, rng, 16);
     int res = residual_of(F);
+    if (res > 0 && res <= 24) {
+        repair_low(F, rng);
+        res = residual_of(F);
+        if (res < bestLocal) { bestLocal = res; bestF = F; }
+    }
     int fl[3] = {0, 0, 0};
     bool nd = nondegenerate(F, fl);
     record_best(F, res, nd);

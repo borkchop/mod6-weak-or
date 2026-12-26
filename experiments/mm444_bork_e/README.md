@@ -40,3 +40,5 @@ python3 verify_gf2_444.py --products 10000 certs/VERIFIED_RANK_46.sch   # only i
 ```
 
 Requires `g++` with OpenMP and `minisat`.
+
+See `RESULTS.md` for the run report. Rank 46 was not found.

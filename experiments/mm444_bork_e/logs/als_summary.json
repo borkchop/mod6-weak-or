@@ -1,0 +1,10 @@
+{
+  "seconds": 1577.08,
+  "restarts": 3095,
+  "cycles": 256160,
+  "best_residual": 14,
+  "best_nondegenerate_residual": 18,
+  "best_flattening": [16,16,16],
+  "repairs": 753,
+  "hits46": 0
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "r": 2,
+    "vertices": 36,
+    "edges_H": 18,
+    "edges_strong": 18,
+    "mismatches": 0,
+    "iso": true
+  },
+  {
+    "r": 3,
+    "vertices": 216,
+    "edges_H": 3780,
+    "edges_strong": 3780,
+    "mismatches": 0,
+    "iso": true
+  },
+  {
+    "r": 4,
+    "vertices": 1296,
+    "edges_H": 81000,
+    "edges_strong": 81000,
+    "mismatches": 0,
+    "iso": true
+  },
+  {
+    "r": 5,
+    "vertices": 7776,
+    "edges_H": 5034960,
+    "edges_strong": 5034960,
+    "mismatches": 0,
+    "iso": true
+  }
+]

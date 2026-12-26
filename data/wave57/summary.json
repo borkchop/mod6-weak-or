@@ -1,0 +1,264 @@
+{
+  "iso_all": true,
+  "r3_exact_collapse": true,
+  "r3_max": 36,
+  "pair_summaries": {
+    "3": {
+      "r": 3,
+      "pairs": 25,
+      "headroom_pairs": 0,
+      "certified_zero_gain_pairs": 25,
+      "max_product": 36,
+      "max_theta_product": 36.0
+    },
+    "4": {
+      "r": 4,
+      "pairs": 49,
+      "headroom_pairs": 13,
+      "certified_zero_gain_pairs": 36,
+      "max_product": 75,
+      "max_theta_product": 125.99999999999994
+    },
+    "5": {
+      "r": 5,
+      "pairs": 64,
+      "headroom_pairs": 22,
+      "certified_zero_gain_pairs": 42,
+      "max_product": 162,
+      "max_theta_product": 215.99999999999864
+    }
+  },
+  "product_families": [
+    {
+      "kind": "product",
+      "r": 3,
+      "coeffs": [
+        1,
+        3,
+        0,
+        1,
+        0,
+        0
+      ],
+      "f2": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "f3": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "alpha2": 4,
+      "alpha3": 9,
+      "M": 36,
+      "rank2": 4,
+      "rank3": 4,
+      "n": 4,
+      "standing": 50,
+      "defect": 0,
+      "rectangle": 36,
+      "defect_exact": true,
+      "residues": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "kind": "product",
+      "r": 4,
+      "coeffs": [
+        4,
+        5,
+        0,
+        5,
+        2,
+        1,
+        2,
+        3,
+        0,
+        5
+      ],
+      "f2": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "f3": [
+        1,
+        2,
+        0,
+        2,
+        2,
+        1,
+        2,
+        0,
+        0,
+        2
+      ],
+      "alpha2": 5,
+      "alpha3": 15,
+      "M": 75,
+      "rank2": 4,
+      "rank3": 6,
+      "n": 6,
+      "standing": 126,
+      "defect": 0,
+      "rectangle": 75,
+      "defect_exact": true,
+      "residues": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "kind": "product",
+      "r": 5,
+      "coeffs": [
+        0,
+        1,
+        4,
+        4,
+        1,
+        5,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        4,
+        0,
+        3
+      ],
+      "f2": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "f3": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "alpha2": 6,
+      "alpha3": 27,
+      "M": 162,
+      "rank2": 6,
+      "rank3": 7,
+      "n": 7,
+      "standing": 196,
+      "defect": 0,
+      "rectangle": 162,
+      "defect_exact": true,
+      "residues": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  ],
+  "heuristic_best": {
+    "r4_3_4": 73,
+    "r5_5_6": 99,
+    "r5_5_2": 81
+  },
+  "r4_cpsat": [
+    {
+      "id2": 0,
+      "id3": 4,
+      "product": 60,
+      "theta_product": 83.99999999999996,
+      "incumbent": 60,
+      "exact": true,
+      "status": "OPTIMAL",
+      "time_limit": 45
+    },
+    {
+      "id2": 2,
+      "id3": 4,
+      "product": 60,
+      "theta_product": 83.99999999999996,
+      "incumbent": 60,
+      "exact": false,
+      "status": "FEASIBLE",
+      "time_limit": 45
+    },
+    {
+      "id2": 3,
+      "id3": 4,
+      "product": 75,
+      "theta_product": 125.99999999999994,
+      "incumbent": 75,
+      "exact": false,
+      "status": "FEASIBLE",
+      "time_limit": 90
+    },
+    {
+      "id2": 5,
+      "id3": 4,
+      "product": 60,
+      "theta_product": 83.99999999999996,
+      "incumbent": 60,
+      "exact": false,
+      "status": "FEASIBLE",
+      "time_limit": 45
+    }
+  ],
+  "linear_r3_best": 32,
+  "cubic_r3_best": 54,
+  "cubic_r3_n": 8,
+  "verdict": {
+    "quadratic_beat_product_r3": false,
+    "verified_quadratic_above_75_r4": false,
+    "verified_quadratic_above_162_r5": false,
+    "record_beaten": false,
+    "c_above_half": false
+  }
+}

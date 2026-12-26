@@ -1,0 +1,329 @@
+{
+  "p": 2,
+  "r": 3,
+  "n_forms": 64,
+  "n_zero_sets": 64,
+  "n_classes": 5,
+  "classes": [
+    {
+      "id": 0,
+      "p": 2,
+      "r": 3,
+      "coeffs": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "zeros": 1,
+      "orbit": 7,
+      "degree": 1,
+      "alpha": 4,
+      "alpha_exact": true,
+      "alpha_witness": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "omega": 2,
+      "omega_exact": true,
+      "omega_witness": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "theta": 4.0,
+      "theta_upper": 4.0000001,
+      "theta_min_eigenvalue": 0.0,
+      "theta_prime": 4.0,
+      "hoffman": 4.0,
+      "alpha_star": 4.0,
+      "theta_gap": 0.0
+    },
+    {
+      "id": 1,
+      "p": 2,
+      "r": 3,
+      "coeffs": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "zeros": 3,
+      "orbit": 7,
+      "degree": 3,
+      "alpha": 2,
+      "alpha_exact": true,
+      "alpha_witness": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "omega": 4,
+      "omega_exact": true,
+      "omega_witness": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "theta": 2.0,
+      "theta_upper": 2.0000001,
+      "theta_min_eigenvalue": 0.0,
+      "theta_prime": 2.0,
+      "hoffman": 2.0,
+      "alpha_star": 2.0,
+      "theta_gap": 0.0
+    },
+    {
+      "id": 2,
+      "p": 2,
+      "r": 3,
+      "coeffs": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "zeros": 3,
+      "orbit": 28,
+      "degree": 3,
+      "alpha": 4,
+      "alpha_exact": true,
+      "alpha_witness": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "omega": 2,
+      "omega_exact": true,
+      "omega_witness": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "theta": 4.0,
+      "theta_upper": 4.0000001,
+      "theta_min_eigenvalue": 0.0,
+      "theta_prime": 4.0,
+      "hoffman": 4.0,
+      "alpha_star": 4.0,
+      "theta_gap": 0.0
+    },
+    {
+      "id": 3,
+      "p": 2,
+      "r": 3,
+      "coeffs": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "zeros": 5,
+      "orbit": 21,
+      "degree": 5,
+      "alpha": 2,
+      "alpha_exact": true,
+      "alpha_witness": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "omega": 4,
+      "omega_exact": true,
+      "omega_witness": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "theta": 2.0,
+      "theta_upper": 2.0000001,
+      "theta_min_eigenvalue": 0.0,
+      "theta_prime": 2.0,
+      "hoffman": 3.0,
+      "alpha_star": 2.0,
+      "theta_gap": 0.0
+    },
+    {
+      "id": 4,
+      "p": 2,
+      "r": 3,
+      "coeffs": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "zeros": 7,
+      "orbit": 1,
+      "degree": 7,
+      "alpha": 1,
+      "alpha_exact": true,
+      "alpha_witness": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "omega": 8,
+      "omega_exact": true,
+      "omega_witness": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "theta": 1.0,
+      "theta_upper": 1.0000001,
+      "theta_min_eigenvalue": 0.0,
+      "theta_prime": 1.0,
+      "hoffman": 1.0,
+      "alpha_star": 1.0,
+      "theta_gap": 0.0
+    }
+  ]
+}

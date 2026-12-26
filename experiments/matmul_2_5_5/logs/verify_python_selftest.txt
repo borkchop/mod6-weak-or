@@ -1,0 +1,1 @@
+SELF-TEST OK: naive rank-50 accepted, corruption rejected

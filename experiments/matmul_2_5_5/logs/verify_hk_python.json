@@ -1,0 +1,11 @@
+{
+  "rank_input": 40,
+  "rank_live": 40,
+  "brent_equations": 2500,
+  "discrepancy_count": 0,
+  "max_abs_discrepancy": 0,
+  "ok": true,
+  "sample_discrepancies": [],
+  "field": "Z",
+  "path": "schemes/hopcroft_kerr_40.yml"
+}

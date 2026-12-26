@@ -1,0 +1,8 @@
+search start threads=4 seconds=1500 seed_rank=40 seed2_rank=50
+t=5s f2_steps=95921 f2_flips=5109 f2_plus=88548 f2_red=88548 bestF2=40 f3_steps=169775 bestF3=40 z_steps=404832 bestZ=40 hits=0
+t=10s f2_steps=192472 f2_flips=10357 f2_plus=177577 f2_red=177576 bestF2=40 f3_steps=338385 bestF3=40 z_steps=819436 bestZ=40 hits=0
+t=15s f2_steps=288802 f2_flips=15621 f2_plus=266394 f2_red=266393 bestF2=40 f3_steps=508271 bestF3=40 z_steps=1227487 bestZ=40 hits=0
+t=20s f2_steps=385485 f2_flips=20897 f2_plus=355424 f2_red=355423 bestF2=40 f3_steps=678916 bestF3=40 z_steps=1642010 bestZ=40 hits=0
+t=25s f2_steps=482147 f2_flips=26161 f2_plus=444594 f2_red=444593 bestF2=40 f3_steps=846297 bestF3=40 z_steps=2056282 bestZ=40 hits=0
+t=30s f2_steps=578817 f2_flips=31389 f2_plus=533679 f2_red=533679 bestF2=40 f3_steps=1010541 bestF3=40 z_steps=2470888 bestZ=40 hits=0
+t=35s f2_steps=675325 f2_flips=36615 f2_plus=622616 f2_red=622615 bestF2=40 f3_steps=1177837 bestF3=40 z_steps=2886113 bestZ=40 hits=0

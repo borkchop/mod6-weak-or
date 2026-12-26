@@ -1,0 +1,4 @@
+search start threads=4 seconds=15 seed_rank=50
+t=5s f2_steps=137724 f2_flips=137722 f2_plus=0 f2_red=0 bestF2=50 f3_steps=114195 bestF3=50 z_steps=402665 bestZ=50 hits=0
+t=10s f2_steps=279196 f2_flips=279194 f2_plus=0 f2_red=0 bestF2=50 f3_steps=229765 bestF3=50 z_steps=790863 bestZ=50 hits=0
+t=15s f2_steps=420672 f2_flips=420670 f2_plus=0 f2_red=0 bestF2=50 f3_steps=348247 bestF3=50 z_steps=1204248 bestZ=50 hits=0

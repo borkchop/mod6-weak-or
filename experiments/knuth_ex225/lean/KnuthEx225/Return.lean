@@ -772,4 +772,172 @@ theorem high_hi_block (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (y z t : Nat)
   change next m hm (next m hm (next m hm a)) = _
   rw [hab, hbc, hcd]
 
+def highState (m y z t : Nat) (hy : y < m) (hm : 0 < m) : Vertex m :=
+  { x := t % m, y := y, z := (z + t) % m
+    hx := Nat.mod_lt _ hm, hy := hy, hz := Nat.mod_lt _ hm }
+
+theorem even_k_sub (m : Nat) (heven : m % 2 = 0) (hm : m > 1) :
+    m - (m / 2 + 1) = m / 2 - 1 := by
+  omega
+
+/-- Even high return: `(y, z)` with `y ≥ k` and `z ≥ k` returns to `(m - z, y)`. -/
+theorem return_high_hi_even (m : Nat) (hm : m > 1) (heven : m % 2 = 0)
+    (y z : Nat) (hy : y < m) (hz : z < m)
+    (hyk : m / 2 + 1 ≤ y) (hzk : m / 2 + 1 ≤ z) :
+    firstReturn m hm y z hy hz = sectionPoint m (m - z) y (by omega) hy hm := by
+  let v0 := sectionPoint m y z hy hz hm
+  have hblocks : ∀ n, n ≤ m - z →
+      iterate (next m hm) (3 * n) v0 =
+        highState m y z n hy (by omega) := by
+    intro n
+    induction n with
+    | zero =>
+      intro _
+      apply Vertex.ext
+      · simp [v0, sectionPoint, highState, iterate]
+      · simp [v0, sectionPoint, highState, iterate]
+      · simp [v0, sectionPoint, highState, iterate, Nat.mod_eq_of_lt hz]
+    | succ n ih =>
+      intro hn
+      have hn' : n ≤ m - z := by omega
+      have hprev := ih hn'
+      have ht : n + 1 < m / 2 + 1 := by
+        have hmz : m - z ≤ m / 2 - 1 := by
+          have hzle : m - z ≤ m - (m / 2 + 1) := Nat.sub_le_sub_left hzk m
+          have hk : m - (m / 2 + 1) = m / 2 - 1 := even_k_sub m heven hm
+          omega
+        have hnle : n + 1 ≤ m - z := hn
+        have : n + 1 ≤ m / 2 - 1 := Nat.le_trans hnle hmz
+        have hhalf : m / 2 - 1 < m / 2 + 1 := by
+          have : 1 ≤ m / 2 := by
+            have : 2 ≤ m := by omega
+            have hdiv := Nat.div_le_div_right (c := 2) this
+            simpa using hdiv
+          omega
+        exact Nat.lt_of_le_of_lt this hhalf
+      have hzt : z + n < m := by omega
+      let a := highState m y z n hy (by omega)
+      have ha : a = { x := n, y := y, z := z + n, hx := by omega, hy := hy, hz := hzt } := by
+        apply Vertex.ext
+        · have hnlt : n < m := by omega
+          simp [a, highState, Nat.mod_eq_of_lt hnlt]
+        · simp [a, highState]
+        · simp [a, highState, Nat.mod_eq_of_lt hzt]
+      have hblock := high_hi_block m hm heven y z n hy hyk hzk ht hzt
+      have hstep : iterate (next m hm) 3 a =
+          highState m y z (n + 1) hy (by omega) := by
+        -- unfold three next steps via the block lemma
+        change next m hm (next m hm (next m hm a)) = _
+        rw [ha]
+        rw [hblock]
+        apply Vertex.ext
+        · have : n + 1 < m := by omega
+          simp [highState, Nat.mod_eq_of_lt this]
+        · simp [highState]
+        · simp [highState]
+          rw [Nat.add_assoc]
+      have hadd : iterate (next m hm) (3 * (n + 1)) v0 =
+          iterate (next m hm) 3 (iterate (next m hm) (3 * n) v0) := by
+        have := iterate_add (next m hm) (3 * n) 3 v0
+        -- iterate_add : iterate (a+b) = iterate b (iterate a)
+        simpa [Nat.mul_succ, Nat.add_comm] using this
+      rw [hadd, hprev, hstep]
+  have hwrap := hblocks (m - z) (by omega)
+  -- (m-z, y, 0) saves twice to (0, m-z, y)
+  let w0 := highState m y z (m - z) hy (by omega)
+  have hw0z : w0.z = 0 := by
+    simp [w0, highState, Nat.add_sub_of_le (Nat.le_of_lt hz), Nat.mod_self]
+  have hsave0 : bump m w0.y w0.z = false := by
+    have hex : ¬ (m % 2 = 1 ∧ 7 ≤ m ∧ w0.z = 1 ∧ m / 2 + 2 ≤ w0.y) := by
+      intro h; omega
+    have hex0 : ¬ (m % 2 = 1 ∧ 7 ≤ m ∧ 0 = 1 ∧ m / 2 + 2 ≤ y) := by
+      intro h; omega
+    have hb : bump m y 0 = false := save_high_low m y 0 hyk (by omega) hex0
+    change bump m y w0.z = false
+    rw [hw0z]
+    exact hb
+  let w1 : Vertex m :=
+    { x := y, y := 0, z := m - z, hx := hy, hy := Nat.lt_trans Nat.zero_lt_one hm, hz := by omega }
+  have hw1 : next m hm w0 = w1 := by
+    apply Vertex.ext
+    · simp [next_x, w0, w1, highState]
+    · simp [next_y, w0, w1, hw0z]
+    · have hzsave := next_z_save m hm w0 hsave0
+      change (next m hm w0).z = m - z
+      rw [hzsave]
+      have : m - z < m := by omega
+      simp [w0, highState, Nat.mod_eq_of_lt this]
+  have hsave1 : bump m w1.y w1.z = false := by
+    simpa [w1] using save_zero_nonzero m (m - z) (by omega)
+  let w2 := sectionPoint m (m - z) y (by omega) hy hm
+  have hw2 : next m hm w1 = w2 := by
+    apply Vertex.ext
+    · simp [next_x, w1, w2, sectionPoint]
+    · simp [next_y, w1, w2, sectionPoint]
+    · have := next_z_save m hm w1 hsave1
+      simp [this, w1, w2, sectionPoint]
+  let nret := 3 * (m - z) + 2
+  have hhit : iterate (next m hm) nret v0 = w2 := by
+    have hsplit : nret = 3 * (m - z) + 2 := by omega
+    rw [hsplit, iterate_add, hwrap]
+    change next m hm (next m hm w0) = w2
+    rw [hw1, hw2]
+  have hmin : ∀ j, 1 ≤ j → j < nret → (iterate (next m hm) j v0).x ≠ 0 := by
+    intro j hj1 hj2
+    by_cases hlast : 3 * (m - z) ≤ j
+    · have hj : j = 3 * (m - z) ∨ j = 3 * (m - z) + 1 := by omega
+      rcases hj with hj | hj
+      · subst hj
+        rw [hwrap]
+        have : m - z < m := by omega
+        simp [highState, Nat.mod_eq_of_lt this]
+        omega
+      · subst hj
+        have hstep : iterate (next m hm) (3 * (m - z) + 1) v0 = w1 := by
+          rw [iterate_add, hwrap]
+          exact hw1
+        rw [hstep]
+        simp [w1]
+        omega
+    · have hjlt : j < 3 * (m - z) := by omega
+      let q := j / 3
+      let r := j % 3
+      have hq : q < m - z := by
+        have : j < 3 * (m - z) := hjlt
+        exact Nat.div_lt_of_lt_mul (by simpa [Nat.mul_comm] using this)
+      have hbase := hblocks q (by omega)
+      have hsplit : j = 3 * q + r := (Nat.div_add_mod j 3).symm ▸ by
+        simp [q, r, Nat.mul_comm]
+      -- use division identity directly
+      have hsplit' : 3 * q + r = j := by
+        simp [q, r, Nat.mul_comm, Nat.div_add_mod]
+      have hr : r = 0 ∨ r = 1 ∨ r = 2 := by
+        have : r < 3 := Nat.mod_lt _ (by omega)
+        omega
+      rcases hr with hr | hr | hr
+      · have hjq : j = 3 * q := by omega
+        rw [hjq, hbase]
+        have hqlt : q < m := by omega
+        simp [highState, Nat.mod_eq_of_lt hqlt]
+        omega
+      · have hjq : j = 3 * q + 1 := by omega
+        rw [hjq, iterate_add, hbase]
+        change (next m hm (highState m y z q hy (by omega))).x ≠ 0
+        rw [next_x]
+        simp [highState]
+        omega
+      · have hjq : j = 3 * q + 2 := by omega
+        rw [hjq, iterate_add, hbase]
+        change (next m hm (next m hm (highState m y z q hy (by omega)))).x ≠ 0
+        rw [next_x, next_y]
+        have hzq : z + q < m := by omega
+        simp [highState, Nat.mod_eq_of_lt hzq]
+        omega
+  unfold firstReturn
+  have hnle : nret ≤ 3 * (3 * (m - 1) + 1) + 3 := by
+    simp [nret]
+    omega
+  exact firstReturnAux_eq m hm _ nret v0 w2 (by omega) hnle hhit (by simp [w2, sectionPoint]) hmin
+
 end KnuthEx225
+

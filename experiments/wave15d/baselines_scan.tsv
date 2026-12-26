@@ -1,0 +1,16 @@
+family	detail	N	deg	Ktarget	zeros	feasible	K_or_o
+e1+e2+e3	sym	9	3	0	136	0	2
+e1+e2+e3	sym	10	3	0	256	0	2
+e1+e2+e3	sym	11	3	0	496	0	2
+e1+e2+e3	sym	12	3	0	992	0	3
+e1+e2+e3	sym	13	3	0	2016	0	3
+e1+e2+e3	sym	14	3	0	4096	0	3
+e1+e2+e3	sym	15	3	0	8256	0	3
+e1+e2+e3	sym	16	3	0	16512	0	4
+e1+e4	sym	12	4	0	2212	0	2
+e1+e4	sym	14	4	0	9544	0	2
+e1+e4	sym	15	4	0	19088	0	3
+e1+e4	sym	16	4	0	37384	0	4
+e1+e4+e5	sym	14	5	0	4096	0	2
+e1+e4+e5	sym	15	5	0	9544	0	2
+e1+e4+e5	sym	16	5	0	21000	0	2

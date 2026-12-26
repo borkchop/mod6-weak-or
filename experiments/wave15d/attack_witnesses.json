@@ -1,0 +1,5 @@
+{
+  "convention": "origin-separator: q(0)=0, P(0)=1, and for all x!=0, q(x)=0 mod 2 implies P(x)=0 mod 3",
+  "witnesses": [
+  ]
+}

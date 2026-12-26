@@ -1,0 +1,4 @@
+HIT family=glued_e14 detail=pad_n0_14 N=14 deg=4 K<=2 Pdeg=2 zeros=9544
+HIT family=e1+e4 detail=sym N=14 deg=4 K<=2 Pdeg=2 zeros=9544
+BASE family=e1+e4 detail=sym N=14 deg=4 zeros=9544 o=2
+DONE mode=scan14 tested=1109 hits=2 rows=1109 wits=2 t=4.38

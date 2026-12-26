@@ -1,0 +1,87 @@
+{
+  "codes": [
+    {
+      "name": "punc-c42-I1",
+      "M": 18,
+      "N": 21,
+      "s": 42,
+      "kind": "cyclic-puncture-identity",
+      "n": 42,
+      "g": 7829191,
+      "puncture": [0],
+      "identity": 1,
+      "previous_s": 44
+    },
+    {
+      "name": "punc-c46-I1",
+      "M": 18,
+      "N": 23,
+      "s": 46,
+      "kind": "cyclic-puncture-identity",
+      "n": 46,
+      "g": 17842517,
+      "puncture": [0],
+      "identity": 1,
+      "previous_s": null
+    },
+    {
+      "name": "cyclic-56-24",
+      "M": 18,
+      "N": 24,
+      "s": 56,
+      "kind": "cyclic",
+      "n": 56,
+      "g": 4311810049,
+      "puncture": [],
+      "identity": 0,
+      "previous_s": null
+    },
+    {
+      "name": "cyclic-56-24-I1",
+      "M": 18,
+      "N": 25,
+      "s": 57,
+      "kind": "cyclic-puncture-identity",
+      "n": 56,
+      "g": 4311810049,
+      "puncture": [],
+      "identity": 1,
+      "previous_s": null
+    },
+    {
+      "name": "I27-punctured-S9",
+      "M": 36,
+      "N": 36,
+      "s": 534,
+      "kind": "identity-punctured-simplex",
+      "k": 9,
+      "drop": [60, 87, 443, 492],
+      "identity": 27,
+      "previous_s": 538
+    }
+  ],
+  "gadgets": [
+    {"name": "d4-K3-N28", "N": 28, "q": [1, 2, 3, 4], "F": [0, 0, 1], "d": 4, "K": 3},
+    {"name": "d4-K4-N36", "N": 36, "q": [1, 2, 3, 4], "F": [0, 1, 1, 1], "d": 4, "K": 4},
+    {"name": "d5-K3-N37", "N": 37, "q": [1, 2, 3, 4, 5], "F": [0, 0, 1], "d": 5, "K": 3},
+    {"name": "d5-K4-N45", "N": 45, "q": [1, 2, 3, 4, 5], "F": [0, 1, 1, 1], "d": 5, "K": 4},
+    {"name": "d6-K3-N46", "N": 46, "q": [1, 2, 3, 4, 5, 6], "F": [0, 0, 1], "d": 6, "K": 3},
+    {"name": "d7-K3-N55", "N": 55, "q": [1, 2, 3, 4, 5, 6, 7], "F": [0, 0, 1], "d": 7, "K": 3},
+    {"name": "d8-K4-N64", "N": 64, "q": [2, 3, 4, 5, 6, 7, 8], "F": [2, 2, 2, 1], "d": 8, "K": 4},
+    {"name": "d10-K4-N82", "N": 82, "q": [1, 2, 4, 5, 6, 7, 8, 9, 10], "F": [1, 1, 1, 2], "d": 10, "K": 4},
+    {"name": "d12-K4-N100", "N": 100, "q": [1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12], "F": [1, 1, 1, 2], "d": 12, "K": 4},
+    {"name": "d3-K1-N11", "N": 11, "q": [1, 2, 3], "F": [1], "d": 3, "K": 1},
+    {"name": "d2-K1-N8", "N": 8, "q": [2], "F": [1], "d": 2, "K": 1},
+    {"name": "d1-K3-N13", "N": 13, "q": [1], "F": [1, 0, 1], "d": 1, "K": 3},
+    {"name": "d1-K4-N15", "N": 15, "q": [1], "F": [1, 0, 2, 2], "d": 1, "K": 4}
+  ],
+  "negatives": [
+    {
+      "name": "no-degree4-N15-symmetric-F-degree-le-2",
+      "N": 15,
+      "d": 4,
+      "claim": "UNSAT",
+      "note": "No multilinear q of degree <= 4 pairs with any symmetric ternary F of degree <= 2 on 15 points."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "verified": 36,
+  "claimed": 36,
+  "unique_kills": 8,
+  "part1_rows": 64,
+  "part2_rows": 88,
+  "verdict": "KILL: deg_alpha(f_alpha) <= K IS FALSE"
+}

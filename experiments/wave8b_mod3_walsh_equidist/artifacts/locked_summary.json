@@ -1,0 +1,42 @@
+{
+  "verdict": "KILL: deg_alpha(f_alpha) <= K IS FALSE",
+  "h1": "High bias analytic rank does not force mod-3 Walsh equidistribution. Random and GL cubics flatten and track the random F3 Hankel pivot probability; Dickson and bent+cubic keep tv_mean near 1/2 through N=16.",
+  "part1_rows": 64,
+  "part2_rows": 88,
+  "exact_nonvacuous_kills": 50,
+  "unique_kernel_exact_kills": 8,
+  "counterexample": {
+    "family": "dickson",
+    "N": 12,
+    "K": 3,
+    "fail": 995,
+    "ker1": 995,
+    "dmin": 5,
+    "dmin_ker1": 5,
+    "rankF": 212,
+    "M": 299,
+    "deg1F": 12
+  },
+  "random_cubic_span": {
+    "family": "rand_cubic",
+    "N": 12,
+    "K": 2,
+    "fail": 1009,
+    "dmin_ker1": 5,
+    "rankF": 79,
+    "M": 79,
+    "deg1F": 12
+  },
+  "rand_cubic_K2_tv_mean": {
+    "N10": 0.061,
+    "N12": 0.052,
+    "N14": 0.011,
+    "N16": 0.005
+  },
+  "dickson_K2_tv_mean": {
+    "N10": 0.434,
+    "N12": 0.471,
+    "N14": 0.493,
+    "N16": 0.508
+  }
+}

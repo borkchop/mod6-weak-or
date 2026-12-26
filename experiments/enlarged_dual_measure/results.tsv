@@ -1,0 +1,64 @@
+family	N	K	S	how	rank_Z	rank_E	rank_jump	span_Z	span_E	cube_Z	cube_E	cube_complete	need_K1	dual_K	dual_Km1	vanish_fail	verified	tamper	sec	S_sample
+e123	8	2	0	orbit-unrestricted	30	30	0	0	0	2	2	1	3	S_empty	1	0	1	1	0.01	
+bbr_mod4	8	2	0	orbit-unrestricted	30	30	0	0	0	2	2	1	3	S_empty	1	0	1	1	0.01	
+bbr_mod8	8	1	0	orbit-unrestricted	2	2	0	0	0	1	1	1	2	S_empty	1	0	1	1	0.01	
+tr_x3	8	4	0	pointwise-unrestricted	112	112	0	0	0	3	3	1	5	S_empty	1	0	1	1	0.07	
+tr_x7	8	4	0	pointwise-unrestricted	128	128	0	0	0	4	4	1	5	S_empty	1	0	1	1	0.07	
+rand_d3_0	8	4	0	pointwise-unrestricted	144	144	0	0	0	4	4	1	5	S_empty	1	0	1	1	0.06	
+rand_d4_0	8	4	0	pointwise-unrestricted	132	132	0	0	0	3	3	1	5	S_empty	1	0	1	1	0.07	
+rand_d3_1	8	4	0	pointwise-unrestricted	136	136	0	0	0	3	3	1	5	S_empty	1	0	1	1	0.07	
+rand_d4_1	8	4	0	pointwise-unrestricted	132	132	0	0	0	3	3	1	5	S_empty	1	0	1	1	0.06	
+e123	9	2	0	orbit-unrestricted	46	46	0	0	0	2	2	1	3	S_empty	1	0	1	1	0.01	
+bbr_mod4	9	2	0	orbit-unrestricted	46	46	0	0	0	2	2	1	3	S_empty	1	0	1	1	0.01	
+bbr_mod8	9	1	0	orbit-unrestricted	10	10	0	0	0	1	1	1	2	S_empty	1	0	1	1	0.01	
+tr_x3	9	4	0	pointwise-unrestricted	252	252	0	0	0	4	4	1	5	S_empty	1	0	1	1	0.15	
+tr_x7	9	5	0	pointwise-unrestricted	316	316	0	0	0	4	4	1	6	S_empty	1	0	1	1	0.18	
+rand_d3_0	9	4	0	pointwise-unrestricted	256	256	0	0	0	4	4	1	5	S_empty	1	0	1	1	0.16	
+rand_d4_0	9	5	0	pointwise-unrestricted	268	268	0	0	0	3	3	1	6	S_empty	1	0	1	1	0.19	
+rand_d3_1	9	5	0	pointwise-unrestricted	256	256	0	0	0	4	4	1	6	S_empty	1	0	1	1	0.19	
+rand_d4_1	9	5	0	pointwise-unrestricted	280	280	0	0	0	4	4	1	6	S_empty	1	0	1	1	0.19	
+e123	10	2	0	orbit-unrestricted	56	56	0	0	0	2	2	1	3	S_empty	1	0	1	1	0.02	
+bbr_mod4	10	2	0	orbit-unrestricted	56	56	0	0	0	2	2	1	3	S_empty	1	0	1	1	0.02	
+bbr_mod8	10	1	297	orbit-unrestricted	11	11	0	0	0	1	1	1	2	unsat	1	0	1	1	0.02	3,5,6,9,10,12,17,18
+tr_x3	10	6	0	pointwise-unrestricted	544	544	0	0	0	5	5	1	7	S_empty	1	0	1	1	0.57	
+tr_x7	10	5	0	pointwise-unrestricted	512	512	0	0	0	4	4	1	6	S_empty	1	0	1	1	0.67	
+rand_d3_0	10	5	0	pointwise-unrestricted	512	512	0	0	0	4	4	1	6	S_empty	1	0	1	1	0.64	
+rand_d4_0	10	5	0	pointwise-unrestricted	492	492	0	0	0	4	4	1	6	S_empty	1	0	1	1	0.66	
+rand_d3_1	10	5	0	pointwise-unrestricted	528	528	0	0	0	4	4	1	6	S_empty	1	0	1	1	0.66	
+rand_d4_1	10	5	0	pointwise-unrestricted	492	492	0	0	0	4	4	1	6	S_empty	1	0	1	1	0.64	
+e123	11	2	0	orbit-unrestricted	67	67	0	0	0	2	2	1	3	S_empty	1	0	1	1	0.04	
+bbr_mod4	11	2	0	orbit-unrestricted	67	67	0	0	0	2	2	1	3	S_empty	1	0	1	1	0.04	
+bbr_mod8	11	1	518	orbit-unrestricted	12	12	0	0	0	1	1	1	2	unsat	1	0	1	1	0.04	3,5,6,9,10,12,17,18
+tr_x3	11	5	0	pointwise-unrestricted	1024	1024	0	0	0	5	5	1	6	S_empty	1	0	1	1	2.24	
+tr_x7	11	5	0	pointwise-unrestricted	1024	1024	0	0	0	4	4	1	6	S_empty	1	0	1	1	3.3	
+rand_d3_0	11	5	0	pointwise-unrestricted	1000	1000	0	0	0	4	4	1	6	S_empty	1	0	1	1	3.32	
+rand_d4_0	11	6	0	pointwise-unrestricted	1032	1032	0	0	0	4	4	1	7	S_empty	1	0	1	1	4.6	
+rand_d3_1	11	5	0	pointwise-unrestricted	1016	1016	0	0	0	4	4	1	6	S_empty	1	0	1	1	3.29	
+rand_d4_1	11	6	0	pointwise-unrestricted	1044	1044	0	0	0	4	4	1	7	S_empty	1	0	1	1	4.77	
+e123	12	3	0	orbit-unrestricted	288	288	0	0	0	3	3	1	4	S_empty	1	0	1	1	0.23	
+bbr_mod4	12	3	0	orbit-unrestricted	288	288	0	0	0	3	3	1	4	S_empty	1	0	1	1	0.23	
+bbr_mod8	12	1	870	orbit-unrestricted	13	13	0	0	0	1	1	1	2	unsat	1	0	1	1	0.12	3,5,6,9,10,12,17,18
+tr_x3	12	7	0	pointwise-unrestricted	1984	1984	0	0	0	6	6	1	8	S_empty	1	0	1	1	14.22	
+tr_x7	12	6	0	pointwise-unrestricted	2024	2024	0	0	0	4	4	1	7	S_empty	1	0	1	1	25.54	
+rand_d3_0	12	6	0	pointwise-unrestricted	2072	2072	0	0	0	4	4	1	7	S_empty	1	0	1	1	25.97	
+rand_d4_0	12	6	0	pointwise-unrestricted	2056	2056	0	0	0	4	4	1	7	S_empty	1	0	1	1	26.37	
+rand_d3_1	12	6	0	pointwise-unrestricted	1976	1976	0	0	0	4	4	1	7	S_empty	1	0	1	1	24.22	
+rand_d4_1	12	6	0	pointwise-unrestricted	2012	2012	0	0	0	4	4	1	7	S_empty	1	0	1	1	25.86	
+e123	13	3	0	orbit-unrestricted	378	378	0	0	0	3	3	1	4	S_empty	1	0	1	1	0.8	
+bbr_mod4	13	3	0	orbit-unrestricted	378	378	0	0	0	3	3	1	4	S_empty	1	0	1	1	0.8	
+bbr_mod8	13	1	1443	orbit-unrestricted	14	14	0	0	0	1	1	1	2	unsat	1	0	1	1	0.37	3,5,6,9,10,12,17,18
+tr_x3	13	6	0	pointwise-unrestricted	4095	4095	0	0	0	6	6	1	7	S_empty	1	0	1	1	109.84	
+tr_x7	13	6	0	pointwise-unrestricted	4096	4096	0	0	0	5	5	1	7	S_empty	1	0	1	1	186.09	
+e123	14	3	378	orbit-unrestricted	470	470	0	0	0	3	3	1	4	unsat	1	0	1	1	4.11	7,11,13,14,19,21,22,25
+bbr_mod4	14	3	378	orbit-unrestricted	470	470	0	0	0	3	3	1	4	unsat	1	0	1	1	4.21	7,11,13,14,19,21,22,25
+bbr_mod8	14	1	2458	orbit-unrestricted	15	15	0	0	0	1	1	1	2	unsat	1	0	1	1	1.71	3,5,6,9,10,12,17,18
+tr_x3	14	8	0	pointwise-unrestricted	8320	8320	0	0	0	8	8	1	9	S_empty	1	0	1	1	778.98	
+tr_x7	14	7	0	pointwise-unrestricted	8192	8192	0	0	0	5	5	1	8	S_empty	1	0	1	1	390.05	
+e123	15	3	560	orbit-unrestricted	576	576	0	0	0	3	3	1	4	unsat	1	0	1	1	14.64	7,11,13,14,19,21,22,25
+bbr_mod4	15	3	560	orbit-unrestricted	576	576	0	0	0	3	3	1	4	unsat	1	0	1	1	14.74	7,11,13,14,19,21,22,25
+bbr_mod8	15	1	4488	orbit-unrestricted	16	16	0	0	0	1	1	1	2	unsat	1	0	1	1	1.08	3,5,6,9,10,12,17,18
+tr_x3	15	7	0	pointwise-unrestricted	16384	16384	0	0	0	7	7	1	8	S_empty	1	0	1	1	1761.33	
+tr_x7	15	7	0	pointwise-unrestricted	15856	15856	0	0	0	5	5	1	8	S_empty	1	0	1	1	1742.89	
+e123	16	4	1120	orbit-unrestricted	2502	2502	0	0	0	4	4	1	5	unsat	1	0	1	1	134.36	7,11,13,14,19,21,22,25
+bbr_mod4	16	4	1120	orbit-unrestricted	2502	2502	0	0	0	4	4	1	5	unsat	1	0	1	1	134.52	7,11,13,14,19,21,22,25
+bbr_mod8	16	2	0	orbit-unrestricted	122	122	0	0	0	2	2	1	3	S_empty	1	0	1	1	14.64	

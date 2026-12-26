@@ -1,0 +1,73 @@
+{
+  "completed": true,
+  "stopped_at_cap": true,
+  "e123": {
+    "12": {"o": 3, "dH": 9},
+    "14": {"o": 3, "dH": 11},
+    "16": {"o": 4, "dH": 12},
+    "18": {"o": 4, "dH": 14},
+    "20": {"o": 5, "dH": null}
+  },
+  "family_scan": {
+    "12": {
+      "e123sparse": 4,
+      "dicksonsparse": 7,
+      "bentcubic": 6,
+      "bentsparse": 6,
+      "blockbbr": 8,
+      "blocke123": 6,
+      "schmidt1": ">=10",
+      "schmidt2": ">=10",
+      "schmidt3": 9,
+      "schmidt4": 8,
+      "lowhigh": 9,
+      "qtl": ">=10",
+      "rand": 6
+    },
+    "14": {
+      "e123sparse": 5,
+      "dicksonsparse": 7,
+      "bentcubic": 7,
+      "bentsparse": 7,
+      "blockbbr": 9,
+      "blocke123": 7,
+      "schmidt1": ">=10",
+      "schmidt2": ">=10",
+      "schmidt3": ">=10",
+      "schmidt4": ">=10",
+      "lowhigh": ">=10",
+      "qtl": ">=10",
+      "rand": 7
+    },
+    "16": {
+      "e123sparse": 5,
+      "dicksonsparse": 9,
+      "bentcubic": 8,
+      "bentsparse": 9,
+      "blockbbr": ">=10",
+      "blocke123": 8,
+      "schmidt1": ">=10",
+      "schmidt2": ">=10",
+      "schmidt3": ">=10",
+      "schmidt4": ">=10",
+      "lowhigh": ">=10",
+      "qtl": ">=10",
+      "rand": 8
+    },
+    "18": {
+      "note": "every non-e123 family had no degree-3 separator, so o>=4"
+    },
+    "20": {
+      "note": "every non-e123 family had no degree-4 separator, so o>=5"
+    }
+  },
+  "hill": [
+    {"N": 12, "start": "e123", "o": 3},
+    {"N": 14, "start": "e123", "o": 3},
+    {"N": 16, "start": "e123", "o": 4},
+    {"N": 18, "start": "e123", "o": 4},
+    {"N": 12, "start": "rand", "o": 6}
+  ],
+  "min_o": {"12": 3, "14": 3, "16": 4, "18": 4, "20": 5},
+  "beaters": []
+}

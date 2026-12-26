@@ -87,11 +87,18 @@ The files under `lean/KnuthEx225/` prove, for every `m > 1`, that every vertex r
 - the high block `y ≥ k`, `1 ≤ z < k`, when the first step saves;
 - the diagonal return from `(0, 1, 1)` to `(0, m-1, m-1)`, for `m ≥ 3`;
 - the full even high return: if `m` is even, `y ≥ k`, and `z ≥ k`, the return is `(m - z, y)`;
-- the even last column on low rows: if `m` is even and `m ≥ 4`, and `1 ≤ y < k`, the return from `(y, m-1)` is `(2, y)`.
+- the even last column on low rows: if `m` is even and `m ≥ 4`, and `1 ≤ y < k`, the return from `(y, m-1)` is `(2, y)`;
+- the even last row on columns `1 ≤ z < k`: the return is `(0, z+1)`;
+- the even row `y = 1` on the last column: the return is `(2, 1)`;
+- the even middle rows on column `k-1`: the return is `(k, y)`;
+- the even middle rows on columns `z ≥ k`: the return is `(m - z + 1, y)`;
+- the even row `y = 1` on columns `k-1 ≤ z ≤ m-2`: the return is `(k-1, z+1)`.
+
+The even row `y = 1` on columns `2 ≤ z ≤ k-2` has its diagonal, hold, rise, and final-climb blocks proved, but the assembled return theorem is not yet written. The even middle rows with `2 ≤ z ≤ k-2` are also still open.
 
 The cycle argument is formalized far enough to use a section cover. If the first-return orbit on `x = 0` visits every section point, then the walk from `(0, 0, 0)` visits every vertex and has period `m^3`. Kernel evaluation checks that section cover for every `m` from `2` through `10`. The theorem `sb3_hamiltonian_small` records the resulting single cycle for those moduli.
 
-The remaining return regions for `m ≥ 11`, the proof that every section point reaches `y = 0`, and the one-dimensional cycle on that slice are not yet formalized. The exact open Lean goal is `sb3_hamiltonian`: for every `m > 1`, iterating `next` from `(0, 0, 0)` visits every vertex and returns after `m^3` steps.
+The remaining even return regions, the odd return regions for `m ≥ 11`, the proof that every section point reaches `y = 0`, and the one-dimensional cycle on that slice are not yet formalized. The theorems `sb3_hamiltonian_even`, `sb3_hamiltonian_odd`, and `sb3_hamiltonian` are not in the current files. The exact open Lean goal is `sb3_hamiltonian`: for every `m > 1`, iterating `next` from `(0, 0, 0)` visits every vertex and returns after `m^3` steps.
 
 ## What remains for Exercise 225
 

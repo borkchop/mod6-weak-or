@@ -849,7 +849,115 @@ theorem return_even_y1_hi (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 �
     omega
   exact firstReturnAux_eq m hm _ nret v0 w2 (by omega) hnle hhit (by simp [w2, sectionPoint]) hmin
 
+def y1Diag (m z t : Nat) (ht : t < m) (hz : z + t < m) : Vertex m :=
+  { x := t, y := t, z := z + t, hx := ht, hy := ht, hz := hz }
+
+/-- Diagonal climb on the even row `y = 1`, while both coordinates stay below `k`. -/
+theorem y1diag_block (m : Nat) (hm : m > 1) (hm4 : 4 ≤ m)
+    (z t : Nat) (hz2 : 2 ≤ z) (hzk : z + t < m / 2 + 1)
+    (ht1 : 1 ≤ t) (htk : t < m / 2 + 1) :
+    next m hm (next m hm (next m hm (y1Diag m z t (by omega) (by omega)))) =
+      y1Diag m z (t + 1) (by omega) (by omega) := by
+  let a := y1Diag m z t (by omega) (by omega)
+  have hb0 : bump m a.y a.z = true := by
+    by_cases ht : t = 1
+    · subst ht
+      simpa [a, y1Diag] using bump_of_y_one m (z + 1) hm
+    · simpa [a, y1Diag] using bump_of_low_row m t (z + t) htk (by omega) (by omega)
+  let b : Vertex m :=
+    { x := t, y := z + t, z := t + 1, hx := by omega, hy := by omega, hz := by omega }
+  have hab : next m hm a = b := by
+    apply Vertex.ext
+    · simp [next_x, a, b, y1Diag]
+    · simp [next_y, a, b, y1Diag]
+    · have hz' := next_z_bump m hm a hb0
+      change (next m hm a).z = t + 1
+      rw [hz']
+      simp [a, y1Diag, Nat.mod_eq_of_lt (show t + 1 < m by omega)]
+  have hb1 : bump m b.y b.z = true := by
+    simpa [b] using bump_of_low_row m (z + t) (t + 1) (by omega) (by omega) (by omega)
+  let c : Vertex m :=
+    { x := z + t, y := t + 1, z := t + 1, hx := by omega, hy := by omega, hz := by omega }
+  have hbc : next m hm b = c := by
+    apply Vertex.ext
+    · simp [next_x, b, c]
+    · simp [next_y, b, c]
+    · have hz' := next_z_bump m hm b hb1
+      change (next m hm b).z = t + 1
+      rw [hz']
+      simp [b, Nat.mod_eq_of_lt (show t + 1 < m by omega)]
+  have hb2 : bump m c.y c.z = true := by
+    simpa [c] using bump_of_low_row m (t + 1) (t + 1) (by omega) (by omega) (by omega)
+  have hstep : next m hm c = y1Diag m z (t + 1) (by omega) (by omega) := by
+    apply Vertex.ext
+    · simp [next_x, c, y1Diag]
+    · simp [next_y, c, y1Diag]
+    · have hz' := next_z_bump m hm c hb2
+      change (next m hm c).z = z + (t + 1)
+      rw [hz']
+      have hmod : (z + t + 1) % m = z + t + 1 := Nat.mod_eq_of_lt (by omega)
+      simp [c, hmod]
+      omega
+  rw [hab, hbc, hstep]
+
+def y1Hold (m z t : Nat) (ht : t < m) (hd : m / 2 + 1 - z < m) (hz : z + t < m) : Vertex m :=
+  { x := t, y := m / 2 + 1 - z, z := z + t, hx := ht, hy := hd, hz := hz }
+
+/-- After the diagonal reaches column `k`, the even `y = 1` walk holds that column until row `k-1`. -/
+theorem y1hold_block (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
+    (z t : Nat) (hz2 : 2 ≤ z) (hzlo : z ≤ m / 2 - 1)
+    (htlo : m / 2 + 1 - z ≤ t) (hthi : t + 1 < m / 2 + 1) :
+    next m hm (next m hm (next m hm
+        (y1Hold m z t (by omega) (by omega) (by omega)))) =
+      y1Hold m z (t + 1) (by omega) (by omega) (by omega) := by
+  let d := m / 2 + 1 - z
+  let a := y1Hold m z t (by omega) (by omega) (by omega)
+  have hd : a.y = d := rfl
+  have hb0 : bump m a.y a.z = true := by
+    have hdk : d < m / 2 + 1 := by omega
+    have hd0 : d ≠ 0 := by omega
+    have hz1 : z + t ≠ 1 := by omega
+    simpa [a, y1Hold] using bump_of_low_row m d (z + t) hdk hd0 hz1
+  let b : Vertex m :=
+    { x := d, y := z + t, z := t + 1, hx := by omega, hy := by omega, hz := by omega }
+  have hab : next m hm a = b := by
+    apply Vertex.ext
+    · simp [next_x, a, b, y1Hold, d]
+    · simp [next_y, a, b, y1Hold]
+    · have hz' := next_z_bump m hm a hb0
+      change (next m hm a).z = t + 1
+      rw [hz']
+      simp [a, y1Hold, Nat.mod_eq_of_lt (show t + 1 < m by omega)]
+  have hb1 : bump m b.y b.z = false := by
+    have hex : ¬ (m % 2 = 1 ∧ 7 ≤ m ∧ t + 1 = 1 ∧ m / 2 + 2 ≤ z + t) := by intro h; omega
+    have hhigh : m / 2 + 1 ≤ z + t := by omega
+    simpa [b] using save_high_low m (z + t) (t + 1) hhigh (by omega) hex
+  let c : Vertex m :=
+    { x := z + t, y := t + 1, z := d, hx := by omega, hy := by omega, hz := by omega }
+  have hbc : next m hm b = c := by
+    apply Vertex.ext
+    · simp [next_x, b, c]
+    · simp [next_y, b, c]
+    · have hz' := next_z_save m hm b hb1
+      simp [hz', b, c, d]
+  have hb2 : bump m c.y c.z = true := by
+    have hdk : d ≠ 1 := by omega
+    simpa [c] using bump_of_low_row m (t + 1) d (by omega) (by omega) hdk
+  have hstep : next m hm c = y1Hold m z (t + 1) (by omega) (by omega) (by omega) := by
+    apply Vertex.ext
+    · simp [next_x, c, y1Hold]
+    · simp [next_y, c, y1Hold, d]
+    · have hz' := next_z_bump m hm c hb2
+      change (next m hm c).z = z + (t + 1)
+      rw [hz']
+      have hmod : (z + t + 1) % m = z + t + 1 := Nat.mod_eq_of_lt (by omega)
+      simp [c, hmod]
+      omega
+  rw [hab, hbc, hstep]
+
 end KnuthEx225
+
+
 
 
 

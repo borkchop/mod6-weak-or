@@ -10,6 +10,11 @@ import KnuthEx225.EvenLoop
 import KnuthEx225.EvenY1Low
 import KnuthEx225.EvenY1Return
 import KnuthEx225.EvenMid
+import KnuthEx225.EvenMidReturn
+import KnuthEx225.EvenCover
+import KnuthEx225.EvenRank
+import KnuthEx225.EvenPre
+import KnuthEx225.EvenCycle
 
 #print axioms KnuthEx225.next_is_edge
 #print axioms KnuthEx225.next_bijective
@@ -25,3 +30,8 @@ import KnuthEx225.EvenMid
 #print axioms KnuthEx225.return_even_mid_hi
 #print axioms KnuthEx225.return_even_y1_hi
 #print axioms KnuthEx225.return_even_y1_low
+#print axioms KnuthEx225.return_even_mid_low
+#print axioms KnuthEx225.even_firstReturn
+#print axioms KnuthEx225.reaches_y0_even
+#print axioms KnuthEx225.y0_single_cycle_even
+#print axioms KnuthEx225.sb3_hamiltonian_even

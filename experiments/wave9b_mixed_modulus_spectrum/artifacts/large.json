@@ -1,0 +1,73 @@
+{
+  "n_rows": 3,
+  "locked": true,
+  "note": "N=20 and N=23 completed. N=27 separator and K=1 symmetric rho completed; N=27 K=2,3,5 and all of N=28 were stopped at the wall-clock cap.",
+  "rows": [
+    {
+      "family": "e123",
+      "N": 20,
+      "o": 5,
+      "coeff": [1, 2, 1, 2, 1, 2],
+      "polar_min": 18,
+      "polar_med": 18,
+      "polar_max": 18,
+      "polar_samples": 16,
+      "bias": 0.500977,
+      "bias_signed": -0.500977,
+      "mu": 0.212111,
+      "rho": 0.49901444530073286,
+      "max_alpha_corr": 0.21210956573486328,
+      "ident_max": 0,
+      "sep_ok": 1,
+      "hills": [
+        {"K": 1, "mode": "unrestricted", "champ_rho": 0.098054, "max_alpha_corr": 0.39936, "champ_sep": 0},
+        {"K": 2, "mode": "unrestricted", "champ_rho": 0.0066448, "max_alpha_corr": 0.30901, "champ_sep": 0},
+        {"K": 3, "mode": "unrestricted", "champ_rho": 0.024238, "max_alpha_corr": 0.32102, "champ_sep": 0},
+        {"K": 4, "mode": "unrestricted", "champ_rho": 0.031376, "max_alpha_corr": 0.34393, "champ_sep": 0}
+      ]
+    },
+    {
+      "family": "e123",
+      "N": 23,
+      "o": 5,
+      "coeff": [1, 2, 1, 2, 1, 2],
+      "polar_min": 22,
+      "polar_med": 22,
+      "polar_max": 22,
+      "polar_samples": 16,
+      "bias": 0.499756,
+      "bias_signed": -0.499756,
+      "mu": 0.171912,
+      "rho": 0.500243,
+      "max_alpha_corr": 0.171912,
+      "ident_max": 0,
+      "sep_ok": 1,
+      "hills": [
+        {"K": 1, "mode": "symmetric_weight", "champ_rho": 0.15928, "max_alpha_corr": 0.43968, "champ_sep": 0, "coeff": [1, 2]},
+        {"K": 2, "mode": "symmetric_weight", "champ_rho": 0.46684, "max_alpha_corr": 0.30124, "champ_sep": 0, "coeff": [1, 2, 1]},
+        {"K": 3, "mode": "symmetric_weight", "champ_rho": 0.49667, "max_alpha_corr": 0.70711, "champ_sep": 0, "coeff": [1, 1, 2, 2]},
+        {"K": 4, "mode": "symmetric_weight", "champ_rho": 0.5101, "max_alpha_corr": 0.23191, "champ_sep": 0, "coeff": [1, 2, 1, 1, 2]}
+      ]
+    },
+    {
+      "family": "e123",
+      "N": 27,
+      "o": 6,
+      "coeff": [1, 0, 2, 2, 0, 2, 1],
+      "polar_min": 2,
+      "polar_med": 26,
+      "polar_max": 26,
+      "polar_samples": 29,
+      "bias": 0.500061,
+      "mu": 0.299414,
+      "rho": 0.499939,
+      "max_alpha_corr": 0.299414,
+      "ident_max": 0,
+      "sep_ok": 1,
+      "hills": [
+        {"K": 1, "mode": "symmetric_weight", "champ_rho": 0.1805, "max_alpha_corr": 0.4655, "champ_sep": 0, "coeff": [1, 1]}
+      ],
+      "incomplete": "K=2,3,5 and N=28 not locked"
+    }
+  ]
+}

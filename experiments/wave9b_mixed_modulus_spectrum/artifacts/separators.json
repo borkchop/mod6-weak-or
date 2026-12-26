@@ -1,0 +1,216 @@
+{
+  "n_rows": 21,
+  "rows": [
+    {
+      "family": "rand_cubic",
+      "N": 12,
+      "deg_q": 3,
+      "o": 6,
+      "deg_P": 6,
+      "hash": "c22c2ff9d89ed961",
+      "zeros": 2064,
+      "interp_s": 0.007
+    },
+    {
+      "family": "tr7",
+      "N": 12,
+      "deg_q": 3,
+      "o": 6,
+      "deg_P": 6,
+      "hash": "709ba830a7630577",
+      "zeros": 2024,
+      "interp_s": 0.01
+    },
+    {
+      "family": "tr37",
+      "N": 12,
+      "deg_q": 3,
+      "o": 6,
+      "deg_P": 6,
+      "hash": "a6940674a1eb3f4d",
+      "zeros": 2088,
+      "interp_s": 0.008
+    },
+    {
+      "family": "dickson",
+      "N": 12,
+      "deg_q": 2,
+      "o": 6,
+      "deg_P": 6,
+      "hash": "69a0802746f9a6f2",
+      "zeros": 2080,
+      "interp_s": 0.002
+    },
+    {
+      "family": "bent_plus_cubic",
+      "N": 12,
+      "deg_q": 3,
+      "o": 6,
+      "deg_P": 6,
+      "hash": "303d5fdf71ac5161",
+      "zeros": 2080,
+      "interp_s": 0.003
+    },
+    {
+      "family": "e123",
+      "N": 12,
+      "deg_q": 3,
+      "o": 3,
+      "deg_P": 3,
+      "hash": "78d50132edae7257",
+      "zeros": 992,
+      "interp_s": 0.002
+    },
+    {
+      "family": "e2",
+      "N": 12,
+      "deg_q": 2,
+      "o": 6,
+      "deg_P": 6,
+      "hash": "b85d15b310d7e03d",
+      "zeros": 2016,
+      "interp_s": 0.006
+    },
+    {
+      "family": "rand_cubic",
+      "N": 14,
+      "deg_q": 3,
+      "o": 7,
+      "deg_P": 7,
+      "hash": "c7420484c53274c8",
+      "zeros": 8240,
+      "interp_s": 0.212
+    },
+    {
+      "family": "tr7",
+      "N": 14,
+      "deg_q": 3,
+      "o": 7,
+      "deg_P": 7,
+      "hash": "fb41238c9fcbbbd9",
+      "zeros": 8192,
+      "interp_s": 0.22
+    },
+    {
+      "family": "tr37",
+      "N": 14,
+      "deg_q": 3,
+      "o": 7,
+      "deg_P": 7,
+      "hash": "5f1377aee7fb2168",
+      "zeros": 8192,
+      "interp_s": 0.231
+    },
+    {
+      "family": "dickson",
+      "N": 14,
+      "deg_q": 2,
+      "o": 7,
+      "deg_P": 7,
+      "hash": "c1d83883f652f31d",
+      "zeros": 8256,
+      "interp_s": 0.039
+    },
+    {
+      "family": "bent_plus_cubic",
+      "N": 14,
+      "deg_q": 3,
+      "o": 7,
+      "deg_P": 7,
+      "hash": "153bed8e13f7f5a0",
+      "zeros": 8256,
+      "interp_s": 0.065
+    },
+    {
+      "family": "e123",
+      "N": 14,
+      "deg_q": 3,
+      "o": 3,
+      "deg_P": 3,
+      "hash": "7ce7356a240c130b",
+      "zeros": 4096,
+      "interp_s": 0.012
+    },
+    {
+      "family": "e2",
+      "N": 14,
+      "deg_q": 2,
+      "o": 8,
+      "deg_P": 8,
+      "hash": "f192ec7157e9c854",
+      "zeros": 8128,
+      "interp_s": 0.129
+    },
+    {
+      "family": "rand_cubic",
+      "N": 16,
+      "deg_q": 3,
+      "o": 8,
+      "deg_P": 8,
+      "hash": "94e5eebd602d715a",
+      "zeros": 33056,
+      "interp_s": 15.324
+    },
+    {
+      "family": "tr7",
+      "N": 16,
+      "deg_q": 3,
+      "o": 8,
+      "deg_P": 8,
+      "hash": "e8d803781736cd1a",
+      "zeros": 32768,
+      "interp_s": 15.553
+    },
+    {
+      "family": "tr37",
+      "N": 16,
+      "deg_q": 3,
+      "o": 8,
+      "deg_P": 8,
+      "hash": "3b997978427134a3",
+      "zeros": 32256,
+      "interp_s": 16.032
+    },
+    {
+      "family": "dickson",
+      "N": 16,
+      "deg_q": 2,
+      "o": 8,
+      "deg_P": 8,
+      "hash": "0b46ad35ef677187",
+      "zeros": 32896,
+      "interp_s": 1.395
+    },
+    {
+      "family": "bent_plus_cubic",
+      "N": 16,
+      "deg_q": 3,
+      "o": 8,
+      "deg_P": 8,
+      "hash": "06532ee73a02cc64",
+      "zeros": 32896,
+      "interp_s": 3.142
+    },
+    {
+      "family": "e123",
+      "N": 16,
+      "deg_q": 3,
+      "o": 4,
+      "deg_P": 4,
+      "hash": "84b45d02a54b36fb",
+      "zeros": 16512,
+      "interp_s": 0.127
+    },
+    {
+      "family": "e2",
+      "N": 16,
+      "deg_q": 2,
+      "o": 10,
+      "deg_P": 10,
+      "hash": "9b63e2d0dbe4c9d9",
+      "zeros": 32896,
+      "interp_s": 3.329
+    }
+  ],
+  "elapsed_s": 66.8553535938263
+}

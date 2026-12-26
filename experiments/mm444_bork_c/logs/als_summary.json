@@ -1,0 +1,60 @@
+{
+  "runs": [
+    {
+      "family": "c3",
+      "n_fixed": 1,
+      "n_orbits": 15,
+      "rank": 46,
+      "trials": 20000,
+      "solvable_uv": 0,
+      "best_brent_bad": null,
+      "exact": false,
+      "seconds": 42.399908781051636
+    },
+    {
+      "family": "c3",
+      "n_fixed": 4,
+      "n_orbits": 14,
+      "rank": 46,
+      "trials": 20000,
+      "solvable_uv": 0,
+      "best_brent_bad": null,
+      "exact": false,
+      "seconds": 31.882214307785034
+    },
+    {
+      "family": "z2",
+      "n_fixed": 2,
+      "n_pairs": 22,
+      "rank": 46,
+      "trials": 20000,
+      "solvable_uv": 0,
+      "best_brent_bad": null,
+      "exact": false,
+      "seconds": 38.089786529541016
+    },
+    {
+      "family": "z2",
+      "n_fixed": 4,
+      "n_pairs": 21,
+      "rank": 46,
+      "trials": 20000,
+      "solvable_uv": 0,
+      "best_brent_bad": null,
+      "exact": false,
+      "seconds": 43.53671956062317
+    },
+    {
+      "family": "z2",
+      "n_fixed": 0,
+      "n_pairs": 23,
+      "rank": 46,
+      "trials": 2000,
+      "solvable_uv": 0,
+      "best_brent_bad": null,
+      "exact": false,
+      "seconds": 4.359014511108398
+    }
+  ],
+  "certificate": null
+}

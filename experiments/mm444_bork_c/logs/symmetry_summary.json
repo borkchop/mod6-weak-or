@@ -1,0 +1,34 @@
+{
+  "alphatensor_symmetry": {
+    "c3_closed": false,
+    "z2_closed": true,
+    "s3_closed": false,
+    "rank": 47
+  },
+  "c3_fixed_terms": 65535,
+  "z2_fixed_terms": 67042305,
+  "z2_fixed_seconds": 13.030415534973145,
+  "sat_controls": "see logs/sat_summary.json",
+  "c3_als": [
+    {
+      "n_fixed": 1,
+      "n_orbits": 15,
+      "rank": 46,
+      "trials": 12,
+      "best_brent_bad": 4096,
+      "exact_hits": 0,
+      "seconds": 0.036446332931518555,
+      "fixed_catalog_size": 65535
+    },
+    {
+      "n_fixed": 4,
+      "n_orbits": 14,
+      "rank": 46,
+      "trials": 12,
+      "best_brent_bad": 4096,
+      "exact_hits": 0,
+      "seconds": 0.03573489189147949,
+      "fixed_catalog_size": 65535
+    }
+  ]
+}

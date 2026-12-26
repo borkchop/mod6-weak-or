@@ -1,0 +1,60 @@
+[
+  {
+    "family": "klein",
+    "n_fixed": 2,
+    "n_orbits": 11,
+    "expanded_slots": 46,
+    "forced": false,
+    "encode_seconds": 0.8312530517578125,
+    "vars": 190648,
+    "clauses": 753664,
+    "xors": 5776,
+    "dimacs_vars": 376648,
+    "dimacs_clauses": 1503440,
+    "u_centralizer_dim": 4,
+    "w_centralizer_dim": 4,
+    "solvers": {
+      "cryptominisat-xor": {
+        "status": "TIMEOUT",
+        "seconds": 41.38789439201355
+      },
+      "kissat": {
+        "status": "TIMEOUT",
+        "seconds": 40.17513847351074
+      },
+      "cadical": {
+        "status": "TIMEOUT",
+        "seconds": 40.11672925949097
+      }
+    }
+  },
+  {
+    "family": "klein",
+    "n_fixed": 6,
+    "n_orbits": 10,
+    "expanded_slots": 46,
+    "forced": false,
+    "encode_seconds": 0.6748414039611816,
+    "vars": 190696,
+    "clauses": 753664,
+    "xors": 5824,
+    "dimacs_vars": 376744,
+    "dimacs_clauses": 1503680,
+    "u_centralizer_dim": 4,
+    "w_centralizer_dim": 4,
+    "solvers": {
+      "cryptominisat-xor": {
+        "status": "TIMEOUT",
+        "seconds": 40.30067276954651
+      },
+      "kissat": {
+        "status": "TIMEOUT",
+        "seconds": 40.11485147476196
+      },
+      "cadical": {
+        "status": "TIMEOUT",
+        "seconds": 40.0817711353302
+      }
+    }
+  }
+]

@@ -37,6 +37,54 @@ the degree of representing the OR function by polynomials modulo 6.
 That degree lies between `Omega(log n)` (Tardos and Barrington, 1998) and
 `O(sqrt n)` (Barrington, Beigel and Rudich, 1994). Closing this gap is open.
 
+## Scoreboard
+
+The tables below record the strongest independently checked finite witnesses
+currently stored in this repository, including unmerged branches. A matching-
+vector size is a lower bound. A code length is an upper bound on `f_M(N)`.
+Full citations, checker output, and the distinction between computational
+checks and Lean theorems are in [`docs/RECORDS.md`](docs/RECORDS.md).
+
+### `Z/6Z` matching-vector families
+
+A family of size `M` in dimension `m` is a list of pairs in `(Z/6Z)^m` whose
+inner products vanish modulo 6 exactly on the diagonal.
+
+| Range | Best verified sizes | Where checked |
+|---|---|---|
+| `m = 5..16` | `59, 87, 196, 238, 378, 570, 825, 1,155, 1,573, 2,093, 2,730, 6,188` | Dimensions 5–7 and 16: branch `codex/muse-mv-amplification-breaker` at `39a4360`. Dimensions 8–15: [PR #85](https://github.com/borkchop/mod6-weak-or/pull/85) at `c2b6a4a`. |
+| `m = 16..128` | 113 orbit families, including `1,732,985` at `m = 48`, `8,259,888` at `m = 64`, and `265,598,656` at `m = 128` | Same muse branch; checker `scripts/verify_muse_mv.py` |
+| Restricted residues | `S = {1,3,4}`: size `49` at `m = 6`. `S = {1,3,4,5}`: size `299` at `m = 12`. | Same muse branch |
+
+The same muse note gives a written argument that the unrestricted
+construction reaches constant `1/2` along a sequence of dimensions and
+constant at least `3/10 - o(1)` for every sufficiently large dimension, in
+the normalization `exp(c (log m)^2 / log log m)`. Ten finite instances of
+that construction were checked computationally. The asymptotic statement is
+not Lean-formalized.
+
+An earlier verified family of size `4,368` in dimension `16` remains valid
+([PR #80](https://github.com/borkchop/mod6-weak-or/pull/80)). The current
+best verified size in that dimension is `6,188`.
+
+### Mod-6 weak-OR pairs and code lengths
+
+| Record | Value | Status |
+|---|---|---|
+| Degree 3 | `N = 27` | Lean theorem `deg3_sym_witness_27` on `main`. [PR #85](https://github.com/borkchop/mod6-weak-or/pull/85) also checked a second symmetric pair on all `2^27` inputs. |
+| Degree 4 | `N = 36` | Computational check on PR #85 and [PR #75](https://github.com/borkchop/mod6-weak-or/pull/75) |
+| Degree 5 | `N = 53` | Computational check on PR #85 and PR #75 |
+| Degree 6 | `N = 66` | Lean theorem `exists_weakORPair_d6_n66` on `main`. The symmetric computational maximum stored on PR #85 is `N = 62`. |
+| Degree 7 | `N = 77` | Lean theorem `exists_weakORPair_d7_n77` on `main`, two-block pair `(6, 71)` |
+| Degree 8 | `N = 84` | Lean theorem `exists_weakORPair_d8_n84` on `main` |
+| `f_18(24)` | `<= 56` | [PR #76](https://github.com/borkchop/mod6-weak-or/pull/76) |
+| `f_18(26), ..., f_18(29)` | `<= 106, 107, 108, 109` | [PR #77](https://github.com/borkchop/mod6-weak-or/pull/77) |
+| Mod-12 graded witness | `N = 19` | [PR #73](https://github.com/borkchop/mod6-weak-or/pull/73) |
+
+These finite weak-OR pairs do not change the published comparison between
+`Omega(log n)` and `O(sqrt n)`. The working map of that comparison is
+[`docs/BREAKTHROUGHS_AND_SIEGE_MAP.md`](docs/BREAKTHROUGHS_AND_SIEGE_MAP.md).
+
 ## Main results
 
 All theorems below are in the namespace `Mod6Statements`.

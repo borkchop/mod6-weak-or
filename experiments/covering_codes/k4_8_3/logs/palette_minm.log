@@ -1,0 +1,4 @@
+palette=1408 uncovered_by_palette=0
+status=FEASIBLE wall=600.09s
+objective_M=116 best_bound=42.0
+wrote candidates/palette_minm.txt M=116

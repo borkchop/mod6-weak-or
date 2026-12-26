@@ -1,0 +1,6 @@
+K_4(8,3) search summary
+published 96-cover verified by C++ ball-marking/BFS and Python Hamming/BFS
+deletion holes of the 96-cover: min 183, max 216
+best M=95 near-cover: 183 holes, covering radius 4
+unrestricted SA from random M=95: 1617 holes
+no covering with M<=95 found

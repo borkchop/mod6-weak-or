@@ -1,0 +1,4 @@
+palette=2240 M=95 uncovered_by_palette=0
+status=FEASIBLE wall=180.30s
+objective_uncovered=183
+wrote candidates/ball1_minunc_m95.txt M=95

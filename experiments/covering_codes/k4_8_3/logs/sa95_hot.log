@@ -1,0 +1,26 @@
+start M=95 uncovered=183
+steps=20000 cur=2005 best=183 T=11.82
+steps=40000 cur=2019 best=183 T=11.6427
+steps=60000 cur=2017 best=183 T=11.4681
+steps=80000 cur=2031 best=183 T=11.296
+steps=100000 cur=1919 best=183 T=11.1266
+steps=120000 cur=2036 best=183 T=10.9597
+steps=140000 cur=1952 best=183 T=10.7953
+steps=160000 cur=1924 best=183 T=10.6334
+steps=180000 cur=1935 best=183 T=10.4739
+steps=200000 cur=1970 best=183 T=10.3168
+steps=220000 cur=1908 best=183 T=10.162
+steps=240000 cur=2037 best=183 T=10.0096
+steps=260000 cur=1986 best=183 T=9.85944
+steps=280000 cur=1992 best=183 T=9.71155
+steps=300000 cur=1938 best=183 T=9.56588
+steps=320000 cur=1960 best=183 T=9.42239
+steps=340000 cur=1998 best=183 T=9.28105
+steps=360000 cur=1892 best=183 T=9.14184
+steps=380000 cur=1960 best=183 T=9.00471
+steps=400000 cur=1868 best=183 T=8.86964
+steps=420000 cur=1983 best=183 T=8.73659
+steps=440000 cur=1837 best=183 T=8.60554
+steps=460000 cur=1902 best=183 T=8.47646
+steps=480000 cur=1836 best=183 T=8.34931
+BEST M=95 uncovered=183 steps=496096 out=candidates/sa95_hot.txt

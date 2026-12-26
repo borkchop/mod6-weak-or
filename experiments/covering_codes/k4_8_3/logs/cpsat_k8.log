@@ -1,0 +1,5 @@
+M=95 uncovered=183
+k=8 status=UNKNOWN
+k=10 status=UNKNOWN
+k=12 status=UNKNOWN
+best uncovered=183 written to candidates/cpsat_k8.txt

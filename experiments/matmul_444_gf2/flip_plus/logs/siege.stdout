@@ -1,0 +1,23 @@
+CHECKPOINT t=60.0s best_rank=47 density=0 unique_r47_sig=18 unique_r47_hash=2454 flips=27812571 flips_per_sec=463211 plus=9514689 splits=2379462 reductions=7954739 isotropy=2465 verify_fail=0
+CHECKPOINT t=120.1s best_rank=47 density=0 unique_r47_sig=18 unique_r47_hash=4882 flips=54966026 flips_per_sec=457745 plus=18970770 splits=4740783 reductions=15863481 isotropy=4908 verify_fail=0
+CHECKPOINT t=180.1s best_rank=47 density=0 unique_r47_sig=18 unique_r47_hash=7193 flips=81644205 flips_per_sec=453345 plus=27971795 splits=6993253 reductions=23386656 isotropy=7235 verify_fail=0
+CHECKPOINT t=240.1s best_rank=47 density=0 unique_r47_sig=18 unique_r47_hash=9579 flips=107932720 flips_per_sec=449523 plus=37253438 splits=9310075 reductions=31151130 isotropy=9635 verify_fail=0
+CHECKPOINT t=300.1s best_rank=47 density=0 unique_r47_sig=18 unique_r47_hash=11901 flips=134820785 flips_per_sec=449180 plus=46301374 splits=11572704 reductions=38715011 isotropy=11976 verify_fail=0
+CHECKPOINT t=360.2s best_rank=47 density=0 unique_r47_sig=18 unique_r47_hash=14401 flips=162005401 flips_per_sec=449824 plus=56032826 splits=14008388 reductions=46848215 isotropy=14488 verify_fail=0
+CHECKPOINT t=420.2s best_rank=47 density=0 unique_r47_sig=18 unique_r47_hash=16820 flips=189438279 flips_per_sec=450878 plus=65481105 splits=16369985 reductions=54747166 isotropy=16937 verify_fail=0
+CHECKPOINT t=480.2s best_rank=47 density=0 unique_r47_sig=18 unique_r47_hash=19289 flips=216399871 flips_per_sec=450687 plus=75091082 splits=18770583 reductions=62784338 isotropy=19418 verify_fail=0
+CHECKPOINT t=540.2s best_rank=47 density=0 unique_r47_sig=18 unique_r47_hash=21683 flips=244143537 flips_per_sec=451986 plus=84410609 splits=21100842 reductions=70575210 isotropy=21829 verify_fail=0
+CHECKPOINT t=600.2s best_rank=47 density=0 unique_r47_sig=18 unique_r47_hash=23920 flips=269288161 flips_per_sec=448683 plus=93125401 splits=23278879 reductions=77861723 isotropy=24080 verify_fail=0
+CHECKPOINT t=660.2s best_rank=47 density=0 unique_r47_sig=18 unique_r47_hash=26249 flips=294753698 flips_per_sec=446469 plus=102199240 splits=25547291 reductions=85446894 isotropy=26426 verify_fail=0
+CHECKPOINT t=720.2s best_rank=47 density=0 unique_r47_sig=18 unique_r47_hash=28621 flips=320176404 flips_per_sec=444572 plus=111410752 splits=27851785 reductions=93146370 isotropy=28803 verify_fail=0
+CHECKPOINT t=780.2s best_rank=47 density=0 unique_r47_sig=18 unique_r47_hash=31034 flips=346616551 flips_per_sec=444260 plus=120802442 splits=30202203 reductions=100996475 isotropy=31229 verify_fail=0
+CHECKPOINT t=840.5s best_rank=47 density=0 unique_r47_sig=18 unique_r47_hash=33011 flips=368055382 flips_per_sec=437902 plus=128503946 splits=32126553 reductions=107436225 isotropy=33217 verify_fail=0
+CHECKPOINT t=900.5s best_rank=47 density=0 unique_r47_sig=18 unique_r47_hash=35095 flips=391390370 flips_per_sec=434629 plus=136633081 splits=34159225 reductions=114233217 isotropy=35320 verify_fail=0
+CHECKPOINT t=960.5s best_rank=47 density=0 unique_r47_sig=18 unique_r47_hash=37396 flips=417571165 flips_per_sec=434723 plus=145595297 splits=36400199 reductions=121725272 isotropy=37639 verify_fail=0
+CHECKPOINT t=1020.6s best_rank=47 density=0 unique_r47_sig=18 unique_r47_hash=39542 flips=441526298 flips_per_sec=432627 plus=153961026 splits=38491976 reductions=128719837 isotropy=39802 verify_fail=0
+CHECKPOINT t=1080.6s best_rank=47 density=0 unique_r47_sig=18 unique_r47_hash=41497 flips=462180533 flips_per_sec=427689 plus=161566294 splits=40394319 reductions=135076061 isotropy=41763 verify_fail=0
+CHECKPOINT t=1140.7s best_rank=47 density=0 unique_r47_sig=18 unique_r47_hash=43596 flips=485726579 flips_per_sec=425831 plus=169736796 splits=42434931 reductions=141908893 isotropy=43875 verify_fail=0
+CHECKPOINT t=1200.7s best_rank=47 density=0 unique_r47_sig=18 unique_r47_hash=46025 flips=512103712 flips_per_sec=426519 plus=179206540 splits=44802833 reductions=149827626 isotropy=46323 verify_fail=0
+CHECKPOINT t=1260.7s best_rank=47 density=0 unique_r47_sig=18 unique_r47_hash=48204 flips=536879004 flips_per_sec=425871 plus=187690133 splits=46923554 reductions=156921413 isotropy=48517 verify_fail=0
+FINAL t=1320.0s best_rank=47 verified=1 unique_r47_sig=18 unique_r47_hash=50480 flips=561327249 plus=196549275 reductions=164329261 verify_fail=0 hit46=0
+EXIT:0

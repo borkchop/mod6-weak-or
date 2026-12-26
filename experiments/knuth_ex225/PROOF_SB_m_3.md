@@ -79,16 +79,19 @@ The Lean development checks, by kernel evaluation, that the walk from `(0, 0, 0)
 
 ## Lean progress on the return map
 
-The files under `lean/KnuthEx225/` now prove, for every `m > 1`, that every vertex reaches the section `x = 0`. They also prove the first-return formula on several regions of that section:
+The files under `lean/KnuthEx225/` prove, for every `m > 1`, that every vertex reaches the section `x = 0`. They also prove the first-return formula on several regions of that section:
 
 - the row `y = 0`;
 - the column `z = 0`;
 - the column `z = 1` on rows where the rule saves;
 - the high block `y ≥ k`, `1 ≤ z < k`, when the first step saves;
 - the diagonal return from `(0, 1, 1)` to `(0, m-1, m-1)`, for `m ≥ 3`;
-- one three-step block of the even high return with `z ≥ k`.
+- the full even high return: if `m` is even, `y ≥ k`, and `z ≥ k`, the return is `(m - z, y)`;
+- the even last column on low rows: if `m` is even and `m ≥ 4`, and `1 ≤ y < k`, the return from `(y, m-1)` is `(2, y)`.
 
-The remaining return regions, the second cross-section, and the single-cycle theorem for arbitrary `m` are not yet formalized. The exact open Lean goal is `sb3_hamiltonian`: for every `m > 1`, iterating `next` from `(0, 0, 0)` visits every vertex and returns after `m^3` steps.
+The cycle argument is formalized far enough to use a section cover. If the first-return orbit on `x = 0` visits every section point, then the walk from `(0, 0, 0)` visits every vertex and has period `m^3`. Kernel evaluation checks that section cover for every `m` from `2` through `10`. The theorem `sb3_hamiltonian_small` records the resulting single cycle for those moduli.
+
+The remaining return regions for `m ≥ 11`, the proof that every section point reaches `y = 0`, and the one-dimensional cycle on that slice are not yet formalized. The exact open Lean goal is `sb3_hamiltonian`: for every `m > 1`, iterating `next` from `(0, 0, 0)` visits every vertex and returns after `m^3` steps.
 
 ## What remains for Exercise 225
 
@@ -103,4 +106,4 @@ cd experiments/knuth_ex225/lean
 lake build
 ```
 
-The build prints the axioms of `next_is_edge`, `next_bijective`, and the four finite Hamiltonian checks. A finished formalization would also prove, for every `m > 1`, that iterating `next` from `(0, 0, 0)` visits every vertex and returns after `m^3` steps. That theorem is not in the current file.
+The build prints the axioms of `next_is_edge`, `next_bijective`, `sb3_hamiltonian_small`, and the return-map theorems named above. A finished formalization would also prove `sb3_hamiltonian` for every `m > 1`. That theorem is not in the current file. The checked statement `sb3_hamiltonian_small` covers only `2 ≤ m ≤ 10`.

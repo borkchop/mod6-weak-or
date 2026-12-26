@@ -1,0 +1,19 @@
+{
+  "constructed_strassen2_rank": 49,
+  "naive_rank": 64,
+  "chen": {
+    "c3cyc_r49": 37,
+    "c3cyc_cubes": 915,
+    "v4taud2": 371,
+    "v4tw_r50": 66,
+    "v4tw_r49": 66,
+    "total_symmetric_written": 1455,
+    "strassen2_chen": 49,
+    "alphatensor_r47": 47,
+    "flips_r47": 47,
+    "sym_d12a_r47": 47,
+    "idea_c5_r47": 47
+  },
+  "pj": 18450,
+  "pswap": 8580
+}

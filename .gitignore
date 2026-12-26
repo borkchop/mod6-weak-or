@@ -16,6 +16,8 @@ experiments/wave54b/sat_decide
 experiments/wave54b/localsearch
 experiments/wave54b/residue_search
 experiments/wave54b/wd
+experiments/wave56/engine
+experiments/wave56/prime_mis
 experiments/wave54b/cadical_bin
 experiments/unrestricted_derivative_n28/cube_dual
 experiments/unrestricted_derivative_n28/even_product_sep

@@ -1,0 +1,9 @@
+harvest
+verify_pool
+classify_pool
+*.o
+__pycache__/
+logs/*.stdout
+logs/*.stderr
+pool/*.jsonl
+pool/run1/

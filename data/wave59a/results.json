@@ -1,0 +1,3560 @@
+{
+  "wave": "59A",
+  "claim_corrections": {},
+  "identity": [
+    {
+      "name": "sym_d1_N5",
+      "N": 5,
+      "d": 1,
+      "kind": "symmetric",
+      "weak_or": true,
+      "cubes": {
+        "checked": 80,
+        "fails": 0,
+        "exhaustive": true,
+        "origin_checked": 10,
+        "origin_fails": 0,
+        "shifted_checked": 70,
+        "shifted_fails": 0
+      }
+    },
+    {
+      "name": "sym_d2_N8",
+      "N": 8,
+      "d": 2,
+      "kind": "symmetric",
+      "weak_or": true,
+      "cubes": {
+        "checked": 1792,
+        "fails": 0,
+        "exhaustive": true,
+        "origin_checked": 56,
+        "origin_fails": 0,
+        "shifted_checked": 1736,
+        "shifted_fails": 0
+      }
+    },
+    {
+      "name": "sym_d3_N12",
+      "N": 12,
+      "d": 3,
+      "kind": "symmetric",
+      "weak_or": true,
+      "cubes": {
+        "checked": 126720,
+        "fails": 0,
+        "exhaustive": true,
+        "origin_checked": 495,
+        "origin_fails": 0,
+        "shifted_checked": 126225,
+        "shifted_fails": 0
+      }
+    },
+    {
+      "name": "sym_d4_N12",
+      "N": 12,
+      "d": 4,
+      "kind": "symmetric",
+      "weak_or": true,
+      "cubes": {
+        "checked": 101376,
+        "fails": 0,
+        "exhaustive": true,
+        "origin_checked": 792,
+        "origin_fails": 0,
+        "shifted_checked": 100584,
+        "shifted_fails": 0
+      }
+    },
+    {
+      "name": "sym_d3_full",
+      "N": 27,
+      "d": 3,
+      "kind": "symmetric",
+      "weak_or": true,
+      "cubes": {
+        "checked": 700,
+        "fails": 0,
+        "exhaustive": false,
+        "origin_checked": 200,
+        "origin_fails": 0,
+        "shifted_checked": 500,
+        "shifted_fails": 0
+      }
+    },
+    {
+      "name": "sym_d4_full",
+      "N": 36,
+      "d": 4,
+      "kind": "symmetric",
+      "weak_or": true,
+      "cubes": {
+        "checked": 700,
+        "fails": 0,
+        "exhaustive": false,
+        "origin_checked": 200,
+        "origin_fails": 0,
+        "shifted_checked": 500,
+        "shifted_fails": 0
+      }
+    },
+    {
+      "name": "sym_d5_full",
+      "N": 53,
+      "d": 5,
+      "kind": "symmetric",
+      "weak_or": true,
+      "cubes": {
+        "checked": 700,
+        "fails": 0,
+        "exhaustive": false,
+        "origin_checked": 200,
+        "origin_fails": 0,
+        "shifted_checked": 500,
+        "shifted_fails": 0
+      }
+    },
+    {
+      "name": "sym_d6_full",
+      "N": 62,
+      "d": 6,
+      "kind": "symmetric",
+      "weak_or": true,
+      "cubes": {
+        "checked": 700,
+        "fails": 0,
+        "exhaustive": false,
+        "origin_checked": 200,
+        "origin_fails": 0,
+        "shifted_checked": 500,
+        "shifted_fails": 0
+      }
+    },
+    {
+      "name": "squares_d2",
+      "N": 10,
+      "d": 2,
+      "kind": "cube",
+      "weak_or": true,
+      "cubes": {
+        "checked": 15360,
+        "fails": 0,
+        "exhaustive": true,
+        "origin_checked": 120,
+        "origin_fails": 0,
+        "shifted_checked": 15240,
+        "shifted_fails": 0
+      }
+    },
+    {
+      "name": "sat_10_2_2",
+      "N": 10,
+      "d": 2,
+      "kind": "cube",
+      "weak_or": true,
+      "cubes": {
+        "checked": 15360,
+        "fails": 0,
+        "exhaustive": true,
+        "origin_checked": 120,
+        "origin_fails": 0,
+        "shifted_checked": 15240,
+        "shifted_fails": 0
+      }
+    }
+  ],
+  "direction_controls": [
+    {
+      "name": "sym_d1_N5",
+      "overlap_checked": 225,
+      "overlap_product_fails": 138,
+      "overlap_f2_fails": 0,
+      "overlap_f3_fails": 138,
+      "repeated_direction_checked": 1,
+      "repeated_direction_fails": 1,
+      "repeated_direction_product_exp": 2
+    },
+    {
+      "name": "sym_d2_N8",
+      "overlap_checked": 235,
+      "overlap_product_fails": 132,
+      "overlap_f2_fails": 0,
+      "overlap_f3_fails": 132,
+      "repeated_direction_checked": 1,
+      "repeated_direction_fails": 0,
+      "repeated_direction_product_exp": 0
+    },
+    {
+      "name": "sym_d3_N12",
+      "overlap_checked": 240,
+      "overlap_product_fails": 157,
+      "overlap_f2_fails": 0,
+      "overlap_f3_fails": 157,
+      "repeated_direction_checked": 1,
+      "repeated_direction_fails": 1,
+      "repeated_direction_product_exp": 2
+    },
+    {
+      "name": "sym_d4_N12",
+      "overlap_checked": 239,
+      "overlap_product_fails": 145,
+      "overlap_f2_fails": 0,
+      "overlap_f3_fails": 145,
+      "repeated_direction_checked": 1,
+      "repeated_direction_fails": 1,
+      "repeated_direction_product_exp": 4
+    },
+    {
+      "name": "squares_d2",
+      "overlap_checked": 238,
+      "overlap_product_fails": 139,
+      "overlap_f2_fails": 0,
+      "overlap_f3_fails": 139,
+      "repeated_direction_checked": 1,
+      "repeated_direction_fails": 1,
+      "repeated_direction_product_exp": 2
+    },
+    {
+      "name": "sat_10_2_2",
+      "overlap_checked": 238,
+      "overlap_product_fails": 150,
+      "overlap_f2_fails": 0,
+      "overlap_f3_fails": 150,
+      "repeated_direction_checked": 1,
+      "repeated_direction_fails": 0,
+      "repeated_direction_product_exp": 0
+    }
+  ],
+  "degrees": [
+    {
+      "name": "sym_d1_N5",
+      "N": 5,
+      "d": 1,
+      "degree_z6": 1,
+      "nonzero_coeffs": 5,
+      "deg_q_f2": 1,
+      "deg_f_f3": 1
+    },
+    {
+      "name": "sym_d2_N8",
+      "N": 8,
+      "d": 2,
+      "degree_z6": 2,
+      "nonzero_coeffs": 36,
+      "deg_q_f2": 2,
+      "deg_f_f3": 1
+    },
+    {
+      "name": "sym_d3_N12",
+      "N": 12,
+      "d": 3,
+      "degree_z6": 3,
+      "nonzero_coeffs": 298,
+      "deg_q_f2": 3,
+      "deg_f_f3": 3
+    },
+    {
+      "name": "sym_d4_N12",
+      "N": 12,
+      "d": 4,
+      "degree_z6": 4,
+      "nonzero_coeffs": 793,
+      "deg_q_f2": 4,
+      "deg_f_f3": 4
+    },
+    {
+      "name": "squares_d2",
+      "N": 10,
+      "d": 2,
+      "degree_z6": 2,
+      "nonzero_coeffs": 39,
+      "deg_q_f2": 2,
+      "deg_f_f3": 2
+    },
+    {
+      "name": "sat_10_2_2",
+      "N": 10,
+      "d": 2,
+      "degree_z6": 2,
+      "nonzero_coeffs": 24,
+      "deg_q_f2": 2,
+      "deg_f_f3": 2
+    }
+  ],
+  "negative_controls": [
+    {
+      "name": "control_e3_vs_d2",
+      "weak_or": false,
+      "cubes": {
+        "checked": 1792,
+        "fails": 1792,
+        "exhaustive": true,
+        "origin_checked": 56,
+        "origin_fails": 56,
+        "shifted_checked": 1736,
+        "shifted_fails": 1736
+      },
+      "degrees": {
+        "deg_q_f2": 3,
+        "deg_f_f3": 0
+      },
+      "degree_z6": {
+        "degree_z6": 3,
+        "nonzero_coeffs": 56
+      }
+    },
+    {
+      "name": "control_F_binom3_vs_d2",
+      "weak_or": false,
+      "cubes": {
+        "checked": 1792,
+        "fails": 1792,
+        "exhaustive": true,
+        "origin_checked": 56,
+        "origin_fails": 56,
+        "shifted_checked": 1736,
+        "shifted_fails": 1736
+      },
+      "degrees": {
+        "deg_q_f2": 0,
+        "deg_f_f3": 3
+      },
+      "degree_z6": {
+        "degree_z6": 3,
+        "nonzero_coeffs": 56
+      }
+    },
+    {
+      "name": "tamper_sym_d2_add_e3",
+      "weak_or": false,
+      "cubes": {
+        "checked": 1792,
+        "fails": 1792,
+        "exhaustive": true,
+        "origin_checked": 56,
+        "origin_fails": 56,
+        "shifted_checked": 1736,
+        "shifted_fails": 1736
+      },
+      "degrees": {
+        "deg_q_f2": 3,
+        "deg_f_f3": 1
+      },
+      "note": "degree-raising tamper of the d=2 symmetric witness"
+    }
+  ],
+  "mechanism_a": {
+    "local_cube_counts_d2": {
+      "d2_forbid_one": {
+        "alphabet": 5,
+        "total": 390625,
+        "valid_product": 65105
+      },
+      "d2_full_alphabet": {
+        "alphabet": 6,
+        "total": 1679616,
+        "valid_product": 279936
+      }
+    },
+    "constant_colour_local_feasible": [
+      {
+        "d": 2,
+        "k": 3,
+        "constant_minus_one_product_exp": 0,
+        "constant_colour_feasible_for_every_N": true
+      },
+      {
+        "d": 3,
+        "k": 4,
+        "constant_minus_one_product_exp": 0,
+        "constant_colour_feasible_for_every_N": true
+      },
+      {
+        "d": 4,
+        "k": 5,
+        "constant_minus_one_product_exp": 0,
+        "constant_colour_feasible_for_every_N": true
+      },
+      {
+        "d": 5,
+        "k": 6,
+        "constant_minus_one_product_exp": 0,
+        "constant_colour_feasible_for_every_N": true
+      },
+      {
+        "d": 6,
+        "k": 7,
+        "constant_minus_one_product_exp": 0,
+        "constant_colour_feasible_for_every_N": true
+      }
+    ],
+    "hamming_pair_lp": {
+      "largest_feasible_N": 20,
+      "tested_through": 20,
+      "all_feasible": true
+    },
+    "small_indicator_sdp": [
+      {
+        "N": 2,
+        "d": 1,
+        "status": "optimal",
+        "feasible": true
+      },
+      {
+        "N": 3,
+        "d": 1,
+        "status": "optimal",
+        "feasible": true
+      },
+      {
+        "N": 3,
+        "d": 2,
+        "status": "optimal",
+        "feasible": true
+      }
+    ],
+    "N_SDP_local": {
+      "2": "unbounded",
+      "3": "unbounded",
+      "4": "unbounded",
+      "5": "unbounded",
+      "6": "unbounded"
+    },
+    "comparison_2_to_d": {
+      "2": 4,
+      "3": 8,
+      "4": 16,
+      "5": 32,
+      "6": 64
+    }
+  },
+  "mechanism_b": [
+    {
+      "positivity": {
+        "re_origin": 1.0,
+        "max_re_off_origin": 0.5,
+        "min_one_minus_re_off": 0.5,
+        "mean_re": -0.421875,
+        "mean_one_minus_re": 1.421875,
+        "trivial_mean_lower_bound": 0.484375
+      },
+      "interpolant_degree_re": 5,
+      "interpolant_degree_im": 5,
+      "fourier_mass_above_degree_d": 0.4548076923076923,
+      "noise_stability_rho_half": 0.28029632568359375,
+      "lp": {
+        "L1_re": 0.671875,
+        "L2_re": 0.7126096406869612,
+        "L4_re": 0.7875879562245574
+      },
+      "l4_over_l2": 1.1052165326662104,
+      "bonami_beckner_degree_d_ceiling": 1.7320508075688772,
+      "bonami_beckner_measured_degree_ceiling": 15.588457268119896,
+      "multiplicative_energy": 0.39691162109375,
+      "gowers_U2_fourth": 0.095367431640625,
+      "bias_abs": 0.48713928962874675,
+      "bias_fourth_vs_U2": 0.05631351470947266,
+      "name": "sym_d1_N5",
+      "N": 5,
+      "d": 1
+    },
+    {
+      "positivity": {
+        "re_origin": 1.0,
+        "max_re_off_origin": 0.5,
+        "min_one_minus_re_off": 0.5,
+        "mean_re": -0.517578125,
+        "mean_one_minus_re": 1.517578125,
+        "trivial_mean_lower_bound": 0.498046875
+      },
+      "interpolant_degree_re": 8,
+      "interpolant_degree_im": 8,
+      "fourier_mass_above_degree_d": 0.36383164138943247,
+      "noise_stability_rho_half": 0.284564271569252,
+      "lp": {
+        "L1_re": 0.666015625,
+        "L2_re": 0.7064159097160821,
+        "L4_re": 0.7819046766253275
+      },
+      "l4_over_l2": 1.106861646051524,
+      "bonami_beckner_degree_d_ceiling": 3.0,
+      "bonami_beckner_measured_degree_ceiling": 81.0,
+      "multiplicative_energy": 0.23234689235687256,
+      "gowers_U2_fourth": 0.1718044877052307,
+      "bias_abs": 0.535840119615042,
+      "bias_fourth_vs_U2": 0.08244055532850324,
+      "name": "sym_d2_N8",
+      "N": 8,
+      "d": 2
+    },
+    {
+      "positivity": {
+        "re_origin": 1.0,
+        "max_re_off_origin": 0.5,
+        "min_one_minus_re_off": 0.5,
+        "mean_re": -0.1409912109375,
+        "mean_one_minus_re": 1.1409912109375,
+        "trivial_mean_lower_bound": 0.4998779296875
+      },
+      "interpolant_degree_re": 12,
+      "interpolant_degree_im": 12,
+      "fourier_mass_above_degree_d": 0.7801123225781144,
+      "noise_stability_rho_half": 0.03926446914920234,
+      "lp": {
+        "L1_re": 0.6331787109375,
+        "L2_re": 0.6706474978751877,
+        "L4_re": 0.7475009194398832
+      },
+      "l4_over_l2": 1.1145958522296588,
+      "bonami_beckner_degree_d_ceiling": 5.196152422706632,
+      "bonami_beckner_measured_degree_ceiling": 729.0,
+      "multiplicative_energy": null,
+      "gowers_U2_fourth": null,
+      "bias_abs": 0.5603506030409886,
+      "bias_fourth_vs_U2": null,
+      "name": "sym_d3_N12",
+      "N": 12,
+      "d": 3
+    },
+    {
+      "positivity": {
+        "re_origin": 1.0,
+        "max_re_off_origin": 0.5,
+        "min_one_minus_re_off": 0.5,
+        "mean_re": -0.3421630859375,
+        "mean_one_minus_re": 1.3421630859375,
+        "trivial_mean_lower_bound": 0.4998779296875
+      },
+      "interpolant_degree_re": 12,
+      "interpolant_degree_im": 12,
+      "fourier_mass_above_degree_d": 0.19719746316718406,
+      "noise_stability_rho_half": 0.17377038204358541,
+      "lp": {
+        "L1_re": 0.5364990234375,
+        "L2_re": 0.5520403383415473,
+        "L4_re": 0.6015399741787935
+      },
+      "l4_over_l2": 1.0896667007812402,
+      "bonami_beckner_degree_d_ceiling": 9.0,
+      "bonami_beckner_measured_degree_ceiling": 729.0,
+      "multiplicative_energy": null,
+      "gowers_U2_fourth": null,
+      "bias_abs": 0.44572235788076503,
+      "bias_fourth_vs_U2": null,
+      "name": "sym_d4_N12",
+      "N": 12,
+      "d": 4
+    },
+    {
+      "positivity": {
+        "re_origin": 1.0,
+        "max_re_off_origin": 0.5,
+        "min_one_minus_re_off": 0.5,
+        "mean_re": -0.15283203125,
+        "mean_one_minus_re": 1.15283203125,
+        "trivial_mean_lower_bound": 0.49951171875
+      },
+      "interpolant_degree_re": 10,
+      "interpolant_degree_im": 10,
+      "fourier_mass_above_degree_d": 0.6596767494136043,
+      "noise_stability_rho_half": 0.06232203380204737,
+      "lp": {
+        "L1_re": 0.54150390625,
+        "L2_re": 0.5587985856952395,
+        "L4_re": 0.612039931671559
+      },
+      "l4_over_l2": 1.0952782403879535,
+      "bonami_beckner_degree_d_ceiling": 3.0,
+      "bonami_beckner_measured_degree_ceiling": 243.0,
+      "multiplicative_energy": 0.19431093148887157,
+      "gowers_U2_fourth": null,
+      "bias_abs": 0.40776483834572264,
+      "bias_fourth_vs_U2": null,
+      "name": "squares_d2",
+      "N": 10,
+      "d": 2
+    },
+    {
+      "positivity": {
+        "re_origin": 1.0,
+        "max_re_off_origin": 0.5,
+        "min_one_minus_re_off": 0.5,
+        "mean_re": -0.47216796875,
+        "mean_one_minus_re": 1.47216796875,
+        "trivial_mean_lower_bound": 0.49951171875
+      },
+      "interpolant_degree_re": 10,
+      "interpolant_degree_im": 10,
+      "fourier_mass_above_degree_d": 0.30719797313947755,
+      "noise_stability_rho_half": 0.26760464371182024,
+      "lp": {
+        "L1_re": 0.66357421875,
+        "L2_re": 0.7038191018472005,
+        "L4_re": 0.7794996262697701
+      },
+      "l4_over_l2": 1.1075283751520002,
+      "bonami_beckner_degree_d_ceiling": 3.0,
+      "bonami_beckner_measured_degree_ceiling": 243.0,
+      "multiplicative_energy": 0.20580082572996616,
+      "gowers_U2_fourth": null,
+      "bias_abs": 0.5650483790927393,
+      "bias_fourth_vs_U2": null,
+      "name": "sat_10_2_2",
+      "N": 10,
+      "d": 2
+    }
+  ],
+  "gowers_samples": [
+    {
+      "name": "sym_d1_N5",
+      "N": 5,
+      "d": 1,
+      "trials": 3000,
+      "fraction_integrand_equals_1": 0.396,
+      "mean_integrand_real": 0.094,
+      "mean_integrand_imag": 0.0005773502691896247,
+      "mean_integrand_abs": 0.09400177303292387
+    },
+    {
+      "name": "sym_d2_N8",
+      "N": 8,
+      "d": 2,
+      "trials": 3000,
+      "fraction_integrand_equals_1": 0.44533333333333336,
+      "mean_integrand_real": 0.16799999999999998,
+      "mean_integrand_imag": -0.005773502691896269,
+      "mean_integrand_abs": 0.1680991770751223
+    },
+    {
+      "name": "sym_d3_N12",
+      "N": 12,
+      "d": 3,
+      "trials": 3000,
+      "fraction_integrand_equals_1": 0.36533333333333334,
+      "mean_integrand_real": 0.04799999999999999,
+      "mean_integrand_imag": -0.01327905619136139,
+      "mean_integrand_abs": 0.04980294502670833
+    },
+    {
+      "name": "sym_d4_N12",
+      "N": 12,
+      "d": 4,
+      "trials": 3000,
+      "fraction_integrand_equals_1": 0.349,
+      "mean_integrand_real": 0.023499999999999983,
+      "mean_integrand_imag": -0.014145081595145865,
+      "mean_integrand_abs": 0.027428695436227613
+    },
+    {
+      "name": "squares_d2",
+      "N": 10,
+      "d": 2,
+      "trials": 3000,
+      "fraction_integrand_equals_1": 0.3576666666666667,
+      "mean_integrand_real": 0.0365,
+      "mean_integrand_imag": 0.008371578903249566,
+      "mean_integrand_abs": 0.03744774136491189
+    },
+    {
+      "name": "sat_10_2_2",
+      "N": 10,
+      "d": 2,
+      "trials": 3000,
+      "fraction_integrand_equals_1": 0.36766666666666664,
+      "mean_integrand_real": 0.05149999999999999,
+      "mean_integrand_imag": -0.016454482671904334,
+      "mean_integrand_abs": 0.05406477596365307
+    }
+  ],
+  "mechanism_c": {
+    "shearer": [
+      {
+        "N": 4,
+        "d": 2,
+        "axis_cubes": 8,
+        "cubes_per_vertex": 4,
+        "shearer_entropy_upper": 25.751006598945605,
+        "trivial_entropy_upper": 24.141568686511505,
+        "shearer_over_trivial": 1.0666666666666667,
+        "log_coefficient_count": 17.917594692280552,
+        "entropy_upper_positive": true
+      },
+      {
+        "N": 6,
+        "d": 2,
+        "axis_cubes": 160,
+        "cubes_per_vertex": 20,
+        "shearer_entropy_upper": 103.00402639578242,
+        "trivial_entropy_upper": 101.39458848334831,
+        "shearer_over_trivial": 1.0158730158730158,
+        "log_coefficient_count": 37.62694885378916,
+        "entropy_upper_positive": true
+      },
+      {
+        "N": 8,
+        "d": 2,
+        "axis_cubes": 1792,
+        "cubes_per_vertex": 56,
+        "shearer_entropy_upper": 412.0161055831297,
+        "trivial_entropy_upper": 410.4066676706956,
+        "shearer_over_trivial": 1.003921568627451,
+        "log_coefficient_count": 64.50334089220998,
+        "entropy_upper_positive": true
+      },
+      {
+        "N": 8,
+        "d": 3,
+        "axis_cubes": 1120,
+        "cubes_per_vertex": 70,
+        "shearer_entropy_upper": 412.0161055831297,
+        "trivial_entropy_upper": 410.4066676706956,
+        "shearer_over_trivial": 1.003921568627451,
+        "log_coefficient_count": 164.84187116898107,
+        "entropy_upper_positive": true
+      },
+      {
+        "N": 10,
+        "d": 3,
+        "axis_cubes": 13440,
+        "cubes_per_vertex": 210,
+        "shearer_entropy_upper": 1648.0644223325187,
+        "trivial_entropy_upper": 1646.4549844200847,
+        "shearer_over_trivial": 1.0009775171065494,
+        "log_coefficient_count": 313.55790711490965,
+        "entropy_upper_positive": true
+      },
+      {
+        "N": 8,
+        "d": 3,
+        "axis_cubes": 1120,
+        "cubes_per_vertex": 70,
+        "shearer_entropy_upper": 412.0161055831297,
+        "trivial_entropy_upper": 410.4066676706956,
+        "shearer_over_trivial": 1.003921568627451,
+        "log_coefficient_count": 164.84187116898107,
+        "entropy_upper_positive": true
+      },
+      {
+        "N": 16,
+        "d": 4,
+        "axis_cubes": 8945664,
+        "cubes_per_vertex": 4368,
+        "shearer_entropy_upper": 105476.1230292812,
+        "trivial_entropy_upper": 105474.51359136876,
+        "shearer_over_trivial": 1.0000152590218967,
+        "log_coefficient_count": 4508.066824577787,
+        "entropy_upper_positive": true
+      },
+      {
+        "N": 18,
+        "d": 4,
+        "axis_cubes": 70189056,
+        "cubes_per_vertex": 8568,
+        "shearer_entropy_upper": 421904.4921171248,
+        "trivial_entropy_upper": 421902.8826792124,
+        "shearer_over_trivial": 1.0000038147118175,
+        "log_coefficient_count": 7251.250571965939,
+        "entropy_upper_positive": true
+      },
+      {
+        "N": 8,
+        "d": 4,
+        "axis_cubes": 448,
+        "cubes_per_vertex": 56,
+        "shearer_entropy_upper": 412.0161055831297,
+        "trivial_entropy_upper": 410.4066676706956,
+        "shearer_over_trivial": 1.003921568627451,
+        "log_coefficient_count": 290.26503401494494,
+        "entropy_upper_positive": true
+      },
+      {
+        "N": 32,
+        "d": 5,
+        "axis_cubes": 60813515685888,
+        "cubes_per_vertex": 906192,
+        "shearer_entropy_upper": 6912483198.846972,
+        "trivial_entropy_upper": 6912483197.2375345,
+        "shearer_over_trivial": 1.0000000002328306,
+        "log_coefficient_count": 435082.20135583327,
+        "entropy_upper_positive": true
+      },
+      {
+        "N": 34,
+        "d": 5,
+        "axis_cubes": 361019918516224,
+        "cubes_per_vertex": 1344904,
+        "shearer_entropy_upper": 27649932795.38789,
+        "trivial_entropy_upper": 27649932793.778454,
+        "shearer_over_trivial": 1.0000000000582077,
+        "log_coefficient_count": 593450.4455624933,
+        "entropy_upper_positive": true
+      },
+      {
+        "N": 8,
+        "d": 5,
+        "axis_cubes": 112,
+        "cubes_per_vertex": 28,
+        "shearer_entropy_upper": 412.0161055831297,
+        "trivial_entropy_upper": 410.4066676706956,
+        "shearer_over_trivial": 1.003921568627451,
+        "log_coefficient_count": 390.603564291716,
+        "entropy_upper_positive": true
+      },
+      {
+        "N": 64,
+        "d": 6,
+        "axis_cubes": 89526688345846991944679424,
+        "cubes_per_vertex": 621216192,
+        "shearer_entropy_upper": 2.968888927319721e+19,
+        "trivial_entropy_upper": 2.968888927319721e+19,
+        "shearer_over_trivial": 1.0,
+        "log_coefficient_count": 149214145.07837397,
+        "entropy_upper_positive": true
+      },
+      {
+        "N": 66,
+        "d": 6,
+        "axis_cubes": 448941546468361888302366720,
+        "cubes_per_vertex": 778789440,
+        "shearer_entropy_upper": 1.1875555709278885e+20,
+        "trivial_entropy_upper": 1.1875555709278885e+20,
+        "shearer_over_trivial": 1.0,
+        "log_coefficient_count": 180187192.67436475,
+        "entropy_upper_positive": true
+      },
+      {
+        "N": 8,
+        "d": 6,
+        "axis_cubes": 16,
+        "cubes_per_vertex": 8,
+        "shearer_entropy_upper": 412.0161055831297,
+        "trivial_entropy_upper": 410.4066676706956,
+        "shearer_over_trivial": 1.003921568627451,
+        "log_coefficient_count": 440.7728294301016,
+        "entropy_upper_positive": true
+      }
+    ],
+    "packing": [
+      {
+        "N": 4,
+        "d": 2,
+        "cube_size": 8,
+        "max_disjoint_axis_cubes": 2,
+        "vertices": 16
+      },
+      {
+        "N": 6,
+        "d": 2,
+        "cube_size": 8,
+        "max_disjoint_axis_cubes": 8,
+        "vertices": 64
+      },
+      {
+        "N": 8,
+        "d": 2,
+        "cube_size": 8,
+        "max_disjoint_axis_cubes": 32,
+        "vertices": 256
+      },
+      {
+        "N": 8,
+        "d": 3,
+        "cube_size": 16,
+        "max_disjoint_axis_cubes": 16,
+        "vertices": 256
+      },
+      {
+        "N": 10,
+        "d": 3,
+        "cube_size": 16,
+        "max_disjoint_axis_cubes": 64,
+        "vertices": 1024
+      },
+      {
+        "N": 8,
+        "d": 3,
+        "cube_size": 16,
+        "max_disjoint_axis_cubes": 16,
+        "vertices": 256
+      },
+      {
+        "N": 16,
+        "d": 4,
+        "cube_size": 32,
+        "max_disjoint_axis_cubes": 2048,
+        "vertices": 65536
+      },
+      {
+        "N": 18,
+        "d": 4,
+        "cube_size": 32,
+        "max_disjoint_axis_cubes": 8192,
+        "vertices": 262144
+      },
+      {
+        "N": 8,
+        "d": 4,
+        "cube_size": 32,
+        "max_disjoint_axis_cubes": 8,
+        "vertices": 256
+      },
+      {
+        "N": 32,
+        "d": 5,
+        "cube_size": 64,
+        "max_disjoint_axis_cubes": 67108864,
+        "vertices": 4294967296
+      },
+      {
+        "N": 34,
+        "d": 5,
+        "cube_size": 64,
+        "max_disjoint_axis_cubes": 268435456,
+        "vertices": 17179869184
+      },
+      {
+        "N": 8,
+        "d": 5,
+        "cube_size": 64,
+        "max_disjoint_axis_cubes": 4,
+        "vertices": 256
+      },
+      {
+        "N": 64,
+        "d": 6,
+        "cube_size": 128,
+        "max_disjoint_axis_cubes": 144115188075855872,
+        "vertices": 18446744073709551616
+      },
+      {
+        "N": 66,
+        "d": 6,
+        "cube_size": 128,
+        "max_disjoint_axis_cubes": 576460752303423488,
+        "vertices": 73786976294838206464
+      },
+      {
+        "N": 8,
+        "d": 6,
+        "cube_size": 128,
+        "max_disjoint_axis_cubes": 2,
+        "vertices": 256
+      }
+    ],
+    "cpsat": [
+      {
+        "N": 1,
+        "d": 1,
+        "status": "OPTIMAL",
+        "seconds": 0.007,
+        "monomials": 1,
+        "q": [
+          1
+        ],
+        "F": [
+          0
+        ],
+        "monomials_list": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "N": 2,
+        "d": 1,
+        "status": "OPTIMAL",
+        "seconds": 0.003,
+        "monomials": 2,
+        "q": [
+          1,
+          1
+        ],
+        "F": [
+          0,
+          1
+        ],
+        "monomials_list": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ]
+      },
+      {
+        "N": 3,
+        "d": 1,
+        "status": "OPTIMAL",
+        "seconds": 0.004,
+        "monomials": 3,
+        "q": [
+          1,
+          0,
+          0
+        ],
+        "F": [
+          2,
+          2,
+          2
+        ],
+        "monomials_list": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      {
+        "N": 4,
+        "d": 1,
+        "status": "OPTIMAL",
+        "seconds": 0.006,
+        "monomials": 4,
+        "q": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "F": [
+          2,
+          1,
+          2,
+          2
+        ],
+        "monomials_list": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ]
+      },
+      {
+        "N": 5,
+        "d": 1,
+        "status": "OPTIMAL",
+        "seconds": 0.013,
+        "monomials": 5,
+        "q": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "F": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "monomials_list": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ]
+        ]
+      },
+      {
+        "N": 6,
+        "d": 1,
+        "status": "INFEASIBLE",
+        "seconds": 0.026,
+        "monomials": 6
+      },
+      {
+        "N": 7,
+        "d": 1,
+        "status": "INFEASIBLE",
+        "seconds": 0.042,
+        "monomials": 7
+      },
+      {
+        "N": 8,
+        "d": 1,
+        "status": "INFEASIBLE",
+        "seconds": 0.094,
+        "monomials": 8
+      },
+      {
+        "N": 2,
+        "d": 2,
+        "status": "OPTIMAL",
+        "seconds": 0.003,
+        "monomials": 3,
+        "q": [
+          1,
+          1,
+          1
+        ],
+        "F": [
+          0,
+          0,
+          0
+        ],
+        "monomials_list": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "N": 3,
+        "d": 2,
+        "status": "OPTIMAL",
+        "seconds": 0.003,
+        "monomials": 6,
+        "q": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "F": [
+          1,
+          2,
+          0,
+          0,
+          2,
+          1
+        ],
+        "monomials_list": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "N": 4,
+        "d": 2,
+        "status": "OPTIMAL",
+        "seconds": 0.005,
+        "monomials": 10,
+        "q": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "F": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "monomials_list": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "N": 5,
+        "d": 2,
+        "status": "OPTIMAL",
+        "seconds": 0.011,
+        "monomials": 15,
+        "q": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "F": [
+          1,
+          0,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2,
+          2,
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        "monomials_list": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      },
+      {
+        "N": 6,
+        "d": 2,
+        "status": "OPTIMAL",
+        "seconds": 0.019,
+        "monomials": 21,
+        "q": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "F": [
+          2,
+          2,
+          0,
+          1,
+          2,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          2,
+          1
+        ],
+        "monomials_list": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "N": 7,
+        "d": 2,
+        "status": "OPTIMAL",
+        "seconds": 0.056,
+        "monomials": 28,
+        "q": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "F": [
+          0,
+          1,
+          1,
+          2,
+          1,
+          2,
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          2,
+          2,
+          1,
+          2,
+          0,
+          0,
+          2,
+          2,
+          0,
+          1,
+          1,
+          2,
+          0
+        ],
+        "monomials_list": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            6
+          ]
+        ]
+      },
+      {
+        "N": 8,
+        "d": 2,
+        "status": "OPTIMAL",
+        "seconds": 1.002,
+        "monomials": 36,
+        "q": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "F": [
+          1,
+          1,
+          0,
+          1,
+          2,
+          0,
+          0,
+          0,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          0,
+          2,
+          0,
+          0,
+          2,
+          2,
+          0,
+          2,
+          1,
+          2,
+          0,
+          2,
+          0,
+          2,
+          2,
+          2,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        "monomials_list": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            6,
+            7
+          ]
+        ]
+      },
+      {
+        "N": 9,
+        "d": 2,
+        "status": "UNKNOWN",
+        "seconds": 15.018,
+        "monomials": 45
+      },
+      {
+        "N": 10,
+        "d": 2,
+        "status": "UNKNOWN",
+        "seconds": 15.026,
+        "monomials": 55
+      },
+      {
+        "N": 3,
+        "d": 3,
+        "status": "OPTIMAL",
+        "seconds": 0.005,
+        "monomials": 7,
+        "q": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "F": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "monomials_list": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "N": 4,
+        "d": 3,
+        "status": "OPTIMAL",
+        "seconds": 0.006,
+        "monomials": 14,
+        "q": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "F": [
+          1,
+          2,
+          0,
+          0,
+          0,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        "monomials_list": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "N": 5,
+        "d": 3,
+        "status": "OPTIMAL",
+        "seconds": 0.012,
+        "monomials": 25,
+        "q": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "F": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          2,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          1,
+          2,
+          2,
+          1,
+          0
+        ],
+        "monomials_list": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ]
+      },
+      {
+        "N": 6,
+        "d": 3,
+        "status": "OPTIMAL",
+        "seconds": 0.02,
+        "monomials": 41,
+        "q": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "F": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "monomials_list": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            1,
+            3,
+            5
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            4,
+            5
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "N": 7,
+        "d": 3,
+        "status": "OPTIMAL",
+        "seconds": 0.044,
+        "monomials": 63,
+        "q": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "F": [
+          0,
+          1,
+          2,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          1,
+          0,
+          2,
+          2,
+          0,
+          2,
+          1,
+          1,
+          0,
+          1,
+          1,
+          2,
+          2,
+          0,
+          0,
+          1,
+          2,
+          2,
+          1,
+          1,
+          0,
+          1,
+          2,
+          0,
+          0,
+          0,
+          2,
+          2,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          2,
+          2,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          0,
+          2,
+          1
+        ],
+        "monomials_list": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            1,
+            6
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            0,
+            2,
+            6
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            0,
+            4,
+            6
+          ],
+          [
+            0,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            1,
+            2,
+            6
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            1,
+            3,
+            5
+          ],
+          [
+            1,
+            3,
+            6
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            1,
+            4,
+            6
+          ],
+          [
+            1,
+            5,
+            6
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            6
+          ],
+          [
+            2,
+            4,
+            5
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            5,
+            6
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            3,
+            4,
+            6
+          ],
+          [
+            3,
+            5,
+            6
+          ],
+          [
+            4,
+            5,
+            6
+          ]
+        ]
+      },
+      {
+        "N": 8,
+        "d": 3,
+        "status": "OPTIMAL",
+        "seconds": 0.146,
+        "monomials": 92,
+        "q": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "F": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          2,
+          1,
+          0,
+          2,
+          2,
+          2,
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          0,
+          0,
+          2,
+          2,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          2,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          2,
+          2,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          1,
+          1
+        ],
+        "monomials_list": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            1,
+            6
+          ],
+          [
+            0,
+            1,
+            7
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            0,
+            2,
+            6
+          ],
+          [
+            0,
+            2,
+            7
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            0,
+            4,
+            6
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            0,
+            5,
+            6
+          ],
+          [
+            0,
+            5,
+            7
+          ],
+          [
+            0,
+            6,
+            7
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            1,
+            2,
+            6
+          ],
+          [
+            1,
+            2,
+            7
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            1,
+            3,
+            5
+          ],
+          [
+            1,
+            3,
+            6
+          ],
+          [
+            1,
+            3,
+            7
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            1,
+            4,
+            6
+          ],
+          [
+            1,
+            4,
+            7
+          ],
+          [
+            1,
+            5,
+            6
+          ],
+          [
+            1,
+            5,
+            7
+          ],
+          [
+            1,
+            6,
+            7
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            6
+          ],
+          [
+            2,
+            3,
+            7
+          ],
+          [
+            2,
+            4,
+            5
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            7
+          ],
+          [
+            2,
+            5,
+            6
+          ],
+          [
+            2,
+            5,
+            7
+          ],
+          [
+            2,
+            6,
+            7
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            3,
+            4,
+            6
+          ],
+          [
+            3,
+            4,
+            7
+          ],
+          [
+            3,
+            5,
+            6
+          ],
+          [
+            3,
+            5,
+            7
+          ],
+          [
+            3,
+            6,
+            7
+          ],
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            4,
+            5,
+            7
+          ],
+          [
+            4,
+            6,
+            7
+          ],
+          [
+            5,
+            6,
+            7
+          ]
+        ]
+      }
+    ]
+  },
+  "known_symmetric_W": [
+    {
+      "d": 1,
+      "N": 5,
+      "N_to_1_over_d": 5.0,
+      "two_to_d": 2,
+      "beats_two_d": false
+    },
+    {
+      "d": 2,
+      "N": 8,
+      "N_to_1_over_d": 2.8284271247461903,
+      "two_to_d": 4,
+      "beats_two_d": false
+    },
+    {
+      "d": 3,
+      "N": 27,
+      "N_to_1_over_d": 3.0,
+      "two_to_d": 8,
+      "beats_two_d": false
+    },
+    {
+      "d": 4,
+      "N": 36,
+      "N_to_1_over_d": 2.449489742783178,
+      "two_to_d": 16,
+      "beats_two_d": false
+    },
+    {
+      "d": 5,
+      "N": 53,
+      "N_to_1_over_d": 2.2123568222761167,
+      "two_to_d": 32,
+      "beats_two_d": false
+    },
+    {
+      "d": 6,
+      "N": 62,
+      "N_to_1_over_d": 1.9894450506813213,
+      "two_to_d": 64,
+      "beats_two_d": true
+    }
+  ],
+  "elapsed_seconds": 46.83
+}

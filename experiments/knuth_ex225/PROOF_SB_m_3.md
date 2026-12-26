@@ -101,7 +101,7 @@ For even `m ≥ 12`, these formulas assemble into a complete return map on the s
 
 The cycle argument is formalized far enough to use a section cover. If the first-return orbit on `x = 0` visits every section point, then the walk from `(0, 0, 0)` visits every vertex and has period `m^3`. Kernel evaluation checks that section cover for every `m` from `2` through `10`. The theorem `sb3_hamiltonian_small` records the resulting single cycle for those moduli.
 
-The odd return regions for `m ≥ 11`, the proof that every odd section point reaches `y = 0`, and the one-dimensional cycle on that slice are not yet formalized. The theorems `sb3_hamiltonian_odd` and `sb3_hamiltonian` are not in the current files. The exact open Lean goal is `sb3_hamiltonian`: for every `m > 1`, iterating `next` from `(0, 0, 0)` visits every vertex and returns after `m^3` steps.
+For odd `m ≥ 11`, the last-row returns are formalized: column `z = 1` returns to `(2, 1)`, columns `2 ≤ z < k` return to `(0, z+1)`, columns `k+1 ≤ z ≤ m-2` return to `(z+1, 1)`, and the last column returns to `(0, 2)`. The remaining odd return regions, the proof that every odd section point reaches `y = 0`, and the one-dimensional cycle on that slice are not yet formalized. The theorems `sb3_hamiltonian_odd` and `sb3_hamiltonian` are not in the current files. The exact open Lean goal is `sb3_hamiltonian`: for every `m > 1`, iterating `next` from `(0, 0, 0)` visits every vertex and returns after `m^3` steps.
 
 ## What remains for Exercise 225
 

@@ -6,7 +6,7 @@ import KnuthEx225.EvenLoop
 namespace KnuthEx225
 
 /-- One rise step: the first two coordinates increase and the column stays `z + m/2`. -/
-theorem y1rise_block (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
+theorem y1rise_block (m : Nat) (hm : m > 1) (hm4 : 4 ≤ m)
     (z x y : Nat) (hz2 : 2 ≤ z) (hzlo : z ≤ m / 2 - 1)
     (hylo : m / 2 + 1 - z + 1 ≤ y) (hyhi : y + 1 < m / 2 + 1)
     (hx : x + 1 = y + z) (hxlt : x < m) (hx1 : x + 1 < m) :
@@ -120,7 +120,7 @@ theorem y1diag_iterate (m : Nat) (hm : m > 1) (hm4 : 4 ≤ m)
     rw [hadd, hprev]
     exact hblock
 
-theorem y1hold_iterate (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
+theorem y1hold_iterate (m : Nat) (hm : m > 1) (hm4 : 4 ≤ m)
     (z n : Nat) (hz2 : 2 ≤ z) (hzlo : z ≤ m / 2 - 1)
     (hn : m / 2 + 1 - z + n < m / 2 + 1) :
     iterate (next m hm) (3 * n)
@@ -131,7 +131,7 @@ theorem y1hold_iterate (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m
   | succ n ih =>
     have hn' : m / 2 + 1 - z + n < m / 2 + 1 := by omega
     have hprev := ih hn'
-    have hblock := y1hold_block m hm heven hm4 z (m / 2 + 1 - z + n) hz2 hzlo (by omega) (by omega)
+    have hblock := y1hold_block m hm hm4 z (m / 2 + 1 - z + n) hz2 hzlo (by omega) (by omega)
     have hadd :
         iterate (next m hm) (3 * (n + 1))
             (y1Hold m z (m / 2 + 1 - z) (by omega) (by omega) (by omega)) =
@@ -145,7 +145,7 @@ theorem y1hold_iterate (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m
     exact hblock
 
 /-- Hold end advances to the rise start `(k, k - z + 1, z + m/2)`. -/
-theorem y1hold_to_rise (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
+theorem y1hold_to_rise (m : Nat) (hm : m > 1) (hm4 : 4 ≤ m)
     (z : Nat) (hz2 : 2 ≤ z) (hzlo : z ≤ m / 2 - 1) :
     next m hm (next m hm (next m hm
         (y1Hold m z (m / 2) (by omega) (by omega) (by omega)))) =
@@ -200,7 +200,7 @@ def y1RiseState (m z y : Nat) (hx : y + z - 1 < m) (hy : y < m) (hz : z + m / 2 
   { x := y + z - 1, y := y, z := z + m / 2
     hx := hx, hy := hy, hz := hz }
 
-theorem y1rise_iterate (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
+theorem y1rise_iterate (m : Nat) (hm : m > 1) (hm4 : 4 ≤ m)
     (z n : Nat) (hz2 : 2 ≤ z) (hzlo : z ≤ m / 2 - 1)
     (hn : m / 2 + 1 - z + 1 + n < m / 2 + 1) :
     iterate (next m hm) (3 * n)
@@ -212,7 +212,7 @@ theorem y1rise_iterate (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m
     have hn' : m / 2 + 1 - z + 1 + n < m / 2 + 1 := by omega
     have hprev := ih hn'
     let y := m / 2 + 1 - z + 1 + n
-    have hblock := y1rise_block m hm heven hm4 z (y + z - 1) y hz2 hzlo (by omega) (by omega)
+    have hblock := y1rise_block m hm hm4 z (y + z - 1) y hz2 hzlo (by omega) (by omega)
       (by omega) (by omega) (by omega)
     have hadd :
         iterate (next m hm) (3 * (n + 1))
@@ -234,7 +234,7 @@ theorem y1rise_iterate (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m
     apply Vertex.ext <;> simp [y1RiseState, y] <;> omega
 
 /-- Rise end advances to the final-climb start, when that start has not yet wrapped. -/
-theorem y1rise_to_final (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
+theorem y1rise_to_final (m : Nat) (hm : m > 1) (hm4 : 4 ≤ m)
     (z : Nat) (hz2 : 2 ≤ z) (hzlo : z ≤ m / 2 - 2) :
     next m hm (next m hm (next m hm
         (y1RiseState m z (m / 2) (by omega) (by omega) (by omega)))) =

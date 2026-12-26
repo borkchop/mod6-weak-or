@@ -154,7 +154,7 @@ def midHold (m col t third : Nat) (ht : t < m) (hc : col < m) (hz : third < m) :
   { x := t, y := col, z := third, hx := ht, hy := hc, hz := hz }
 
 /-- Hold block: the middle coordinate stays fixed while the first and third rise. -/
-theorem midhold_block (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
+theorem midhold_block (m : Nat) (hm : m > 1) (hm4 : 4 ≤ m)
     (col t third : Nat)
     (hcol : 2 ≤ col) (ht : 2 ≤ t) (htk : t + 1 < m / 2 + 1)
     (hthird : m / 2 + 1 ≤ third) (hthird1 : third + 1 < m) (hcolM : col < m) :
@@ -178,7 +178,8 @@ theorem midhold_block (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
       rw [hz']
       simp [a, midHold, Nat.mod_eq_of_lt (show t + 1 < m by omega)]
   have hb1 : bump m b.y b.z = false := by
-    have hex := even_not_odd_exception m third (t + 1) heven
+    have hex : ¬ (m % 2 = 1 ∧ 7 ≤ m ∧ t + 1 = 1 ∧ m / 2 + 2 ≤ third) := by
+      intro h; omega
     simpa [b] using save_high_low m third (t + 1) hthird (by omega) hex
   let c : Vertex m :=
     { x := third, y := t + 1, z := col, hx := by omega, hy := by omega, hz := hcolM }
@@ -200,7 +201,7 @@ theorem midhold_block (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
       simp [c, Nat.mod_eq_of_lt hthird1]
   rw [hab, hbc, hstep]
 
-theorem midhold_iterate (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
+theorem midhold_iterate (m : Nat) (hm : m > 1) (hm4 : 4 ≤ m)
     (col t0 third0 n : Nat)
     (hcol : 2 ≤ col) (ht0 : 2 ≤ t0) (hcolM : col < m)
     (hthird : m / 2 + 1 ≤ third0)
@@ -211,7 +212,7 @@ theorem midhold_iterate (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ 
   | zero => rfl
   | succ n ih =>
     have hprev := ih (by omega) (by omega)
-    have hblock := midhold_block m hm heven hm4 col (t0 + n) (third0 + n)
+    have hblock := midhold_block m hm hm4 col (t0 + n) (third0 + n)
       hcol (by omega) (by omega) (by omega) (by omega) hcolM
     have hadd :
         iterate (next m hm) (3 * (n + 1)) (midHold m col t0 third0 (by omega) hcolM (by omega)) =
@@ -227,7 +228,7 @@ def midVert (m x yv zv : Nat) (hx : x < m) (hy : yv < m) (hz : zv < m) : Vertex 
   { x := x, y := yv, z := zv, hx := hx, hy := hy, hz := hz }
 
 /-- Vertical block: the first coordinate stays fixed while the other two rise. -/
-theorem midvert_block (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
+theorem midvert_block (m : Nat) (hm : m > 1) (hm4 : 4 ≤ m)
     (x yv zv : Nat)
     (hx2 : 2 ≤ x) (hxk : x < m / 2 + 1)
     (hyk : m / 2 + 1 ≤ yv) (hy1 : yv + 1 < m)
@@ -237,7 +238,8 @@ theorem midvert_block (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
       midVert m x (yv + 1) (zv + 1) (by omega) (by omega) (by omega) := by
   let a := midVert m x yv zv (by omega) (by omega) (by omega)
   have hb0 : bump m a.y a.z = false := by
-    have hex := even_not_odd_exception m yv zv heven
+    have hex : ¬ (m % 2 = 1 ∧ 7 ≤ m ∧ zv = 1 ∧ m / 2 + 2 ≤ yv) := by
+      intro h; omega
     simpa [a, midVert] using save_high_low m yv zv hyk hzk hex
   let b : Vertex m :=
     { x := yv, y := zv, z := x, hx := by omega, hy := by omega, hz := by omega }
@@ -273,7 +275,7 @@ theorem midvert_block (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
       simp [c, Nat.mod_eq_of_lt this]
   rw [hab, hbc, hstep]
 
-theorem midvert_iterate (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
+theorem midvert_iterate (m : Nat) (hm : m > 1) (hm4 : 4 ≤ m)
     (x y0 z0 n : Nat)
     (hx2 : 2 ≤ x) (hxk : x < m / 2 + 1)
     (hyk : m / 2 + 1 ≤ y0) (hz2 : 2 ≤ z0)
@@ -284,7 +286,7 @@ theorem midvert_iterate (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ 
   | zero => rfl
   | succ n ih =>
     have hprev := ih (by omega) (by omega)
-    have hblock := midvert_block m hm heven hm4 x (y0 + n) (z0 + n)
+    have hblock := midvert_block m hm hm4 x (y0 + n) (z0 + n)
       hx2 hxk (by omega) (by omega) (by omega) (by omega)
     have hadd :
         iterate (next m hm) (3 * (n + 1)) (midVert m x y0 z0 (by omega) (by omega) (by omega)) =
@@ -297,7 +299,7 @@ theorem midvert_iterate (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ 
     exact hblock
 
 /-- Rise block: the third coordinate stays fixed while the first two rise. -/
-theorem midrise_block (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
+theorem midrise_block (m : Nat) (hm : m > 1) (hm4 : 4 ≤ m)
     (t col third : Nat)
     (ht : m / 2 + 1 ≤ t + 1) (ht1 : t + 1 < m)
     (hcol : 2 ≤ col) (hcolk : col + 1 < m / 2 + 1)
@@ -331,7 +333,8 @@ theorem midrise_block (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
       rw [hz']
       simp [b, Nat.mod_eq_of_lt (show col + 1 < m by omega)]
   have hb2 : bump m c.y c.z = false := by
-    have hex := even_not_odd_exception m (t + 1) (col + 1) heven
+    have hex : ¬ (m % 2 = 1 ∧ 7 ≤ m ∧ col + 1 = 1 ∧ m / 2 + 2 ≤ t + 1) := by
+      intro h; omega
     simpa [c] using save_high_low m (t + 1) (col + 1) ht (by omega) hex
   have hstep : next m hm c = midHold m (col + 1) (t + 1) third (by omega) (by omega) hthirdM := by
     apply Vertex.ext
@@ -341,7 +344,7 @@ theorem midrise_block (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
       simp [hz', c, midHold]
   rw [hab, hbc, hstep]
 
-theorem midrise_iterate (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
+theorem midrise_iterate (m : Nat) (hm : m > 1) (hm4 : 4 ≤ m)
     (t0 col0 third n : Nat)
     (ht0 : m / 2 ≤ t0) (hcol0 : 2 ≤ col0)
     (hthird : m / 2 + 1 ≤ third) (hthirdM : third < m)
@@ -352,7 +355,7 @@ theorem midrise_iterate (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ 
   | zero => rfl
   | succ n ih =>
     have hprev := ih (by omega) (by omega)
-    have hblock := midrise_block m hm heven hm4 (t0 + n) (col0 + n) third
+    have hblock := midrise_block m hm hm4 (t0 + n) (col0 + n) third
       (by omega) (by omega) (by omega) (by omega) hthird hthirdM
     have hadd :
         iterate (next m hm) (3 * (n + 1)) (midHold m col0 t0 third (by omega) (by omega) hthirdM) =
@@ -490,13 +493,14 @@ theorem mid_wrap (m : Nat) (hm : m > 1) (hm4 : 4 ≤ m)
   rw [hab, hbc, hstep]
 
 /-- Two-step return from `(x, y, 0)` once `y ≥ k`. -/
-theorem mid_tail (m : Nat) (hm : m > 1) (heven : m % 2 = 0)
+theorem mid_tail (m : Nat) (hm : m > 1)
     (x y : Nat) (hx : x < m) (hx1 : 1 ≤ x) (hyk : m / 2 + 1 ≤ y) (hy : y < m) :
     next m hm (next m hm (midFinal m x y 0 hx hy (Nat.lt_trans Nat.zero_lt_one hm))) =
       sectionPoint m x y hx hy hm := by
   let a := midFinal m x y 0 hx hy (Nat.lt_trans Nat.zero_lt_one hm)
   have hb0 : bump m a.y a.z = false := by
-    have hex := even_not_odd_exception m y 0 heven
+    have hex : ¬ (m % 2 = 1 ∧ 7 ≤ m ∧ (0 : Nat) = 1 ∧ m / 2 + 2 ≤ y) := by
+      intro h; omega
     simpa [a, midFinal] using save_high_low m y 0 hyk (by omega) hex
   let b : Vertex m :=
     { x := y, y := 0, z := x, hx := hy, hy := Nat.lt_trans Nat.zero_lt_one hm, hz := hx }

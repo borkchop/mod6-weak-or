@@ -201,7 +201,7 @@ theorem even_firstReturn (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm12 : 12 �
                     return_even_mid_hi m hm heven hm4 y z hy hz hy2 hylow hzk
                 · have hz2 : 2 ≤ z := by omega
                   have hzlo : z ≤ m / 2 - 1 := by omega
-                  have hret := return_even_mid_low m hm heven hm4 y z hy hz hy2 hylow hz2 hzlo
+                  have hret := return_even_mid_low m hm hm4 y z hy hz hy2 hylow hz2 hzlo
                   by_cases hyz : y ≤ z
                   · have hnext : evenNext m y z = (m - y, m - z) := by
                       simp [evenNext, hy0, hz0, hz1, hyk, hzlast, hy1, hy2, hylow, hzk1, hzk,

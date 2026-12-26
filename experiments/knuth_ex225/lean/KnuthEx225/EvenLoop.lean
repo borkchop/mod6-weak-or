@@ -904,7 +904,7 @@ def y1Hold (m z t : Nat) (ht : t < m) (hd : m / 2 + 1 - z < m) (hz : z + t < m) 
   { x := t, y := m / 2 + 1 - z, z := z + t, hx := ht, hy := hd, hz := hz }
 
 /-- After the diagonal reaches column `k`, the even `y = 1` walk holds that column until row `k-1`. -/
-theorem y1hold_block (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
+theorem y1hold_block (m : Nat) (hm : m > 1) (hm4 : 4 ≤ m)
     (z t : Nat) (hz2 : 2 ≤ z) (hzlo : z ≤ m / 2 - 1)
     (htlo : m / 2 + 1 - z ≤ t) (hthi : t + 1 < m / 2 + 1) :
     next m hm (next m hm (next m hm

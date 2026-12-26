@@ -5,8 +5,8 @@ import KnuthEx225.EvenY1Low
 
 namespace KnuthEx225
 
-theorem y1_prefix (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
-    (z : Nat) (hz : z < m) (hz2 : 2 ≤ z) (hzhi : z + 1 < m) :
+theorem y1_prefix (m : Nat) (hm : m > 1) (hm4 : 4 ≤ m)
+    (z : Nat) (hz : z < m) (hz2 : 2 ≤ z) (hzhi : z + 1 < m) (hzex : z < m / 2 + 2) :
     iterate (next m hm) 3 (sectionPoint m 1 z (by omega) hz hm) =
       y1Diag m z 1 (by omega) (by omega) := by
   let v0 := sectionPoint m 1 z (by omega) hz hm
@@ -94,7 +94,7 @@ theorem return_even_y1_low (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 �
       sectionPoint m (m - 1) (m - z) (by omega) (by omega) hm := by
   let v0 := sectionPoint m 1 z (by omega) hz hm
   have hzhi : z + 1 < m := by omega
-  have hpref := y1_prefix m hm heven hm4 z hz hz2 hzhi
+  have hpref := y1_prefix m hm hm4 z hz hz2 hzhi (by omega)
   let nD := m / 2 - z
   have hdiag := y1diag_iterate m hm hm4 z nD hz2 (by omega)
   have hdiag' : iterate (next m hm) (3 * nD) (y1Diag m z 1 (by omega) (by omega)) =
@@ -102,15 +102,15 @@ theorem return_even_y1_low (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 �
     rw [hdiag]
     apply Vertex.ext <;> simp [y1Diag, y1Hold, nD] <;> omega
   let nH := z - 1
-  have hhold := y1hold_iterate m hm heven hm4 z nH hz2 hzlo (by omega)
+  have hhold := y1hold_iterate m hm hm4 z nH hz2 hzlo (by omega)
   have hhold' : iterate (next m hm) (3 * nH)
       (y1Hold m z (m / 2 + 1 - z) (by omega) (by omega) (by omega)) =
       y1Hold m z (m / 2) (by omega) (by omega) (by omega) := by
     rw [hhold]
     apply Vertex.ext <;> simp [y1Hold, nH] <;> omega
-  have hrise0 := y1hold_to_rise m hm heven hm4 z hz2 hzlo
+  have hrise0 := y1hold_to_rise m hm hm4 z hz2 hzlo
   let nR := z - 2
-  have hrise := y1rise_iterate m hm heven hm4 z nR hz2 hzlo (by omega)
+  have hrise := y1rise_iterate m hm hm4 z nR hz2 hzlo (by omega)
   have hrise' : iterate (next m hm) (3 * nR)
       (y1RiseState m z (m / 2 + 1 - z + 1) (by omega) (by omega) (by omega)) =
       y1RiseState m z (m / 2) (by omega) (by omega) (by omega) := by
@@ -161,7 +161,7 @@ theorem return_even_y1_low (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 �
       exact htail
     · have hzlo' : z ≤ m / 2 - 2 := by omega
       let nF := m / 2 - z - 2
-      have hfinal0 := y1rise_to_final m hm heven hm4 z hz2 hzlo'
+      have hfinal0 := y1rise_to_final m hm hm4 z hz2 hzlo'
       have hfinal := y1final_iterate m hm hm4 z nF hz2 hzlo' (by omega)
       have hfinal' : iterate (next m hm) (3 * nF)
           (y1FinalState m z 0 (by omega) (by omega) (by omega)) = wrapIn := by
@@ -255,7 +255,7 @@ theorem return_even_y1_low (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 �
               y1Hold m z (m / 2 + 1 - z) (by omega) (by omega) (by omega) := by
             rw [iterate_add, hpref, hdiag']
           have hnq : m / 2 + 1 - z + q < m / 2 + 1 := by omega
-          have hit := y1hold_iterate m hm heven hm4 z q hz2 hzlo hnq
+          have hit := y1hold_iterate m hm hm4 z q hz2 hzlo hnq
           rw [iterate_add, hstart, hit]
           simp [y1Hold]
         by_cases hH : j ≤ pH + 3 * nH
@@ -322,7 +322,7 @@ theorem return_even_y1_low (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 �
                 have hqR : q ≤ z - 2 := by simpa [nR] using hq
                 have hsub : m / 2 + 1 - z + z = m / 2 + 1 := Nat.sub_add_cancel (by omega)
                 omega
-              have hit := y1rise_iterate m hm heven hm4 z q hz2 hzlo hnq
+              have hit := y1rise_iterate m hm hm4 z q hz2 hzlo hnq
               rw [iterate_add, hriseStart, hit]
               simp [y1RiseState]
             by_cases hR : j ≤ pR + 3 * nR
@@ -408,7 +408,7 @@ theorem return_even_y1_low (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 �
                   · rw [h, iterate_add, hriseEnd]
                     change (next m hm (next m hm (next m hm
                       (y1RiseState m z (m / 2) (by omega) (by omega) (by omega))))).x ≠ 0
-                    rw [y1rise_to_final m hm heven hm4 z hz2 hzlo']
+                    rw [y1rise_to_final m hm hm4 z hz2 hzlo']
                     simp
                     omega
                 · let pF := nRise + 3
@@ -417,7 +417,7 @@ theorem return_even_y1_low (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 �
                     rw [show pF = nRise + 3 by omega, iterate_add, hriseEnd]
                     change next m hm (next m hm (next m hm
                       (y1RiseState m z (m / 2) (by omega) (by omega) (by omega)))) = _
-                    rw [y1rise_to_final m hm heven hm4 z hz2 hzlo']
+                    rw [y1rise_to_final m hm hm4 z hz2 hzlo']
                     exact final_start_eq m z hz2 hzlo' hm4
                   have hfinalBase : ∀ q, q ≤ nF →
                       (iterate (next m hm) (pF + 3 * q) v0).x = m / 2 + z + q ∧

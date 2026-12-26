@@ -27,7 +27,7 @@ theorem mid_climb_end_vert (m : Nat) (hm : m > 1) (hm4 : 4 ≤ m)
   rw [hclimb]
   apply Vertex.ext <;> simp [midClimb, midVert] <;> omega
 
-theorem mid_hold_end (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
+theorem mid_hold_end (m : Nat) (hm : m > 1) (hm4 : 4 ≤ m)
     (col t0 third0 n : Nat)
     (hcol : 2 ≤ col) (ht0 : 2 ≤ t0) (hcolM : col < m)
     (hthird : m / 2 + 1 ≤ third0)
@@ -35,31 +35,31 @@ theorem mid_hold_end (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
     iterate (next m hm) (3 * n) (midHold m col t0 third0 (by omega) hcolM (by omega)) =
       midHold m col (m / 2) (third0 + n) (by omega) hcolM (by omega) := by
   have hn : t0 + n < m / 2 + 1 := by omega
-  have h := midhold_iterate m hm heven hm4 col t0 third0 n hcol ht0 hcolM hthird hn hthirdN
+  have h := midhold_iterate m hm hm4 col t0 third0 n hcol ht0 hcolM hthird hn hthirdN
   rw [h]
   apply Vertex.ext <;> simp [midHold, hend]
 
-theorem mid_vert_end (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
+theorem mid_vert_end (m : Nat) (hm : m > 1) (hm4 : 4 ≤ m)
     (y z : Nat) (hyk : y < m / 2 + 1) (hz2 : 2 ≤ z) (hvert : z + 2 ≤ y) :
     iterate (next m hm) (3 * (y - z - 1))
         (midVert m (m / 2 + 1 - y + 1) (m / 2 + 1) (z + (m / 2 + 1 - y + 1))
           (by omega) (by omega) (by omega)) =
       midHold m (m / 2 + 1 + y - z - 1) (m / 2 + 1 - y + 1) (m / 2 + 1)
         (by omega) (by omega) (by omega) := by
-  have h := midvert_iterate m hm heven hm4 (m / 2 + 1 - y + 1) (m / 2 + 1)
+  have h := midvert_iterate m hm hm4 (m / 2 + 1 - y + 1) (m / 2 + 1)
     (z + (m / 2 + 1 - y + 1)) (y - z - 1)
     (by omega) (by omega) (by omega) (by omega) (by omega) (by omega)
   rw [h]
   apply Vertex.ext <;> simp [midVert, midHold] <;> omega
 
-theorem mid_rise_end (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
+theorem mid_rise_end (m : Nat) (hm : m > 1) (hm4 : 4 ≤ m)
     (col third : Nat) (hcol : 2 ≤ col) (hcolk : col < m / 2)
     (hthird : m / 2 + 1 ≤ third) (hthirdM : third < m)
     (hrise : m / 2 + (m / 2 - col) < m) :
     iterate (next m hm) (3 * (m / 2 - col))
         (midHold m col (m / 2) third (by omega) (by omega) hthirdM) =
       midHold m (m / 2) (m / 2 + (m / 2 - col)) third (by omega) (by omega) hthirdM := by
-  have h := midrise_iterate m hm heven hm4 (m / 2) col third (m / 2 - col)
+  have h := midrise_iterate m hm hm4 (m / 2) col third (m / 2 - col)
     (by omega) hcol hthird hthirdM (by omega) (by omega)
   rw [h]
   apply Vertex.ext <;> simp [midHold] <;> omega
@@ -75,7 +75,7 @@ theorem mid_final_end (m : Nat) (hm : m > 1) (hm4 : 4 ≤ m)
   apply Vertex.ext <;> simp [midFinal, hn]
 
 /-- Exit when the hold column is already at least `k - 1`. -/
-theorem mid_exit_stay (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
+theorem mid_exit_stay (m : Nat) (hm : m > 1) (hm4 : 4 ≤ m)
     (col third : Nat)
     (hcol : m / 2 ≤ col) (hcolM : col < m)
     (hthird : m / 2 + 1 ≤ third) (hthirdM : third ≤ m - 1)
@@ -96,7 +96,7 @@ theorem mid_exit_stay (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
     (by omega) (by simpa [nF] using hxN) (by simpa [nF] using hyN)
   have hwrap := mid_wrap m hm hm4 (m / 2 + nF) (col + nF) (by omega)
     (by simpa [nF] using hwrapX) (by omega) (by simpa [nF] using hwrapY)
-  have htail := mid_tail m hm heven (m / 2 + nF + 1) (col + nF + 1)
+  have htail := mid_tail m hm (m / 2 + nF + 1) (col + nF + 1)
     (by omega) (by omega) (by omega) (by omega)
   have htoFinal :
       iterate (next m hm) (3 * nF) (midHold m col (m / 2) third (by omega) hcolM hthirdM') =
@@ -113,7 +113,7 @@ theorem mid_exit_stay (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
   simpa [nF] using htail
 
 /-- Exit when the hold column is below `k - 1`, so a rise comes first. -/
-theorem mid_exit_rise (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
+theorem mid_exit_rise (m : Nat) (hm : m > 1) (hm4 : 4 ≤ m)
     (col third : Nat)
     (hcol : 2 ≤ col) (hcolk : col < m / 2)
     (hthird : m / 2 + 1 ≤ third) (hthirdM : third ≤ m - 1)
@@ -129,7 +129,7 @@ theorem mid_exit_rise (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
   let nF := (m - 1) - third
   let x0 := m / 2 + nR
   have hthirdM' : third < m := by omega
-  have hrise := mid_rise_end m hm heven hm4 col third hcol hcolk hthird hthirdM' (by omega)
+  have hrise := mid_rise_end m hm hm4 col third hcol hcolk hthird hthirdM' (by omega)
   have hstart : midHold m (m / 2) x0 third (by omega) (by omega) hthirdM' =
       midFinal m x0 (m / 2) third (by omega) (by omega) hthirdM' := by
     apply Vertex.ext <;> simp [midHold, midFinal]
@@ -137,7 +137,7 @@ theorem mid_exit_rise (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
     (by omega) (by simpa [x0, nR, nF] using hxN) (by simpa [nF] using hyN)
   have hwrap := mid_wrap m hm hm4 (x0 + nF) (m / 2 + nF) (by omega)
     (by simpa [x0, nR, nF] using hwrapX) (by omega) (by simpa [nF] using hwrapY)
-  have htail := mid_tail m hm heven (x0 + nF + 1) (m / 2 + nF + 1)
+  have htail := mid_tail m hm (x0 + nF + 1) (m / 2 + nF + 1)
     (by omega) (by omega) (by omega) (by omega)
   have htoFinal :
       iterate (next m hm) (3 * nR + 3 * nF)
@@ -156,7 +156,7 @@ theorem mid_exit_rise (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
     simp [nR, nF], iterate_add, htoWrap]
   simpa [x0, nR, nF] using htail
 
-theorem mid_hold_to_end (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
+theorem mid_hold_to_end (m : Nat) (hm : m > 1) (hm4 : 4 ≤ m)
     (y z : Nat) (hy : y < m) (hz : z < m)
     (hy2 : 2 ≤ y) (hyk : y < m / 2 + 1) (hz2 : 2 ≤ z) (hzlo : z ≤ m / 2 - 1)
     (hhold : y ≤ z + 1) :
@@ -167,7 +167,7 @@ theorem mid_hold_to_end (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ 
   let v0 := sectionPoint m y z hy hz hm
   have hpref := mid_prefix m hm hm4 y z hy hz hy2 hyk hz2 hzlo
   have hclimb := mid_climb_end_hold m hm hm4 y z hy2 hz2 hzlo hhold
-  have hholdEnd := mid_hold_end m hm heven hm4
+  have hholdEnd := mid_hold_end m hm hm4
     (y + (m / 2 + 1 - z) - 1) (m / 2 + 1 - z) (m / 2 + 1) (z - 1)
     (by omega) (by omega) (by omega) (by omega) (by omega) (by omega)
   have h1 : iterate (next m hm) (3 + 3 * (m / 2 + 1 - z - 1)) v0 =
@@ -177,7 +177,7 @@ theorem mid_hold_to_end (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ 
   rw [iterate_add, h1, hholdEnd]
   apply Vertex.ext <;> simp [midHold] <;> omega
 
-theorem mid_vert_to_end (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
+theorem mid_vert_to_end (m : Nat) (hm : m > 1) (hm4 : 4 ≤ m)
     (y z : Nat) (hy : y < m) (hz : z < m)
     (hy2 : 2 ≤ y) (hyk : y < m / 2 + 1) (hz2 : 2 ≤ z) (hzlo : z ≤ m / 2 - 1)
     (hvert : z + 2 ≤ y) :
@@ -189,8 +189,8 @@ theorem mid_vert_to_end (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ 
   let v0 := sectionPoint m y z hy hz hm
   have hpref := mid_prefix m hm hm4 y z hy hz hy2 hyk hz2 hzlo
   have hclimb := mid_climb_end_vert m hm hm4 y z hy2 hz2 hyk hvert
-  have hvertEnd := mid_vert_end m hm heven hm4 y z hyk hz2 hvert
-  have hholdEnd := mid_hold_end m hm heven hm4
+  have hvertEnd := mid_vert_end m hm hm4 y z hyk hz2 hvert
+  have hholdEnd := mid_hold_end m hm hm4
     (m / 2 + 1 + y - z - 1) (m / 2 + 1 - y + 1) (m / 2 + 1) (y - 2)
     (by omega) (by omega) (by omega) (by omega) (by omega) (by omega)
   have h1 : iterate (next m hm) (3 + 3 * (m / 2 + 1 - y)) v0 =
@@ -225,7 +225,7 @@ theorem block_x_ne (m : Nat) (hm : m > 1) (v : Vertex m) (r : Nat)
 
 set_option maxHeartbeats 1000000
 
-theorem mid_hold_min (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
+theorem mid_hold_min (m : Nat) (hm : m > 1) (hm4 : 4 ≤ m)
     (y z : Nat) (hy : y < m) (hz : z < m)
     (hy2 : 2 ≤ y) (hyk : y < m / 2 + 1) (hz2 : 2 ≤ z) (hzlo : z ≤ m / 2 - 1)
     (hhold : y ≤ z + 1) (j : Nat) (hj1 : 1 ≤ j)
@@ -295,7 +295,7 @@ theorem mid_hold_min (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
             midHold m col (m / 2 + 1 - z) (m / 2 + 1) (by omega) (by omega) (by omega) := by
           have hc := mid_climb_end_hold m hm hm4 y z hy2 hz2 hzlo hhold
           rw [iterate_add, hpref, hc]
-        have hh := midhold_iterate m hm heven hm4 col (m / 2 + 1 - z) (m / 2 + 1) q
+        have hh := midhold_iterate m hm hm4 col (m / 2 + 1 - z) (m / 2 + 1) q
           (by omega) (by omega) (by omega) (by omega) (by omega) (by omega)
         have hbase : iterate (next m hm) (pClimb + 3 * q) v0 =
             midHold m col (m / 2 + 1 - z + q) (m / 2 + 1 + q) (by omega) (by omega) (by omega) := by
@@ -311,7 +311,7 @@ theorem mid_hold_min (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
         · simp [midHold]; try omega
         · simp [midHold, col]; try omega
         · simp [midHold]; try omega
-      · have hholdEnd := mid_hold_to_end m hm heven hm4 y z hy hz hy2 hyk hz2 hzlo hhold
+      · have hholdEnd := mid_hold_to_end m hm hm4 y z hy hz hy2 hyk hz2 hzlo hhold
         by_cases hlt : col < m / 2
         · let nR := m / 2 - col
           let pRise := pHold + 3 * nR
@@ -322,7 +322,7 @@ theorem mid_hold_min (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
             have hq : q ≤ nR := by
               have : j' ≤ 3 * nR := by omega
               exact Nat.div_le_of_le_mul (by simpa [Nat.mul_comm] using this)
-            have hrise := midrise_iterate m hm heven hm4 (m / 2) col third q
+            have hrise := midrise_iterate m hm hm4 (m / 2) col third q
               (by omega) (by omega) (by omega) (by omega) (by omega) (by omega)
             have hbase : iterate (next m hm) (pHold + 3 * q) v0 =
                 midHold m (col + q) (m / 2 + q) third (by omega) (by omega) (by omega) := by
@@ -342,7 +342,7 @@ theorem mid_hold_min (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
             let pFinal := pRise + 3 * nF
             have hriseEnd : iterate (next m hm) pRise v0 =
                 midFinal m x0 (m / 2) third (by omega) (by omega) (by omega) := by
-              have hrise := midrise_iterate m hm heven hm4 (m / 2) col third nR
+              have hrise := midrise_iterate m hm hm4 (m / 2) col third nR
                 (by omega) (by omega) (by omega) (by omega) (by omega) (by omega)
               rw [iterate_add, hholdEnd, hrise]
               apply Vertex.ext <;> simp [midHold, midFinal, x0, nR] <;> omega
@@ -452,7 +452,7 @@ theorem mid_hold_min (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
               rw [hwrap]
               exact next_x_ne m hm _ (by simp [midFinal, col]; try omega)
 
-theorem mid_vert_min (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
+theorem mid_vert_min (m : Nat) (hm : m > 1) (hm4 : 4 ≤ m)
     (y z : Nat) (hy : y < m) (hz : z < m)
     (hy2 : 2 ≤ y) (hyk : y < m / 2 + 1) (hz2 : 2 ≤ z) (hzlo : z ≤ m / 2 - 1)
     (hvert : z + 2 ≤ y) (j : Nat) (hj1 : 1 ≤ j)
@@ -515,7 +515,7 @@ theorem mid_vert_min (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
         have hq : q ≤ y - z - 1 := by
           have : j' ≤ 3 * (y - z - 1) := by omega
           exact Nat.div_le_of_le_mul (by simpa [Nat.mul_comm] using this)
-        have hv := midvert_iterate m hm heven hm4 (m / 2 + 1 - y + 1) (m / 2 + 1)
+        have hv := midvert_iterate m hm hm4 (m / 2 + 1 - y + 1) (m / 2 + 1)
           (z + (m / 2 + 1 - y + 1)) q (by omega) (by omega) (by omega) (by omega) (by omega) (by omega)
         have hbase : iterate (next m hm) (pClimb + 3 * q) v0 =
             midVert m (m / 2 + 1 - y + 1) (m / 2 + 1 + q) (z + (m / 2 + 1 - y + 1) + q)
@@ -532,7 +532,7 @@ theorem mid_vert_min (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
         · simp [midVert]; try omega
         · simp [midVert]; try omega
         · simp [midVert]; try omega
-      · have hvertEnd := mid_vert_end m hm heven hm4 y z hyk hz2 hvert
+      · have hvertEnd := mid_vert_end m hm hm4 y z hyk hz2 hvert
         have htoVert : iterate (next m hm) pVert v0 =
             midHold m col (m / 2 + 1 - y + 1) (m / 2 + 1) (by omega) (by omega) (by omega) := by
           rw [iterate_add, hclimbEnd, hvertEnd]
@@ -543,7 +543,7 @@ theorem mid_vert_min (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
           have hq : q ≤ y - 2 := by
             have : j' ≤ 3 * (y - 2) := by omega
             exact Nat.div_le_of_le_mul (by simpa [Nat.mul_comm] using this)
-          have hh := midhold_iterate m hm heven hm4 col (m / 2 + 1 - y + 1) (m / 2 + 1) q
+          have hh := midhold_iterate m hm hm4 col (m / 2 + 1 - y + 1) (m / 2 + 1) q
             (by omega) (by omega) (by omega) (by omega) (by omega) (by omega)
           have hbase : iterate (next m hm) (pVert + 3 * q) v0 =
               midHold m col (m / 2 + 1 - y + 1 + q) (m / 2 + 1 + q) (by omega) (by omega) (by omega) := by
@@ -559,7 +559,7 @@ theorem mid_vert_min (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
           · simp [midHold]; try omega
           · simp [midHold, col]; try omega
           · simp [midHold]; try omega
-        · have hholdEnd := mid_vert_to_end m hm heven hm4 y z hy hz hy2 hyk hz2 hzlo hvert
+        · have hholdEnd := mid_vert_to_end m hm hm4 y z hy hz hy2 hyk hz2 hzlo hvert
           have hstart : iterate (next m hm) pHold v0 =
               midFinal m (m / 2) col third (by omega) (by omega) (by omega) := by
             rw [hholdEnd]
@@ -614,7 +614,7 @@ theorem mid_vert_min (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
               exact next_x_ne m hm _ (by simp [midFinal, col]; try omega)
 
 /-- The even middle-row return for columns `2 ≤ z ≤ k - 2`. -/
-theorem return_even_mid_low (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 ≤ m)
+theorem return_even_mid_low (m : Nat) (hm : m > 1) (hm4 : 4 ≤ m)
     (y z : Nat) (hy : y < m) (hz : z < m)
     (hy2 : 2 ≤ y) (hyk : y < m / 2 + 1) (hz2 : 2 ≤ z) (hzlo : z ≤ m / 2 - 1) :
     firstReturn m hm y z hy hz =
@@ -626,10 +626,10 @@ theorem return_even_mid_low (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 
     let third := m / 2 + z
     let pHold := 3 + 3 * (m / 2 + 1 - z - 1) + 3 * (z - 1)
     let nF := (m - 1) - third
-    have htoHold := mid_hold_to_end m hm heven hm4 y z hy hz hy2 hyk hz2 hzlo hhold
+    have htoHold := mid_hold_to_end m hm hm4 y z hy hz hy2 hyk hz2 hzlo hhold
     by_cases hlt : col < m / 2
     · let nret := pHold + 3 * (m / 2 - col) + 3 * nF + 5
-      have hexit := mid_exit_rise m hm heven hm4 col third (by omega) hlt (by omega) (by omega)
+      have hexit := mid_exit_rise m hm hm4 col third (by omega) hlt (by omega) (by omega)
         (by omega) (by omega) (by omega) (by omega)
       have hhit : iterate (next m hm) nret v0 =
           sectionPoint m (m - y) (m - z) (by omega) (by omega) hm := by
@@ -642,11 +642,11 @@ theorem return_even_mid_low (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 
       have hnle : nret ≤ 3 * (3 * (m - 1) + 1) + 3 := by omega
       have hmin : ∀ j, 1 ≤ j → j < nret → (iterate (next m hm) j v0).x ≠ 0 := by
         intro j hj1 hj2
-        exact mid_hold_min m hm heven hm4 y z hy hz hy2 hyk hz2 hzlo hhold j hj1 (by
+        exact mid_hold_min m hm hm4 y z hy hz hy2 hyk hz2 hzlo hhold j hj1 (by
           simp [col, hlt]; omega)
       exact firstReturnAux_eq m hm _ nret v0 _ hn1 hnle hhit (by rfl) hmin
     · let nret := pHold + 3 * nF + 5
-      have hstay := mid_exit_stay m hm heven hm4 col third (by omega) (by omega) (by omega) (by omega)
+      have hstay := mid_exit_stay m hm hm4 col third (by omega) (by omega) (by omega) (by omega)
         (by omega) (by omega) (by omega) (by omega)
       have hhitEq : iterate (next m hm) nret v0 =
           sectionPoint m (m / 2 + nF + 1) (col + nF + 1) (by omega) (by omega) hm := by
@@ -662,7 +662,7 @@ theorem return_even_mid_low (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 
         have hnle : nret ≤ 3 * (3 * (m - 1) + 1) + 3 := by omega
         have hmin : ∀ j, 1 ≤ j → j < nret → (iterate (next m hm) j v0).x ≠ 0 := by
           intro j hj1 hj2
-          exact mid_hold_min m hm heven hm4 y z hy hz hy2 hyk hz2 hzlo hhold j hj1 (by
+          exact mid_hold_min m hm hm4 y z hy hz hy2 hyk hz2 hzlo hhold j hj1 (by
             simp [col, hlt]; omega)
         exact firstReturnAux_eq m hm _ nret v0 _ hn1 hnle hhit (by rfl) hmin
       · simp [hyz]
@@ -674,7 +674,7 @@ theorem return_even_mid_low (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 
         have hnle : nret ≤ 3 * (3 * (m - 1) + 1) + 3 := by omega
         have hmin : ∀ j, 1 ≤ j → j < nret → (iterate (next m hm) j v0).x ≠ 0 := by
           intro j hj1 hj2
-          exact mid_hold_min m hm heven hm4 y z hy hz hy2 hyk hz2 hzlo hhold j hj1 (by
+          exact mid_hold_min m hm hm4 y z hy hz hy2 hyk hz2 hzlo hhold j hj1 (by
             simp [col, hlt]; omega)
         exact firstReturnAux_eq m hm _ nret v0 _ hn1 hnle hhit (by rfl) hmin
   · have hvert : z + 2 ≤ y := by omega
@@ -683,8 +683,8 @@ theorem return_even_mid_low (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 
     let pHold := 3 + 3 * (m / 2 + 1 - y) + 3 * (y - z - 1) + 3 * (y - 2)
     let nF := (m - 1) - third
     let nret := pHold + 3 * nF + 5
-    have htoHold := mid_vert_to_end m hm heven hm4 y z hy hz hy2 hyk hz2 hzlo hvert
-    have hstay := mid_exit_stay m hm heven hm4 col third (by omega) (by omega) (by omega) (by omega)
+    have htoHold := mid_vert_to_end m hm hm4 y z hy hz hy2 hyk hz2 hzlo hvert
+    have hstay := mid_exit_stay m hm hm4 col third (by omega) (by omega) (by omega) (by omega)
       (by omega) (by omega) (by omega) (by omega)
     have hhit : iterate (next m hm) nret v0 =
         sectionPoint m (m - y + 1) (m - z + 1) (by omega) (by omega) hm := by
@@ -697,7 +697,7 @@ theorem return_even_mid_low (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (hm4 : 4 
     have hnle : nret ≤ 3 * (3 * (m - 1) + 1) + 3 := by omega
     have hmin : ∀ j, 1 ≤ j → j < nret → (iterate (next m hm) j v0).x ≠ 0 := by
       intro j hj1 hj2
-      exact mid_vert_min m hm heven hm4 y z hy hz hy2 hyk hz2 hzlo hvert j hj1 (by omega)
+      exact mid_vert_min m hm hm4 y z hy hz hy2 hyk hz2 hzlo hvert j hj1 (by omega)
     exact firstReturnAux_eq m hm _ nret v0 _ hn1 hnle hhit (by rfl) hmin
 
 end KnuthEx225

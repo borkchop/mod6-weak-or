@@ -1,0 +1,389 @@
+{
+  "count": 48,
+  "witnesses": [
+    {
+      "file": "fail06_g26_167_sa_52f34335.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 167,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_167_sa_57a80241.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 167,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_167_sa_67016551.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 167,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_167_sa_e7399149.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 167,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_187f6609.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_1bdbde89.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_20057589.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_23c6854d.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_259d070d.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_286a4e71.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_2eee290d.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_3a6ab765.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_40295141.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_4eaf0c41.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_4ebe6c1d.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_6c75af7d.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_6d280e01.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_79cda0c5.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_7c5ee83d.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_82eab57d.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_851d2601.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_8707f921.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_8946b181.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_8afa81b5.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_8d6c44d5.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_92329a49.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_92d93ab1.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_93085121.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_9b0e9f45.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_9fcb5a59.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_ad6be9ad.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_b1388df5.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_b519c941.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_b5329f99.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_b5688d51.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_b888e89d.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_be2c8801.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_c740d9f9.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_d6ebeca5.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_dbb1e3ed.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_debc6b2d.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_e0fba0f1.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_e29ec381.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_e2a18415.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_eaefa5c9.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_f1696d15.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_sa_fac551ed.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    },
+    {
+      "file": "fail06_g26_187_seed_90f8335d.json",
+      "failing_inputs": 6,
+      "distinct_outputs": 17,
+      "bad_output_classes": 2,
+      "gate26_distinct_outputs": 187,
+      "comparators": 50
+    }
+  ]
+}

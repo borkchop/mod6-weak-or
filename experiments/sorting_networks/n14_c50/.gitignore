@@ -1,0 +1,11 @@
+search
+repair
+sat_finish
+verify
+scan_deletions
+scan_c52
+bench_fast
+bench_eval
+prefix_hunt
+lns
+*.o

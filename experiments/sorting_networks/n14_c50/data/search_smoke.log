@@ -1,0 +1,25 @@
+sanity_51 ok g26=187
+island 0 seed fail=6 distinct=17 bad=2 g26=187
+NEW_BEST fail=6 distinct=17 bad=2 inv=2 g26=187 tag=seed evals=0
+saved witnesses/fail06_g26_187_seed_90f8335d.json fail=6 distinct=17 bad=2 g26=187
+island 1 seed fail=1324 distinct=19 bad=4 g26=187
+island 2 seed fail=129 distinct=25 bad=10 g26=192
+island 3 seed fail=1587 distinct=59 bad=44 g26=240
+island 4 seed fail=12747 distinct=140 bad=125 g26=379
+island 5 seed fail=5812 distinct=23 bad=8 g26=180
+island 6 seed fail=6 distinct=17 bad=2 g26=187
+island 7 seed fail=12288 distinct=132 bad=117 g26=496
+island 8 seed fail=388 distinct=31 bad=16 g26=229
+island 9 seed fail=1599 distinct=25 bad=10 g26=167
+island 10 seed fail=398 distinct=28 bad=13 g26=216
+island 11 seed fail=13752 distinct=108 bad=93 g26=324
+island 12 seed fail=10382 distinct=91 bad=76 g26=393
+island 13 seed fail=8178 distinct=27 bad=12 g26=180
+island 14 seed fail=1270 distinct=43 bad=28 g26=253
+island 15 seed fail=8628 distinct=112 bad=97 g26=436
+progress t=0.0s evals=4 best_fail=6 best_dist=17 best_g26=187
+progress t=5.1s evals=20006 best_fail=6 best_dist=17 best_g26=187
+progress t=11.0s evals=40001 best_fail=6 best_dist=17 best_g26=187
+progress t=17.2s evals=60000 best_fail=6 best_dist=17 best_g26=187
+DONE seconds=20.00 evals=69121 best_fail=6 distinct=17 bad=2 g26=187 saved_le6=1
+best_gates [[0,1],[2,3],[4,5],[6,7],[8,9],[10,11],[12,13],[0,2],[1,3],[4,8],[5,9],[10,12],[11,13],[0,4],[1,2],[3,7],[5,8],[6,10],[9,13],[11,12],[0,6],[1,5],[3,9],[4,10],[7,13],[8,12],[2,10],[3,11],[4,6],[7,9],[1,3],[2,8],[5,11],[10,12],[1,4],[2,6],[3,5],[7,11],[8,10],[9,12],[2,4],[3,6],[5,8],[7,10],[9,11],[3,4],[5,6],[7,8],[9,10],[6,7]]

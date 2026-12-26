@@ -1,0 +1,133 @@
+name	N	D	size	has0	aff_rank	weight_shell	coset	weights
+rand_cubic_N8	8	4	0	0	0	1	0	
+rand_cubic_N8	8	5	0	0	0	1	0	
+rand_cubic_N8	8	6	0	0	0	1	0	
+rand_cubic_N8	8	7	0	0	0	1	0	
+tr7_N8	8	4	0	0	0	1	0	
+tr7_N8	8	5	0	0	0	1	0	
+tr7_N8	8	6	0	0	0	1	0	
+tr7_N8	8	7	0	0	0	1	0	
+tr37_N8	8	4	0	0	0	1	0	
+tr37_N8	8	5	0	0	0	1	0	
+tr37_N8	8	6	0	0	0	1	0	
+tr37_N8	8	7	0	0	0	1	0	
+dickson_N8	8	4	0	0	0	1	0	
+dickson_N8	8	5	0	0	0	1	0	
+dickson_N8	8	6	0	0	0	1	0	
+dickson_N8	8	7	0	0	0	1	0	
+bent_plus_cubic_N8	8	4	0	0	0	1	0	
+bent_plus_cubic_N8	8	5	0	0	0	1	0	
+bent_plus_cubic_N8	8	6	0	0	0	1	0	
+bent_plus_cubic_N8	8	7	0	0	0	1	0	
+e123_N8	8	4	2	1	1	1	1	0:1,8:1
+e123_N8	8	5	2	1	1	1	1	0:1,8:1
+e123_N8	8	6	0	0	0	1	0	
+e123_N8	8	7	0	0	0	1	0	
+rand_cubic_N10	10	5	0	0	0	1	0	
+rand_cubic_N10	10	6	0	0	0	1	0	
+rand_cubic_N10	10	7	0	0	0	1	0	
+rand_cubic_N10	10	8	0	0	0	1	0	
+rand_cubic_N10	10	9	0	0	0	1	0	
+tr7_N10	10	5	0	0	0	1	0	
+tr7_N10	10	6	0	0	0	1	0	
+tr7_N10	10	7	0	0	0	1	0	
+tr7_N10	10	8	0	0	0	1	0	
+tr7_N10	10	9	0	0	0	1	0	
+tr37_N10	10	5	0	0	0	1	0	
+tr37_N10	10	6	0	0	0	1	0	
+tr37_N10	10	7	0	0	0	1	0	
+tr37_N10	10	8	0	0	0	1	0	
+tr37_N10	10	9	0	0	0	1	0	
+dickson_N10	10	5	0	0	0	1	0	
+dickson_N10	10	6	0	0	0	1	0	
+dickson_N10	10	7	0	0	0	1	0	
+dickson_N10	10	8	0	0	0	1	0	
+dickson_N10	10	9	0	0	0	1	0	
+bent_plus_cubic_N10	10	5	0	0	0	1	0	
+bent_plus_cubic_N10	10	6	0	0	0	1	0	
+bent_plus_cubic_N10	10	7	0	0	0	1	0	
+bent_plus_cubic_N10	10	8	0	0	0	1	0	
+bent_plus_cubic_N10	10	9	0	0	0	1	0	
+e123_N10	10	5	256	1	9	1	-1	0:1,4:210,8:45
+e123_N10	10	6	46	1	9	1	0	0:1,8:45
+e123_N10	10	7	1	1	0	1	1	0:1
+e123_N10	10	8	0	0	0	1	0	
+e123_N10	10	9	0	0	0	1	0	
+rand_cubic_N12	12	6	0	0	0	1	0	
+rand_cubic_N12	12	7	0	0	0	1	0	
+rand_cubic_N12	12	8	0	0	0	1	0	
+rand_cubic_N12	12	9	0	0	0	1	0	
+rand_cubic_N12	12	10	0	0	0	1	0	
+rand_cubic_N12	12	11	0	0	0	1	0	
+tr7_N12	12	6	0	0	0	1	0	
+tr7_N12	12	7	0	0	0	1	0	
+tr7_N12	12	8	0	0	0	1	0	
+tr7_N12	12	9	0	0	0	1	0	
+tr7_N12	12	10	0	0	0	1	0	
+tr7_N12	12	11	0	0	0	1	0	
+tr37_N12	12	6	0	0	0	1	0	
+tr37_N12	12	7	0	0	0	1	0	
+tr37_N12	12	8	0	0	0	1	0	
+tr37_N12	12	9	0	0	0	1	0	
+tr37_N12	12	10	0	0	0	1	0	
+tr37_N12	12	11	0	0	0	1	0	
+dickson_N12	12	6	0	0	0	1	0	
+dickson_N12	12	7	0	0	0	1	0	
+dickson_N12	12	8	0	0	0	1	0	
+dickson_N12	12	9	0	0	0	1	0	
+dickson_N12	12	10	0	0	0	1	0	
+dickson_N12	12	11	0	0	0	1	0	
+bent_plus_cubic_N12	12	6	0	0	0	1	0	
+bent_plus_cubic_N12	12	7	0	0	0	1	0	
+bent_plus_cubic_N12	12	8	0	0	0	1	0	
+bent_plus_cubic_N12	12	9	0	0	0	1	0	
+bent_plus_cubic_N12	12	10	0	0	0	1	0	
+bent_plus_cubic_N12	12	11	0	0	0	1	0	
+e123_N12	12	6	992	1	11	1	-1	0:1,4:495,8:495,12:1
+e123_N12	12	7	2	1	1	1	1	0:1,12:1
+e123_N12	12	8	2	1	1	1	1	0:1,12:1
+e123_N12	12	9	0	0	0	1	0	
+e123_N12	12	10	0	0	0	1	0	
+e123_N12	12	11	0	0	0	1	0	
+rand_cubic_N14	14	7	0	0	0	1	0	
+rand_cubic_N14	14	8	0	0	0	1	0	
+rand_cubic_N14	14	9	0	0	0	1	0	
+rand_cubic_N14	14	10	0	0	0	1	0	
+rand_cubic_N14	14	11	0	0	0	1	0	
+rand_cubic_N14	14	12	0	0	0	1	0	
+rand_cubic_N14	14	13	0	0	0	1	0	
+tr7_N14	14	7	0	0	0	1	0	
+tr7_N14	14	8	0	0	0	1	0	
+tr7_N14	14	9	0	0	0	1	0	
+tr7_N14	14	10	0	0	0	1	0	
+tr7_N14	14	11	0	0	0	1	0	
+tr7_N14	14	12	0	0	0	1	0	
+tr7_N14	14	13	0	0	0	1	0	
+tr37_N14	14	7	0	0	0	1	0	
+tr37_N14	14	8	0	0	0	1	0	
+tr37_N14	14	9	0	0	0	1	0	
+tr37_N14	14	10	0	0	0	1	0	
+tr37_N14	14	11	0	0	0	1	0	
+tr37_N14	14	12	0	0	0	1	0	
+tr37_N14	14	13	0	0	0	1	0	
+dickson_N14	14	7	0	0	0	1	0	
+dickson_N14	14	8	0	0	0	1	0	
+dickson_N14	14	9	0	0	0	1	0	
+dickson_N14	14	10	0	0	0	1	0	
+dickson_N14	14	11	0	0	0	1	0	
+dickson_N14	14	12	0	0	0	1	0	
+dickson_N14	14	13	0	0	0	1	0	
+bent_plus_cubic_N14	14	7	0	0	0	1	0	
+bent_plus_cubic_N14	14	8	0	0	0	1	0	
+bent_plus_cubic_N14	14	9	0	0	0	1	0	
+bent_plus_cubic_N14	14	10	0	0	0	1	0	
+bent_plus_cubic_N14	14	11	0	0	0	1	0	
+bent_plus_cubic_N14	14	12	0	0	0	1	0	
+bent_plus_cubic_N14	14	13	0	0	0	1	0	
+e123_N14	14	7	4096	1	13	1	-1	0:1,4:1001,8:3003,12:91
+e123_N14	14	8	1093	1	13	1	-1	0:1,4:1001,12:91
+e123_N14	14	9	92	1	13	1	0	0:1,12:91
+e123_N14	14	10	1	1	0	1	1	0:1
+e123_N14	14	11	0	0	0	1	0	
+e123_N14	14	12	0	0	0	1	0	
+e123_N14	14	13	0	0	0	1	0	

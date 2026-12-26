@@ -85,9 +85,10 @@ The files under `lean/KnuthEx225/` now prove, for every `m > 1`, that every vert
 - the column `z = 0`;
 - the column `z = 1` on rows where the rule saves;
 - the high block `y ≥ k`, `1 ≤ z < k`, when the first step saves;
-- the diagonal return from `(0, 1, 1)` to `(0, m-1, m-1)`, for `m ≥ 3`.
+- the diagonal return from `(0, 1, 1)` to `(0, m-1, m-1)`, for `m ≥ 3`;
+- one three-step block of the even high return with `z ≥ k`.
 
-The remaining return regions, the second cross-section, and the single-cycle theorem for arbitrary `m` are not yet formalized.
+The remaining return regions, the second cross-section, and the single-cycle theorem for arbitrary `m` are not yet formalized. The exact open Lean goal is `sb3_hamiltonian`: for every `m > 1`, iterating `next` from `(0, 0, 0)` visits every vertex and returns after `m^3` steps.
 
 ## What remains for Exercise 225
 

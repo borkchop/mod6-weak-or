@@ -698,4 +698,78 @@ theorem return_one_one (m : Nat) (hm : m > 1) (hm3 : 3 ≤ m) :
     omega
   exact firstReturnAux_eq m hm _ n v0 w3 (by omega) hnle hhit (by simp [w3, sectionPoint]) hmin
 
+theorem bump_high_column (m y z : Nat) (hm : m > 1) (hyk : m / 2 + 1 ≤ y) (hzk : m / 2 + 1 ≤ z) :
+    bump m y z = true := by
+  simp [bump]
+  right
+  refine ⟨⟨Or.inr hzk, ?_⟩, ?_⟩
+  · left; omega
+  · left; omega
+
+/-- One three-step block for an even high return with `z ≥ k`. -/
+theorem high_hi_block (m : Nat) (hm : m > 1) (heven : m % 2 = 0) (y z t : Nat)
+    (hy : y < m) (hyk : m / 2 + 1 ≤ y) (hzk : m / 2 + 1 ≤ z)
+    (ht : t + 1 < m / 2 + 1) (hzt : z + t < m) :
+    let a : Vertex m := { x := t, y := y, z := z + t, hx := by omega, hy := hy, hz := hzt }
+    next m hm (next m hm (next m hm a)) =
+      { x := t + 1, y := y, z := (z + t + 1) % m
+        hx := by omega, hy := hy, hz := Nat.mod_lt _ (by omega) } := by
+  let a : Vertex m := { x := t, y := y, z := z + t, hx := by omega, hy := hy, hz := hzt }
+  have hba : bump m a.y a.z = true := by
+    simpa [a] using bump_high_column m y (z + t) hm hyk (by omega)
+  let b : Vertex m :=
+    { x := y, y := z + t, z := t + 1, hx := hy, hy := hzt, hz := by omega }
+  have hab : next m hm a = b := by
+    apply Vertex.ext
+    · simp [next_x, a, b]
+    · simp [next_y, a, b]
+    · have hz := next_z_bump m hm a hba
+      have : (a.x + 1) % m = t + 1 := by
+        simp [a]
+        exact Nat.mod_eq_of_lt (by omega)
+      rw [hz, this]
+  have hbb : bump m b.y b.z = false := by
+    have hex : ¬ (m % 2 = 1 ∧ 7 ≤ m ∧ t + 1 = 1 ∧ m / 2 + 2 ≤ z + t) := by
+      intro h; omega
+    simpa [b] using save_high_low m (z + t) (t + 1) (by omega) ht hex
+  let c : Vertex m :=
+    { x := z + t, y := t + 1, z := y, hx := hzt, hy := by omega, hz := hy }
+  have hbc : next m hm b = c := by
+    apply Vertex.ext
+    · simp [next_x, b, c]
+    · simp [next_y, b, c]
+    · have hz := next_z_save m hm b hbb
+      rw [hz]
+  have hbcmp : bump m c.y c.z = true := by
+    by_cases ht0 : t + 1 = 1
+    · simpa [c, ht0] using bump_of_y_one m y hm
+    · have ht2 : 2 ≤ t + 1 := by omega
+      -- suffix (t+1, y): y ≥ k, so the high-low save needs y < k, impossible.
+      -- z = y is not 1 in the cases that matter? y ≥ k ≥ 2, so y ≠ 1. first coord ≠ 0.
+      simp [bump, c]
+      right
+      refine ⟨Or.inr hyk, ?_⟩
+      left
+      omega
+  have hnextz : (c.x + 1) % m = z + t + 1 ∨ (c.x + 1) % m = 0 ∧ z + t + 1 = m := by
+    by_cases hwrap : z + t + 1 = m
+    · right
+      constructor
+      · simp [c, hwrap, Nat.mod_self]
+      · exact hwrap
+    · left
+      have : z + t + 1 < m := by omega
+      simp [c]
+      exact Nat.mod_eq_of_lt this
+  have hcd : next m hm c =
+      { x := t + 1, y := y, z := (z + t + 1) % m
+        hx := by omega, hy := hy, hz := Nat.mod_lt _ (by omega) } := by
+    apply Vertex.ext
+    · simp [next_x, c]
+    · simp [next_y, c]
+    · have hz := next_z_bump m hm c hbcmp
+      simpa [c] using hz
+  change next m hm (next m hm (next m hm a)) = _
+  rw [hab, hbc, hcd]
+
 end KnuthEx225
